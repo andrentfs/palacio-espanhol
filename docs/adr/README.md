@@ -1,0 +1,41 @@
+# Registros de decisão de arquitetura (ADR)
+
+Um arquivo por decisão: `NNNN-titulo-curto.md`, em português, com Status, Contexto,
+Decisão, Alternativas e Consequências. Uma decisão mudada ganha um ADR novo que
+substitui o anterior; o antigo fica, com o status "Substituído por NNNN".
+
+| Nº | Decisão | Status |
+| --- | --- | --- |
+| [0001](0001-restricoes-arquiteturais.md) | Restrições arquiteturais definitivas | Parcialmente substituído pelo 0027 |
+| [0002](0002-dois-fluxos-independentes.md) | Fluxo principal sem IA; fluxo com IA opcional | Aceito |
+| [0003](0003-evidencias-e-persistencia.md) | Evidências só acrescentadas; persistência isolada | Aceito |
+| [0004](0004-ids-permanentes-das-questoes.md) | IDs permanentes, versão e hash das questões | Aceito |
+| [0005](0005-fsrs-com-ts-fsrs-local.md) | FSRS pela ts-fsrs 6.0.1 copiada no repositório | Aceito |
+| [0006](0006-migracao-v1-v2.md) | Migração do progresso v1 para v2 | Aceito |
+| [0007](0007-nota-fsrs-a-partir-das-respostas.md) | Da resposta para a nota FSRS | Aceito, a avaliar com dados |
+| [0008](0008-ia-externa-nao-altera-fsrs.md) | Avaliação de IA externa não altera o FSRS | Aceito (vale a partir da F3) |
+| [0009](0009-persistencia-localstorage-com-revisao.md) | localStorage com revisão, autor e conflito entre abas | Substituído pelo 0010 |
+| [0010](0010-persistencia-indexeddb-transacional.md) | Progresso no IndexedDB, transações e controle de concorrência | Aceito |
+| [0011](0011-gerador-adaptativo-de-prompts.md) | Gerador adaptativo de prompts (F2) | Aceito |
+| [0012](0012-avaliacoes-externas-de-ia.md) | Avaliações de sessões externas de IA (F3) | Aceito · [segunda auditoria local](../f3-auditoria-2-antes-e-depois.md) |
+| [0013](0013-painel-de-aprendizagem.md) | Painel de aprendizagem (F4) | Aceito |
+| [0014](0014-mapa-de-habilidades.md) | Mapa de habilidades e categorias de erro (F4) | Aceito |
+| [0015](0015-duracoes-e-tempo-ativo.md) | Duração dos vídeos e tempo de estudo ativo | Publicado |
+| [0016](0016-preferencias-de-estudo.md) | Preferências de estudo e disponibilidade semanal | Publicado |
+| [0017](0017-planejamento-adaptativo.md) | Motor de planejamento adaptativo | Publicado |
+| [0018](0018-agenda-diaria.md) | Agenda diária e calendário | Publicado |
+| [0019](0019-replanejamento.md) | Replanejamento e previsão de conclusão | Publicado |
+| [0020](0020-avaliacao-estruturada-v2.md) | Avaliações estruturadas de IA v2 | Implementado localmente |
+| [0021](0021-treino-direcionado.md) | Treinamento direcionado por dificuldades | Proposto · futuro |
+| [0022](0022-correcao-contextual.md) | Correção contextual de frases | Publicado |
+| [0023](0023-pwa-instalavel.md) | Instalação como aplicativo web | Proposto |
+| [0024](0024-offline-e-atualizacoes.md) | Uso offline e atualização segura | Proposto |
+| [0025](0025-experiencia-mobile.md) | Navegação no celular | Proposto |
+| [0026](0026-lembretes-de-estudo.md) | Lembretes de estudo e revisão | Proposto |
+| [0027](0027-sincronizacao-workers-d1.md) | Sincronização opcional entre dispositivos com Cloudflare Workers e D1 | Aceito · implementação pendente |
+| [0028](0028-motor-local-correcao.md) | Motor local de correção de frases | Publicado |
+
+Os ADRs 0003, 0004, 0006 e 0007 foram revistos depois da primeira auditoria independente de F0/F1,
+e os ADRs 0003, 0004 e 0007 de novo depois da segunda (que também levou ao 0010);
+os ADRs 0003 e 0010 foram revistos outra vez depois da terceira;
+cada trecho revisto diz qual achado o motivou.

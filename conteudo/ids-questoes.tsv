@@ -1,0 +1,93 @@
+id	aula	tipo	legado	versao	hash	chave	estado
+a001-x1	1	lacuna	1:0	1	h2:97adc807d93c	la letra ___ es muda hola hotel	ativo
+a001-x2	1	escolha	1:1	1	h2:55e0d29338b0	qual é o som da letra ñ em mañana	ativo
+a001-x3	1	ordem	1:2	1	h2:8c8a071db181	me gusta la mañana	ativo
+a001-x4	1	erro	1:3	1	h2:cba14bf6438a	hola se escribe sin hache	ativo
+a001-x5	1	traduzir	1:4	1	h2:f2254f801e2a	eu me chamo ana	ativo
+a001-x6	1	ditado	1:5	1	h2:d126d4864df5	la hache es muda	ativo
+a002-x1	2	lacuna	2:0	1	h2:1bde78a5870a	los ___ azules son bonitos	ativo
+a002-x2	2	escolha	2:1	1	h2:0e768947d6b9	na espanha como soa a letra c em cine	ativo
+a002-x3	2	ordem	2:2	1	h2:e0ac240d7f2e	el cerezo está cerca de la casa	ativo
+a002-x4	2	erro	2:3	1	h2:b47b044105c7	quiero un keso	ativo
+a002-x5	2	traduzir	2:4	1	h2:53fb032c89b5	eu quero cinco queijos	ativo
+a002-x6	2	ditado	2:5	1	h2:20ffe672dab6	hay cinco zapatos en la caja	ativo
+a003-x1	3	lacuna	3:0	1	h2:39a8dc185961	la ___ come hojas verdes	ativo
+a003-x2	3	escolha	3:1	1	h2:d66f1da0ef0b	como se pronuncia o g em gente	ativo
+a003-x3	3	ordem	3:2	1	h2:0fea1d52b27f	tengo unos guantes de goma	ativo
+a003-x4	3	erro	3:3	1	h2:5230ac328bd5	toco la guitara	ativo
+a003-x5	3	traduzir	3:4	1	h2:b05e56becda2	as pessoas comem presunto	ativo
+a003-x6	3	ditado	3:5	1	h2:911397ffe2fd	la gente come jamón en agosto	ativo
+a004-x1	4	lacuna	4:0	1	h2:cb41e5ed0fb8	juan ___ con julia	ativo
+a004-x2	4	escolha	4:1	1	h2:94462249490d	qual é a diferença entre ramón e jamón	ativo
+a004-x3	4	ordem	4:2	1	h2:8164ca50f6ee	el perro corre por el parque	ativo
+a004-x4	4	erro	4:3	1	h2:928e459aae52	el ramón es muy rico	ativo
+a004-x5	4	traduzir	4:4	1	h2:9f6ab485db69	rosa tem um carro vermelho	ativo
+a004-x6	4	ditado	4:5	1	h2:4e92c7be9fec	rosa tiene un coche rojo	ativo
+a005-x1	5	lacuna	5:0	1	h2:144363e2128f	el ___ es muy pequeño	ativo
+a005-x2	5	escolha	5:1	1	h2:e2601336037f	qual palavra tem o r forte vibrante	ativo
+a005-x3	5	ordem	5:2	1	h2:7db171f71e4a	quiero comer con mi hermano	ativo
+a005-x4	5	erro	5:3	1	h2:3d1224867ffb	quiero un pero	ativo
+a005-x5	5	traduzir	5:4	1	h2:1591bd6d7c98	eu quero comer com meu irmão	ativo
+a005-x6	5	ditado	5:5	1	h2:dcbb9a8ec00d	pero y perro son palabras distintas	ativo
+a006-x1	6	lacuna	6:0	1	h2:494c9e62179f	hoy ___ mucho en la calle	ativo
+a006-x2	6	escolha	6:1	1	h2:93d49be473ed	como soa o ll na maior parte da espanha	ativo
+a006-x3	6	ordem	6:2	1	h2:d2ec894b0639	hoy llueve en la playa	ativo
+a006-x4	6	erro	6:3	1	h2:3bb941dbdcaa	la yave está en la mesa	ativo
+a006-x5	6	traduzir	6:4	1	h2:37a1bd1a76bc	a chave está na rua	ativo
+a006-x6	6	ditado	6:5	1	h2:793fd7792597	ella se llama guillermina	ativo
+a007-x1	7	lacuna	7:0	1	h2:6ad11d50a97c	mi hijo tiene seis ___	ativo
+a007-x2	7	escolha	7:1	1	h2:15da58749d9d	qual é a diferença entre pan em espanhol e pã em português	ativo
+a007-x3	7	ordem	7:2	1	h2:0de9d250f119	el baño está en el piso	ativo
+a007-x4	7	erro	7:3	1	h2:5f540a19e9a2	mi nino tiene seis años	ativo
+a007-x5	7	traduzir	7:4	1	h2:21d078d9aa16	o banheiro fica aqui	ativo
+a007-x6	7	ditado	7:5	1	h2:fd9e4156b7e2	mañana vamos con el niño	ativo
+a008-x1	8	lacuna	8:0	1	h2:560a57994154	mi ___ vive en madrid	ativo
+a008-x2	8	escolha	8:1	1	h2:5fe38b423803	como se pronuncia di em día	ativo
+a008-x3	8	ordem	8:2	1	h2:c112a920cc35	tengo tres días de vacaciones	ativo
+a008-x4	8	erro	8:3	1	h2:98b7ad77ad41	mi tio vive en madrid	ativo
+a008-x5	8	traduzir	8:4	1	h2:21c3429c1917	meu tio mora na cidade	ativo
+a008-x6	8	ditado	8:5	1	h2:b0098538a7b1	mi tío vive en la ciudad	ativo
+a009-x1	9	lacuna	9:0	1	h2:548aa02f5a15	quiero un ___ de agua	ativo
+a009-x2	9	escolha	9:1	1	h2:7b82203a8834	como se pronuncia o v em vaca	ativo
+a009-x3	9	ordem	9:2	1	h2:be9a2db38b3e	la vaca bebe agua en el bosque	ativo
+a009-x4	9	erro	9:3	1	h2:3bb69af9b9b7	quiero un baso de vino	ativo
+a009-x5	9	traduzir	9:4	1	h2:0dee4f1fc42f	eu vou beber vinho	ativo
+a009-x6	9	ditado	9:5	1	h2:2572891cda58	un vaso de vino por favor	ativo
+a010-x1	10	lacuna	10:0	1	h2:2a1a118db7e8	tengo un ___ en la nevera	ativo
+a010-x2	10	escolha	10:1	1	h2:c7e92d1a848e	o u de guitarra soa	ativo
+a010-x3	10	ordem	10:2	1	h2:0e442d0302a7	tengo un huevo en la nevera	ativo
+a010-x4	10	erro	10:3	1	h2:17a3cbae0aed	quiero un uevo	ativo
+a010-x5	10	traduzir	10:4	1	h2:9580d239fb8f	quando você vem	ativo
+a010-x6	10	ditado	10:5	1	h2:3d215dd1af10	cuándo vienes a la casa nueva	ativo
+a011-x1	11	lacuna	11:0	1	h2:c66dfae8e129	___ noches hasta mañana	ativo
+a011-x2	11	escolha	11:1	1	h2:5d6e1f5c9f50	que saudação se usa depois do almoço na espanha	ativo
+a011-x3	11	ordem	11:2	1	h2:8f035f62244d	buenas tardes encantada de conocerte	ativo
+a011-x4	11	erro	11:3	1	h2:eae3b4352180	buenos tardes qué tal	ativo
+a011-x5	11	traduzir	11:4	1	h2:d854dbdbfad3	bom dia tudo bem	ativo
+a011-x6	11	ditado	11:5	1	h2:e5f99658354f	hola buenos días cómo estás	ativo
+a012-x1	12	lacuna	12:0	1	h2:e63f6e87244f	me ___ ana y vivo en madrid	ativo
+a012-x2	12	escolha	12:1	1	h2:a9fa4734668c	como se diz eu tenho 35 anos	ativo
+a012-x3	12	ordem	12:2	1	h2:e24320cbbb62	tengo treinta y cinco años	ativo
+a012-x4	12	erro	12:3	1	h2:52ef8ff8a400	yo soy treinta años	ativo
+a012-x5	12	traduzir	12:4	1	h2:409f98e32a70	eu moro em goiânia	ativo
+a012-x6	12	ditado	12:5	1	h2:cb283b1fba64	trabajo como ingeniero en una empresa	ativo
+a012-x7	12	traduzir	12:6	1	h2:c1cc4e36da68	eu sou brasileira	ativo
+a013-x1	13	lacuna	13:0	1	h2:840c4dfffe1f	me ___ leer por la noche	ativo
+a013-x2	13	escolha	13:1	1	h2:b9744a644d4d	como se diz eu gosto de viajar	ativo
+a013-x3	13	ordem	13:2	1	h2:9ff93caea039	me gusta leer por la noche	ativo
+a013-x4	13	erro	13:3	1	h2:9fe7008f0a50	yo gusto leer	ativo
+a013-x5	13	traduzir	13:4	1	h2:caaad10380bb	estou aprendendo espanhol	ativo
+a013-x6	13	ditado	13:5	1	h2:456c7ec34461	me encanta viajar con mi familia	ativo
+a014-x1	14	lacuna	14:0	1	h2:5b6640b08239	___ sois mis amigos	ativo
+a014-x2	14	escolha	14:1	1	h2:d73e6f7ea5cd	que pronome se usa com um desconhecido de maneira formal	ativo
+a014-x3	14	ordem	14:2	1	h2:a1d8056f1de4	vosotros sois mis amigos	ativo
+a014-x4	14	erro	14:3	1	h2:ea4fc5644b73	tú habla español	ativo
+a014-x5	14	traduzir	14:4	1	h2:34f8077cd8fe	vocês falam espanhol amigos na espanha	ativo
+a014-x6	14	ditado	14:5	1	h2:3d7c85bebe07	ellos viven en madrid	ativo
+a015-x1	15	lacuna	15:0	1	h2:627c3d61c455	mi madre ___ profesora	ativo
+a015-x2	15	escolha	15:1	1	h2:3e0029758a12	qual frase está correta	ativo
+a015-x3	15	ordem	15:2	1	h2:d22ed1306bfa	mi hermano es muy alto	ativo
+a015-x4	15	erro	15:3	1	h2:9d474fb28fab	mi hermano es en casa	ativo
+a015-x5	15	traduzir	15:4	1	h2:f4b6edfe7691	nós somos amigos	ativo
+a015-x6	15	ditado	15:5	1	h2:b46e7b9b7bad	son las tres de la tarde	ativo
+a015-x7	15	traduzir	15:6	1	h2:4bd6eb527c60	ela é médica	ativo
