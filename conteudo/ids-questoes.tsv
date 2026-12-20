@@ -543,3 +543,93 @@ a090-x3	90	ordem	90:2	1	h2:34ae18916a15	pago veinte euros por la clase de yoga	a
 a090-x4	90	erro	90:3	1	h2:d043a1afdd58	pago veinte euros para la clase	ativo
 a090-x5	90	traduzir	90:4	1	h2:7bca30845ec7	eu estudo para aprender	ativo
 a090-x6	90	ditado	90:5	1	h2:1bdc11e166cd	esta receta es para mañana	ativo
+a091-x1	91	lacuna	91:0	1	h2:d1deeb557631	___ tomar un café a las ocho	ativo
+a091-x2	91	escolha	91:1	1	h2:6647bde7fc26	qual é a forma de nosotros de soler	ativo
+a091-x3	91	ordem	91:2	1	h2:19400f548b72	los domingos solemos comer en casa de mi abuela	ativo
+a091-x4	91	erro	91:3	1	h2:1d571726017f	yo solo ir al banco los lunes	ativo
+a091-x5	91	traduzir	91:4	1	h2:a26c43fb31a8	você costuma comer em casa	ativo
+a091-x6	91	ditado	91:5	1	h2:af0b7d081bae	sueles ir al banco por la mañana	ativo
+a092-x1	92	lacuna	92:0	1	h2:db5826c2845a	mañana ___ a llamar al banco	ativo
+a092-x2	92	escolha	92:1	1	h2:85b7e3f51aa2	como se diz voltar a tentar	ativo
+a092-x3	92	ordem	92:2	1	h2:39b72cf2691c	mañana vuelvo a llamar al banco	ativo
+a092-x4	92	erro	92:3	1	h2:f67f2fdc9cd8	vuelvo llamar mañana	ativo
+a092-x5	92	traduzir	92:4	1	h2:cf46684b20b7	eles voltam às seis	ativo
+a092-x6	92	ditado	92:5	1	h2:330d77235540	tengo que devolver este libro a la biblioteca	ativo
+a093-x1	93	lacuna	93:0	1	h2:0081b4dc0b2c	mi hermano ___ levanta temprano	ativo
+a093-x2	93	escolha	93:1	1	h2:8c343de4248f	qual é o se de se me cayó el móvil	ativo
+a093-x3	93	ordem	93:2	1	h2:def6bae575f8	los novios se abrazan en la puerta	ativo
+a093-x4	93	erro	93:3	1	h2:b91d9f682402	los novios abrazan en la puerta	ativo
+a093-x5	93	traduzir	93:4	1	h2:014e1bc5f484	aqui se vive bem	ativo
+a093-x6	93	ditado	93:5	1	h2:8c62d669d021	se venden pisos en el centro	ativo
+a094-x1	94	lacuna	94:0	1	h2:e5d6cdf69782	se ___ dos pisos en el centro	ativo
+a094-x2	94	escolha	94:1	1	h2:0cf9981e9e20	qual frase está correta	ativo
+a094-x3	94	ordem	94:2	1	h2:048f3589abfd	se vende un piso en la plaza mayor	ativo
+a094-x4	94	erro	94:3	1	h2:4755ab6996e1	se vende dos pisos en el centro	ativo
+a094-x5	94	traduzir	94:4	1	h2:198715cf8ebb	fala se espanhol aqui	ativo
+a094-x6	94	ditado	94:5	1	h2:89f788281a39	se busca camarero para el fin de semana	ativo
+a095-x1	95	lacuna	95:0	1	h2:3d052b66418b	el ___ está en la plaza	ativo
+a095-x2	95	escolha	95:1	1	h2:c32cefda7fb3	qual palavra é esdrújula	ativo
+a095-x3	95	ordem	95:2	1	h2:14330053143d	el árbol está en la plaza	ativo
+a095-x4	95	erro	95:3	1	h2:49175e16b96d	la cancion es muy bonita	ativo
+a095-x5	95	traduzir	95:4	1	h2:55621d37e1a0	o telefone está aqui	ativo
+a095-x6	95	ditado	95:5	1	h2:a13a41f3b346	tú tienes tu tarjeta en el bolso	ativo
+a096-x1	96	lacuna	96:0	1	h2:847c56ea5f9b	___ habláis muy rápido	ativo
+a096-x2	96	escolha	96:1	1	h2:e8a0f0ae1b27	qual palavra é típica da espanha	ativo
+a096-x3	96	ordem	96:2	1	h2:d4d9f7da3158	en españa decimos coche y ordenador	ativo
+a096-x4	96	erro	96:3	1	h2:6e34548472a1	ustedes habláis muy rápido	ativo
+a096-x5	96	traduzir	96:4	1	h2:cacbad385b43	obrigado pela ajuda de vocês	ativo
+a096-x6	96	ditado	96:5	1	h2:637e98156baa	nosotros no usamos vosotros en américa	ativo
+a097-x1	97	lacuna	97:0	1	h2:2a0f9a0f5fe7	esta película es muy ___	ativo
+a097-x2	97	escolha	97:1	1	h2:e1e52220f87b	o que significa vale ao responder	ativo
+a097-x3	97	ordem	97:2	1	h2:de577e6b9878	ese tío es muy simpático	ativo
+a097-x4	97	erro	97:3	1	h2:68166bcb754b	esa película es muy guaya	ativo
+a097-x5	97	traduzir	97:4	1	h2:7b8940088cfb	vou pegar o ônibus	ativo
+a097-x6	97	ditado	97:5	1	h2:33327e13ca73	esta película es muy guay	ativo
+a098-x1	98	lacuna	98:0	1	h2:b27f029a17b1	___ te apetece un café	ativo
+a098-x2	98	escolha	98:1	1	h2:d2f24a5e1600	como se diz estou com vontade	ativo
+a098-x3	98	ordem	98:2	1	h2:85eb468d7590	bueno a ver te apetece un café	ativo
+a098-x4	98	erro	98:3	1	h2:a83a38ac3e9e	tú apetece un café	ativo
+a098-x5	98	traduzir	98:4	1	h2:e5c4ae78a04c	estou com vontade de um café	ativo
+a098-x6	98	ditado	98:5	1	h2:5697e88dc412	pues me apetece mucho la verdad	ativo
+a099-x1	99	lacuna	99:0	1	h2:adf41eaba782	voy a viajar a ___ en barco	ativo
+a099-x2	99	escolha	99:1	1	h2:2546ccc992ed	como se pronuncia a letra v em espanhol	ativo
+a099-x3	99	ordem	99:2	1	h2:31fda0eba008	tuve que beber mucha agua	ativo
+a099-x4	99	erro	99:3	1	h2:f0ecb4e57cd8	estube en barcelona el verano pasado	ativo
+a099-x5	99	traduzir	99:4	1	h2:6c162eed15f9	moro em um bairro bonito	ativo
+a099-x6	99	ditado	99:5	1	h2:3d3a45d47a36	vivo en un barrio muy bonito	ativo
+a100-x1	100	lacuna	100:0	1	h2:547dbc0931e6	dormimos en un ___ muy sencillo	ativo
+a100-x2	100	escolha	100:1	1	h2:53e607512f60	o que significa buen camino	ativo
+a100-x3	100	ordem	100:2	1	h2:00984ab858e2	dormimos en un albergue muy sencillo	ativo
+a100-x4	100	erro	100:3	1	h2:83eb42ef2dbc	muchos peregrino caminan hacia santiago	ativo
+a100-x5	100	traduzir	100:4	1	h2:a78d391d15fc	cada etapa tem vinte quilômetros	ativo
+a100-x6	100	ditado	100:5	1	h2:275f412d31e9	cada etapa tiene unos veinte kilómetros	ativo
+a101-x1	101	lacuna	101:0	1	h2:235a2b34a148	___ ayudarme con esta cuenta	ativo
+a101-x2	101	escolha	101:1	1	h2:d2351e22f1f9	qual é o condicional de tener	ativo
+a101-x3	101	ordem	101:2	1	h2:734ccf56333e	podría ayudarme con esta cuenta	ativo
+a101-x4	101	erro	101:3	1	h2:024a75976722	yo haceria eso mañana	ativo
+a101-x5	101	traduzir	101:4	1	h2:75cbfa704dbb	eu gostaria de abrir uma conta	ativo
+a101-x6	101	ditado	101:5	1	h2:66198e6a3096	me gustaría abrir una cuenta nueva	ativo
+a102-x1	102	lacuna	102:0	1	h2:78d7bc8d4d2f	si ___ tiempo iría al banco	ativo
+a102-x2	102	escolha	102:1	1	h2:16a6aa19adbf	qual é correta	ativo
+a102-x3	102	ordem	102:2	1	h2:865a18497610	si tuviera tiempo iría al banco ahora	ativo
+a102-x4	102	erro	102:3	1	h2:0760a9f85365	si tendría tiempo iría al banco	ativo
+a102-x5	102	traduzir	102:4	1	h2:f27eee3e9a1c	se chover fico em casa	ativo
+a102-x6	102	ditado	102:5	1	h2:4cce3cf3d727	si hubiera sabido habría venido antes	ativo
+a103-x1	103	lacuna	103:0	1	h2:e91d9897dd32	quiero que ___ conmigo al banco	ativo
+a103-x2	103	escolha	103:1	1	h2:ef61171f98ce	qual frase pede subjuntivo	ativo
+a103-x3	103	ordem	103:2	1	h2:e230255896a3	quiero que vengas conmigo al banco	ativo
+a103-x4	103	erro	103:3	1	h2:3bc84d9282b6	quiero que vienes conmigo	ativo
+a103-x5	103	traduzir	103:4	1	h2:7b1f033b3770	duvido que ele venha	ativo
+a103-x6	103	ditado	103:5	1	h2:6aa8ff7db939	creo que es verdad	ativo
+a104-x1	104	lacuna	104:0	1	h2:c33430cea985	quiero que ___ más despacio	ativo
+a104-x2	104	escolha	104:1	1	h2:c4bb5ffd0599	qual é o presente de subjuntivo de ir	ativo
+a104-x3	104	ordem	104:2	1	h2:b5ebb14a761f	espero que comas bien hoy	ativo
+a104-x4	104	erro	104:3	1	h2:12851113207a	espero que comes bien	ativo
+a104-x5	104	traduzir	104:4	1	h2:00dea64b1880	é importante que ele fale	ativo
+a104-x6	104	ditado	104:5	1	h2:5945c2fc0926	es importante que vayas al banco temprano	ativo
+a105-x1	105	lacuna	105:0	1	h2:88495cfed148	ojalá que ___ buen tiempo mañana	ativo
+a105-x2	105	escolha	105:1	1	h2:eab6c2504f0c	qual expressão pede indicativo	ativo
+a105-x3	105	ordem	105:2	1	h2:7bff4e65196e	ojalá que haga buen tiempo mañana	ativo
+a105-x4	105	erro	105:3	1	h2:f96e6c9d77b1	ojalá que viene mañana	ativo
+a105-x5	105	traduzir	105:4	1	h2:fc0817fb40fd	talvez eu chegue tarde	ativo
+a105-x6	105	ditado	105:5	1	h2:b98a79439b81	a lo mejor viene con su hermano	ativo
