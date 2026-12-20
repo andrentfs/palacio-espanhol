@@ -271,3 +271,183 @@ a045-x3	45	ordem	45:2	1	h2:fe8f25f8d5b9	mi jefe se ducha antes de trabajar	ativo
 a045-x4	45	erro	45:3	1	h2:81d24a802e3f	yo levanto a las siete	ativo
 a045-x5	45	traduzir	45:4	1	h2:d9af0525b49f	nós nos deitamos às onze	ativo
 a045-x6	45	ditado	45:5	1	h2:65acae93a9cd	a qué hora os vestís vosotros	ativo
+a046-x1	46	lacuna	46:0	1	h2:08c226a7b9cb	___ café está muy caliente	ativo
+a046-x2	46	escolha	46:1	1	h2:bb14d2255d4e	qual demonstrativo indica algo longe de quem fala e de quem escuta	ativo
+a046-x3	46	ordem	46:2	1	h2:cf5f8f355df1	esa mesa de la esquina es nuestra	ativo
+a046-x4	46	erro	46:3	1	h2:c23dd1e20784	esta libro es muy bueno	ativo
+a046-x5	46	traduzir	46:4	1	h2:6554a19f720a	aquela mesa é nossa	ativo
+a046-x6	46	ditado	46:5	1	h2:c5af93317234	qué es eso por favor	ativo
+a047-x1	47	lacuna	47:0	1	h2:4ad49c157cc4	___ casa está cerca del parque	ativo
+a047-x2	47	escolha	47:1	1	h2:314246d2ee5e	qual é o possessivo de vocês na espanha	ativo
+a047-x3	47	ordem	47:2	1	h2:f4f9d5c14ae2	tu hermano trabaja en el bar	ativo
+a047-x4	47	erro	47:3	1	h2:f4952f85ed01	nuestro casa es grande	ativo
+a047-x5	47	traduzir	47:4	1	h2:7e3e5bb4fa7d	os amigos de vocês chegam tarde	ativo
+a047-x6	47	ditado	47:5	1	h2:2b8becbda8d7	vuestros amigos llegan tarde	ativo
+a048-x1	48	lacuna	48:0	1	h2:01df3f6ae476	el coche ___ ella es rojo	ativo
+a048-x2	48	escolha	48:1	1	h2:13940e917323	como se diz a minha casa	ativo
+a048-x3	48	ordem	48:2	1	h2:413b9e944064	su coche está aparcado en la calle	ativo
+a048-x4	48	erro	48:3	1	h2:3bfdc658358b	la mi hermana vive en madrid	ativo
+a048-x5	48	traduzir	48:4	1	h2:4a3bf206e733	o carro dela	ativo
+a048-x6	48	ditado	48:5	1	h2:d29574743e69	nuestros padres viven en sevilla	ativo
+a049-x1	49	lacuna	49:0	1	h2:7711a7c3e7b5	este restaurante es ___ bueno	ativo
+a049-x2	49	escolha	49:1	1	h2:24db6bb2914a	qual frase está correta	ativo
+a049-x3	49	ordem	49:2	1	h2:50076120eb20	hay mucha gente en la terraza	ativo
+a049-x4	49	erro	49:3	1	h2:a681287685e2	es mucho bueno	ativo
+a049-x5	49	traduzir	49:4	1	h2:40fe7815901b	eu como pouco pão	ativo
+a049-x6	49	ditado	49:5	1	h2:fe965dde6833	trabajo mucho pero duermo poco	ativo
+a050-x1	50	lacuna	50:0	1	h2:2ec8045275dd	no veo ___ en la mesa	ativo
+a050-x2	50	escolha	50:1	1	h2:ac2f6b02daeb	como se diz ninguém vem	ativo
+a050-x3	50	ordem	50:2	1	h2:8cbded8faa9c	nadie viene a cenar hoy	ativo
+a050-x4	50	erro	50:3	1	h2:e9eadf52f402	no como algo	ativo
+a050-x5	50	traduzir	50:4	1	h2:959787ce7b8a	eu também não bebo café	ativo
+a050-x6	50	ditado	50:5	1	h2:a963fece5992	yo tampoco bebo café	ativo
+a051-x1	51	lacuna	51:0	1	h2:4d83952aa9bf	yo ___ café con tostadas todos los días	ativo
+a051-x2	51	escolha	51:1	1	h2:4f7c4d863cd1	na espanha qual é a refeição que se faz às 14h	ativo
+a051-x3	51	ordem	51:2	1	h2:7636c4036970	desayuno café con tostadas todos los días	ativo
+a051-x4	51	erro	51:3	1	h2:34da44891b29	cenamos a las dos de la tarde	ativo
+a051-x5	51	traduzir	51:4	1	h2:ea0e3af2cf7c	eu me levanto às sete	ativo
+a051-x6	51	ditado	51:5	1	h2:2f84127bb96c	cenamos tarde a las diez de la noche	ativo
+a052-x1	52	lacuna	52:0	1	h2:2efff9d5b6d9	vivo en un ___ de tres habitaciones	ativo
+a052-x2	52	escolha	52:1	1	h2:3e991042c783	o que é el piso na espanha	ativo
+a052-x3	52	ordem	52:2	1	h2:3344538937d1	el salón tiene una ventana grande	ativo
+a052-x4	52	erro	52:3	1	h2:c189d0bad549	vivo en un apartamento de tres cuartos	ativo
+a052-x5	52	traduzir	52:4	1	h2:d2236d8bb1b7	a cozinha fica ao lado do corredor	ativo
+a052-x6	52	ditado	52:5	1	h2:0c27770692a0	desayunamos en la terraza	ativo
+a053-x1	53	lacuna	53:0	1	h2:ca75800078c8	necesito una ___ para la terraza	ativo
+a053-x2	53	escolha	53:1	1	h2:ee43ae8912a5	qual é a palavra para armário	ativo
+a053-x3	53	ordem	53:2	1	h2:9f6d43784e89	hay una lámpara encima de la cama	ativo
+a053-x4	53	erro	53:3	1	h2:1671b3ecc081	el mesa está en el salón	ativo
+a053-x5	53	traduzir	53:4	1	h2:2d8c3159f10b	a cama é muito grande	ativo
+a053-x6	53	ditado	53:5	1	h2:f93d3afcb76b	necesito una silla para la terraza	ativo
+a054-x1	54	lacuna	54:0	1	h2:cc9d9637e2f4	el salón es ___ y tiene mucha luz	ativo
+a054-x2	54	escolha	54:1	1	h2:44ba1255b07c	o que significa alquilar	ativo
+a054-x3	54	ordem	54:2	1	h2:13429361f0c0	la cocina está completamente equipada	ativo
+a054-x4	54	erro	54:3	1	h2:e55b051a9810	queremos alquilar un apartamento amplio	ativo
+a054-x5	54	traduzir	54:4	1	h2:84c9eacb78eb	a cozinha está equipada	ativo
+a054-x6	54	ditado	54:5	1	h2:7347fac1fe52	queremos alquilar un piso en el centro	ativo
+a055-x1	55	lacuna	55:0	1	h2:6fdafb1cc232	la ___ está llena de comida	ativo
+a055-x2	55	escolha	55:1	1	h2:67e9bd71aa27	como se diz máquina de lavar roupa	ativo
+a055-x3	55	ordem	55:2	1	h2:90421f6ea976	pon la ropa en la lavadora	ativo
+a055-x4	55	erro	55:3	1	h2:52abb6478aac	pon la ropa en el lavavajillas	ativo
+a055-x5	55	traduzir	55:4	1	h2:ad3c002b07a1	o forno esquenta rápido	ativo
+a055-x6	55	ditado	55:5	1	h2:72a3f0a74104	necesito una aspiradora nueva	ativo
+a056-x1	56	lacuna	56:0	1	h2:fb2797336bcc	mi hermano ___ los platos después de cenar	ativo
+a056-x2	56	escolha	56:1	1	h2:217927988230	como se diz arrumar a cama	ativo
+a056-x3	56	ordem	56:2	1	h2:8b4a336912ba	mi hermano friega los platos después de cenar	ativo
+a056-x4	56	erro	56:3	1	h2:97ca9feac836	hago el cama por la mañana	ativo
+a056-x5	56	traduzir	56:4	1	h2:93e64f6a0a69	quem leva o lixo para fora	ativo
+a056-x6	56	ditado	56:5	1	h2:d35d75dea496	quién saca la basura hoy	ativo
+a057-x1	57	lacuna	57:0	1	h2:11431c9bdfa4	mis ___ viven en un pueblo pequeño	ativo
+a057-x2	57	escolha	57:1	1	h2:24466461f334	como se diz os pais pai e mãe em espanhol	ativo
+a057-x3	57	ordem	57:2	1	h2:de6388a57b00	tengo dos hermanas y un hermano	ativo
+a057-x4	57	erro	57:3	1	h2:1a8cf3f8f825	mi marido es hermana de mi madre	ativo
+a057-x5	57	traduzir	57:4	1	h2:82b9c1595593	eu tenho duas irmãs	ativo
+a057-x6	57	ditado	57:5	1	h2:217e0adbd682	mi cuñado es muy simpático	ativo
+a058-x1	58	lacuna	58:0	1	h2:45a079862c6b	mi hermana es alta y ___	ativo
+a058-x2	58	escolha	58:1	1	h2:8bfcbd56bf44	como se diz cabelo cacheado	ativo
+a058-x3	58	ordem	58:2	1	h2:76e34cea891f	tiene el pelo largo y rizado	ativo
+a058-x4	58	erro	58:3	1	h2:9fb9ac4480d3	mi hermana tiene ojos azul	ativo
+a058-x5	58	traduzir	58:4	1	h2:34cfc2004989	meu pai usa óculos	ativo
+a058-x6	58	ditado	58:5	1	h2:9cd8f6bceaf1	los ojos de mi abuelo son azules	ativo
+a059-x1	59	lacuna	59:0	1	h2:975620f3edde	hace frío ponte el ___	ativo
+a059-x2	59	escolha	59:1	1	h2:5631c761f0bd	como se diz jeans na espanha	ativo
+a059-x3	59	ordem	59:2	1	h2:7fbf584c7a9c	hace frío ponte el abrigo	ativo
+a059-x4	59	erro	59:3	1	h2:15b13f2bdd5a	llevo un camisa blanca	ativo
+a059-x5	59	traduzir	59:4	1	h2:4f98d75c495e	eu gosto destes tênis	ativo
+a059-x6	59	ditado	59:5	1	h2:7edbd07c9d49	necesito un jersey de lana	ativo
+a060-x1	60	lacuna	60:0	1	h2:2fd50c8d1f18	hoy ___ mucho calor en sevilla	ativo
+a060-x2	60	escolha	60:1	1	h2:a195dc889093	como se diz está chovendo de forma habitual	ativo
+a060-x3	60	ordem	60:2	1	h2:71617e6da411	en madrid llueve poco en verano	ativo
+a060-x4	60	erro	60:3	1	h2:3556ea138119	hoy es mucho calor	ativo
+a060-x5	60	traduzir	60:4	1	h2:c01c1d5e4a38	está frio hoje	ativo
+a060-x6	60	ditado	60:5	1	h2:3cc8d8572832	qué tiempo hace en tu ciudad	ativo
+a061-x1	61	lacuna	61:0	1	h2:fc1274ebc766	que tengas un ___ viaje	ativo
+a061-x2	61	escolha	61:1	1	h2:fef6e35a3dd6	qual é a forma correta	ativo
+a061-x3	61	ordem	61:2	1	h2:fcfcf6610767	fue un mal día en el aeropuerto	ativo
+a061-x4	61	erro	61:3	1	h2:2f0183bb3f39	es el primero vuelo del día	ativo
+a061-x5	61	traduzir	61:4	1	h2:7c9a11700748	foi um mau dia	ativo
+a061-x6	61	ditado	61:5	1	h2:5465c066c96f	madrid es una gran ciudad	ativo
+a062-x1	62	lacuna	62:0	1	h2:fbaa6a9002aa	este vuelo es ___ barato que el otro	ativo
+a062-x2	62	escolha	62:1	1	h2:e08c5a7d0f49	como se diz melhor em espanhol	ativo
+a062-x3	62	ordem	62:2	1	h2:c183abdc2487	mi maleta es menos grande que la tuya	ativo
+a062-x4	62	erro	62:3	1	h2:07e316243720	este hotel es más mejor que el otro	ativo
+a062-x5	62	traduzir	62:4	1	h2:6b48963cc0e5	meu voo é mais longo que o seu	ativo
+a062-x6	62	ditado	62:5	1	h2:43e8a6826e38	este asiento es mejor que aquel	ativo
+a063-x1	63	lacuna	63:0	1	h2:ae9498d79f5e	mi maleta está ___ de la mesa	ativo
+a063-x2	63	escolha	63:1	1	h2:b9e8d72fdc40	como se diz ao lado de	ativo
+a063-x3	63	ordem	63:2	1	h2:af816660c7cf	el control de seguridad está al lado de la puerta	ativo
+a063-x4	63	erro	63:3	1	h2:be220b416c19	el control está al lado la puerta	ativo
+a063-x5	63	traduzir	63:4	1	h2:d6dafca5c586	há uma cafeteria perto do portão	ativo
+a063-x6	63	ditado	63:5	1	h2:e7e2deea1d25	hay una cafetería cerca del embarque	ativo
+a064-x1	64	lacuna	64:0	1	h2:13b7834ff7e9	el vuelo sale ___ las ocho	ativo
+a064-x2	64	escolha	64:1	1	h2:eb2ff503aacf	como se diz em maio	ativo
+a064-x3	64	ordem	64:2	1	h2:4504490ca72d	viajo a españa en mayo	ativo
+a064-x4	64	erro	64:3	1	h2:cdf6cd5b658f	viajo en las ocho	ativo
+a064-x5	64	traduzir	64:4	1	h2:33223b9aa04f	eu viajo em junho	ativo
+a064-x6	64	ditado	64:5	1	h2:d0c490c69370	duermo durante el vuelo	ativo
+a065-x1	65	lacuna	65:0	1	h2:54ba86a18710	quiero un café ___ azúcar	ativo
+a065-x2	65	escolha	65:1	1	h2:0ed2a7c3b4c7	qual frase usa o a pessoal corretamente	ativo
+a065-x3	65	ordem	65:2	1	h2:c17591762962	quiero un café sin azúcar	ativo
+a065-x4	65	erro	65:3	1	h2:71d8e5af3c64	veo mi hermano en la puerta	ativo
+a065-x5	65	traduzir	65:4	1	h2:2703ead91f88	eu vou a madri com minha irmã	ativo
+a065-x6	65	ditado	65:5	1	h2:8579a708207c	veo a mi madre en la puerta	ativo
+a066-x1	66	lacuna	66:0	1	h2:01999a5b82ac	___ está el baño más cercano	ativo
+a066-x2	66	escolha	66:1	1	h2:30309b1bed86	como se pergunta quanto custa	ativo
+a066-x3	66	ordem	66:2	1	h2:d2f73d6ed23b	dónde está el baño más cercano	ativo
+a066-x4	66	erro	66:3	1	h2:b67fd08e95ac	como te llamas	ativo
+a066-x5	66	traduzir	66:4	1	h2:668af27dfd81	que horas são	ativo
+a066-x6	66	ditado	66:5	1	h2:cdc4b7427add	a qué hora sale el vuelo a madrid	ativo
+a067-x1	67	lacuna	67:0	1	h2:5722e0ddbe8c	escribo con un ___ azul	ativo
+a067-x2	67	escolha	67:1	1	h2:b31f341ecdaa	como se chama a borracha em espanhol	ativo
+a067-x3	67	ordem	67:2	1	h2:c94fa3e22129	la profesora escribe en la pizarra	ativo
+a067-x4	67	erro	67:3	1	h2:ac906415b982	la profesor escribe en la pizarra	ativo
+a067-x5	67	traduzir	67:4	1	h2:e7aad4f8efa2	preciso de um caderno	ativo
+a067-x6	67	ditado	67:5	1	h2:78622105e92f	necesito una goma para borrar esto	ativo
+a068-x1	68	lacuna	68:0	1	h2:45ce1ba8e5ea	mañana tengo un ___ de matemáticas	ativo
+a068-x2	68	escolha	68:1	1	h2:68b595b9c497	o que significa suspender na espanha	ativo
+a068-x3	68	ordem	68:2	1	h2:eaa87f2bbc7f	mañana tengo un examen de matemáticas	ativo
+a068-x4	68	erro	68:3	1	h2:b6b0e0a2223d	estudio una carrera en el colegio	ativo
+a068-x5	68	traduzir	68:4	1	h2:caa5d30ae33a	passei na prova	ativo
+a068-x6	68	ditado	68:5	1	h2:b598e8e7b312	mi hermano suspendió el examen de inglés	ativo
+a069-x1	69	lacuna	69:0	1	h2:7d0e87d4e2b1	mi ___ tiene la pantalla rota	ativo
+a069-x2	69	escolha	69:1	1	h2:6ff40ccd3388	como se diz mouse na espanha	ativo
+a069-x3	69	ordem	69:2	1	h2:d333bbb485e1	necesito un ratón nuevo para el trabajo	ativo
+a069-x4	69	erro	69:3	1	h2:8977a0c6665e	mi computadora no funciona	ativo
+a069-x5	69	traduzir	69:4	1	h2:cb73d978ae23	preciso de um teclado novo	ativo
+a069-x6	69	ditado	69:5	1	h2:9290629f7d8c	guardo los documentos en una carpeta	ativo
+a070-x1	70	lacuna	70:0	1	h2:0ccf792bf813	mi hermana es ___ en un hospital	ativo
+a070-x2	70	escolha	70:1	1	h2:a560f5662a19	como se pergunta a profissão de alguém	ativo
+a070-x3	70	ordem	70:2	1	h2:a4e317964a53	mi padre es abogado desde hace veinte años	ativo
+a070-x4	70	erro	70:3	1	h2:c22068769b0f	mi madre es profesor	ativo
+a070-x5	70	traduzir	70:4	1	h2:956ad24487e2	meu pai é advogado	ativo
+a070-x6	70	ditado	70:5	1	h2:1bc1f86868e2	a qué te dedicas tú	ativo
+a071-x1	71	lacuna	71:0	1	h2:10924091a22a	mi tío es ___ en sevilla	ativo
+a071-x2	71	escolha	71:1	1	h2:26e47edd2bf1	qual profissão é a mesma forma no masculino e no feminino	ativo
+a071-x3	71	ordem	71:2	1	h2:571b551ba136	la dentista trabaja por las tardes	ativo
+a071-x4	71	erro	71:3	1	h2:7a4caec327d0	mi madre es la dentisto	ativo
+a071-x5	71	traduzir	71:4	1	h2:3bc4e193b955	eu quero ser programador	ativo
+a071-x6	71	ditado	71:5	1	h2:c789dce104a8	mi vecina es periodista de televisión	ativo
+a072-x1	72	lacuna	72:0	1	h2:614826fd79cd	el ___ está en la plaza mayor	ativo
+a072-x2	72	escolha	72:1	1	h2:04d7053c16de	como se diz semáforo em espanhol	ativo
+a072-x3	72	ordem	72:2	1	h2:e403b9d2735a	gira a la derecha en el semáforo	ativo
+a072-x4	72	erro	72:3	1	h2:73ff52e00bb6	voy a la prefectura	ativo
+a072-x5	72	traduzir	72:4	1	h2:c0d116fd352d	a estação fica perto da praça	ativo
+a072-x6	72	ditado	72:5	1	h2:db36fc993cf4	vivo en una calle muy tranquila	ativo
+a073-x1	73	lacuna	73:0	1	h2:b06f4696ccd7	compro el pan en la ___	ativo
+a073-x2	73	escolha	73:1	1	h2:3127261f2cd4	onde se compra carne	ativo
+a073-x3	73	ordem	73:2	1	h2:8eb0f4865171	la farmacia cierra a las nueve	ativo
+a073-x4	73	erro	73:3	1	h2:b7b7108eaf66	compro el pan en la carnicería	ativo
+a073-x5	73	traduzir	73:4	1	h2:a83f3c270f31	a farmácia fecha às nove	ativo
+a073-x6	73	ditado	73:5	1	h2:a539fe8cb460	mi hermana trabaja en una peluquería	ativo
+a074-x1	74	lacuna	74:0	1	h2:20bf992bfe65	paga con ___ o en efectivo	ativo
+a074-x2	74	escolha	74:1	1	h2:59d3989c9432	como se diz em dinheiro ao pagar	ativo
+a074-x3	74	ordem	74:2	1	h2:963c72583ed4	paga con tarjeta o en efectivo	ativo
+a074-x4	74	erro	74:3	1	h2:059d73a28b07	pago en tarjeta	ativo
+a074-x5	74	traduzir	74:4	1	h2:010a1f96444c	preciso de uma sacola	ativo
+a074-x6	74	ditado	74:5	1	h2:d611d10218e7	necesito una bolsa más grande	ativo
+a075-x1	75	lacuna	75:0	1	h2:ac2ee3dd107a	nos trae la ___ por favor	ativo
+a075-x2	75	escolha	75:1	1	h2:51ad5e00ed91	o que é el menú del día na espanha	ativo
+a075-x3	75	ordem	75:2	1	h2:dcc7f49b16ef	de primero tomo una sopa de verduras	ativo
+a075-x4	75	erro	75:3	1	h2:172f520ff945	de postre tomo una sopa	ativo
+a075-x5	75	traduzir	75:4	1	h2:718003a03241	a conta por favor	ativo
+a075-x6	75	ditado	75:5	1	h2:c9e5e7c2f0f7	la cuenta por favor y la propina va aparte	ativo

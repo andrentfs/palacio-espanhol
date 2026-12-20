@@ -1,0 +1,197 @@
+// Ambiente 4 — Restaurante, Café e Tapas: Porta do café, Banqueta do balcão, Mesa do jantar, Balcão de tapas, Varanda com vista
+// Aulas 46 a 60 (dias 10 a 12). Espanhol da Espanha. Sem pausas no vídeo (Q) por enquanto.
+
+# 46
+C: Na porta do café, três garçons apontam para três distâncias: ESTE (perto de mim, na minha mão), ESE (perto de você, aí na sua mesa) e AQUEL (longe de nós dois, lá na outra ponta do salão). Cada um traz um prato diferente e só entrega ao cliente certo.
+A: Garçom na minha mão = este (aqui) ; Garçom na sua mesa = ese (aí) ; Garçom na ponta do salão = aquel (lá)
+R: este, esta, estos, estas = perto de quem fala (este café) ; ese, esa, esos, esas = perto de quem escuta (esa mesa) ; aquel, aquella, aquellos, aquellas = longe dos dois (aquel bar) ; esto, eso, aquello = sem gênero, para ideias ou objetos desconhecidos ; os demonstrativos concordam em gênero e número com o substantivo
+P: este = ÊS-te ; esa = Ê-sa ; aquel = a-KÊL ; aquellas = a-KÊ-yas
+X: Este café está muy caliente. | Esa mesa de la esquina es nuestra. | Aquellos camareros trabajan aquí. | ¿Qué es eso, por favor?
+Y: Este café está muito quente. | Aquela mesa da esquina é nossa. | Aqueles garçons trabalham aqui. | O que é isso, por favor?
+L: ___ café está muy caliente. [este, perto de mim] = Este | Este = perto de quem fala. | Este café está muito quente.
+M: Qual demonstrativo indica algo longe de quem fala e de quem escuta? {Aquel*/Este/Ese} | Aquel = longe dos dois, lá.
+E: Esta libro es muy bueno. => Este libro es muy bueno. | Libro é masculino: este libro. Esta é feminino. | Este livro é muito bom.
+T: Aquela mesa é nossa. => Aquella mesa es nuestra. / Esa mesa es nuestra. | Aquella = longe. Mesa é feminino.
+F: Olhe ao redor, aponte para três coisas a distâncias diferentes e diga em voz alta: este, ese, aquel.
+
+# 47
+C: No balcão do café, seis chaveiros pendem de seis ganchos: MI (meu), TU (teu), SU (dele, dela, seu), NUESTRO (nosso), VUESTRO (vosso, vocês na Espanha) e SU outra vez (deles, delas, de vocês formal). Os chaveiros de nuestro e vuestro têm gênero e número: nuestra, nuestros, nuestras.
+A: Mi, tu, su = meu, teu, seu ; Nuestro e vuestro = nosso, vosso ; Su de novo = deles
+R: mi, mis = meu, minha, meus, minhas ; tu, tus = teu, tua, teus, tuas ; su, sus = dele, dela, seu, de vocês (formal), deles ; nuestro, nuestra, nuestros, nuestras = nosso, nossa, nossos, nossas ; vuestro, vuestra, vuestros, vuestras = de vocês (informal, Espanha)
+P: mi = MI ; tu = TU ; vuestro = BUÊS-tro ; nuestras = NUÊS-tras
+X: Mi café está en la barra. | Tu hermano trabaja en el bar. | Nuestra casa está cerca del parque. | Vuestros amigos llegan tarde.
+Y: Meu café está no balcão. | Seu irmão trabalha no bar. | Nossa casa fica perto do parque. | Os amigos de vocês chegam tarde.
+L: ___ casa está cerca del parque. [nossa] = Nuestra | Nuestra concorda com casa: feminino singular. | Nossa casa fica perto do parque.
+M: Qual é o possessivo de «vocês» na Espanha? {Vuestro*/Su/Tuyo} | Vuestro é o possessivo de vosotros.
+E: Nuestro casa es grande. => Nuestra casa es grande. | O possessivo concorda com o que é possuído: casa é feminino, então nuestra. | Nossa casa é grande.
+T: Os amigos de vocês chegam tarde. => Vuestros amigos llegan tarde. | Vuestros concorda com amigos (masculino plural).
+F: Escreva seis frases curtas com cada possessivo: mi, tu, su, nuestro, vuestro e su (deles).
+
+# 48
+C: Na banqueta do balcão, o possessivo MI senta sem artigo ao lado: «mi café», não «el mi café» como em português. Quando o dono é da outra pessoa, a banqueta ao lado diz SU, mas é confuso: su café pode ser dele, dela, de usted, de ellos. Para esclarecer, o garçom diz «el café de él».
+A: Possessivo sem artigo = mi café ; Su ambíguo = dele, dela, de usted ; De él, de ella = esclarece
+R: mi casa = minha casa (sem artigo antes do possessivo) ; o possessivo concorda com a coisa, não com o dono (nuestra casa) ; su = dele, dela, de usted, deles, de ustedes ; para esclarecer = el coche de él, el coche de ella ; formas tônicas (mío, tuyo) vêm depois do substantivo (un amigo mío)
+P: mío = MÍ-o ; tuyo = TÚ-yo ; suyo = SÚ-yo ; de ella = de Ê-ya
+X: Mi hermana trabaja en este restaurante. | Su coche está aparcado en la calle. | El abrigo de él es negro. | Nuestros padres viven en Sevilla.
+Y: Minha irmã trabalha neste restaurante. | O carro dele está estacionado na rua. | O casaco dele é preto. | Nossos pais moram em Sevilha.
+L: El coche ___ ella es rojo. [dela] = de | Para esclarecer o dono se usa de ella: el coche de ella. | O carro dela é vermelho.
+M: Como se diz «a minha casa»? {Mi casa*/La mi casa/Mi la casa} | Sem artigo antes do possessivo: mi casa.
+E: La mi hermana vive en Madrid. => Mi hermana vive en Madrid. | Em espanhol não se usa artigo antes do possessivo. | Minha irmã mora em Madri.
+T: O carro dela. => El coche de ella. / Su coche. | De ella esclarece quem é a dona.
+F: Escreva cinco frases com possessivos e use «de él» ou «de ella» quando o su pode ficar ambíguo.
+
+# 49
+C: Na mesa do jantar, três pratos de tamanhos diferentes: MUY, que só serve adjetivos e advérbios (muy rápido, muy bueno), MUCHO, que serve substantivos e verbos (mucha gente, trabajo mucho), e POCO, o prato pequeno, que é o oposto. Quem serve MUY com um substantivo derruba o prato.
+A: Prato MUY = antes de adjetivo e advérbio ; Prato MUCHO = substantivo e verbo ; Prato POCO = o oposto, pouco
+R: muy + adjetivo ou advérbio = muito (muy bueno, muy rápido) ; mucho + verbo = muito (trabajo mucho) ; mucho, mucha, muchos, muchas + substantivo (mucha gente) ; poco, poca, pocos, pocas = pouco (poca agua) ; muy nunca varia, mucho concorda com o substantivo
+P: muy = MUI ; mucho = MÚ-tcho ; poco = PÓ-ko ; muchas = MÚ-tchas
+X: Este restaurante es muy bueno. | Hay mucha gente en la terraza. | Como poco pan por la noche. | Trabajo mucho, pero duermo poco.
+Y: Este restaurante é muito bom. | Há muita gente no terraço. | Como pouco pão à noite. | Trabalho muito, mas durmo pouco.
+L: Este restaurante es ___ bueno. [muito] = muy | Muy vem antes de adjetivo: muy bueno. | Este restaurante é muito bom.
+M: Qual frase está correta? {Hay mucha gente*/Hay muy gente/Hay muchos gente} | Gente é substantivo feminino: mucha gente.
+E: Es mucho bueno. => Es muy bueno. | Antes de adjetivo se usa muy, não mucho. | É muito bom.
+T: Eu como pouco pão. => Como poco pan. | Poco + substantivo masculino: poco pan.
+F: Escreva três frases com muy, três com mucho e três com poco sobre a sua semana.
+
+# 50
+C: No balcão de tapas, um cartaz proíbe tudo com sete palavras: NO, NUNCA, NADA, NADIE, NINGÚN, TAMPOCO e NI. Em espanhol, a regra é natural: se a negação vem depois do verbo, o verbo também leva NO. «No viene nadie», «no como nada», «no voy nunca». A dupla negação é a regra, não o erro.
+A: Cartaz com sete negações = no, nunca, nada, nadie, ningún, tampoco, ni ; Depois do verbo = no + verbo + negação ; Dupla negação = natural
+R: no = não (no como carne) ; nunca = nunca (no voy nunca) ; nada = nada (no veo nada) ; nadie = ninguém (no viene nadie) ; ningún, ninguna = nenhum, nenhuma (no tengo ningún problema) ; tampoco = também não (yo tampoco) ; ni... ni = nem... nem (ni café ni té)
+P: nadie = NÁ-die ; ningún = nin-GÚN ; tampoco = tam-PÓ-ko ; nunca = NÚN-ka
+X: No como nada por la mañana. | Nadie viene a cenar hoy. | No tengo ningún problema con eso. | Yo tampoco bebo café.
+Y: Não como nada de manhã. | Ninguém vem jantar hoje. | Não tenho nenhum problema com isso. | Eu também não bebo café.
+L: No veo ___ en la mesa. [nada] = nada | Depois do verbo com no, a negação aparece: no veo nada. | Não vejo nada na mesa.
+M: Como se diz «ninguém vem»? {Nadie viene*/No viene alguien/Ningún viene} | Nadie = ninguém. Também se pode dizer no viene nadie.
+E: No como algo. => No como nada. | Em frase negativa se usa nada, não algo. | Não como nada.
+T: Eu também não bebo café. => Yo tampoco bebo café. / Tampoco bebo café. | Tampoco = também não.
+F: Escreva cinco frases negativas usando nada, nadie, nunca, ningún e tampoco.
+
+# 51
+C: Na varanda com vista, o relógio mostra o dia inteiro de alguém: despertarse, levantarse, ducharse, desayunar, ir al trabajo, comer, cenar, acostarse. Cada hora aparece em uma cestinha de pão, e quem entra na varanda conta o seu dia sem pressa.
+A: Despertarse e levantarse = acordar e levantar ; Desayunar, comer, cenar = café, almoço, jantar ; Acostarse = deitar
+R: despertarse = acordar ; levantarse = levantar-se ; ducharse = tomar banho ; desayunar = tomar o café da manhã ; comer = almoçar (na Espanha, comer é a refeição principal, às 14h) ; cenar = jantar ; acostarse = ir para a cama
+P: desayunar = de-sa-yu-NÁR ; cenar = the-NÁR ; ducharse = du-TCHÁR-se ; acostarse = a-kos-TÁR-se
+X: Me despierto a las siete de la mañana. | Desayuno café con tostadas todos los días. | Comemos a las dos de la tarde. | Cenamos tarde, a las diez de la noche.
+Y: Eu acordo às sete da manhã. | Tomo café com torradas todos os dias. | Almoçamos às duas da tarde. | Jantamos tarde, às dez da noite.
+L: Yo ___ café con tostadas todos los días. [tomo café da manhã] = desayuno | Desayunar = tomar o café da manhã. | Eu tomo café com torradas todos os dias.
+M: Na Espanha, qual é a refeição que se faz às 14h? {Comer, o almoço*/Cenar/Desayunar} | Comer é a refeição principal, normalmente às 14h.
+E: Cenamos a las dos de la tarde. => Comemos a las dos de la tarde. | Cenar é jantar; ao meio-dia se come. | Almoçamos às duas da tarde.
+T: Eu me levanto às sete. => Me levanto a las siete. | Levantarse é reflexivo.
+F: Diga em voz alta a sua rotina de um dia comum, da hora em que acorda até a hora em que dorme.
+
+# 52
+C: Na porta do café, uma planta da casa se abre como uma casa de bonecas: el salón (sala de estar), la cocina, el dormitorio, el baño, el pasillo, la terraza. Na Espanha, você mora em um piso (apartamento), não em um «apartamento» como no Brasil.
+A: Salón e cocina = sala e cozinha ; Dormitorio e baño = quarto e banheiro ; Piso = apartamento
+R: el piso = o apartamento (também o andar) ; el salón = a sala de estar ; la cocina = a cozinha ; el dormitorio = o quarto ; el baño, el aseo = o banheiro, o lavabo ; el pasillo = o corredor ; la terraza = o terraço
+P: piso = PÍ-so ; salón = sa-LÓN ; dormitorio = dor-mi-TÓ-rio ; terraza = te-RRÁ-tha
+X: Vivo en un piso de tres habitaciones. | El salón tiene una ventana grande. | La cocina está al lado del pasillo. | Desayunamos en la terraza.
+Y: Moro em um apartamento de três quartos. | A sala tem uma janela grande. | A cozinha fica ao lado do corredor. | Tomamos café da manhã no terraço.
+L: Vivo en un ___ de tres habitaciones. [apartamento] = piso | Na Espanha, apartamento = piso. | Moro em um apartamento de três quartos.
+M: O que é «el piso» na Espanha? {O apartamento*/O chão/O andar de baixo} | Piso = apartamento, e também o andar de um prédio.
+E: Vivo en un apartamento de tres cuartos. => Vivo en un piso de tres habitaciones. | Na Espanha se diz piso e habitaciones. | Moro em um apartamento de três quartos.
+T: A cozinha fica ao lado do corredor. => La cocina está al lado del pasillo. | Al lado de + el = al lado del.
+F: Descreva sua casa em voz alta, cômodo por cômodo, usando piso, salón, cocina, dormitorio e baño.
+
+# 53
+C: Na mesa do jantar, cada móvel levanta a mão: la mesa, la silla, el sofá, la cama, el armario, la estantería, la lámpara. Um espelho (el espejo) e um cortinado (la cortina) completam o cenário. Cada móvel tem seu artigo: la mesa, el sofá.
+A: La mesa e la silla = mesa e cadeira ; El sofá e la cama = sofá e cama ; El armario e el espejo = armário e espelho
+R: la mesa = a mesa ; la silla = a cadeira ; el sofá = o sofá ; la cama = a cama ; el armario = o armário ; la estantería = a estante ; el espejo = o espelho ; la lámpara = a luminária
+P: silla = SÍ-ya ; armario = ar-MÁ-rio ; estantería = es-tan-te-RÍ-a ; espejo = es-PÊ-rro
+X: La mesa está en el centro del salón. | Hay una lámpara encima de la cama. | El armario es muy grande. | Necesito una silla para la terraza.
+Y: A mesa está no centro da sala. | Há uma luminária em cima da cama. | O armário é muito grande. | Preciso de uma cadeira para o terraço.
+L: Necesito una ___ para la terraza. [cadeira] = silla | Silla é feminino: una silla. | Preciso de uma cadeira para o terraço.
+M: Qual é a palavra para «armário»? {Armario*/Armadura/Arma} | Armario = armário.
+E: El mesa está en el salón. => La mesa está en el salón. | Mesa é feminino: la mesa. | A mesa está na sala.
+T: A cama é muito grande. => La cama es muy grande. | Cama é feminino.
+F: Aponte para cinco móveis da sua casa e diga o nome de cada um com o artigo.
+
+# 54
+C: Na varanda com vista, um casal visita um piso à venda. O corretor mostra: «El salón es amplio, la cocina está equipada, el dormitorio tiene armario empotrado y el baño tiene ducha». Cada frase passa rápido, e o casal só precisa pegar as palavras da casa que já conhece, sem traduzir.
+A: Corretor fala rápido = escuta natural ; Casal só pesca as palavras que já conhece ; Piso à venda = vocabulário da casa na Espanha
+R: amplio = espaçoso ; equipada = equipada ; armario empotrado = armário embutido ; ducha = chuveiro ; alquilar = alugar ; comprar = comprar ; escuta = pegue as palavras que você já conhece primeiro
+P: amplio = ÁM-plio ; empotrado = em-po-TRÁ-do ; ducha = DÚ-tcha ; alquilar = al-ki-LÁR
+X: El salón es amplio y tiene mucha luz. | La cocina está completamente equipada. | El dormitorio tiene un armario empotrado. | Queremos alquilar un piso en el centro.
+Y: A sala é espaçosa e tem muita luz. | A cozinha está completamente equipada. | O quarto tem um armário embutido. | Queremos alugar um apartamento no centro.
+L: El salón es ___ y tiene mucha luz. [espaçoso] = amplio | Amplio = espaçoso, em casas. | A sala é espaçosa e tem muita luz.
+M: O que significa «alquilar»? {Alugar*/Comprar/Vender} | Alquilar = alugar.
+E: Queremos alquilar un apartamento amplio. => Queremos alquilar un piso amplio. | Na Espanha se diz piso. | Queremos alugar um apartamento espaçoso.
+T: A cozinha está equipada. => La cocina está equipada. | Estar + adjetivo: o estado da cozinha.
+F: Procure um anúncio de piso em espanhol e liste cinco palavras da casa que você entendeu sem traduzir.
+
+# 55
+C: Na porta do café, uma cozinha em miniatura mostra os eletrodomésticos: la nevera (o refrigerador), la lavadora (a máquina de lavar), el lavavajillas (a lava-louças), el microondas, el horno e la aspiradora. Cada aparelho apita com um aviso do seu nome.
+A: Nevera e horno = geladeira e forno ; Lavadora e lavavajillas = lava-roupa e lava-louças ; Microondas e aspiradora = micro-ondas e aspirador
+R: la nevera, el frigorífico = a geladeira (na Espanha, as duas palavras) ; la lavadora = a máquina de lavar roupa ; el lavavajillas = a lava-louças ; el microondas = o micro-ondas ; el horno = o forno ; la aspiradora = o aspirador de pó
+P: nevera = ne-BÊ-ra ; lavadora = la-ba-DÓ-ra ; lavavajillas = la-ba-ba-RRÍ-yas ; aspiradora = as-pi-ra-DÓ-ra
+X: La nevera está llena de comida. | Pon la ropa en la lavadora. | El horno tarda veinte minutos en calentarse. | Necesito una aspiradora nueva.
+Y: A geladeira está cheia de comida. | Ponha a roupa na máquina de lavar. | O forno demora vinte minutos para esquentar. | Preciso de um aspirador novo.
+L: La ___ está llena de comida. [geladeira] = nevera | Nevera ou frigorífico: os dois valem na Espanha. | A geladeira está cheia de comida.
+M: Como se diz «máquina de lavar roupa»? {Lavadora*/Lavavajillas/Lavandería} | Lavadora = máquina de lavar roupa. Lavavajillas lava a louça.
+E: Pon la ropa en el lavavajillas. => Pon la ropa en la lavadora. | A roupa vai na lavadora. O lavavajillas lava louça. | Ponha a roupa na máquina de lavar.
+T: O forno esquenta rápido. => El horno se calienta rápido. | Calentarse muda e→ie: se calienta.
+F: Nomeie em voz alta cinco eletrodomésticos da sua casa e diga para que cada um serve.
+
+# 56
+C: Na mesa do jantar, uma tabela de afazeres fica pregada na parede: fregar los platos, barrer, hacer la cama, tender la ropa, planchar, sacar la basura, pasar la aspiradora. Cada tarefa tem um carimbo, e quem completa uma marca com um tique.
+A: Fregar e barrer = lavar a louça e varrer ; Hacer la cama e tender la ropa = arrumar a cama e estender a roupa ; Planchar e sacar la basura = passar roupa e levar o lixo
+R: fregar los platos = lavar a louça ; barrer = varrer ; hacer la cama = arrumar a cama ; tender la ropa = estender a roupa ; planchar = passar roupa ; sacar la basura = levar o lixo para fora ; pasar la aspiradora = passar o aspirador
+P: fregar = fre-GÁR ; barrer = ba-RRÊR ; tender = ten-DÊR ; planchar = plan-TCHÁR
+X: Por la mañana hago la cama. | Mi hermano friega los platos después de cenar. | Los sábados barremos todo el piso. | ¿Quién saca la basura hoy?
+Y: De manhã eu arrumo a cama. | Meu irmão lava a louça depois do jantar. | Aos sábados varremos o apartamento inteiro. | Quem leva o lixo para fora hoje?
+L: Mi hermano ___ los platos después de cenar. [lava] = friega | Fregar muda e→ie: friego, friegas, friega. | Meu irmão lava a louça depois do jantar.
+M: Como se diz «arrumar a cama»? {Hacer la cama*/Preparar la cama/Armar la cama} | Em espanhol se «faz» a cama: hacer la cama.
+E: Hago el cama por la mañana. => Hago la cama por la mañana. | Cama é feminino: la cama. | Eu arrumo a cama de manhã.
+T: Quem leva o lixo para fora? => ¿Quién saca la basura? | Sacar la basura = levar o lixo para fora.
+F: Escreva uma lista de cinco tarefas de casa que você faz, cada uma com um dia da semana.
+
+# 57
+C: Na banqueta do balcão, uma árvore genealógica pende em um quadro: los padres (el padre, la madre), los hermanos, los abuelos, los tíos, los primos, los sobrinos, los cuñados e los suegros. O quadro tem fotos em moldura, e cada foto leva um nome em português.
+A: Padres e hermanos = pais e irmãos ; Abuelos, tíos, primos = avós, tios, primos ; Cuñados e suegros = cunhados e sogros
+R: el padre, la madre = o pai, a mãe (los padres = os pais) ; el hermano, la hermana = o irmão, a irmã ; el abuelo, la abuela = o avô, a avó ; el tío, la tía, el primo, la prima = tio, tia, primo, prima ; el cuñado, el suegro = o cunhado, o sogro ; el marido, la mujer = o marido, a esposa ; el hijo, la hija = o filho, a filha
+P: hermano = er-MÁ-no ; abuelo = a-BUÊ-lo ; sobrino = so-BRÍ-no ; suegro = SUÊ-gro
+X: Mi padre trabaja en un banco. | Tengo dos hermanas y un hermano. | Mis abuelos viven en un pueblo pequeño. | Mi cuñado es muy simpático.
+Y: Meu pai trabalha em um banco. | Tenho duas irmãs e um irmão. | Meus avós moram em uma cidade pequena. | Meu cunhado é muito simpático.
+L: Mis ___ viven en un pueblo pequeño. [avós] = abuelos | Abuelos pode ser avôs, ou o avô e a avó juntos. | Meus avós moram em uma cidade pequena.
+M: Como se diz «os pais» (pai e mãe) em espanhol? {Los padres*/Los padrinos/Las madres} | Los padres significa pai e mãe.
+E: Mi marido es hermana de mi madre. => Mi tía es hermana de mi madre. | A irmã da mãe é a tia (tía). | Minha tia é irmã da minha mãe.
+T: Eu tenho duas irmãs. => Tengo dos hermanas. | Hermanas está no plural e concorda com dos.
+F: Apresente em voz alta sua família em seis frases, cada uma com um parente diferente.
+
+# 58
+C: Na varanda com vista, um retrato falado vai se montando: alto ou bajo, delgado ou robusto, pelo largo, corto, rizado ou liso, ojos azules, marrones o verdes, rubio o moreno. A moldura traz ainda las gafas (óculos) e la barba (barba).
+A: Alto, bajo, delgado = altura e corpo ; Pelo y ojos = cabelo e olhos ; Gafas e barba = detalhes
+R: alto, bajo = alto, baixo ; delgado, robusto = magro, forte ; pelo largo, corto, rizado, liso = cabelo longo, curto, cacheado, liso ; ojos azules, marrones, verdes = olhos azuis, castanhos, verdes ; rubio, moreno = loiro, moreno (de pele ou cabelo escuro) ; llevar gafas, barba = usar óculos, barba ; joven, mayor = jovem, mais velho
+P: delgado = del-GÁ-do ; rizado = rri-THÁ-do ; marrones = ma-RRÔ-nes ; rubio = RRÚ-bio
+X: Mi hermana es alta y delgada. | Tiene el pelo largo y rizado. | Mi padre lleva gafas y barba. | Los ojos de mi abuelo son azules.
+Y: Minha irmã é alta e magra. | Ela tem o cabelo longo e cacheado. | Meu pai usa óculos e barba. | Os olhos do meu avô são azuis.
+L: Mi hermana es alta y ___. [magra] = delgada | Delgada = magra, no feminino. | Minha irmã é alta e magra.
+M: Como se diz «cabelo cacheado»? {Pelo rizado*/Pelo liso/Pelo corto} | Rizado = cacheado. Liso = liso.
+E: Mi hermana tiene ojos azul. => Mi hermana tiene ojos azules. | Ojos é plural: azules. | Minha irmã tem olhos azuis.
+T: Meu pai usa óculos. => Mi padre lleva gafas. | Gafas é plural e llevar significa usar.
+F: Descreva uma pessoa que você conhece em quatro frases, de forma que alguém a reconheça.
+
+# 59
+C: Na mesa do jantar, um cabide gigante exibe as roupas: la camiseta, la camisa, los pantalones, los vaqueros (jeans), la falda, el vestido, la chaqueta, el jersey, el abrigo, los calcetines e las zapatillas. Na Espanha, el jersey é suéter e zapatillas são tênis.
+A: Camiseta e camisa = camiseta e camisa ; Pantalones e vaqueros = calças e jeans ; Jersey e zapatillas = suéter e tênis
+R: la camiseta, la camisa = a camiseta, a camisa ; los pantalones, los vaqueros = a calça, o jeans ; la falda, el vestido = a saia, o vestido ; la chaqueta, el abrigo = a jaqueta, o casaco ; el jersey = o suéter ; los calcetines = as meias ; las zapatillas = os tênis, os chinelos
+P: camiseta = ka-mi-SÊ-ta ; vaqueros = ba-KÊ-ros ; chaqueta = tcha-KÊ-ta ; zapatillas = tha-pa-TÍ-yas
+X: Llevo una camiseta blanca y vaqueros. | Hace frío, ponte el abrigo. | Me gustan estas zapatillas negras. | Necesito un jersey de lana.
+Y: Visto uma camiseta branca e jeans. | Está frio, coloque o casaco. | Eu gosto destes tênis pretos. | Preciso de um suéter de lã.
+L: Hace frío, ponte el ___. [casaco] = abrigo | Abrigo = casaco pesado. | Está frio, coloque o casaco.
+M: Como se diz «jeans» na Espanha? {Vaqueros*/Pantalones de jeans/Tejanos de jean} | Na Espanha se diz vaqueros.
+E: Llevo un camisa blanca. => Llevo una camisa blanca. | Camisa é feminino: una camisa. | Visto uma camisa branca.
+T: Eu gosto destes tênis. => Me gustan estas zapatillas. | Gustar concorda com o plural: gustan.
+F: Descreva em voz alta o que você está vestindo agora, peça por peça.
+
+# 60
+C: Na janela da varanda, um termômetro gigante mostra o clima: hace calor (calor), hace frío (frio), hace sol (sol), hace viento (vento), llueve (chove), nieva (neva), está nublado (nublado). Em espanhol, o clima «faz»: hace + substantivo. Já a chuva e a neve têm verbos próprios.
+A: Hace + substantivo = calor, frío, sol, viento ; Llueve e nieva = verbos da chuva e da neve ; Está nublado = estado do céu
+R: hace calor, hace frío = está quente, está frio ; hace sol, hace viento = faz sol, faz vento ; llueve = chove (llover, o→ue) ; nieva = neva (nevar, e→ie) ; está nublado = está nublado ; ¿qué tiempo hace? = como está o tempo? ; grados = graus (hace veinte grados)
+P: hace = Á-the ; llueve = YUÊ-be ; nieva = NIÊ-ba ; nublado = nu-BLÁ-do
+X: Hoy hace mucho calor en Sevilla. | En Madrid llueve poco en verano. | Mañana va a hacer viento y frío. | ¿Qué tiempo hace en tu ciudad?
+Y: Hoje faz muito calor em Sevilha. | Em Madri chove pouco no verão. | Amanhã vai fazer vento e frio. | Como está o tempo na sua cidade?
+L: Hoy ___ mucho calor en Sevilla. [faz] = hace | Para o clima se usa hace: hace calor. | Hoje faz muito calor em Sevilha.
+M: Como se diz «está chovendo» de forma habitual? {Llueve*/Hace lluvia/Está llover} | Llueve = chove. O verbo llover muda o→ue.
+E: Hoy es mucho calor. => Hoy hace mucho calor. | Para o clima se usa hacer, não ser: hace calor. | Hoje faz muito calor.
+T: Está frio hoje. => Hoy hace frío. | Hacer + frío = está frio.
+F: Descreva o tempo de hoje e o que você veste, em três frases.
