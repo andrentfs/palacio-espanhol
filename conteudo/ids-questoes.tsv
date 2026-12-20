@@ -91,3 +91,183 @@ a015-x4	15	erro	15:3	1	h2:9d474fb28fab	mi hermano es en casa	ativo
 a015-x5	15	traduzir	15:4	1	h2:f4b6edfe7691	nós somos amigos	ativo
 a015-x6	15	ditado	15:5	1	h2:b46e7b9b7bad	son las tres de la tarde	ativo
 a015-x7	15	traduzir	15:6	1	h2:4bd6eb527c60	ela é médica	ativo
+a016-x1	16	lacuna	16:0	1	h2:039d1975a68c	el pan ___ en la mesa	ativo
+a016-x2	16	escolha	16:1	1	h2:42a68b5d0c40	qual verbo se usa para dizer onde você está	ativo
+a016-x3	16	ordem	16:2	1	h2:dcbc96a032c4	el pan está en la mesa	ativo
+a016-x4	16	erro	16:3	1	h2:f20590bfae34	yo soy en la panadería	ativo
+a016-x5	16	traduzir	16:4	1	h2:a37fe4a71b86	nós estamos muito contentes	ativo
+a016-x6	16	ditado	16:5	1	h2:02a39c24fa59	dónde estáis vosotros ahora	ativo
+a017-x1	17	lacuna	17:0	1	h2:dadd98d8674d	la comida ya ___ lista	ativo
+a017-x2	17	escolha	17:1	1	h2:b4182d329b42	qual frase quer dizer ele está doente	ativo
+a017-x3	17	ordem	17:2	1	h2:6112910d27b9	hoy estoy un poco cansado	ativo
+a017-x4	17	erro	17:3	1	h2:39824d78d1d6	estoy español	ativo
+a017-x5	17	traduzir	17:4	1	h2:929bc576f643	meu vizinho é muito simpático	ativo
+a017-x6	17	ditado	17:5	1	h2:049fd5c9ab81	es listo pero está aburrido	ativo
+a018-x1	18	lacuna	18:0	1	h2:c0e275e2802b	quiero ___ pan por favor	ativo
+a018-x2	18	escolha	18:1	1	h2:6dd97f99df2a	qual artigo vai com mesa	ativo
+a018-x3	18	ordem	18:2	1	h2:29f45c1db268	compro unos tomates en el mercado	ativo
+a018-x4	18	erro	18:3	1	h2:69528d83b068	quiero un leche	ativo
+a018-x5	18	traduzir	18:4	1	h2:7dd7c8e7820f	eu quero os tomates	ativo
+a018-x6	18	ditado	18:5	1	h2:1aabc7910e36	tengo una cita en la farmacia	ativo
+a019-x1	19	lacuna	19:0	1	h2:71c030b6fc90	___ leche está en la nevera	ativo
+a019-x2	19	escolha	19:1	1	h2:9ec7c25f0314	qual é o gênero de puente em espanhol	ativo
+a019-x3	19	ordem	19:2	1	h2:fd6d34185bd9	me gusta mucho la leche	ativo
+a019-x4	19	erro	19:3	1	h2:72d5a0994e5a	la color es rojo	ativo
+a019-x5	19	traduzir	19:4	1	h2:a68501e678b4	o sangue é vermelho	ativo
+a019-x6	19	ditado	19:5	1	h2:9390cad2fb7a	el viaje fue largo y cansado	ativo
+a020-x1	20	lacuna	20:0	1	h2:8936919afaee	hay muchas ___ bonitas en españa	ativo
+a020-x2	20	escolha	20:1	1	h2:65dab3409862	qual é o plural de lápiz	ativo
+a020-x3	20	ordem	20:2	1	h2:bc042487c712	los lápices están en la mesa	ativo
+a020-x4	20	erro	20:3	1	h2:0881f1a1120a	me gustan las canciónes	ativo
+a020-x5	20	traduzir	20:4	1	h2:588701068a2f	os jovens viajam	ativo
+a020-x6	20	ditado	20:5	1	h2:224bd6a2082f	los jóvenes viajan mucho	ativo
+a021-x1	21	lacuna	21:0	1	h2:d1455949f93e	mi hermana tiene ___ años	ativo
+a021-x2	21	escolha	21:1	1	h2:6f390bb0b831	como se escreve 22	ativo
+a021-x3	21	ordem	21:2	1	h2:700ba12f4214	tengo veintiún años y mi hermana treinta y cinco	ativo
+a021-x4	21	erro	21:3	1	h2:57270321a9e7	tengo veinte y cinco años	ativo
+a021-x5	21	traduzir	21:4	1	h2:622580aeaa5f	eu tenho quarenta euros	ativo
+a021-x6	21	ditado	21:5	1	h2:2850a30cf8ac	cien personas esperan el autobús	ativo
+a022-x1	22	lacuna	22:0	1	h2:f35191f7f417	mi coche cuesta ___ euros	ativo
+a022-x2	22	escolha	22:1	1	h2:f6a437fef38b	como se diz 700	ativo
+a022-x3	22	ordem	22:2	1	h2:16445d7a5efb	mi coche tiene más de quinientos mil kilómetros	ativo
+a022-x4	22	erro	22:3	1	h2:1ebfe738415d	tengo cien veinte euros	ativo
+a022-x5	22	traduzir	22:4	1	h2:c71f90b3691e	eu pago mil euros de aluguel	ativo
+a022-x6	22	ditado	22:5	1	h2:a8dc00a677d3	trescientos invitados vinieron a la boda	ativo
+a023-x1	23	lacuna	23:0	1	h2:3072ee4c13b4	___ sábados voy al mercado	ativo
+a023-x2	23	escolha	23:1	1	h2:d309bfde6190	como se escreve segunda feira em espanhol	ativo
+a023-x3	23	ordem	23:2	1	h2:072255cb016a	los sábados voy al mercado con mi madre	ativo
+a023-x4	23	erro	23:3	1	h2:e007fa7d69bb	hoy es lunes	ativo
+a023-x5	23	traduzir	23:4	1	h2:27c634359807	na quinta vamos ao cinema	ativo
+a023-x6	23	ditado	23:5	1	h2:068ec50f751a	hoy es miércoles y mañana es jueves	ativo
+a024-x1	24	lacuna	24:0	1	h2:668feef20b70	___ las cinco y media	ativo
+a024-x2	24	escolha	24:1	1	h2:42416bbd4235	como se diz é uma hora	ativo
+a024-x3	24	ordem	24:2	1	h2:fb56d73dbaf5	son las tres y media de la tarde	ativo
+a024-x4	24	erro	24:3	1	h2:f0ad4cf5bb6c	es las tres	ativo
+a024-x5	24	traduzir	24:4	1	h2:532deceeaa58	são oito e quinze	ativo
+a024-x6	24	ditado	24:5	1	h2:8624a32744da	nos vemos a las ocho y cuarto	ativo
+a025-x1	25	lacuna	25:0	1	h2:de88b2c286e8	___ despacio por favor	ativo
+a025-x2	25	escolha	25:1	1	h2:7f2119d57040	como se pede a conta	ativo
+a025-x3	25	ordem	25:2	1	h2:ac7b43f27cb0	puedes repetir más despacio por favor	ativo
+a025-x4	25	erro	25:3	1	h2:e5bfb87a29bc	no entiendo nada de nada	ativo
+a025-x5	25	traduzir	25:4	1	h2:d58b180c94fa	quanto custa isto	ativo
+a025-x6	25	ditado	25:5	1	h2:ff2e26a3fcdb	la cuenta por favor camarero	ativo
+a026-x1	26	lacuna	26:0	1	h2:27badc114db0	la tarta está ___	ativo
+a026-x2	26	escolha	26:1	1	h2:7fd76113cbe2	o que significa embarazada	ativo
+a026-x3	26	ordem	26:2	1	h2:9b0490e8b0d4	la tarta estaba exquisita	ativo
+a026-x4	26	erro	26:3	1	h2:b46e1181d5e9	estoy embarazado por la fiesta	ativo
+a026-x5	26	traduzir	26:4	1	h2:7c884c42374b	eu trabalho em um escritório	ativo
+a026-x6	26	ditado	26:5	1	h2:690f2301dc94	espera un rato por favor	ativo
+a027-x1	27	lacuna	27:0	1	h2:7f2390e6ecd1	hay mucha ___ en el supermercado	ativo
+a027-x2	27	escolha	27:1	1	h2:d21a89dbc5db	o que significa tirar la basura	ativo
+a027-x3	27	ordem	27:2	1	h2:e693e480341a	voy a tirar la basura ahora	ativo
+a027-x4	27	erro	27:3	1	h2:a6b9d2e85506	voy a tirar el pronto	ativo
+a027-x5	27	traduzir	27:4	1	h2:5ea2dbcb687a	até logo	ativo
+a027-x6	27	ditado	27:5	1	h2:622bee0ec4f5	me gusta la salsa de tomate	ativo
+a028-x1	28	lacuna	28:0	1	h2:a09c99a298b9	estoy ___ desde el lunes	ativo
+a028-x2	28	escolha	28:1	1	h2:65db6c859092	o que significa estar constipado na espanha	ativo
+a028-x3	28	ordem	28:2	1	h2:a0450eedfea4	pon la carta en el sobre	ativo
+a028-x4	28	erro	28:3	1	h2:7a3b8f254492	mi hermana está constipada de seis meses	ativo
+a028-x5	28	traduzir	28:4	1	h2:3cdd870c5769	minha irmã está grávida	ativo
+a028-x6	28	ditado	28:5	1	h2:cf59da4395d8	mi hermana está embarazada	ativo
+a029-x1	29	lacuna	29:0	1	h2:8c194f8d7f80	___ está la farmacia	ativo
+a029-x2	29	escolha	29:1	1	h2:ac7be206bdc9	qual palavra pergunta o motivo	ativo
+a029-x3	29	ordem	29:2	1	h2:ce06c2305bbc	dónde está la farmacia	ativo
+a029-x4	29	erro	29:3	1	h2:b67fd08e95ac	como te llamas	ativo
+a029-x5	29	traduzir	29:4	1	h2:40f5cda09700	quando você chega	ativo
+a029-x6	29	ditado	29:5	1	h2:c0cb3fa61df4	por qué vienes tarde	ativo
+a030-x1	30	lacuna	30:0	1	h2:8988e732e3ee	de ___ eres	ativo
+a030-x2	30	escolha	30:1	1	h2:3537cd86ba99	como se pergunta a idade de alguém	ativo
+a030-x3	30	ordem	30:2	1	h2:5a399b2f40e0	cuántos años tienes tú	ativo
+a030-x4	30	erro	30:3	1	h2:ddc319b7b8bc	cuántos años eres	ativo
+a030-x5	30	traduzir	30:4	1	h2:7bef6a2bd217	onde você mora	ativo
+a030-x6	30	ditado	30:5	1	h2:4b1c0cd44220	dónde vives ahora	ativo
+a031-x1	31	lacuna	31:0	1	h2:71c8320a1bfc	yo ___ español en la oficina	ativo
+a031-x2	31	escolha	31:1	1	h2:4634e85f93aa	qual é a forma de nosotros com o verbo comer	ativo
+a031-x3	31	ordem	31:2	1	h2:6c3b161ad8bd	mi jefe come con nosotros	ativo
+a031-x4	31	erro	31:3	1	h2:c7dd8d25fb97	yo hablas español	ativo
+a031-x5	31	traduzir	31:4	1	h2:271d598e5136	nós vivemos em madri	ativo
+a031-x6	31	ditado	31:5	1	h2:2006877e6b1b	ellas hablan con los clientes	ativo
+a032-x1	32	lacuna	32:0	1	h2:e67753e7291a	tú ___ agua en las reuniones	ativo
+a032-x2	32	escolha	32:1	1	h2:6037331e4400	qual é a forma de ellos com o verbo trabajar	ativo
+a032-x3	32	ordem	32:2	1	h2:a764bf722341	tú bebes agua en las reuniones	ativo
+a032-x4	32	erro	32:3	1	h2:7fad95c74fad	nosotros escribemos correos	ativo
+a032-x5	32	traduzir	32:4	1	h2:125fb4c0eea7	eu escrevo e mails todos os dias	ativo
+a032-x6	32	ditado	32:5	1	h2:5d53d61f80e6	vosotros trabajáis mucho esta semana	ativo
+a033-x1	33	lacuna	33:0	1	h2:fcf1498cbad5	dónde ___ vosotros ahora	ativo
+a033-x2	33	escolha	33:1	1	h2:f3181220ccf0	qual é a forma de vosotros com o verbo comer	ativo
+a033-x3	33	ordem	33:2	1	h2:41366fd8ae31	dónde vivís ahora chicos	ativo
+a033-x4	33	erro	33:3	1	h2:4fbaa5a40a6f	vosotros hablan español	ativo
+a033-x5	33	traduzir	33:4	1	h2:5e49b1f8da8a	vocês falam espanhol	ativo
+a033-x6	33	ditado	33:5	1	h2:450330988efe	habláis español con vuestros clientes	ativo
+a034-x1	34	lacuna	34:0	1	h2:3540ed8935ab	___ que entregar el informe hoy	ativo
+a034-x2	34	escolha	34:1	1	h2:232a51120853	como se diz eu estou com fome	ativo
+a034-x3	34	ordem	34:2	1	h2:8b30c4b1af20	mi jefa tiene dos hijos	ativo
+a034-x4	34	erro	34:3	1	h2:c5e886573472	estoy sueño	ativo
+a034-x5	34	traduzir	34:4	1	h2:e6cf95e4590a	eu tenho que trabalhar	ativo
+a034-x6	34	ditado	34:5	1	h2:2c1596960b9f	tienes frío en la oficina	ativo
+a035-x1	35	lacuna	35:0	1	h2:ae428a261394	___ wifi en la sala	ativo
+a035-x2	35	escolha	35:1	1	h2:ec76f9f38157	como se diz tem uma farmácia aqui	ativo
+a035-x3	35	ordem	35:2	1	h2:2fe8ce7a1435	tengo un ordenador nuevo desde enero	ativo
+a035-x4	35	erro	35:3	1	h2:a99e7494bef0	tiene muchos coches en la calle	ativo
+a035-x5	35	traduzir	35:4	1	h2:386c36964309	tem café na máquina	ativo
+a035-x6	35	ditado	35:5	1	h2:4ce73c418c6c	no hay café en la máquina	ativo
+a036-x1	36	lacuna	36:0	1	h2:cb6b17ebf3a7	mi jefe ___ a barcelona mañana	ativo
+a036-x2	36	escolha	36:1	1	h2:8b8219948d26	como se diz eu vou de ônibus	ativo
+a036-x3	36	ordem	36:2	1	h2:cdf9dabaae00	mi jefe va a barcelona mañana	ativo
+a036-x4	36	erro	36:3	1	h2:c7780657d852	voy de metro a la oficina	ativo
+a036-x5	36	traduzir	36:4	1	h2:6616388e7f88	nós vamos a pé	ativo
+a036-x6	36	ditado	36:5	1	h2:a81f0c25bf3f	vais a pie o en autobús	ativo
+a037-x1	37	lacuna	37:0	1	h2:8938105cc9f5	vamos al ___ que no hay tiempo	ativo
+a037-x2	37	escolha	37:1	1	h2:a9b98dccf8e1	o que significa ir tirando	ativo
+a037-x3	37	ordem	37:2	1	h2:fc08c936cfcd	vamos al grano que no tenemos tiempo	ativo
+a037-x4	37	erro	37:3	1	h2:ca05066cacfb	voy a compras los sábados	ativo
+a037-x5	37	traduzir	37:4	1	h2:081cda52f9c3	vou embora para casa	ativo
+a037-x6	37	ditado	37:5	1	h2:7d5a5aedf1fd	me voy a casa que es muy tarde	ativo
+a038-x1	38	lacuna	38:0	1	h2:eced15770196	mañana ___ a trabajar desde casa	ativo
+a038-x2	38	escolha	38:1	1	h2:3d695666927f	como se diz vou comer	ativo
+a038-x3	38	ordem	38:2	1	h2:2e0f4761227a	esta tarde vamos a tener una reunión	ativo
+a038-x4	38	erro	38:3	1	h2:a886e8e91a65	voy trabajar mañana	ativo
+a038-x5	38	traduzir	38:4	1	h2:deea5b1fcf0f	nós vamos comer juntos	ativo
+a038-x6	38	ditado	38:5	1	h2:8536baef2b8e	no voy a llegar tarde	ativo
+a039-x1	39	lacuna	39:0	1	h2:15866332a489	___ venir a la reunión	ativo
+a039-x2	39	escolha	39:1	1	h2:bbf5d9c787ac	qual é a forma de yo com o verbo hacer	ativo
+a039-x3	39	ordem	39:2	1	h2:41a6621583a1	puedes venir a la reunión	ativo
+a039-x4	39	erro	39:3	1	h2:4759e608077a	yo quero hablar contigo	ativo
+a039-x5	39	traduzir	39:4	1	h2:faf46e291583	eu posso vir amanhã	ativo
+a039-x6	39	ditado	39:5	1	h2:d08c71c0842f	debemos terminar el proyecto hoy	ativo
+a040-x1	40	lacuna	40:0	1	h2:08a46b42ee92	yo ___ siete horas cada noche	ativo
+a040-x2	40	escolha	40:1	1	h2:e637078c1050	qual é a forma de yo com pensar	ativo
+a040-x3	40	ordem	40:2	1	h2:954ce983a77e	duermo siete horas cada noche	ativo
+a040-x4	40	erro	40:3	1	h2:bfdd27f6d574	nosotros duermemos poco	ativo
+a040-x5	40	traduzir	40:4	1	h2:682e580658e3	eu peço um café	ativo
+a040-x6	40	ditado	40:5	1	h2:7ea59aaff66b	volvemos a la oficina a las cuatro	ativo
+a041-x1	41	lacuna	41:0	1	h2:3d1453b40f5d	yo ___ de la oficina a las seis	ativo
+a041-x2	41	escolha	41:1	1	h2:fc2391309faf	qual é a forma de yo com o verbo saber	ativo
+a041-x3	41	ordem	41:2	1	h2:de6812141ae7	salgo de la oficina a las seis	ativo
+a041-x4	41	erro	41:3	1	h2:2e5567263b5c	yo conoco al jefe	ativo
+a041-x5	41	traduzir	41:4	1	h2:dd66819410d5	eu trago café	ativo
+a041-x6	41	ditado	41:5	1	h2:8541b357d8d6	traigo café para toda la reunión	ativo
+a042-x1	42	lacuna	42:0	1	h2:fb97992196da	yo ___ a trabajar a las ocho	ativo
+a042-x2	42	escolha	42:1	1	h2:a64420d3d7cb	qual é a forma de ellos com o verbo poder	ativo
+a042-x3	42	ordem	42:2	1	h2:e8dd198b4551	no entiendo esta pregunta	ativo
+a042-x4	42	erro	42:3	1	h2:edf38651369f	empiezamos a las nueve	ativo
+a042-x5	42	traduzir	42:4	1	h2:317ae04cd5a6	eles dormem pouco	ativo
+a042-x6	42	ditado	42:5	1	h2:7c0027f7b3ae	sirvo café a los clientes	ativo
+a043-x1	43	lacuna	43:0	1	h2:4a556b33c056	yo siempre ___ la verdad	ativo
+a043-x2	43	escolha	43:1	1	h2:d6bb3529ba77	qual é a forma de tú com decir	ativo
+a043-x3	43	ordem	43:2	1	h2:c4c78624732f	siempre digo la verdad	ativo
+a043-x4	43	erro	43:3	1	h2:b91ada8d567a	yo oyo el ruido	ativo
+a043-x5	43	traduzir	43:4	1	h2:16052cf7e9e0	eu não ouço você	ativo
+a043-x6	43	ditado	43:5	1	h2:925d1eb01110	decimos que sí a todo	ativo
+a044-x1	44	lacuna	44:0	1	h2:dfe01ca7a9bc	me ___ las reuniones cortas	ativo
+a044-x2	44	escolha	44:1	1	h2:e7d61e4b434e	qual frase está correta	ativo
+a044-x3	44	ordem	44:2	1	h2:2dbf8b348de2	me gustan los lunes por la mañana	ativo
+a044-x4	44	erro	44:3	1	h2:6d0b6d7ccbf4	me gusta los cafés	ativo
+a044-x5	44	traduzir	44:4	1	h2:5b4c135839c9	você gosta de trabalhar	ativo
+a044-x6	44	ditado	44:5	1	h2:6365ebb2a7e0	no nos gusta llegar tarde	ativo
+a045-x1	45	lacuna	45:0	1	h2:b51e85669b25	yo me ___ a las siete	ativo
+a045-x2	45	escolha	45:1	1	h2:c7e244b9393c	qual é a forma de yo com acostarse	ativo
+a045-x3	45	ordem	45:2	1	h2:fe8f25f8d5b9	mi jefe se ducha antes de trabajar	ativo
+a045-x4	45	erro	45:3	1	h2:81d24a802e3f	yo levanto a las siete	ativo
+a045-x5	45	traduzir	45:4	1	h2:d9af0525b49f	nós nos deitamos às onze	ativo
+a045-x6	45	ditado	45:5	1	h2:65acae93a9cd	a qué hora os vestís vosotros	ativo

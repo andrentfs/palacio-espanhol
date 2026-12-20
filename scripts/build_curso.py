@@ -166,7 +166,7 @@ def main(argv=None):
         if len(ex) != 4: fail(f"{where} X precisa de 4 exemplos (tem {len(ex)})")
         pal = ex[1].split()
         if not 3 <= len(pal) <= 11: fail(f"{where} exemplo 2 precisa de 3 a 11 palavras para montar a frase")
-        regra = [[p.strip() for p in item.split(" = ", 1)] for item in b["R"].split(" ; ")]
+        regra = [[p.strip() for p in item.split(" = ", 1)] if " = " in item else ["Nota", item.strip()] for item in b["R"].split(" ; ")]   # item sem " = " vira uma nota
         if any(len(x) != 2 for x in regra): fail(f"{where} R mal formado")
         pron = [dict(zip(("en", "pt"), [p.strip() for p in item.split(" = ", 1)])) for item in b["P"].split(" ; ")]
         if any(len(p) != 2 for p in pron): fail(f"{where} P mal formado")

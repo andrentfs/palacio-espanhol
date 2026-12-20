@@ -1,0 +1,197 @@
+// Ambiente 3 — Escritório Tech em Madrid: Porta da recepção, Cadeira giratória, Mesa de reunião, Quadro branco, Janela com relógio de ponto
+// Aulas 31 a 45 (dias 7 a 9). Espanhol da Espanha, com vosotros. Sem pausas no vídeo (Q) por enquanto.
+
+# 31
+C: Na porta da recepção, três crachás pendem do teto, cada um com uma terminação: -AR (hablar), -ER (comer) e -IR (vivir). O funcionário tira a terminação como quem tira o casaco e põe outra roupa: hablo, hablas, habla, hablamos, habláis, hablan.
+A: Três crachás = -ar, -er, -ir ; Tira a terminação, põe outra = hablo, hablas, habla ; Seis pessoas = yo, tú, él, nosotros, vosotros, ellos
+R: -ar (hablar) = hablo, hablas, habla, hablamos, habláis, hablan ; -er (comer) = como, comes, come, comemos, coméis, comen ; -ir (vivir) = vivo, vives, vive, vivimos, vivís, viven ; yo = sempre termina em -o ; o pronome costuma ser omitido porque a terminação já diz quem fala
+P: hablo = Á-blo ; comemos = ko-MÊ-mos ; vivís = bi-BÍS ; habláis = a-BLÁIS
+X: Yo hablo español en la oficina. | Mi jefe come con nosotros. | Vosotros vivís en un piso grande. | Ellas hablan con los clientes.
+Y: Eu falo espanhol no escritório. | Meu chefe come com a gente. | Vocês moram em um apartamento grande. | Elas falam com os clientes.
+L: Yo ___ español en la oficina. [falo] = hablo | Yo + -ar = -o: hablo. | Eu falo espanhol no escritório.
+M: Qual é a forma de «nosotros» com o verbo comer? {Comemos*/Comamos/Comimos} | -er com nosotros = -emos: comemos.
+E: Yo hablas español. => Yo hablo español. | Yo termina sempre em -o. Hablas é a forma de tú. | Eu falo espanhol.
+T: Nós vivemos em Madri. => Vivimos en Madrid. / Nosotros vivimos en Madrid. | Vivir com nosotros = vivimos.
+F: Conjugue em voz alta os verbos hablar, comer e vivir nas seis pessoas.
+
+# 32
+C: Na cadeira giratória, uma estagiária pratica as terminações dos verbos regulares como quem faz exercícios de alongamento: -o, -as, -a, -amos, -áis, -an para -ar; -o, -es, -e, -emos, -éis, -en para -er; -o, -es, -e, -imos, -ís, -en para -ir. Cada giro da cadeira pede uma pessoa.
+A: Giro 1 = yo termina em -o ; Giros 2 a 6 = as terminações mudam por pessoa ; Cadeira gira = conjugação completa
+R: trabajar = trabajo, trabajas, trabaja, trabajamos, trabajáis, trabajan ; beber = bebo, bebes, bebe, bebemos, bebéis, beben ; escribir = escribo, escribes, escribe, escribimos, escribís, escriben ; -ar e -er só se diferenciam em nosotros e vosotros ; verbos regulares seguem a terminação sem mudar a raiz
+P: trabajo = tra-BÁ-rro ; bebes = BÊ-bes ; escribimos = es-kri-BÍ-mos ; trabajáis = tra-ba-RRÁIS
+X: Yo trabajo en una empresa tecnológica. | Tú bebes agua en las reuniones. | Escribimos correos todos los días. | Vosotros trabajáis mucho esta semana.
+Y: Eu trabalho em uma empresa de tecnologia. | Você bebe água nas reuniões. | Escrevemos e-mails todos os dias. | Vocês trabalham muito esta semana.
+L: Tú ___ agua en las reuniones. [bebes] = bebes | Beber + tú = -es: bebes. | Você bebe água nas reuniões.
+M: Qual é a forma de «ellos» com o verbo trabajar? {Trabajan*/Trabajamos/Trabajáis} | Ellos, ellas e ustedes terminam em -an (verbos em -ar).
+E: Nosotros escribemos correos. => Nosotros escribimos correos. | Escribir é -ir: nosotros termina em -imos, não -emos. | Escrevemos e-mails.
+T: Eu escrevo e-mails todos os dias. => Escribo correos todos los días. / Yo escribo correos todos los días. | Escribir (-ir) com yo = escribo.
+F: Escreva cinco frases sobre sua rotina de trabalho, usando verbos regulares no presente.
+
+# 33
+C: Na mesa de reunião de Madri, todos falam rápido e usam vosotros: «¿Qué coméis?», «¿Dónde vivís?», «¿Trabajáis aquí?». A cada vosotros que passa, a mesa balança com os acentos de -áis, -éis e -ís. Quem escuta aprende a reconhecer a pergunta antes de entender cada palavra.
+A: Vosotros = -áis, -éis, -ís ; Reunião rápida = escuta antes de traduzir ; Acento na penúltima = habláis, coméis, vivís
+R: vosotros -ar = -áis (habláis, trabajáis) ; vosotros -er = -éis (coméis, bebéis) ; vosotros -ir = -ís (vivís, escribís) ; na Espanha vosotros é o plural informal ; na América Latina se usa ustedes (hablan, comen, viven)
+P: habláis = a-BLÁIS ; coméis = ko-MÊIS ; vivís = bi-BÍS ; ustedes = us-TÊ-des
+X: ¿Qué coméis vosotros en la oficina? | ¿Dónde vivís ahora, chicos? | Vosotros trabajáis con nosotros desde enero. | ¿Habláis español con vuestros clientes?
+Y: O que vocês comem no escritório? | Onde vocês moram agora, pessoal? | Vocês trabalham conosco desde janeiro. | Vocês falam espanhol com seus clientes?
+L: ¿Dónde ___ vosotros ahora? [moram] = vivís | Vosotros + -ir = -ís: vivís. | Onde vocês moram agora?
+M: Qual é a forma de «vosotros» com o verbo comer? {Coméis*/Comen/Comemos} | Vosotros + -er = -éis: coméis.
+E: Vosotros hablan español. => Vosotros habláis español. | Vosotros pede -áis. Hablan é de ellos ou ustedes. | Vocês falam espanhol.
+T: Vocês falam espanhol? => ¿Habláis español? / ¿Vosotros habláis español? | Vosotros habláis. O pronome pode ser omitido.
+F: Pergunte a três amigos imaginários o que eles comem, onde moram e onde trabalham, usando vosotros.
+
+# 34
+C: No quadro branco da sala, o professor desenha três linhas: SER (soy, eres, es), ESTAR (estoy, estás, está) e TENER (tengo, tienes, tiene). A terceira linha fica toda rabiscada com expressões: tener hambre, tener frío, tener sueño, tener que + verbo. Tener é verbo de posse e de sensações.
+A: Linha 1 = ser, o que sou ; Linha 2 = estar, onde e como estou ; Linha 3 = tener, o que tenho e o que sinto
+R: tener = tengo, tienes, tiene, tenemos, tenéis, tienen ; tener + sensação = tengo hambre, tengo sed, tengo frío, tengo calor, tengo sueño ; tener que + infinitivo = ter que, precisar (tengo que trabajar) ; idade usa tener = tengo veinte años ; tener razón = ter razão
+P: tengo = TÊN-go ; tienes = TIÊ-nes ; hambre = ÁM-bre ; sueño = SUÊ-nho
+X: Tengo mucha hambre después de la reunión. | Mi jefa tiene dos hijos. | Tenemos que entregar el informe hoy. | ¿Tienes frío en la oficina?
+Y: Tenho muita fome depois da reunião. | Minha chefe tem dois filhos. | Temos que entregar o relatório hoje. | Você está com frio no escritório?
+L: ___ que entregar el informe hoy. [temos] = Tenemos | Tener que + infinitivo = precisar. | Temos que entregar o relatório hoje.
+M: Como se diz «eu estou com fome»? {Tengo hambre*/Estoy hambre/Soy hambre} | Em espanhol se «tem» fome: tengo hambre.
+E: Estoy sueño. => Tengo sueño. | Sensações usam tener: tengo sueño, hambre, frío. | Estou com sono.
+T: Eu tenho que trabalhar. => Tengo que trabajar. | Tener que + infinitivo.
+F: Diga em voz alta cinco frases com tener: três sensações, uma posse e uma obrigação.
+
+# 35
+C: Na janela do relógio de ponto, uma placa grande diz HAY (existe, há) e uma mão segura uma chave com TENER (possuir). A placa mostra o que existe no escritório: hay una impresora, hay muchos ordenadores. A chave mostra o que alguém tem: tengo un ordenador nuevo.
+A: HAY = existe, há (em um lugar) ; TENER = possuir ; Brasileiros confundem «tem» (existir) com tener
+R: hay = há, existe (hay un café aquí) ; hay não varia (hay una mesa, hay tres mesas) ; tener = ter, possuir (tengo un coche) ; português «tem» (existir) = hay (tem uma farmácia = hay una farmacia) ; ¿hay...? = tem...? (¿hay wifi?)
+P: hay = AI ; ¿hay wifi? = ai UI-fi ; tengo = TÊN-go ; ordenador = or-de-na-DÔR
+X: En mi oficina hay una cocina pequeña. | Tengo un ordenador nuevo desde enero. | ¿Hay wifi en la sala de reuniones? | No hay café en la máquina.
+Y: No meu escritório há uma cozinha pequena. | Tenho um computador novo desde janeiro. | Tem wi-fi na sala de reuniões? | Não tem café na máquina.
+L: ¿___ wifi en la sala? [tem, existe] = Hay | Para existência se usa hay, nunca tener. | Tem wi-fi na sala?
+M: Como se diz «tem uma farmácia aqui»? {Hay una farmacia aquí*/Tiene una farmacia aquí/Está una farmacia aquí} | «Tem» no sentido de existir se diz hay.
+E: Tiene muchos coches en la calle. => Hay muchos coches en la calle. | Para existência se usa hay, não tener. | Há muitos carros na rua.
+T: Tem café na máquina? => ¿Hay café en la máquina? | Hay é existência. Não varia no plural.
+F: Escreva cinco frases com hay para descrever seu escritório ou sua casa e cinco com tener para o que você possui.
+
+# 36
+C: Na porta da recepção, a catraca dá seis passos para frente: voy, vas, va, vamos, vais, van. Quem quer entrar diz aonde vai: «voy a la reunión», «vamos a casa». Quem chega de ônibus fica na fila: «voy en autobús»; quem vem a pé fica ao lado: «voy a pie».
+A: Seis passos = voy, vas, va, vamos, vais, van ; IR A + lugar = aonde ; IR EN + transporte = como
+R: ir = voy, vas, va, vamos, vais, van ; ir a + lugar = ir para (voy a la oficina) ; ir en + transporte = ir de (voy en autobús, en metro) ; ir a pie = ir a pé ; vamos = nós vamos, também significa «vamos!»
+P: voy = BÓI ; vais = BAIS ; vamos = BÁ-mos ; van = BAN
+X: Voy a la oficina en metro. | Mi jefe va a Barcelona mañana. | Vamos a comer al restaurante de enfrente. | ¿Vais a pie o en autobús?
+Y: Vou ao escritório de metrô. | Meu chefe vai a Barcelona amanhã. | Vamos comer no restaurante da frente. | Vocês vão a pé ou de ônibus?
+L: Mi jefe ___ a Barcelona mañana. [vai] = va | Ir com él/ella = va. | Meu chefe vai a Barcelona amanhã.
+M: Como se diz «eu vou de ônibus»? {Voy en autobús*/Voy de autobús/Voy por autobús} | Para meio de transporte se usa en: en autobús, en metro.
+E: Voy de metro a la oficina. => Voy en metro a la oficina. | O meio de transporte usa en, não de. | Vou de metrô ao escritório.
+T: Nós vamos a pé. => Vamos a pie. | A pie = a pé.
+F: Diga em voz alta como você vai ao trabalho, ao supermercado e ao médico, com ir + a ou en.
+
+# 37
+C: Na mesa de reunião, dez cartões de expressão com IR estão espalhados sobre a madeira: ir de compras, ir de tapas, ir al grano, ir tirando, irse, ¡qué va!, ir a pie, ir en coche, vamos a ver e ¡vamos! Cada um tem uma etiqueta amarela com um uso real do dia a dia.
+A: Ir de compras e ir de tapas = programas ; Ir al grano = ir direto ao ponto ; Irse e ir tirando = sair e ir levando
+R: ir de compras = ir às compras ; ir de tapas = sair para comer tapas ; ir al grano = ir direto ao ponto ; ir tirando = ir levando, «tá indo» ; irse = ir embora (me voy) ; ¡qué va! = de jeito nenhum ; vamos a ver = vamos ver ; ¡vamos! = vamos lá, vamos nessa
+P: ir al grano = ir al GRÁ-no ; ir tirando = ir ti-RÁN-do ; irse = ÍR-se ; ¡qué va! = ke BA
+X: Los sábados vamos de tapas en Madrid. | Vamos al grano, que no tenemos tiempo. | ¿Qué tal el trabajo? Voy tirando. | Me voy a casa, que es muy tarde.
+Y: Aos sábados saímos para comer tapas em Madri. | Vamos direto ao ponto, que não temos tempo. | Como vai o trabalho? Vou levando. | Vou embora para casa, que é muito tarde.
+L: Vamos al ___, que no hay tiempo. [ponto, em «direto ao ponto»] = grano | Ir al grano = ir direto ao ponto. | Vamos direto ao ponto, que não há tempo.
+M: O que significa «ir tirando»? {Ir levando*/Ir embora/Ir de compras} | Ir tirando = ir levando a vida, sem grandes novidades.
+E: Voy a compras los sábados. => Voy de compras los sábados. | A expressão é ir de compras. | Vou às compras aos sábados.
+T: Vou embora para casa. => Me voy a casa. | Me voy = estou indo embora. Ir a casa não leva artigo.
+F: Escolha quatro expressões da aula e escreva uma frase com cada uma, em voz alta.
+
+# 38
+C: No quadro branco, uma seta aponta para o futuro: VOY A + um verbo no infinitivo. É o futuro próximo, usado todo dia: «voy a trabajar», «vamos a comer», «van a venir». Embaixo, uma agenda mostra os planos do dia na ordem em que vão acontecer.
+A: Seta para o futuro = ir + a + infinitivo ; Agenda = planos do dia ; Plano sem hora marcada = futuro próximo
+R: ir + a + infinitivo = vou + verbo (voy a trabajar) ; voy a, vas a, va a, vamos a, vais a, van a ; o a é obrigatório (voy a comer, nunca voy comer) ; marcadores = mañana, esta tarde, la semana que viene, luego ; negativa = no + ir (no voy a trabajar)
+P: voy a = BÓI a ; vamos a = BÁ-mos a ; van a = BAN a ; mañana = ma-NHÁ-na
+X: Mañana voy a trabajar desde casa. | Esta tarde vamos a tener una reunión. | ¿Vais a comer con nosotros? | No voy a llegar tarde.
+Y: Amanhã vou trabalhar de casa. | Esta tarde vamos ter uma reunião. | Vocês vão comer com a gente? | Não vou chegar tarde.
+L: Mañana ___ a trabajar desde casa. [vou] = voy | Voy a + infinitivo = vou + verbo. | Amanhã vou trabalhar de casa.
+M: Como se diz «vou comer»? {Voy a comer*/Voy comer/Soy a comer} | O a é obrigatório: voy a + infinitivo.
+E: Voy trabajar mañana. => Voy a trabajar mañana. | Sem o a, a frase fica incompleta. | Vou trabalhar amanhã.
+T: Nós vamos comer juntos. => Vamos a comer juntos. | Vamos a + infinitivo.
+F: Escreva em espanhol cinco planos para amanhã, cada um com voy a + verbo.
+
+# 39
+C: Na cadeira giratória, cinco ferramentas de escritório trocam de roupa quando giram: HACER (hago, haces...), PODER (puedo, puedes...), QUERER (quiero, quieres...), DEBER (debo, debes...) e VENIR (vengo, vienes...). Quatro delas mudam a vogal da raiz; só DEBER segue a regra.
+A: Hacer = hago (yo irregular) ; Poder e querer = o→ue, e→ie ; Venir = vengo, vienes
+R: hacer = hago, haces, hace, hacemos, hacéis, hacen ; poder = puedo, puedes, puede, podemos, podéis, pueden ; querer = quiero, quieres, quiere, queremos, queréis, quieren ; deber = debo, debes, debe, debemos, debéis, deben (regular) ; venir = vengo, vienes, viene, venimos, venís, vienen
+P: hago = Á-go ; puedo = PUÊ-do ; quiero = KIÊ-ro ; vengo = BÊN-go
+X: Hago un informe todos los viernes. | ¿Puedes venir a la reunión? | Quiero hablar con el director. | Debemos terminar el proyecto hoy.
+Y: Faço um relatório toda sexta. | Você pode vir à reunião? | Quero falar com o diretor. | Devemos terminar o projeto hoje.
+L: ¿___ venir a la reunión? [você pode] = Puedes | Poder + tú = puedes (o→ue). | Você pode vir à reunião?
+M: Qual é a forma de «yo» com o verbo hacer? {Hago*/Hacho/Hazo} | Hacer é irregular só em yo: hago.
+E: Yo quero hablar contigo. => Yo quiero hablar contigo. | Querer muda e→ie: quiero. | Eu quero falar com você.
+T: Eu posso vir amanhã. => Puedo venir mañana. | Puedo + infinitivo = posso + verbo.
+F: Escreva uma frase com cada um dos cinco verbos da aula, sobre seu trabalho.
+
+# 40
+C: No quadro branco, o mapa de irregularidades tem quatro zonas coloridas: azul para o yo diferente (hago), verde para a vogal que ditonga (e→ie, o→ue), laranja para o e→i (pido) e vermelho para os verbos soltos (ir, ser, estar). Cada zona avisa que os verbos de nosotros e vosotros ficam fora da mudança.
+A: Zona azul = yo irregular (hago, pongo) ; Zona verde e laranja = vogal que muda (e→ie, o→ue, e→i) ; Zona vermelha = verbos soltos (ir, ser, estar)
+R: yo irregular = hago, pongo, salgo, traigo, veo, sé ; e→ie = pensar (pienso), querer (quiero), entender (entiendo) ; o→ue = poder (puedo), dormir (duermo), volver (vuelvo) ; e→i = pedir (pido), seguir (sigo) ; nosotros e vosotros não mudam a vogal (podemos, podéis)
+P: pienso = PIÊN-so ; duermo = DUÊR-mo ; pido = PÍ-do ; sigo = SÍ-go
+X: Pienso en el proyecto todo el día. | Duermo siete horas cada noche. | Pido un café con leche. | Volvemos a la oficina a las cuatro.
+Y: Penso no projeto o dia todo. | Durmo sete horas por noite. | Peço um café com leite. | Voltamos ao escritório às quatro.
+L: Yo ___ siete horas cada noche. [durmo] = duermo | Dormir muda o→ue: duermo. | Eu durmo sete horas por noite.
+M: Qual é a forma de «yo» com «pensar»? {Pienso*/Penso/Piensao} | Pensar muda e→ie: pienso.
+E: Nosotros duermemos poco. => Nosotros dormimos poco. | Em nosotros a vogal não muda: dormimos, não duermimos. | Nós dormimos pouco.
+T: Eu peço um café. => Pido un café. | Pedir muda e→i: pido.
+F: Anote 10 verbos irregulares e escreva ao lado a forma do yo de cada um.
+
+# 41
+C: Na porta da recepção, a catraca cobra o «pedágio do yo»: só deixa passar quem muda a forma. Hacer vira hago, poner vira pongo, salir vira salgo, traer vira traigo, ver vira veo, saber vira sé, dar vira doy. Os outros cinco passageiros do grupo passam sem pedágio.
+A: Pedágio do yo = hago, pongo, salgo, traigo ; Ver, dar, saber = veo, doy, sé ; Resto da conjugação = regular
+R: hacer = hago ; poner = pongo ; salir = salgo ; traer = traigo ; ver = veo ; dar = doy ; saber = sé ; conocer = conozco ; traducir = traduzco ; as outras pessoas são regulares (haces, pones, sales)
+P: pongo = PÔN-go ; salgo = SÁL-go ; conozco = ko-NÓTH-ko ; traduzco = tra-DÚTH-ko
+X: Pongo el ordenador sobre la mesa. | Salgo de la oficina a las seis. | No sé la respuesta, pero conozco al director. | Traigo café para toda la reunión.
+Y: Ponho o computador sobre a mesa. | Saio do escritório às seis. | Não sei a resposta, mas conheço o diretor. | Trago café para toda a reunião.
+L: Yo ___ de la oficina a las seis. [saio] = salgo | Salir é irregular em yo: salgo. | Eu saio do escritório às seis.
+M: Qual é a forma de «yo» com o verbo saber? {Sé*/Sabo/Sapo} | Saber é irregular em yo: sé (com acento).
+E: Yo conoco al jefe. => Yo conozco al jefe. | Conocer, no yo: conozco. | Eu conheço o chefe.
+T: Eu trago café. => Traigo café. | Traer em yo: traigo.
+F: Escreva as formas do yo de: hacer, poner, salir, traer, ver, dar, saber, conocer.
+
+# 42
+C: Na janela do relógio de ponto, uma balança mede quanto cada verbo muda: no prato esquerdo, e→ie (pienso, entiendo) e o→ue (puedo, duermo); no direito, e→i (pido, sigo). Os dois pratos só pesam nas pessoas com acento na raiz. Nosotros e vosotros ficam sem pesar.
+A: Prato esquerdo = e→ie e o→ue ; Prato direito = e→i ; Fora da balança = nosotros e vosotros
+R: e→ie = pensar, entender, empezar, querer, cerrar ; o→ue = poder, volver, dormir, encontrar, contar ; e→i = pedir, seguir, servir, repetir, vestir ; muda só yo, tú, él, ellos ; nosotros e vosotros mantêm a raiz (empezamos, podéis)
+P: empiezo = em-PIÊ-tho ; entiendo = en-TIÊN-do ; encuentro = en-KUÊN-tro ; sirvo = SÍR-bo
+X: Empiezo a trabajar a las ocho. | No entiendo esta pregunta. | Encuentro mis llaves en la mesa. | Sirvo café a los clientes.
+Y: Começo a trabalhar às oito. | Não entendo esta pergunta. | Encontro minhas chaves na mesa. | Sirvo café aos clientes.
+L: Yo ___ a trabajar a las ocho. [começo] = empiezo | Empezar muda e→ie: empiezo. | Eu começo a trabalhar às oito.
+M: Qual é a forma de «ellos» com o verbo poder? {Pueden*/Podan/Podeen} | Poder: o→ue nas pessoas de tú, él e ellos: pueden.
+E: Empiezamos a las nueve. => Empezamos a las nueve. | Em nosotros a vogal não muda: empezamos. | Começamos às nove.
+T: Eles dormem pouco. => Duermen poco. / Ellos duermen poco. | Dormir muda o→ue: duermen.
+F: Escreva as seis formas dos verbos pensar, poder e pedir, marcando as que mudam a vogal.
+
+# 43
+C: Na mesa de reunião, cinco convidados chegam sem convite: IR (voy, vas, va...), SER (soy, eres, es...), ESTAR (estoy, estás, está...), OÍR (oigo, oyes, oye) e DECIR (digo, dices, dice). Cada um tem suas próprias roupas e nenhuma segue o manual.
+A: IR, SER, ESTAR = sem manual ; OÍR = oigo, oyes ; DECIR = digo, dices
+R: ir = voy, vas, va, vamos, vais, van ; ser = soy, eres, es, somos, sois, son ; estar = estoy, estás, está, estamos, estáis, están ; oír = oigo, oyes, oye, oímos, oís, oyen ; decir = digo, dices, dice, decimos, decís, dicen
+P: oigo = ÓI-go ; oyes = Ó-yes ; digo = DÍ-go ; decimos = de-THÍ-mos
+X: No oigo bien con tanto ruido. | Siempre digo la verdad. | ¿Qué dices? No te oigo. | Decimos que sí a todo.
+Y: Não ouço bem com tanto barulho. | Eu sempre digo a verdade. | O que você diz? Não te ouço. | Dizemos que sim a tudo.
+L: Yo siempre ___ la verdad. [digo] = digo | Decir é irregular em yo: digo. | Eu sempre digo a verdade.
+M: Qual é a forma de «tú» com decir? {Dices*/Dises/Dizes} | Decir muda e→i: dices, dice.
+E: Yo oyo el ruido. => Yo oigo el ruido. | Oír em yo: oigo. Oyes e oye usam y. | Eu ouço o barulho.
+T: Eu não ouço você. => No te oigo. | No + te + oigo.
+F: Conjugue em voz alta os cinco verbos da aula nas seis pessoas.
+
+# 44
+C: No quadro branco, o verbo GUSTAR está virado de cabeça para baixo: não é «eu gosto», é «isto me agrada». Quem gosta é o pequeno «me» (a mim); a coisa que agrada vira o sujeito. Por isso, uma coisa: me gusta; várias coisas: me gustan.
+A: Coisa que agrada = sujeito ; Me, te, le, nos, os, les = quem gosta ; Uma coisa = gusta · várias = gustan
+R: me gusta = eu gosto (uma coisa ou um verbo) ; me gustan = eu gosto (várias coisas) ; me, te, le, nos, os, les = a mim, a ti, a ele, a nós, a vós, a eles ; me gusta + infinitivo (me gusta leer) ; a mí me gusta = para dar ênfase
+P: me gusta = me GUS-ta ; te gustan = te GUS-tan ; le gusta = le GUS-ta ; nos gusta = nos GUS-ta
+X: Me gusta el café de esta oficina. | Me gustan los lunes por la mañana. | ¿Te gusta trabajar en equipo? | No nos gusta llegar tarde.
+Y: Eu gosto do café deste escritório. | Eu gosto das manhãs de segunda. | Você gosta de trabalhar em equipe? | Não gostamos de chegar tarde.
+L: Me ___ las reuniones cortas. [gostam] = gustan | Gustar concorda com o que agrada, que é plural: gustan. | Eu gosto das reuniões curtas.
+M: Qual frase está correta? {Me gustan los lunes*/Me gusta los lunes/Yo gusto los lunes} | Lunes está no plural: gustan.
+E: Me gusta los cafés. => Me gustan los cafés. | O que agrada é plural: gustan. | Eu gosto dos cafés.
+T: Você gosta de trabalhar? => ¿Te gusta trabajar? | Gustar + infinitivo: gusta no singular.
+F: Escreva seis frases com me gusta ou me gustan, três com infinitivo e três com substantivo.
+
+# 45
+C: Na porta da recepção, o funcionário começa o dia com uma lista de ações que ele faz em si mesmo: se levanta, se ducha, se viste, se acuesta. Os pronomes me, te, se, nos, os, se são os mesmos «cabides» que ele pendura antes do verbo. Cuidado com se acuesta e se viste: mudam a vogal.
+A: Cabides = me, te, se, nos, os, se ; Levantarse e ducharse = regulares ; Acostarse e vestirse = mudam a vogal
+R: levantarse = me levanto, te levantas, se levanta, nos levantamos, os levantáis, se levantan ; ducharse = me ducho, te duchas... (regular) ; acostarse = me acuesto, te acuestas... (o→ue) ; vestirse = me visto, te vistes... (e→i) ; o pronome vai antes do verbo conjugado
+P: me levanto = me le-BAN-to ; me ducho = me DÚ-tcho ; me acuesto = me a-KUÊS-to ; me visto = me BÍS-to
+X: Me levanto a las siete cada día. | Mi jefe se ducha antes de trabajar. | Nos acostamos a las once de la noche. | ¿A qué hora os vestís vosotros?
+Y: Me levanto às sete todos os dias. | Meu chefe toma banho antes de trabalhar. | Nos deitamos às onze da noite. | A que horas vocês se vestem?
+L: Yo me ___ a las siete. [levanto] = levanto | Levantarse: me levanto. | Eu me levanto às sete.
+M: Qual é a forma de «yo» com acostarse? {Me acuesto*/Me acosto/Me acuesta} | Acostarse muda o→ue: me acuesto.
+E: Yo levanto a las siete. => Yo me levanto a las siete. | Levantarse é reflexivo: precisa do me. | Eu me levanto às sete.
+T: Nós nos deitamos às onze. => Nos acostamos a las once. | Nosotros mantém a raiz: nos acostamos.
+F: Descreva sua rotina do dia, do acordar ao deitar, em 6 frases com verbos reflexivos.
