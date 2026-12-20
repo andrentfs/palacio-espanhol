@@ -1,0 +1,199 @@
+// Ambiente 6 — Clínica, Academia e Bem-Estar: Porta da clínica, Maca do consultório, Mesa do médico, Espelho da academia, Janela do spa
+// Aulas 76 a 90 (dias 16 a 18). Espanhol da Espanha. Sem pausas no vídeo (Q) por enquanto.
+
+# 76
+C: Na porta da clínica, uma estação de transporte em miniatura apita: el metro, el autobús, el tren, el tranvía, el taxi, la bici e el avión. No quadro de horários, as palavras da estação aparecem: el billete (passagem), la parada (ponto), el andén (plataforma). Na Espanha, Cercanías é o trem dos subúrbios.
+A: Metro, autobús, tren, tranvía = transporte público ; Billete, parada, andén = passagem, ponto, plataforma ; Cercanías = trem dos subúrbios
+R: el metro, el autobús, el tren, el tranvía = o metrô, o ônibus, o trem, o bonde ; el taxi, la bici, la moto = o táxi, a bicicleta, a moto ; el billete = a passagem (na Espanha) ; la parada = o ponto de ônibus ; el andén = a plataforma ; Cercanías = trem dos subúrbios ; ir en + transporte = ir de (voy en metro)
+P: billete = bi-YÊ-te ; andén = an-DÊN ; autobús = au-to-BÚS ; tranvía = tran-BÍ-a
+X: Voy al trabajo en metro. | El autobús para en la plaza. | Necesito un billete de tren para Sevilla. | Cojo el tranvía todos los días.
+Y: Vou ao trabalho de metrô. | O ônibus para na praça. | Preciso de uma passagem de trem para Sevilha. | Pego o bonde todos os dias.
+L: Necesito un ___ de tren para Sevilla. [passagem] = billete | Na Espanha, passagem = billete. | Preciso de uma passagem de trem para Sevilha.
+M: Qual é a preposição usada com transporte? {En*/De/Por} | Voy en metro, voy en autobús.
+E: Voy de metro al trabajo. => Voy en metro al trabajo. | O meio de transporte usa en. | Vou de metrô ao trabalho.
+T: O ônibus para na praça. => El autobús para en la plaza. | Parar = parar; para (verbo) soa igual a para (preposição).
+F: Diga em voz alta como você chega a cinco lugares diferentes, usando ir en + transporte.
+
+# 77
+C: Na maca do consultório, a cabine de um avião aparece entre os lençóis: el vuelo (voo), la tarjeta de embarque (cartão de embarque), facturar el equipaje (despachar a bagagem), la aduana (alfândega), el retraso (atraso), la puerta de embarque (portão), despegar (decolar), aterrizar (pousar). Um aviso toca: «Su vuelo lleva retraso».
+A: Vuelo e tarjeta de embarque = voo e cartão ; Facturar e aduana = despachar e alfândega ; Despegar e aterrizar = decolar e pousar
+R: el vuelo = o voo ; la tarjeta de embarque = o cartão de embarque ; facturar el equipaje = despachar a bagagem ; la aduana = a alfândega ; el retraso = o atraso ; la puerta de embarque = o portão de embarque ; despegar, aterrizar = decolar, pousar ; el pasaporte = o passaporte
+P: aduana = a-DUÁ-na ; retraso = rre-TRÁ-so ; facturar = fak-tu-RÁR ; aterrizar = a-te-rri-THÁR
+X: El vuelo lleva una hora de retraso. | Tengo que facturar dos maletas. | La puerta de embarque es la número veinte. | El avión aterriza a las diez de la noche.
+Y: O voo está com uma hora de atraso. | Tenho que despachar duas malas. | O portão de embarque é o número vinte. | O avião pousa às dez da noite.
+L: Tengo que ___ dos maletas. [despachar] = facturar | Facturar = despachar bagagem. | Tenho que despachar duas malas.
+M: O que significa «aterrizar»? {Pousar*/Decolar/Embarcar} | Aterrizar = pousar. Despegar = decolar.
+E: El avión despega a las diez de la noche en Madrid. => El avión aterriza a las diez de la noche en Madrid. | Aterrizar é pousar, despegar é decolar. A frase original mudava o sentido. | O avião pousa às dez da noite em Madri.
+T: O voo está com atraso. => El vuelo lleva retraso. / El vuelo va con retraso. | Llevar retraso = estar atrasado.
+F: Escreva em espanhol o que você diria no balcão do aeroporto: voo, bagagem, atraso e portão.
+
+# 78
+C: Na mesa do médico, uma recepção de hotel aparece como um enfeite: la recepción (recepção), la habitación individual o doble (quarto), la llave o la tarjeta (chave), el desayuno incluido (café da manhã incluso), el ascensor (elevador) e el wifi (wi-fi). O recepcionista pede: «Su documento, por favor».
+A: Reservar e registrarse = reservar e fazer o check-in ; Habitación individual ou doble = tipo de quarto ; Desayuno incluido = café da manhã incluso
+R: reservar una habitación = reservar um quarto ; habitación individual, doble = quarto de solteiro, de casal ; registrarse = fazer o check-in ; dejar la habitación = fazer o check-out ; el desayuno incluido = café da manhã incluso ; el ascensor = o elevador ; la tarjeta = a chave em cartão ; ¿a qué hora es el desayuno? = a que horas é o café da manhã?
+P: habitación = a-bi-ta-THIÓN ; recepción = rre-thep-THIÓN ; ascensor = as-then-SÓR ; desayuno = de-sa-YÚ-no
+X: Quiero reservar una habitación doble. | ¿El desayuno está incluido en el precio? | La tarjeta de la habitación no funciona. | Debemos dejar la habitación antes de las doce.
+Y: Quero reservar um quarto de casal. | O café da manhã está incluso no preço? | O cartão do quarto não funciona. | Devemos deixar o quarto antes do meio-dia.
+L: Quiero reservar una habitación ___. [de casal] = doble | Habitación doble = quarto de casal ou com duas camas. | Quero reservar um quarto de casal.
+M: Como se diz «fazer o check-out»? {Dejar la habitación*/Salir el hotel/Reservar la habitación} | Dejar la habitación = fazer o check-out.
+E: El desayuno está incluso. => El desayuno está incluido. | Em espanhol se usa incluido. | O café da manhã está incluso.
+T: O cartão do quarto não funciona. => La tarjeta de la habitación no funciona. | Tarjeta = cartão. Habitación = quarto.
+F: Simule em voz alta uma reserva de hotel na Espanha: tipo de quarto, noites e pedido de café da manhã.
+
+# 79
+C: No espelho da academia, um corpo humano aparece cheio de etiquetas: me duele la cabeza (dor de cabeça), tengo fiebre (febre), tengo tos (tosse), estoy resfriado ou tengo gripe (gripe), la receta (receita), la pastilla (comprimido) e el jarabe (xarope). Um cartaz avisa: «En la farmacia me dan algo».
+A: Me duele + parte do corpo = dor ; Fiebre, tos, gripe = sintomas ; Receta, pastilla, jarabe = remédios
+R: me duele la cabeza = me dói a cabeça (singular) ; me duelen los pies = me doem os pés (plural) ; tengo fiebre, tos, gripe = tenho febre, tosse, gripe ; la receta = a receita médica ; la pastilla = o comprimido ; el jarabe = o xarope ; el centro de salud = o posto de saúde ; pedir cita = marcar consulta
+P: duele = DUÊ-le ; fiebre = FIÊ-bre ; receta = rre-THÊ-ta ; jarabe = rra-RÁ-be
+X: Me duele mucho la cabeza hoy. | Tengo fiebre y tos desde ayer. | El médico me da una receta. | Voy al centro de salud para pedir cita.
+Y: Estou com muita dor de cabeça hoje. | Estou com febre e tosse desde ontem. | O médico me dá uma receita. | Vou ao posto de saúde para marcar uma consulta.
+L: Me ___ la cabeza hoy. [dói] = duele | Doler muda o→ue: duele, duelen. | Dói-me a cabeça hoje.
+M: Como se diz «dói-me os pés»? {Me duelen los pies*/Me duele los pies/Me dolen los pies} | Pies é plural: duelen.
+E: Me duele los pies. => Me duelen los pies. | O verbo concorda com o que dói: pies é plural. | Me doem os pés.
+T: Estou com febre. => Tengo fiebre. | Sintomas usam tener.
+F: Imagine uma consulta médica: diga em voz alta três sintomas que você tem e o que o médico vai receitar.
+
+# 80
+C: Na janela do spa, uma agenda de passatempos está pendurada: leer, ver series, cocinar, pasear, escuchar música, ir al cine e quedar con amigos. Na Espanha, «quedar» significa marcar de se encontrar: «¿Quedamos mañana?». Um relógio ao lado diz a que horas.
+A: Leer e ver series = ler e assistir séries ; Cocinar e pasear = cozinhar e passear ; Quedar con amigos = marcar com amigos
+R: leer = ler ; ver series, ver películas = assistir a séries, filmes ; cocinar = cozinhar ; pasear = passear ; escuchar música = ouvir música ; ir al cine = ir ao cinema ; quedar con amigos = encontrar amigos (marcar) ; ¿quedamos mañana? = nos vemos amanhã? ; me gusta + infinitivo = gosto de
+P: pasear = pa-se-ÁR ; cocinar = ko-thi-NÁR ; películas = pe-LÍ-ku-las ; quedamos = ke-DÁ-mos
+X: Me gusta ver series por la noche. | Los fines de semana quedo con mis amigos. | ¿Quedamos mañana para tomar un café? | Mi hermana cocina muy bien.
+Y: Gosto de assistir a séries à noite. | Nos fins de semana me encontro com meus amigos. | Podemos nos encontrar amanhã para tomar um café? | Minha irmã cozinha muito bem.
+L: Los fines de semana ___ con mis amigos. [me encontro] = quedo | Quedar con alguien = marcar e encontrar. | Nos fins de semana me encontro com meus amigos.
+M: O que significa «quedamos mañana» na Espanha? {Nos encontramos amanhã*/Ficamos amanhã/Moramos amanhã} | Quedar con alguien é marcar um encontro.
+E: Me gusta cocino. => Me gusta cocinar. | Depois de me gusta vem o infinitivo: cocinar. | Eu gosto de cozinhar.
+T: Eu gosto de ouvir música. => Me gusta escuchar música. | Gustar + infinitivo.
+F: Diga em voz alta cinco coisas que você gosta de fazer no tempo livre e uma coisa que nunca faz.
+
+# 81
+C: Na porta da clínica, um painel de esportes aparece na parede: jugar al fútbol, correr, nadar, ir al gimnasio, montar en bici, hacer senderismo, hacer yoga e jugar al pádel. Em espanhol, alguns esportes pedem «jugar a», outros «hacer», e outros um verbo próprio.
+A: Jugar al fútbol e al pádel = esportes com bola ; Hacer yoga e senderismo = hacer + atividade ; Correr, nadar, montar = verbos próprios
+R: jugar al fútbol, al tenis, al pádel = jogar futebol, tênis, pádel (jugar a + el = al) ; hacer yoga, hacer senderismo = fazer yoga, trilha ; correr, nadar = correr, nadar ; montar en bici = andar de bicicleta ; ir al gimnasio = ir à academia ; jugar muda o→ue: juego, juegas, juega
+P: senderismo = sen-de-RÍS-mo ; pádel = PÁ-del ; juego = RRUÊ-go ; gimnasio = rrim-NÁ-sio
+X: Juego al fútbol los domingos. | Mi hermana hace yoga por la mañana. | Vamos a hacer senderismo en la sierra. | Voy al gimnasio tres veces por semana.
+Y: Jogo futebol aos domingos. | Minha irmã faz yoga de manhã. | Vamos fazer trilha na serra. | Vou à academia três vezes por semana.
+L: Juego ___ fútbol los domingos. [ao] = al | Jugar + a + el = al: jugar al fútbol. | Jogo futebol aos domingos.
+M: Como se diz «fazer yoga»? {Hacer yoga*/Jugar yoga/Correr yoga} | Hacer + atividade: hacer yoga.
+E: Juego fútbol los domingos. => Juego al fútbol los domingos. | Jugar leva a: jugar al fútbol. | Jogo futebol aos domingos.
+T: Eu corro de manhã. => Corro por la mañana. | Correr é regular.
+F: Escreva três frases sobre os esportes que você faz e com que frequência.
+
+# 82
+C: Na mesa do médico, um relógio de bolso tem um fecho de dois lados: HABER no fecho (he, has, ha, hemos, habéis, han) e o particípio na corrente (hablado, comido, vivido). Dois lados que se unem formam o pretérito perfeito: he hablado, he comido, he vivido. Na Espanha, é o tempo do que aconteceu hoje, esta semana, este ano.
+A: Fecho do relógio = haber (he, has, ha...) ; Corrente = particípio (-ado, -ido) ; Hoje, esta semana, este ano = tempo do perfeito
+R: haber + particípio = he, has, ha, hemos, habéis, han + hablado, comido, vivido ; -ar = -ado (hablado), -er e -ir = -ido (comido, vivido) ; irregulares = hecho, dicho, visto, puesto, escrito, vuelto, abierto, roto ; usa-se com hoy, esta semana, este año, ya, todavía no, alguna vez ; haber e particípio nunca se separam (he ya comido, não)
+P: he hablado = e a-BLÁ-do ; hemos comido = É-mos ko-MÍ-do ; han hecho = an Ê-tcho ; has visto = as BÍS-to
+X: Hoy he trabajado mucho en la clínica. | Esta semana hemos visto a muchos pacientes. | ¿Has estado alguna vez en Sevilla? | Todavía no he comido nada.
+Y: Hoje trabalhei muito na clínica. | Esta semana vimos muitos pacientes. | Você já esteve alguma vez em Sevilha? | Ainda não comi nada.
+L: Hoy ___ trabajado mucho. [eu] = he | Haber com yo: he. | Hoje trabalhei muito.
+L: Esta semana hemos ___ a muchos pacientes. [visto] = visto | Ver tem particípio irregular: visto. | Esta semana vimos muitos pacientes.
+M: Qual é o particípio de «hacer»? {Hecho*/Hacido/Hecido} | Hacer: hecho. Verbos irregulares: dicho, visto, puesto, escrito, vuelto, abierto, roto.
+E: Hoy he comí mucho. => Hoy he comido mucho. | Depois de he vem o particípio comido, não comí. | Hoje comi muito.
+T: Eu já vi esse filme. => Ya he visto esta película. | Ya + he visto.
+F: Escreva cinco frases sobre o que você já fez hoje, usando he, has, ha, hemos ou han.
+
+# 83
+C: No espelho da academia, dois relógios competem: o PERFECTO COMPUESTO (he comido) marca o dia de hoje e o PRETÉRITO INDEFINIDO (comí) marca o que terminou em um tempo passado fechado, como ontem, la semana pasada, en 2020. Na Espanha, a regra é o tempo: ainda estou dentro do período? Então perfecto.
+A: Relógio de hoje = perfecto (he comido) ; Relógio fechado = indefinido (comí) ; Marcadores diferem = hoy, esta semana · ayer, el año pasado
+R: pretérito perfecto = ação em um período que ainda não acabou (hoy, esta semana, este año, ya) ; indefinido = ação em um período que acabou (ayer, anoche, el año pasado, en 2020) ; hoy he comido pasta ; ayer comí pasta ; na América Latina, o indefinido é mais usado, mesmo com hoy
+P: he comido = e ko-MÍ-do ; comí = ko-MÍ ; anoche = a-NÔ-tche ; el año pasado = el Á-nho pa-SÁ-do
+X: Hoy he visitado a un amigo. | Ayer visité a mi abuela. | Esta mañana no he desayunado todavía. | El año pasado viajé a Argentina.
+Y: Hoje visitei um amigo. | Ontem visitei minha avó. | Esta manhã ainda não tomei café. | No ano passado viajei para a Argentina.
+L: Ayer ___ a mi abuela. [visitei] = visité | Ayer é período fechado: indefinido visité. | Ontem visitei minha avó.
+M: Qual marcador pede o indefinido? {Ayer*/Hoy/Esta semana} | Ayer indica um passado fechado.
+E: Ayer he visitado a mi abuela. => Ayer visité a mi abuela. | Com ayer se usa o indefinido, não o perfecto. | Ontem visitei minha avó.
+T: Hoje eu comi pasta. => Hoy he comido pasta. | Hoy ainda está dentro do dia: perfecto.
+F: Escreva três frases com hoje e três com ontem, cada uma com o tempo certo.
+
+# 84
+C: Na janela do spa, dois pintores trabalham em uma paisagem: o pintor do INDEFINIDO desenha o que aconteceu e terminou, em traços fortes (visité, comí, viví); o pintor do IMPERFECTO pinta o cenário e os hábitos, em traços suaves (visitaba, comía, vivía). Um conta a ação; o outro mostra como era o fundo.
+A: Traços fortes = indefinido, ação pontual ; Traços suaves = imperfecto, descrição e hábito ; Dois pintores = ação e cenário
+R: indefinido -ar = -é, -aste, -ó, -amos, -asteis, -aron (hablé) ; indefinido -er e -ir = -í, -iste, -ió, -imos, -isteis, -ieron (comí) ; imperfecto -ar = -aba, -abas, -aba, -ábamos, -abais, -aban ; imperfecto -er e -ir = -ía, -ías, -ía, -íamos, -íais, -ían ; ser = era, iba, veía = irregulares no imperfecto
+P: hablé = a-BLÊ ; comió = ko-MIÓ ; hablaba = a-BLÁ-ba ; comía = ko-MÍ-a
+X: Ayer comí con mi familia. | Cuando era niño, vivía en un pueblo. | Mientras comía, sonó el teléfono. | Siempre íbamos a la playa en verano.
+Y: Ontem comi com a minha família. | Quando eu era criança, morava em uma cidade pequena. | Enquanto eu comia, o telefone tocou. | Sempre íamos à praia no verão.
+L: Cuando ___ niño, vivía en un pueblo. [eu era] = era | Ser no imperfecto: era, eras, era... | Quando eu era criança, morava em uma cidade pequena.
+L: Ayer ___ con mi familia. [comi] = comí | Comer no indefinido com yo: comí. | Ontem comi com a minha família.
+M: Qual tempo descreve hábitos do passado? {Imperfecto*/Indefinido/Perfecto} | Hábitos e descrições usam imperfecto.
+E: Ayer comía con mi familia. => Ayer comí con mi familia. | Ayer marca um fato concluído: indefinido. | Ontem comi com a minha família.
+T: Quando eu era criança, eu vivia em Madri. => Cuando era niño, vivía en Madrid. / Cuando era niña, vivía en Madrid. | Imperfecto: era e vivía.
+F: Conte em voz alta uma lembrança de infância (imperfecto) e um dia especial (indefinido).
+
+# 85
+C: Na porta da clínica, um paciente fala sem parar, contando uma história curta: «Siempre estaba descontento. Un día, de repente, cambió de trabajo». Você não precisa de cada palavra: basta seguir os marcadores de tempo que mostram o que era e o que aconteceu: siempre, un día, de repente, mientras, cuando.
+A: Siempre e mientras = cenário (imperfecto) ; Un día e de repente = fatos (indefinido) ; Cuando = junta os dois
+R: siempre, mientras, cuando era niño = cenário (imperfecto) ; un día, de repente, entonces = fato pontual (indefinido) ; ayer, anoche, el año pasado = fechado (indefinido) ; ouvir a história = siga os marcadores, depois os verbos ; estar descontento = estar insatisfeito
+P: descontento = des-kon-TEN-to ; de repente = de rre-PEN-te ; entonces = en-TON-thes ; mientras = MIEN-tras
+X: Siempre estaba cansado después del trabajo. | Un día, de repente, cambió de trabajo. | Mientras caminaba, vio a un viejo amigo. | Entonces decidió cambiar de vida.
+Y: Ele sempre estava cansado depois do trabalho. | Um dia, de repente, mudou de emprego. | Enquanto caminhava, viu um velho amigo. | Então decidiu mudar de vida.
+L: ___ día, cambió de trabajo. [um] = Un | Un día marca o fato da história. | Um dia, mudou de emprego.
+M: O que indica «de repente»? {Um fato inesperado*/Um hábito/Uma descrição} | De repente anuncia o fato que interrompe.
+E: Mientras caminó, vio a un amigo. => Mientras caminaba, vio a un amigo. | Mientras acompanha o imperfecto: caminaba. | Enquanto caminhava, viu um amigo.
+T: Ele sempre estava cansado. => Siempre estaba cansado. | Imperfecto de estar: estaba.
+F: Ouça um áudio curto em espanhol e anote só as palavras de tempo que você entender (siempre, un día, de repente).
+
+# 86
+C: Na mesa do médico, uma balança pesa os objetos do consultório: el termómetro, la receta, la pastilla. O médico os repete com pronomes curtos: «¿Ves el termómetro? Sí, lo veo». Os pronomes lo, la, los, las ficam antes do verbo, ou grudam no infinitivo: lo voy a tomar, voy a tomarlo.
+A: Lo e la = o e a (objeto direto) ; Los e las = os e as ; Antes do verbo ou grudados no infinitivo
+R: lo, la = o, a (objeto direto singular) ; los, las = os, as (objeto direto plural) ; antes do verbo conjugado = lo veo, la compro ; depois do infinitivo ou gerúndio = quiero verlo, estoy viéndolo ; com a pessoa = leísmo: le veo (a Juan) é aceito na Espanha
+P: lo veo = lo BÊ-o ; la compro = la KÔM-pro ; los tomo = los TÔ-mo ; las traigo = las TRÁI-go
+X: ¿Ves el termómetro? Sí, lo veo. | Compro las pastillas y las tomo hoy. | Quiero verlo mañana, doctor. | La receta la tengo aquí.
+Y: Você vê o termômetro? Sim, eu o vejo. | Compro os comprimidos e os tomo hoje. | Quero vê-lo amanhã, doutor. | A receita, eu a tenho aqui.
+L: Compro las pastillas y ___ tomo hoy. [as] = las | Pastillas é feminino plural: las. | Compro os comprimidos e os tomo hoje.
+M: Como se responde «¿Ves la receta?» com pronome? {Sí, la veo*/Sí, lo veo/Sí, le veo} | Receta é feminino: la.
+E: ¿Compras las pastillas? Sí, lo compro. => ¿Compras las pastillas? Sí, las compro. | Pastillas é feminino plural: las. | Você compra os comprimidos? Sim, eu os compro.
+T: Eu o vejo amanhã. => Lo veo mañana. | Lo = o.
+F: Responda em voz alta cinco perguntas do tipo «¿Ves la mesa?» usando lo, la, los ou las.
+
+# 87
+C: No espelho da academia, o personal trainer distribui coisas: «Le doy el agua», «Les doy las toallas». Os pronomes le e les mostram a quem se dá: a ele, a ela, a usted, a eles. Quando o objeto aparece junto, le vira se: «Se lo doy».
+A: Le = a ele, a ela, a usted ; Les = a eles, a ustedes ; Le + lo vira se lo
+R: le = a ele, a ela, a você (formal) ; les = a eles, a elas, a vocês (formal) ; me, te, nos, os = a mim, a ti, a nós, a vós ; le e les ficam antes do verbo conjugado (le doy) ; se lo, se la = le ou les + lo ou la (se lo doy)
+P: le doy = le DÓI ; les envío = les en-BÍ-o ; se lo doy = se lo DÓI ; os digo = os DÍ-go
+X: Le doy el agua al entrenador. | Les enviamos la receta a los pacientes. | A mi hermana le gusta nadar. | Te explico el ejercicio ahora.
+Y: Dou a água ao treinador. | Enviamos a receita aos pacientes. | Minha irmã gosta de nadar. | Explico o exercício a você agora.
+L: ___ doy el agua al entrenador. [a ele] = Le | Le = a ele. | Dou a água ao treinador.
+M: Qual pronome indica «a eles»? {Les*/Le/Los} | Les = a eles, a elas.
+E: Le doy las toallas a los clientes. => Les doy las toallas a los clientes. | Clientes é plural: les. | Dou as toalhas aos clientes.
+T: Eu dou a água a ele. => Le doy el agua. | Le = a ele.
+F: Escreva cinco frases com le ou les e diga a quem cada coisa é dada.
+
+# 88
+C: Na janela do spa, duas mãos entregam coisas: uma entrega «me lo das» (você me dá isso), a outra responde «te lo doy». Quando duas partículas de pronome aparecem, o pronome do OBJETO INDIRETO vem primeiro (me, te, se), e o do DIRETO depois (lo, la, los, las): «Me lo das». Com le ou les + lo vira «se lo».
+A: Primeiro quem recebe = me, te, se ; Depois a coisa = lo, la, los, las ; Le + lo = se lo
+R: ordem = pronome indireto + pronome direto (me lo das) ; me lo, te lo, se lo = me o, te o, lhe o ; nos lo, os lo, se lo = nos o, vos o, lhes o ; le ou les + lo = se lo (nunca le lo) ; no imperativo e no infinitivo os pronomes se juntam ao verbo (dámelo, dímelo)
+P: me lo das = me lo DAS ; se lo digo = se lo DÍ-go ; dámelo = DÁ-me-lo ; dímelo = DÍ-me-lo
+X: ¿Me das la toalla? Sí, te la doy. | Se lo digo mañana al médico. | Dímelo ahora, por favor. | Nos lo envían por correo electrónico.
+Y: Você me dá a toalha? Sim, eu a dou a você. | Eu o digo amanhã ao médico. | Diga-me isso agora, por favor. | Eles nos enviam isso por e-mail.
+L: Se ___ digo mañana al médico. [o] = lo | Se lo = lhe o. | Digo-lhe isso amanhã ao médico.
+M: Como se diz «dá-me isso»? {Dámelo*/Dálome/Medalo} | No imperativo os pronomes grudam: dámelo.
+E: Le lo digo mañana. => Se lo digo mañana. | Le + lo vira se lo. | Digo-lhe isso amanhã.
+T: Eu te dou isso amanhã. => Te lo doy mañana. | Te lo: te + lo.
+F: Escreva cinco frases com dois pronomes (me lo, te la, se lo, nos las), cada uma sobre algo que você dá.
+
+# 89
+C: Na mesa do médico, um chaveiro com formas longas descansa depois do substantivo: mío, tuyo, suyo, nuestro, vuestro, suyo. Diferente de mi e tu, que vêm antes, estes vêm depois ou no lugar do substantivo: «un amigo mío», «el libro es mío», «¿es tuyo?». Eles concordam com a coisa possuída.
+A: Mío, tuyo, suyo = depois do substantivo ; Nuestro, vuestro = também no lugar do substantivo ; Concordam com a coisa = mía, mías, tuyos
+R: mío, tuyo, suyo = meu, teu, seu (depois do substantivo ou no lugar dele) ; nuestro, vuestro = nosso, vosso ; concordam com a coisa: mío, mía, míos, mías ; el mío, la tuya, los suyos = o meu, a tua, os dele (com artigo, no lugar do substantivo) ; un amigo mío = um amigo meu
+P: mío = MÍ-o ; tuya = TÚ-ya ; suyos = SÚ-yos ; vuestras = BUÊS-tras
+X: Este abrigo es mío, no tuyo. | Un amigo mío es médico. | ¿Estas pastillas son tuyas? | Nuestra casa es más grande que la vuestra.
+Y: Este casaco é meu, não seu. | Um amigo meu é médico. | Estes comprimidos são seus? | Nossa casa é maior que a de vocês.
+L: Este abrigo es ___, no tuyo. [meu] = mío | Mío concorda com abrigo: masculino singular. | Este casaco é meu, não seu.
+M: Qual frase está correta? {Un amigo mío*/Un mi amigo/Un amigo de mí} | Depois do substantivo se usa mío: un amigo mío.
+E: Este abrigo es mi. => Este abrigo es mío. | Sozinho depois de ser se usa a forma longa: mío. | Este casaco é meu.
+T: Aquele casaco é meu. => Ese abrigo es mío. / Aquel abrigo es mío. | Mío = meu, forma longa.
+F: Escreva cinco frases com formas longas (mío, tuya, suyos, nuestro, vuestras) sobre coisas que estão perto de você.
+
+# 90
+C: No espelho da academia, uma seta mostra «para» (destino, prazo, finalidade) e outra mostra «por» (causa, meio, troca, trajeto, duração). Quem treina «para» ficar forte; quem sai «por» razão de saúde. Quem paga «por» dez euros; quem chega «para» as nove. O espelho mostra dois caminhos e um só sentido por vez.
+A: Para = destino, prazo, finalidade ; Por = causa, meio, troca, trajeto ; Dois caminhos = para onde, por quê
+R: para = destino (voy para Madrid) ; para = finalidade (estudio para aprender) ; para = prazo (para mañana) ; por = causa (lo hago por ti) ; por = meio (por teléfono) ; por = troca (pago diez euros por la clase) ; por = trajeto (paso por el parque)
+P: para = PÁ-ra ; por = POR ; por qué = por KÊ ; para qué = PÁ-ra KÊ
+X: Estudio español para viajar a Madrid. | Pago veinte euros por la clase de yoga. | Paso por el parque todos los días. | Esta receta es para mañana.
+Y: Estudo espanhol para viajar a Madri. | Pago vinte euros pela aula de yoga. | Passo pelo parque todos os dias. | Esta receita é para amanhã.
+L: Estudio español ___ viajar a Madrid. [para] = para | Para + infinitivo = finalidade. | Estudo espanhol para viajar a Madri.
+M: Qual preposição indica troca de dinheiro? {Por*/Para/A} | Pago diez euros por la clase.
+E: Pago veinte euros para la clase. => Pago veinte euros por la clase. | Troca ou preço usa por. | Pago vinte euros pela aula.
+T: Eu estudo para aprender. => Estudio para aprender. | Para + infinitivo = finalidade.
+F: Escreva três frases com para e três com por sobre sua rotina, mostrando a diferença.

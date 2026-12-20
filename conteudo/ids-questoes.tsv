@@ -451,3 +451,95 @@ a075-x3	75	ordem	75:2	1	h2:dcc7f49b16ef	de primero tomo una sopa de verduras	ati
 a075-x4	75	erro	75:3	1	h2:172f520ff945	de postre tomo una sopa	ativo
 a075-x5	75	traduzir	75:4	1	h2:718003a03241	a conta por favor	ativo
 a075-x6	75	ditado	75:5	1	h2:c9e5e7c2f0f7	la cuenta por favor y la propina va aparte	ativo
+a076-x1	76	lacuna	76:0	1	h2:7715294ab9a8	necesito un ___ de tren para sevilla	ativo
+a076-x2	76	escolha	76:1	1	h2:c8e9c1fe6cb5	qual é a preposição usada com transporte	ativo
+a076-x3	76	ordem	76:2	1	h2:bfc9373efa83	el autobús para en la plaza	ativo
+a076-x4	76	erro	76:3	1	h2:a5537a5939e9	voy de metro al trabajo	ativo
+a076-x5	76	traduzir	76:4	1	h2:76335a4dbe82	o ônibus para na praça	ativo
+a076-x6	76	ditado	76:5	1	h2:70eb5f2356fe	cojo el tranvía todos los días	ativo
+a077-x1	77	lacuna	77:0	1	h2:0d9e8a09a302	tengo que ___ dos maletas	ativo
+a077-x2	77	escolha	77:1	1	h2:31b9ce276637	o que significa aterrizar	ativo
+a077-x3	77	ordem	77:2	1	h2:504aae32615e	tengo que facturar dos maletas	ativo
+a077-x4	77	erro	77:3	1	h2:84a4f64f6073	el avión despega a las diez de la noche en madrid	ativo
+a077-x5	77	traduzir	77:4	1	h2:4394884dac7c	o voo está com atraso	ativo
+a077-x6	77	ditado	77:5	1	h2:e0802839b78f	el avión aterriza a las diez de la noche	ativo
+a078-x1	78	lacuna	78:0	1	h2:3e104f6c527c	quiero reservar una habitación ___	ativo
+a078-x2	78	escolha	78:1	1	h2:bc95f83fec65	como se diz fazer o check out	ativo
+a078-x3	78	ordem	78:2	1	h2:391d93b1f97c	el desayuno está incluido en el precio	ativo
+a078-x4	78	erro	78:3	1	h2:2ab272ad7973	el desayuno está incluso	ativo
+a078-x5	78	traduzir	78:4	1	h2:196748095537	o cartão do quarto não funciona	ativo
+a078-x6	78	ditado	78:5	1	h2:6376436f1b60	debemos dejar la habitación antes de las doce	ativo
+a079-x1	79	lacuna	79:0	1	h2:ff1d757f1a49	me ___ la cabeza hoy	ativo
+a079-x2	79	escolha	79:1	1	h2:16f0252c7c02	como se diz dói me os pés	ativo
+a079-x3	79	ordem	79:2	1	h2:39cf26e9bbc8	tengo fiebre y tos desde ayer	ativo
+a079-x4	79	erro	79:3	1	h2:971bfc016d55	me duele los pies	ativo
+a079-x5	79	traduzir	79:4	1	h2:6de9cb46646d	estou com febre	ativo
+a079-x6	79	ditado	79:5	1	h2:7d625adc9381	voy al centro de salud para pedir cita	ativo
+a080-x1	80	lacuna	80:0	1	h2:76fb0b8b691b	los fines de semana ___ con mis amigos	ativo
+a080-x2	80	escolha	80:1	1	h2:13dd041cd923	o que significa quedamos mañana na espanha	ativo
+a080-x3	80	ordem	80:2	1	h2:61a57fed7fc1	los fines de semana quedo con mis amigos	ativo
+a080-x4	80	erro	80:3	1	h2:198c1b7be09b	me gusta cocino	ativo
+a080-x5	80	traduzir	80:4	1	h2:8432e63ae98d	eu gosto de ouvir música	ativo
+a080-x6	80	ditado	80:5	1	h2:1d951312aade	mi hermana cocina muy bien	ativo
+a081-x1	81	lacuna	81:0	1	h2:76397e3c3790	juego ___ fútbol los domingos	ativo
+a081-x2	81	escolha	81:1	1	h2:595845820c37	como se diz fazer yoga	ativo
+a081-x3	81	ordem	81:2	1	h2:7ba09cc6616d	mi hermana hace yoga por la mañana	ativo
+a081-x4	81	erro	81:3	1	h2:3358de337a2c	juego fútbol los domingos	ativo
+a081-x5	81	traduzir	81:4	1	h2:16bd7abbeaf5	eu corro de manhã	ativo
+a081-x6	81	ditado	81:5	1	h2:c83869095f07	voy al gimnasio tres veces por semana	ativo
+a082-x1	82	lacuna	82:0	1	h2:c0bfd638f146	hoy ___ trabajado mucho	ativo
+a082-x2	82	escolha	82:1	1	h2:a460c7f80f12	qual é o particípio de hacer	ativo
+a082-x3	82	ordem	82:2	1	h2:18c6b6520eee	esta semana hemos visto a muchos pacientes	ativo
+a082-x4	82	erro	82:3	1	h2:5664c98b634e	hoy he comí mucho	ativo
+a082-x5	82	traduzir	82:4	1	h2:da7b77bbc12f	eu já vi esse filme	ativo
+a082-x6	82	ditado	82:5	1	h2:be6c62876ea0	todavía no he comido nada	ativo
+a082-x7	82	lacuna	82:6	1	h2:5d7326317450	esta semana hemos ___ a muchos pacientes	ativo
+a083-x1	83	lacuna	83:0	1	h2:16875e5f45a0	ayer ___ a mi abuela	ativo
+a083-x2	83	escolha	83:1	1	h2:18a7929a42a1	qual marcador pede o indefinido	ativo
+a083-x3	83	ordem	83:2	1	h2:0e020b115ded	ayer visité a mi abuela	ativo
+a083-x4	83	erro	83:3	1	h2:528acc737baf	ayer he visitado a mi abuela	ativo
+a083-x5	83	traduzir	83:4	1	h2:d3ea411117db	hoje eu comi pasta	ativo
+a083-x6	83	ditado	83:5	1	h2:01f22d5b8a0a	el año pasado viajé a argentina	ativo
+a084-x1	84	lacuna	84:0	1	h2:6a1968c0628e	cuando ___ niño vivía en un pueblo	ativo
+a084-x2	84	escolha	84:1	1	h2:0643b7e49d9c	qual tempo descreve hábitos do passado	ativo
+a084-x3	84	ordem	84:2	1	h2:56142b8443d4	cuando era niño vivía en un pueblo	ativo
+a084-x4	84	erro	84:3	1	h2:e993ac35d32a	ayer comía con mi familia	ativo
+a084-x5	84	traduzir	84:4	1	h2:faefc7bad2d6	quando eu era criança eu vivia em madri	ativo
+a084-x6	84	ditado	84:5	1	h2:7fd1ea2d8012	siempre íbamos a la playa en verano	ativo
+a084-x7	84	lacuna	84:6	1	h2:49a246efec63	ayer ___ con mi familia	ativo
+a085-x1	85	lacuna	85:0	1	h2:540a7a5e01ee	___ día cambió de trabajo	ativo
+a085-x2	85	escolha	85:1	1	h2:7e9950ff5fcf	o que indica de repente	ativo
+a085-x3	85	ordem	85:2	1	h2:be01401aa36e	un día de repente cambió de trabajo	ativo
+a085-x4	85	erro	85:3	1	h2:2f805ee22c3b	mientras caminó vio a un amigo	ativo
+a085-x5	85	traduzir	85:4	1	h2:75263dcf7bfb	ele sempre estava cansado	ativo
+a085-x6	85	ditado	85:5	1	h2:0a0abe408aaf	entonces decidió cambiar de vida	ativo
+a086-x1	86	lacuna	86:0	1	h2:aa320cf6eb14	compro las pastillas y ___ tomo hoy	ativo
+a086-x2	86	escolha	86:1	1	h2:c7834935acaa	como se responde ves la receta com pronome	ativo
+a086-x3	86	ordem	86:2	1	h2:374335e2898e	compro las pastillas y las tomo hoy	ativo
+a086-x4	86	erro	86:3	1	h2:ee12055a81c7	compras las pastillas sí lo compro	ativo
+a086-x5	86	traduzir	86:4	1	h2:048caeeabf58	eu o vejo amanhã	ativo
+a086-x6	86	ditado	86:5	1	h2:e1c2f3a94e03	la receta la tengo aquí	ativo
+a087-x1	87	lacuna	87:0	1	h2:e89a891cf3ce	___ doy el agua al entrenador	ativo
+a087-x2	87	escolha	87:1	1	h2:7ab34b044d75	qual pronome indica a eles	ativo
+a087-x3	87	ordem	87:2	1	h2:50c63fa92cf2	les enviamos la receta a los pacientes	ativo
+a087-x4	87	erro	87:3	1	h2:f4fe11125147	le doy las toallas a los clientes	ativo
+a087-x5	87	traduzir	87:4	1	h2:142ab5811bd1	eu dou a água a ele	ativo
+a087-x6	87	ditado	87:5	1	h2:456cb1ed4512	te explico el ejercicio ahora	ativo
+a088-x1	88	lacuna	88:0	1	h2:6a074a915d75	se ___ digo mañana al médico	ativo
+a088-x2	88	escolha	88:1	1	h2:7832319bc11e	como se diz dá me isso	ativo
+a088-x3	88	ordem	88:2	1	h2:83f244567c20	se lo digo mañana al médico	ativo
+a088-x4	88	erro	88:3	1	h2:f54a7c3a79ed	le lo digo mañana	ativo
+a088-x5	88	traduzir	88:4	1	h2:a4a86d38a41d	eu te dou isso amanhã	ativo
+a088-x6	88	ditado	88:5	1	h2:dff980d6d0f8	nos lo envían por correo electrónico	ativo
+a089-x1	89	lacuna	89:0	1	h2:44f4d8034944	este abrigo es ___ no tuyo	ativo
+a089-x2	89	escolha	89:1	1	h2:4ced20584bb0	qual frase está correta	ativo
+a089-x3	89	ordem	89:2	1	h2:e87909727577	un amigo mío es médico	ativo
+a089-x4	89	erro	89:3	1	h2:d395a1cd03c2	este abrigo es mi	ativo
+a089-x5	89	traduzir	89:4	1	h2:83aa13e9c10c	aquele casaco é meu	ativo
+a089-x6	89	ditado	89:5	1	h2:a4457032b6e7	nuestra casa es más grande que la vuestra	ativo
+a090-x1	90	lacuna	90:0	1	h2:d6078493d639	estudio español ___ viajar a madrid	ativo
+a090-x2	90	escolha	90:1	1	h2:a24e41cbf506	qual preposição indica troca de dinheiro	ativo
+a090-x3	90	ordem	90:2	1	h2:34ae18916a15	pago veinte euros por la clase de yoga	ativo
+a090-x4	90	erro	90:3	1	h2:d043a1afdd58	pago veinte euros para la clase	ativo
+a090-x5	90	traduzir	90:4	1	h2:7bca30845ec7	eu estudo para aprender	ativo
+a090-x6	90	ditado	90:5	1	h2:1bdc11e166cd	esta receta es para mañana	ativo
