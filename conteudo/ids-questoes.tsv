@@ -633,3 +633,111 @@ a105-x3	105	ordem	105:2	1	h2:7bff4e65196e	ojalá que haga buen tiempo mañana	at
 a105-x4	105	erro	105:3	1	h2:f96e6c9d77b1	ojalá que viene mañana	ativo
 a105-x5	105	traduzir	105:4	1	h2:fc0817fb40fd	talvez eu chegue tarde	ativo
 a105-x6	105	ditado	105:5	1	h2:b98a79439b81	a lo mejor viene con su hermano	ativo
+a106-x1	106	lacuna	106:0	1	h2:586a2972297e	quería que ___ con el director	ativo
+a106-x2	106	escolha	106:1	1	h2:f4d92b5bedcb	qual é a base do imperfecto de subjuntivo	ativo
+a106-x3	106	ordem	106:2	1	h2:13cebbc0e291	si tuviera tiempo iría al auditorio	ativo
+a106-x4	106	erro	106:3	1	h2:46e3115846b7	quería que habla con el director	ativo
+a106-x5	106	traduzir	106:4	1	h2:23981766b328	se eu tivesse tempo	ativo
+a106-x6	106	ditado	106:5	1	h2:f50910c7b2dd	me pidió que viniera temprano	ativo
+a107-x1	107	lacuna	107:0	1	h2:56ed567c8fb5	cuando ___ te llamaré	ativo
+a107-x2	107	escolha	107:1	1	h2:6a599db01593	qual frase usa corretamente hasta que no futuro	ativo
+a107-x3	107	ordem	107:2	1	h2:0608981ea13e	cuando llego al auditorio siempre saludo	ativo
+a107-x4	107	erro	107:3	1	h2:8c08202cabde	cuando llego mañana te llamo	ativo
+a107-x5	107	traduzir	107:4	1	h2:c43164d78e2e	antes que comece	ativo
+a107-x6	107	ditado	107:5	1	h2:44bc758c30c1	antes de que empiece apaga el móvil	ativo
+a108-x1	108	lacuna	108:0	1	h2:ad33a809f074	busco un lugar donde ___ trabajar	ativo
+a108-x2	108	escolha	108:1	1	h2:c5f52547172d	qual frase tem lugar conhecido	ativo
+a108-x3	108	ordem	108:2	1	h2:f5c4d42c1e01	hazlo como quieras	ativo
+a108-x4	108	erro	108:3	1	h2:2c5f17753637	hazlo como quieres	ativo
+a108-x5	108	traduzir	108:4	1	h2:54606f1fd9b2	ainda que chova iremos	ativo
+a108-x6	108	ditado	108:5	1	h2:e1d5bb35cf60	aunque llueva iremos al auditorio	ativo
+a109-x1	109	lacuna	109:0	1	h2:7e49e398c078	dijo que ___ hambre	ativo
+a109-x2	109	escolha	109:1	1	h2:bf4a253a456b	qual tempo substitui o futuro no discurso indireto passado	ativo
+a109-x3	109	ordem	109:2	1	h2:e2e95ee950ed	dijo que tenía hambre	ativo
+a109-x4	109	erro	109:3	1	h2:f1f01445c56b	dijo que tiene hambre ayer	ativo
+a109-x5	109	traduzir	109:4	1	h2:0e71989cdaa6	prometeu que ligaria	ativo
+a109-x6	109	ditado	109:5	1	h2:13ff6d557b95	prometió que llamaría después	ativo
+a110-x1	110	lacuna	110:0	1	h2:ec70bb68a113	preguntó ___ venía a la rueda de prensa	ativo
+a110-x2	110	escolha	110:1	1	h2:67a876459dd3	como se transforma ven aquí	ativo
+a110-x3	110	ordem	110:2	1	h2:f6a2fd4edf5b	preguntó si venía a la rueda de prensa	ativo
+a110-x4	110	erro	110:3	1	h2:0385c8949af2	preguntó dónde vives	ativo
+a110-x5	110	traduzir	110:4	1	h2:0066a517a625	pediu que eu fosse	ativo
+a110-x6	110	ditado	110:5	1	h2:6092b717f3c9	nos ordenó que guardáramos silencio	ativo
+a111-x1	111	lacuna	111:0	1	h2:44ffa3c92dcb	es el edificio ___ alto de madrid	ativo
+a111-x2	111	escolha	111:1	1	h2:07b6311ac7de	como se diz muito rico com ísimo	ativo
+a111-x3	111	ordem	111:2	1	h2:bfe4dfb6c789	esta sala es grandísima	ativo
+a111-x4	111	erro	111:3	1	h2:7f1adba44622	es el edificio más alto que madrid	ativo
+a111-x5	111	traduzir	111:4	1	h2:f60fef5373e2	é o melhor restaurante	ativo
+a111-x6	111	ditado	111:5	1	h2:e321a00eaf19	la conferencia fue pésima	ativo
+a112-x1	112	lacuna	112:0	1	h2:a6612331686c	me ___ a casa porque es tarde	ativo
+a112-x2	112	escolha	112:1	1	h2:459f5d74a4c1	o que significa me quedo	ativo
+a112-x3	112	ordem	112:2	1	h2:fef4e7e43180	me quedo en el auditorio hasta el final	ativo
+a112-x4	112	erro	112:3	1	h2:81a36166e0f1	voy a casa porque es tarde	ativo
+a112-x5	112	traduzir	112:4	1	h2:0462105048cd	ele comeu o bolo todo	ativo
+a112-x6	112	ditado	112:5	1	h2:ef9c1a0670cf	se comió toda la tarta	ativo
+a113-x1	113	lacuna	113:0	1	h2:0c3065e3a950	me ___ nervioso antes de hablar	ativo
+a113-x2	113	escolha	113:1	1	h2:fc0cb95f51db	qual verbo indica esforço	ativo
+a113-x3	113	ordem	113:2	1	h2:4170147c1140	se hizo médico después de muchos años	ativo
+a113-x4	113	erro	113:3	1	h2:497f04f88cc0	me hago nervioso antes de hablar	ativo
+a113-x5	113	traduzir	113:4	1	h2:99c236734bcc	ele se tornou médico	ativo
+a113-x6	113	ditado	113:5	1	h2:1aaadef6380e	se convirtió en un gran periodista	ativo
+a114-x1	114	lacuna	114:0	1	h2:ac53366f8d2f	quiero que ___ al auditorio	ativo
+a114-x2	114	escolha	114:1	1	h2:8e2cb807a17e	qual palavra significa cerca	ativo
+a114-x3	114	ordem	114:2	1	h2:12e4c8e01658	la valla rodea el escenario	ativo
+a114-x4	114	erro	114:3	1	h2:7b96233b4744	la vaya rodea el escenario	ativo
+a114-x5	114	traduzir	114:4	1	h2:d734f0f1d72d	ele teve um problema	ativo
+a114-x6	114	ditado	114:5	1	h2:86103db1f483	el tubo del escenario está roto	ativo
+a115-x1	115	lacuna	115:0	1	h2:ea42d8c54072	hay un ___ enorme en la glorieta	ativo
+a115-x2	115	escolha	115:1	1	h2:2893262609ce	como se diz estacionar na espanha	ativo
+a115-x3	115	ordem	115:2	1	h2:95f643f628d0	no puedo aparcar cerca del auditorio	ativo
+a115-x4	115	erro	115:3	1	h2:d713b5abcba4	no puedo estacionar cerca	ativo
+a115-x5	115	traduzir	115:4	1	h2:4a804d596636	atravesse na faixa	ativo
+a115-x6	115	ditado	115:5	1	h2:8e3e881e30cb	la boca de metro está en la acera de enfrente	ativo
+a116-x1	116	lacuna	116:0	1	h2:baab5caf482a	___ idea de verdad	ativo
+a116-x2	116	escolha	116:1	1	h2:6b73280da8ff	qual expressão significa tanto faz	ativo
+a116-x3	116	ordem	116:2	1	h2:44a39cb451bc	es que no tengo tiempo hoy	ativo
+a116-x4	116	erro	116:3	1	h2:3d8398f8ecce	es que yo no tengo tiempo o sea no	ativo
+a116-x5	116	traduzir	116:4	1	h2:306867864823	que incrível	ativo
+a116-x6	116	ditado	116:5	1	h2:b0434af5ba26	qué pasada de auditorio	ativo
+a117-x1	117	lacuna	117:0	1	h2:363a7f8c96a7	la charla es a las nueve y ___	ativo
+a117-x2	117	escolha	117:1	1	h2:ba8dace24817	como se diz cinco e quinze	ativo
+a117-x3	117	ordem	117:2	1	h2:6022d27d9f30	vivo en la calle mayor número veintiocho	ativo
+a117-x4	117	erro	117:3	1	h2:21b8ff8cf863	la reunión es a las cinco y quince	ativo
+a117-x5	117	traduzir	117:4	1	h2:0a4a5a14451a	moro no número vinte e oito	ativo
+a117-x6	117	ditado	117:5	1	h2:50cb2c507c7f	la reunión es a las cinco y cuarto	ativo
+a118-x1	118	lacuna	118:0	1	h2:96de80370f47	usa subtítulos en ___ no en portugués	ativo
+a118-x2	118	escolha	118:1	1	h2:003c0ecbb577	o que é shadowing	ativo
+a118-x3	118	ordem	118:2	1	h2:5a1f52774c05	anota las palabras clave que entiendas	ativo
+a118-x4	118	erro	118:3	1	h2:34bf185b2270	anota las palabras claves que entiendas	ativo
+a118-x5	118	traduzir	118:4	1	h2:e59897a08541	repita em voz alta	ativo
+a118-x6	118	ditado	118:5	1	h2:ad9d362b88c1	usa subtítulos en español no en portugués	ativo
+a119-x1	119	lacuna	119:0	1	h2:64ba6c10865d	tengo diez años de ___	ativo
+a119-x2	119	escolha	119:1	1	h2:e8741a231611	como se diz ponto forte	ativo
+a119-x3	119	ordem	119:2	1	h2:b7d50e13f3be	mis puntos fuertes son la organización y el trabajo en equipo	ativo
+a119-x4	119	erro	119:3	1	h2:45ee9077e6f1	mis puntos fuerte son la organización	ativo
+a119-x5	119	traduzir	119:4	1	h2:77b19946582f	trabalho bem em equipe	ativo
+a119-x6	119	ditado	119:5	1	h2:99fafd0f3bf4	me gustaría crecer dentro de la empresa	ativo
+a120-x1	120	lacuna	120:0	1	h2:3c3fad8710c7	la entonación ___ en las preguntas	ativo
+a120-x2	120	escolha	120:1	1	h2:a4ddc0c76e83	qual tem erre forte	ativo
+a120-x3	120	ordem	120:2	1	h2:d9c37568851a	une las palabras en la frase	ativo
+a120-x4	120	erro	120:3	1	h2:486190d4b065	pronuncia bien la ere fuerte de perro	ativo
+a120-x5	120	traduzir	120:4	1	h2:9b50a53c6f9c	a entonação sobe	ativo
+a120-x6	120	ditado	120:5	1	h2:eeab2cd11771	pronuncia bien la erre fuerte de perro	ativo
+a121-x1	121	lacuna	121:0	1	h2:cc06224bcf7c	no tengas miedo a ___	ativo
+a121-x2	121	escolha	121:1	1	h2:5816dacb8467	qual é o melhor ritmo de estudo	ativo
+a121-x3	121	ordem	121:2	1	h2:9193ef91922f	no tengas miedo a equivocarte	ativo
+a121-x4	121	erro	121:3	1	h2:533b613fef86	estudia poco pero cada días	ativo
+a121-x5	121	traduzir	121:4	1	h2:904224800db2	escute todos os dias	ativo
+a121-x6	121	ditado	121:5	1	h2:7349e26596c3	escribe un diario en español	ativo
+a122-x1	122	lacuna	122:0	1	h2:5c2f85b4330c	hablo con ___ aunque cometo errores	ativo
+a122-x2	122	escolha	122:1	1	h2:3e7e2a64aec0	o que significa b2	ativo
+a122-x3	122	ordem	122:2	1	h2:9ea6a171e0de	hablo con fluidez aunque cometo errores	ativo
+a122-x4	122	erro	122:3	1	h2:82ce16c4dbdc	hablo con fluencia aunque comete errores	ativo
+a122-x5	122	traduzir	122:4	1	h2:488ddc602a78	leio textos jornalísticos	ativo
+a122-x6	122	ditado	122:5	1	h2:1b0c734935c4	uso el subjuntivo en situaciones reales	ativo
+a123-x1	123	lacuna	123:0	1	h2:2c7d7c32ddc4	has ___ el curso enhorabuena	ativo
+a123-x2	123	escolha	123:1	1	h2:d67c0ed17e65	como se diz parabéns	ativo
+a123-x3	123	ordem	123:2	1	h2:5d4da3ac45c4	sigue practicando todos los días	ativo
+a123-x4	123	erro	123:3	1	h2:0dc1bd5c14d9	has terminar el curso enhorabuena	ativo
+a123-x5	123	traduzir	123:4	1	h2:78c046be7f2f	continue praticando	ativo
+a123-x6	123	ditado	123:5	1	h2:993281890f09	vuelve a repasar las lecciones difíciles	ativo
