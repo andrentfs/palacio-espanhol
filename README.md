@@ -89,7 +89,7 @@ scripts/baixar-legendas.sh    baixa as legendas dos vídeos com yt-dlp
 
 - **25 dias, 8 ambientes**, 5 aulas por dia (o dia 25 tem 3). Cada semana é um ambiente do palácio, com seus 5 pontos: Sua Casa, Comércio da Rua, Escritório, Restaurante, Aeroporto, Clínica, Centro da Cidade e Auditório.
 - **10 exercícios por aula**: 6 da própria aula (lacuna, múltipla escolha, montar a frase, achar o erro, traduzir e ditado) e 4 de revisão (uma pergunta sobre a cena do palácio e 3 exercícios de aulas anteriores, priorizando os que você errou). O que você erra volta no fim da rodada.
-- **Aulas 1 a 5** usam os exemplos da transcrição do vídeo (Coluna K da planilha). **Aulas 6 a 123** foram escritas a partir do tema da aula, porque a planilha não tem transcrição para elas.
+- **Aulas 2 e 3** usam os exemplos da transcrição do vídeo (Coluna K da planilha). As **demais aulas** foram escritas a partir do tema da aula, porque a planilha não tem transcrição para elas.
 
 ## Editar ou adicionar conteúdo
 
