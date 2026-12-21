@@ -60,7 +60,7 @@ R: leer = ler ; ver series, ver películas = assistir a séries, filmes ; cocina
 P: pasear = pa-se-ÁR ; cocinar = ko-thi-NÁR ; películas = pe-LÍ-ku-las ; quedamos = ke-DÁ-mos
 X: Me gusta ver series por la noche. | Los fines de semana quedo con mis amigos. | ¿Quedamos mañana para tomar un café? | Mi hermana cocina muy bien.
 Y: Gosto de assistir a séries à noite. | Nos fins de semana me encontro com meus amigos. | Podemos nos encontrar amanhã para tomar um café? | Minha irmã cozinha muito bem.
-L: Los fines de semana ___ con mis amigos. [me encontro] = quedo | Quedar con alguien = marcar e encontrar. | Nos fins de semana me encontro com meus amigos.
+L: Los fines de semana ___ con mis amigos. [encontro] = quedo | Quedar con alguien = marcar e encontrar. | Nos fins de semana encontro meus amigos.
 M: O que significa «quedamos mañana» na Espanha? {Nos encontramos amanhã*/Ficamos amanhã/Moramos amanhã} | Quedar con alguien é marcar um encontro.
 E: Me gusta cocino. => Me gusta cocinar. | Depois de me gusta vem o infinitivo: cocinar. | Eu gosto de cozinhar.
 T: Eu gosto de ouvir música. => Me gusta escuchar música. | Gustar + infinitivo.
@@ -69,7 +69,7 @@ F: Diga em voz alta cinco coisas que você gosta de fazer no tempo livre e uma c
 # 81
 C: Na porta da clínica, um painel de esportes aparece na parede: jugar al fútbol, correr, nadar, ir al gimnasio, montar en bici, hacer senderismo, hacer yoga e jugar al pádel. Em espanhol, alguns esportes pedem «jugar a», outros «hacer», e outros um verbo próprio.
 A: Jugar al fútbol e al pádel = esportes com bola ; Hacer yoga e senderismo = hacer + atividade ; Correr, nadar, montar = verbos próprios
-R: jugar al fútbol, al tenis, al pádel = jogar futebol, tênis, pádel (jugar a + el = al) ; hacer yoga, hacer senderismo = fazer yoga, trilha ; correr, nadar = correr, nadar ; montar en bici = andar de bicicleta ; ir al gimnasio = ir à academia ; jugar muda o→ue: juego, juegas, juega
+R: jugar al fútbol, al tenis, al pádel = jogar futebol, tênis, pádel (jugar a + el = al) ; hacer yoga, hacer senderismo = fazer yoga, trilha ; correr, nadar = correr, nadar ; montar en bici = andar de bicicleta ; ir al gimnasio = ir à academia ; jugar muda u→ue: juego, juegas, juega
 P: senderismo = sen-de-RÍS-mo ; pádel = PÁ-del ; juego = RRUÊ-go ; gimnasio = rrim-NÁ-sio
 X: Juego al fútbol los domingos. | Mi hermana hace yoga por la mañana. | Vamos a hacer senderismo en la sierra. | Voy al gimnasio tres veces por semana.
 Y: Jogo futebol aos domingos. | Minha irmã faz yoga de manhã. | Vamos fazer trilha na serra. | Vou à academia três vezes por semana.
@@ -109,7 +109,7 @@ F: Escreva três frases com hoje e três com ontem, cada uma com o tempo certo.
 # 84
 C: Na janela do spa, dois pintores trabalham em uma paisagem: o pintor do INDEFINIDO desenha o que aconteceu e terminou, em traços fortes (visité, comí, viví); o pintor do IMPERFECTO pinta o cenário e os hábitos, em traços suaves (visitaba, comía, vivía). Um conta a ação; o outro mostra como era o fundo.
 A: Traços fortes = indefinido, ação pontual ; Traços suaves = imperfecto, descrição e hábito ; Dois pintores = ação e cenário
-R: indefinido -ar = -é, -aste, -ó, -amos, -asteis, -aron (hablé) ; indefinido -er e -ir = -í, -iste, -ió, -imos, -isteis, -ieron (comí) ; imperfecto -ar = -aba, -abas, -aba, -ábamos, -abais, -aban ; imperfecto -er e -ir = -ía, -ías, -ía, -íamos, -íais, -ían ; ser = era, iba, veía = irregulares no imperfecto
+R: indefinido -ar = -é, -aste, -ó, -amos, -asteis, -aron (hablé) ; indefinido -er e -ir = -í, -iste, -ió, -imos, -isteis, -ieron (comí) ; imperfecto -ar = -aba, -abas, -aba, -ábamos, -abais, -aban ; imperfecto -er e -ir = -ía, -ías, -ía, -íamos, -íais, -ían ; ser (era) e ir (iba) são irregulares no imperfecto
 P: hablé = a-BLÊ ; comió = ko-MIÓ ; hablaba = a-BLÁ-ba ; comía = ko-MÍ-a
 X: Ayer comí con mi familia. | Cuando era niño, vivía en un pueblo. | Mientras comía, sonó el teléfono. | Siempre íbamos a la playa en verano.
 Y: Ontem comi com a minha família. | Quando eu era criança, morava em uma cidade pequena. | Enquanto eu comia, o telefone tocou. | Sempre íamos à praia no verão.

@@ -29,14 +29,14 @@ F: Escreva cinco frases sobre sua rotina de trabalho, usando verbos regulares no
 
 # 33
 C: Na mesa de reunião de Madri, todos falam rápido e usam vosotros: «¿Qué coméis?», «¿Dónde vivís?», «¿Trabajáis aquí?». A cada vosotros que passa, a mesa balança com os acentos de -áis, -éis e -ís. Quem escuta aprende a reconhecer a pergunta antes de entender cada palavra.
-A: Vosotros = -áis, -éis, -ís ; Reunião rápida = escuta antes de traduzir ; Acento na penúltima = habláis, coméis, vivís
+A: Vosotros = -áis, -éis, -ís ; Reunião rápida = escuta antes de traduzir ; Acento na última sílaba = habláis, coméis, vivís
 R: vosotros -ar = -áis (habláis, trabajáis) ; vosotros -er = -éis (coméis, bebéis) ; vosotros -ir = -ís (vivís, escribís) ; na Espanha vosotros é o plural informal ; na América Latina se usa ustedes (hablan, comen, viven)
 P: habláis = a-BLÁIS ; coméis = ko-MÊIS ; vivís = bi-BÍS ; ustedes = us-TÊ-des
 X: ¿Qué coméis vosotros en la oficina? | ¿Dónde vivís ahora, chicos? | Vosotros trabajáis con nosotros desde enero. | ¿Habláis español con vuestros clientes?
 Y: O que vocês comem no escritório? | Onde vocês moram agora, pessoal? | Vocês trabalham conosco desde janeiro. | Vocês falam espanhol com seus clientes?
 L: ¿Dónde ___ vosotros ahora? [moram] = vivís | Vosotros + -ir = -ís: vivís. | Onde vocês moram agora?
 M: Qual é a forma de «vosotros» com o verbo comer? {Coméis*/Comen/Comemos} | Vosotros + -er = -éis: coméis.
-E: Vosotros hablan español. => Vosotros habláis español. | Vosotros pede -áis. Hablan é de ellos ou ustedes. | Vocês falam espanhol.
+E: Vosotros hablan español. => Vosotros habláis español. | Com vosotros o verbo termina em -áis. Hablan é de ellos ou ustedes. | Vocês falam espanhol.
 T: Vocês falam espanhol? => ¿Habláis español? / ¿Vosotros habláis español? | Vosotros habláis. O pronome pode ser omitido.
 F: Pergunte a três amigos imaginários o que eles comem, onde moram e onde trabalham, usando vosotros.
 
@@ -106,7 +106,7 @@ T: Nós vamos comer juntos. => Vamos a comer juntos. | Vamos a + infinitivo.
 F: Escreva em espanhol cinco planos para amanhã, cada um com voy a + verbo.
 
 # 39
-C: Na cadeira giratória, cinco ferramentas de escritório trocam de roupa quando giram: HACER (hago, haces...), PODER (puedo, puedes...), QUERER (quiero, quieres...), DEBER (debo, debes...) e VENIR (vengo, vienes...). Quatro delas mudam a vogal da raiz; só DEBER segue a regra.
+C: Na cadeira giratória, cinco ferramentas de escritório trocam de roupa quando giram: HACER (hago, haces...), PODER (puedo, puedes...), QUERER (quiero, quieres...), DEBER (debo, debes...) e VENIR (vengo, vienes...). Três delas mudam a vogal da raiz (poder, querer, venir); hacer muda só no yo, e deber é regular.
 A: Hacer = hago (yo irregular) ; Poder e querer = o→ue, e→ie ; Venir = vengo, vienes
 R: hacer = hago, haces, hace, hacemos, hacéis, hacen ; poder = puedo, puedes, puede, podemos, podéis, pueden ; querer = quiero, quieres, quiere, queremos, queréis, quieren ; deber = debo, debes, debe, debemos, debéis, deben (regular) ; venir = vengo, vienes, viene, venimos, venís, vienen
 P: hago = Á-go ; puedo = PUÊ-do ; quiero = KIÊ-ro ; vengo = BÊN-go
@@ -132,7 +132,7 @@ T: Eu peço um café. => Pido un café. | Pedir muda e→i: pido.
 F: Anote 10 verbos irregulares e escreva ao lado a forma do yo de cada um.
 
 # 41
-C: Na porta da recepção, a catraca cobra o «pedágio do yo»: só deixa passar quem muda a forma. Hacer vira hago, poner vira pongo, salir vira salgo, traer vira traigo, ver vira veo, saber vira sé, dar vira doy. Os outros cinco passageiros do grupo passam sem pedágio.
+C: Na porta da recepção, a catraca cobra o «pedágio do yo»: só deixa passar quem muda a forma. Hacer vira hago, poner vira pongo, salir vira salgo, traer vira traigo, ver vira veo, saber vira sé, dar vira doy. Os outros passageiros do grupo passam sem pedágio.
 A: Pedágio do yo = hago, pongo, salgo, traigo ; Ver, dar, saber = veo, doy, sé ; Resto da conjugação = regular
 R: hacer = hago ; poner = pongo ; salir = salgo ; traer = traigo ; ver = veo ; dar = doy ; saber = sé ; conocer = conozco ; traducir = traduzco ; as outras pessoas são regulares (haces, pones, sales)
 P: pongo = PÔN-go ; salgo = SÁL-go ; conozco = ko-NÓTH-ko ; traduzco = tra-DÚTH-ko
@@ -140,7 +140,7 @@ X: Pongo el ordenador sobre la mesa. | Salgo de la oficina a las seis. | No sé 
 Y: Ponho o computador sobre a mesa. | Saio do escritório às seis. | Não sei a resposta, mas conheço o diretor. | Trago café para toda a reunião.
 L: Yo ___ de la oficina a las seis. [saio] = salgo | Salir é irregular em yo: salgo. | Eu saio do escritório às seis.
 M: Qual é a forma de «yo» com o verbo saber? {Sé*/Sabo/Sapo} | Saber é irregular em yo: sé (com acento).
-E: Yo conoco al jefe. => Yo conozco al jefe. | Conocer, no yo: conozco. | Eu conheço o chefe.
+E: Yo conoco al jefe. => Yo conozco al jefe. | Na forma do yo: conozco. | Eu conheço o chefe.
 T: Eu trago café. => Traigo café. | Traer em yo: traigo.
 F: Escreva as formas do yo de: hacer, poner, salir, traer, ver, dar, saber, conocer.
 
@@ -153,7 +153,7 @@ X: Empiezo a trabajar a las ocho. | No entiendo esta pregunta. | Encuentro mis l
 Y: Começo a trabalhar às oito. | Não entendo esta pergunta. | Encontro minhas chaves na mesa. | Sirvo café aos clientes.
 L: Yo ___ a trabajar a las ocho. [começo] = empiezo | Empezar muda e→ie: empiezo. | Eu começo a trabalhar às oito.
 M: Qual é a forma de «ellos» com o verbo poder? {Pueden*/Podan/Podeen} | Poder: o→ue nas pessoas de tú, él e ellos: pueden.
-E: Empiezamos a las nueve. => Empezamos a las nueve. | Em nosotros a vogal não muda: empezamos. | Começamos às nove.
+E: Nosotros empiezamos a las nueve. => Nosotros empezamos a las nueve. | Em nosotros a raiz não muda: empezamos, não empiezamos. | Começamos às nove.
 T: Eles dormem pouco. => Duermen poco. / Ellos duermen poco. | Dormir muda o→ue: duermen.
 F: Escreva as seis formas dos verbos pensar, poder e pedir, marcando as que mudam a vogal.
 

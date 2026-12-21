@@ -1,4 +1,4 @@
-# Testes do Palácio do Inglês em Chromium, Firefox e WebKit (Playwright), em pull requests.
+# Testes do Palácio do Espanhol em Chromium, Firefox e WebKit (Playwright), em pull requests.
 # Só executa testes: não publica o site, não usa segredos nem APIs de IA.
 # Gratuito para repositório público (runners ubuntu-latest do GitHub Actions).
 name: testes

@@ -9,34 +9,17 @@
   'use strict';
 
   // A habilidade da questão descreve o que foi praticado, não a causa de um erro.
-  const focoV1 = {
-    'a001-x1': 'Terceira pessoa', 'a001-x2': 'Terceira pessoa', 'a001-x7': 'Terceira pessoa',
-    'a001-x4': 'Negativa com doesn’t', 'a001-x5': 'Negativa com doesn’t',
-    'a001-x8': 'Do e does', 'a001-x9': 'Do e does', 'a001-x10': 'Do e does',
-  };
-  const temas = [
-    [/^present simple$/i, 'Presente simples'], [/^past simple$/i, 'Passado simples'],
-    [/^present continuous/i, 'Presente contínuo'], [/^pronouns$/i, 'Pronomes'],
-    [/^articles$/i, 'Artigos'], [/^prepositions of time/i, 'Preposições de tempo'],
-    [/^prepositions of place/i, 'Preposições de lugar'], [/plural/i, 'Singular e plural'],
-    [/^adverbs of frequency/i, 'Advérbios de frequência'], [/^adjectives$/i, 'Adjetivos'],
-    [/^comparatives$/i, 'Comparativos'], [/^superlatives$/i, 'Superlativos'],
-  ];
   function habilidade(q, titulo) {
-    if (q.v === 1 && focoV1[q.id]) return focoV1[q.id];
-    const tema = temas.find(([padrao]) => padrao.test(titulo));
-    return tema ? tema[1] : titulo;
+    return titulo;
   }
 
   // Correspondências locais em descrições explícitas. Não interpretar a resposta do aluno.
   const catalogo = [
-    ['Gramática', 'Do e does', /\bdoes\b|\bauxiliar(?:es)?\b.*\b(?:sujeito|plural|singular|conjugacao)\b/],
     ['Gramática', 'Singular e plural', /\b(?:plural|singular|plurais|concordancia)\b/],
     ['Gramática', 'Terceira pessoa', /terceira pessoa|3a pessoa/],
     ['Gramática', 'Preposições de tempo', /preposi\w+ .*?(?:tempo|temporal|temporais)/],
     ['Gramática', 'Expressões de tempo', /express\w+ (?:de tempo|tempora\w*)|every day/],
     ['Gramática', 'Artigos', /\bartigos?\b/],
-    ['Gramática', 'Verbo base', /verbo (?:na forma )?base|forma base/],
     ['Ortografia', 'Escrita das palavras', /ortograf|soletr|grafia|escrev\w* (?:corretamente|incorretamente)|escrit[oa] incorret/],
     ['Interpretação', 'Compreensão do enunciado', /interpretacao|compreensao d[ao] (?:frase|pergunta|enunciado)|troca (?:do|de) sujeito/],
     ['Vocabulário', 'Escolha de palavras', /vocabulario|escolha (?:da|de) palavra/],

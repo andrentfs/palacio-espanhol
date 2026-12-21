@@ -24,7 +24,7 @@ Y: Quando eu chegar, ligo para você. | Quando chego ao auditório, sempre cumpr
 L: Cuando ___, te llamaré. [chegar] = llegue | Futuro com cuando pede subjuntivo. | Quando eu chegar, ligo para você.
 M: Qual frase usa corretamente «hasta que» no futuro? {Espera hasta que termine*/Espera hasta que termina/Espera hasta que terminará} | Futuro: subjuntivo.
 E: Cuando llego mañana, te llamo. => Cuando llegue mañana, te llamo. | Futuro: subjuntivo. | Quando eu chegar amanhã, ligo.
-T: Antes que comece. => Antes de que empiece. | Antes de que sempre pede subjuntivo.
+T: Antes que ele comece. => Antes de que empiece. | Antes de que sempre pede subjuntivo.
 F: Escreva três frases com cuando sobre hábito e três sobre futuro.
 
 # 108
@@ -223,8 +223,8 @@ T: Leio textos jornalísticos. => Leo textos periodísticos. | Periodístico = j
 F: Responda por escrito às seis perguntas de autoavaliação e marque onde precisa reforçar.
 
 # 123
-C: No último palco, um espelho gigante mostra o caminho percorrido: vinte e cinco dias, cem aulas, oito ambientes. A cada ambiente, uma porta aberta: casa, comércio, escritório, restaurante, aeroporto, clínica, banco e auditório. O espelho não termina: mostra a próxima estrada, a do espanhol que continua depois do curso.
-A: Casa a auditório = oito ambientes ; Cem aulas = base completa ; Próxima estrada = prática contínua
+C: No último palco, um espelho gigante mostra o caminho percorrido: vinte e cinco dias, 123 aulas, oito ambientes. A cada ambiente, uma porta aberta: casa, comércio, escritório, restaurante, aeroporto, clínica, banco e auditório. O espelho não termina: mostra a próxima estrada, a do espanhol que continua depois do curso.
+A: Casa a auditório = oito ambientes ; 123 aulas = base completa ; Próxima estrada = prática contínua
 R: has terminado el curso = você terminou o curso ; sigue practicando = continue praticando ; habla con nativos = fale com nativos ; lee noticias en español = leia notícias em espanhol ; ve series en español = assista a séries em espanhol ; vuelve a repasar = volte a revisar ; ¡enhorabuena! = parabéns!
 P: enhorabuena = en-o-ra-BUÊ-na ; sigue = SÍ-ge ; practicando = prak-ti-KÁN-do ; terminado = ter-mi-NÁ-do
 X: Has terminado el curso, ¡enhorabuena! | Sigue practicando todos los días. | Lee noticias en español cada mañana. | Vuelve a repasar las lecciones difíciles.

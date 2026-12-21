@@ -54,7 +54,7 @@ T: Eu viajo em junho. => Viajo en junio. | En + mês.
 F: Diga em voz alta seu horário de trabalho ou estudo, de segunda a sexta, usando a, de... a, desde e hasta.
 
 # 65
-C: Na janela do quarto de hotel, seis preposições pequenas se penduram nas cortinas, cada uma com um uso especial: de (posse e origem), con (junto de), sin (sem), para (finalidade), a (direção e o «a pessoal») e en (meio de transporte). Quem abre a cortina vê um exemplo de cada.
+C: Na janela do quarto de hotel, cinco preposições pequenas se penduram nas cortinas, cada uma com um uso especial: de (posse e origem), con (junto de), sin (sem), para (finalidade) e a (direção e o «a pessoal»). Quem abre a cortina vê um exemplo de cada.
 A: De = posse, origem, material ; Con e sin = com e sem ; A pessoal = antes de pessoa direta
 R: de = de (posse, origem, material: el libro de Ana, soy de Brasil, de madera) ; con = com (con mi amigo) ; sin = sem (sin azúcar) ; para = para, finalidade (para viajar) ; a = para, direção (voy a Madrid) ; a pessoal = a + pessoa como objeto direto (veo a Ana)
 P: sin = SIN ; con = KON ; para = PÁ-ra ; a = A
@@ -64,7 +64,7 @@ L: Quiero un café ___ azúcar. [sem] = sin | Sin = sem. | Quero um café sem a�
 M: Qual frase usa o «a pessoal» corretamente? {Veo a mi madre*/Veo mi madre/Veo de mi madre} | Antes de pessoa que é objeto direto se usa a: veo a mi madre.
 E: Veo mi hermano en la puerta. => Veo a mi hermano en la puerta. | Falta o a pessoal antes de pessoa. | Vejo meu irmão na porta.
 T: Eu vou a Madri com minha irmã. => Voy a Madrid con mi hermana. | Con = com; a = direção.
-F: Escreva seis frases, cada uma com uma das seis preposições da aula.
+F: Escreva cinco frases, cada uma com uma das cinco preposições da aula.
 
 # 66
 C: No balcão do check-in, uma pilha de cartões traz as 50 perguntas mais comuns do dia a dia. Em cada cartão, uma pergunta cabe numa linha: ¿Cómo te llamas?, ¿De dónde eres?, ¿Qué hora es?, ¿Dónde está el baño?, ¿Cuánto cuesta?, ¿Puedes ayudarme? O balcão responde com respostas curtas.
@@ -75,7 +75,7 @@ X: ¿Puedes ayudarme con la maleta, por favor? | ¿Dónde está el baño más ce
 Y: Você pode me ajudar com a mala, por favor? | Onde fica o banheiro mais próximo? | O que significa esta palavra em espanhol? | A que horas sai o voo para Madri?
 L: ¿___ está el baño más cercano? [onde] = Dónde | Dónde leva acento: ¿dónde está? | Onde fica o banheiro mais próximo?
 M: Como se pergunta «quanto custa»? {¿Cuánto cuesta?*/¿Cuándo cuesta?/¿Qué cuesta?} | Cuánto = quanto. Cuándo = quando.
-E: ¿Como te llamas? => ¿Cómo te llamas? | Os interrogativos levam acento: cómo. | Como você se chama?
+E: ¿Que hora es? => ¿Qué hora es? | Em perguntas, qué leva acento. | Que horas são?
 T: Que horas são? => ¿Qué hora es? | Hora é singular e feminino em espanhol: ¿qué hora es?
 F: Grave sua voz fazendo dez perguntas da aula a um amigo imaginário e responda cada uma.
 
@@ -97,8 +97,8 @@ C: No portão de embarque, os viajantes carregam diplomas: el colegio (escola), 
 A: Colegio, instituto, universidad = etapas ; Asignatura, examen, carrera = matéria, prova, curso ; Aprobar e suspender = passar e reprovar
 R: el colegio = a escola ; el instituto = o ensino médio ; la universidad = a universidade ; la asignatura = a matéria ; el examen = a prova ; la carrera = o curso universitário ; aprobar = passar (em uma prova) ; suspender = reprovar ; la beca = a bolsa de estudos
 P: asignatura = a-sig-na-TÚ-ra ; examen = ek-SÁ-men ; carrera = ka-RRÊ-ra ; suspender = sus-pen-DÊR
-X: Estudio una carrera en la universidad. | Mañana tengo un examen de matemáticas. | Aprobé todas las asignaturas este año. | Mi hermano suspendió el examen de inglés.
-Y: Estudo um curso na universidade. | Amanhã tenho uma prova de matemática. | Passei em todas as matérias este ano. | Meu irmão reprovou na prova de inglês.
+X: Estudio una carrera en la universidad. | Mañana tengo un examen de matemáticas. | Aprobé todas las asignaturas este año. | Mi hermano suspendió el examen de historia.
+Y: Estudo um curso na universidade. | Amanhã tenho uma prova de matemática. | Passei em todas as matérias este ano. | Meu irmão reprovou na prova de história.
 L: Mañana tengo un ___ de matemáticas. [prova] = examen | Examen é a prova. | Amanhã tenho uma prova de matemática.
 M: O que significa «suspender» na Espanha? {Reprovar em uma prova*/Suspender uma aula/Adiar uma prova} | Suspender = reprovar. Aprobar = passar.
 E: Estudio una carrera en el colegio. => Estudio una carrera en la universidad. | Carrera é o curso superior, na universidad. | Estudo um curso na universidade.

@@ -90,7 +90,7 @@ Y: Meu menino tem seis anos. | O banheiro fica no andar. | Tenho um canhão de b
 L: Mi hijo tiene seis ___. [anos] = años | Ano se escreve año, com ñ. Sem o til a palavra muda de sentido. | Meu filho tem seis anos.
 M: Qual é a diferença entre «pan» em espanhol e «pã» em português? {O n soa claro, a vogal não nasaliza*/É igual ao português/O n some}  | Em espanhol o N pronuncia-se: PAN, com a língua tocando o céu da boca.
 E: Mi nino tiene seis años. => Mi niño tiene seis años. | Niño (menino) leva ñ. Sem o til seria nino, que não existe. | Meu menino tem seis anos.
-T: O banheiro fica aqui. => El baño está aquí. | Baño tem ñ. Está leva acento por ser o verbo estar.
+T: O banheiro fica aqui. => El baño está aquí. | Baño tem ñ. O acento de «está» distingue o verbo de «esta».
 F: Leia em voz alta: pan, año, niño, baño, mañana, cañón, nada.
 
 # 8

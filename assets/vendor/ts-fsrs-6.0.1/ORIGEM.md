@@ -1,6 +1,6 @@
 # ts-fsrs 6.0.1 (cópia fixa)
 
-Algoritmo FSRS usado pela revisão espaçada do Palácio do Inglês. Roda só no
+Algoritmo FSRS usado pela revisão espaçada do Palácio do Espanhol. Roda só no
 navegador; nenhuma parte depende de CDN ou de serviço externo (ADR 0001 e 0005).
 
 | Item | Valor |

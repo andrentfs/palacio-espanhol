@@ -33,7 +33,7 @@ A: Se = seis portas ; Reflexivo e recíproco = ele a si, um ao outro ; Acidental
 R: se reflexivo = ele a si mesmo (se lava) ; se recíproco = um ao outro (se abrazan) ; se pronominal = verbos com se (arrepentirse, quejarse) ; se acidental = ocorreu sem culpa (se me cayó el móvil) ; se impessoal = qualquer pessoa (se vive bien) ; se passivo = coisa feita (se venden pisos) ; se no lugar de le + lo = se lo doy
 P: se lava = se LÁ-ba ; se abrazan = se a-BRÁ-thán ; se me cayó = se me ka-YÓ ; se venden = se BÊN-den
 X: Mi hermano se levanta temprano. | Los novios se abrazan en la puerta. | Se me ha caído el móvil en el banco. | Se venden pisos en el centro.
-Y: Meu irmão se levanta cedo. | Os noivos se abraçam na porta. | O celular caiu de mim no banco. | Vendem-se apartamentos no centro.
+Y: Meu irmão se levanta cedo. | Os noivos se abraçam na porta. | Deixei cair o celular no banco. | Vendem-se apartamentos no centro.
 L: Mi hermano ___ levanta temprano. [se] = se | Levantarse é reflexivo. | Meu irmão se levanta cedo.
 M: Qual é o «se» de «se me cayó el móvil»? {Acidental*/Reflexivo/Recíproco} | Mostra algo que aconteceu sem querer.
 E: Los novios abrazan en la puerta. => Los novios se abrazan en la puerta. | Falta o se recíproco. | Os noivos se abraçam na porta.
@@ -75,7 +75,7 @@ X: Vosotros habláis muy rápido. | En España decimos coche y ordenador. | Grac
 Y: Vocês falam muito rápido. | Na Espanha dizemos coche e ordenador. | Obrigado pela ajuda de vocês. | Nós não usamos vosotros na América.
 L: ___ habláis muy rápido. [vocês] = Vosotros | Vosotros usa -áis, -éis, -ís. | Vocês falam muito rápido.
 M: Qual palavra é típica da Espanha? {Ordenador*/Computadora/Carro} | Na Espanha: coche, ordenador. Na América: carro, computadora.
-E: Ustedes habláis muy rápido. => Vosotros habláis muy rápido. | Habláis é de vosotros; ustedes pede hablan. | Vocês falam muito rápido.
+E: Ustedes habláis muy rápido. => Vosotros habláis muy rápido. | Habláis é de vosotros; com ustedes o verbo fica em hablan. | Vocês falam muito rápido.
 T: Obrigado pela ajuda de vocês. => Gracias por vuestra ayuda. | Vuestra = de vocês (Espanha).
 F: Leia em voz alta uma frase com vosotros e a mesma com ustedes, trocando a conjugação.
 
@@ -99,7 +99,7 @@ R: ¿qué tal? = tudo bem? ; ¿cómo estás? = como você está? ; pues = bem, p
 P: ¿qué tal? = ke TAL ; pues = PUÊS ; a ver = a BÊR ; te apetece = te a-pe-THÊ
 X: ¿Qué tal, tío? Pues bien, ¿y tú? | Bueno, a ver, ¿te apetece un café? | Vale, vamos a tomar algo. | Pues me apetece mucho, la verdad.
 Y: Tudo bem, cara? Bem, e você? | Bom, vamos ver, você quer um café? | Ok, vamos tomar algo. | Bem, estou com muita vontade, na verdade.
-L: ¿___ te apetece un café? [você] = Te | Apetecer usa te, me, le. | Você quer um café?
+L: ¿___ apetece un café? [você quer] = Te | Apetecer usa te, me, le. | Você quer um café?
 M: Como se diz «estou com vontade»? {Me apetece*/Yo apetezco/Apetezco} | Apetecer funciona como gustar: me apetece.
 E: ¿Tú apetece un café? => ¿Te apetece un café? | Apetecer usa o pronome, não tú. | Você quer um café?
 T: Estou com vontade de um café. => Me apetece un café. | Me apetece + substantivo.
@@ -171,7 +171,7 @@ T: Duvido que ele venha. => Dudo que venga. | Dudar que + subjuntivo.
 F: Escreva cinco frases com indicativo (certeza) e cinco com subjuntivo (desejo ou dúvida).
 
 # 104
-C: Na entrada do banco, um quadro de conjugação mostra o subjuntivo se montando: pega-se a primeira pessoa do presente (hablo), tira-se o -o e troca-se a vogal. -ar vira -e (hable, hables), -er e -ir viram -a (coma, vivas). A troca é um espelho: o verbo -ar usa e; o verbo -er e -ir usa a.
+C: Na entrada do banco, um quadro de conjugação mostra o subjuntivo se montando: pega-se a primeira pessoa do presente (hablo), tira-se o -o e troca-se a vogal. -ar vira -e (hable, hables), -er e -ir viram -a (coma, viva). A troca é um espelho: o verbo -ar usa e; o verbo -er e -ir usa a.
 A: Hablo → hable = espelho ; Como → coma = espelho ; Irregulares = sea, esté, vaya, sepa
 R: presente de subjuntivo = yo do presente - o + e (-ar) ou a (-er, -ir) ; hablar = hable, hables, hable, hablemos, habléis, hablen ; comer = coma, comas, coma, comamos, comáis, coman ; irregulares = ser sea, estar esté, ir vaya, saber sepa, dar dé ; verbos com mudança = quiero → quiera ; pongo → ponga
 P: hable = Á-ble ; coma = KÔ-ma ; vaya = BÁ-ya ; sea = SÊ-a

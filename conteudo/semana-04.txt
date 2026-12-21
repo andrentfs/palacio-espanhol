@@ -80,7 +80,7 @@ T: Eu me levanto às sete. => Me levanto a las siete. | Levantarse é reflexivo.
 F: Diga em voz alta a sua rotina de um dia comum, da hora em que acorda até a hora em que dorme.
 
 # 52
-C: Na porta do café, uma planta da casa se abre como uma casa de bonecas: el salón (sala de estar), la cocina, el dormitorio, el baño, el pasillo, la terraza. Na Espanha, você mora em um piso (apartamento), não em um «apartamento» como no Brasil.
+C: Na porta do café, uma planta da casa se abre como uma casa de bonecas: el salón (sala de estar), la cocina, el dormitorio, el baño, el pasillo, la terraza. Na Espanha, o apartamento se chama piso, e a palavra «apartamento» soa menos natural.
 A: Salón e cocina = sala e cozinha ; Dormitorio e baño = quarto e banheiro ; Piso = apartamento
 R: el piso = o apartamento (também o andar) ; el salón = a sala de estar ; la cocina = a cozinha ; el dormitorio = o quarto ; el baño, el aseo = o banheiro, o lavabo ; el pasillo = o corredor ; la terraza = o terraço
 P: piso = PÍ-so ; salón = sa-LÓN ; dormitorio = dor-mi-TÓ-rio ; terraza = te-RRÁ-tha
@@ -88,7 +88,7 @@ X: Vivo en un piso de tres habitaciones. | El salón tiene una ventana grande. |
 Y: Moro em um apartamento de três quartos. | A sala tem uma janela grande. | A cozinha fica ao lado do corredor. | Tomamos café da manhã no terraço.
 L: Vivo en un ___ de tres habitaciones. [apartamento] = piso | Na Espanha, apartamento = piso. | Moro em um apartamento de três quartos.
 M: O que é «el piso» na Espanha? {O apartamento*/O chão/O andar de baixo} | Piso = apartamento, e também o andar de um prédio.
-E: Vivo en un apartamento de tres cuartos. => Vivo en un piso de tres habitaciones. | Na Espanha se diz piso e habitaciones. | Moro em um apartamento de três quartos.
+E: Vivo en un apartamento de tres habitaciones. => Vivo en un piso de tres habitaciones. | Na Espanha, a palavra comum é piso. | Moro em um apartamento de três quartos.
 T: A cozinha fica ao lado do corredor. => La cocina está al lado del pasillo. | Al lado de + el = al lado del.
 F: Descreva sua casa em voz alta, cômodo por cômodo, usando piso, salón, cocina, dormitorio e baño.
 
@@ -114,7 +114,7 @@ X: El salón es amplio y tiene mucha luz. | La cocina está completamente equipa
 Y: A sala é espaçosa e tem muita luz. | A cozinha está completamente equipada. | O quarto tem um armário embutido. | Queremos alugar um apartamento no centro.
 L: El salón es ___ y tiene mucha luz. [espaçoso] = amplio | Amplio = espaçoso, em casas. | A sala é espaçosa e tem muita luz.
 M: O que significa «alquilar»? {Alugar*/Comprar/Vender} | Alquilar = alugar.
-E: Queremos alquilar un apartamento amplio. => Queremos alquilar un piso amplio. | Na Espanha se diz piso. | Queremos alugar um apartamento espaçoso.
+E: Queremos alquila un piso amplio. => Queremos alquilar un piso amplio. | Depois de queremos, o verbo vai no infinitivo. | Queremos alugar um apartamento espaçoso.
 T: A cozinha está equipada. => La cocina está equipada. | Estar + adjetivo: o estado da cozinha.
 F: Procure um anúncio de piso em espanhol e liste cinco palavras da casa que você entendeu sem traduzir.
 

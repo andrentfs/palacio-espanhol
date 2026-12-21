@@ -3,7 +3,7 @@
 
 # 16
 C: Na porta da padaria, a placa «ESTAR» mostra um mapa com um alfinete: é onde as coisas estão (el pan está en la mesa). Embaixo, uma carinha muda de humor a cada minuto: contente, cansado, ocupado. Estar é lugar e estado do momento, e por isso o alfinete e a carinha nunca ficam parados.
-A: Alfinete no mapa = lugar (está en) ; Carinha que muda = estado temporário ; Placa com seis letras = estoy, estás, está, estamos, estáis, están
+A: Alfinete no mapa = lugar (está en) ; Carinha que muda = estado temporário ; Placa com seis formas = estoy, estás, está, estamos, estáis, están
 R: estoy, estás, está = eu estou, tu estás, ele está ; estamos, estáis, están = nós estamos, vocês estais, eles estão ; estar = lugar (está en Madrid, estoy en casa) ; estar = estado temporário (estoy cansado, está contento) ; estar + gerúndio = ação em curso (estoy comiendo)
 P: estoy = es-TÓI ; estás = es-TÁS ; estamos = es-TÁ-mos ; estáis = es-TÁIS
 X: Estoy en la panadería con mi madre. | El pan está en la mesa. | Estamos muy contentos hoy. | ¿Dónde estáis vosotros ahora?
@@ -67,7 +67,7 @@ T: Os jovens viajam. => Los jóvenes viajan. | Joven ganha acento no plural: jó
 F: Escreva o plural de: casa, libro, ciudad, papel, lápiz, canción, joven, examen.
 
 # 21
-C: No ponto de ônibus, um placar luminoso conta de 0 a 100: cero, uno, dos... até diez, e de dieciséis em diante os números viram uma palavra só (veintidós, treinta y uno). A partir dos 30, eles se separam: treinta y uno, cuarenta y dos. Em 100 acende a palavra cien.
+C: No ponto de ônibus, um placar luminoso conta de 0 a 100: cero, uno, dos... até diez, de dezesseis a vinte e nove os números viram uma palavra só (veintidós). A partir dos 30, eles se separam com y: treinta y uno, cuarenta y dos. Em 100 acende a palavra cien.
 A: 0 a 15 = palavras próprias ; 16 a 29 = uma palavra só (dieciséis, veintidós) ; 30 em diante = treinta y uno (com y)
 R: 0 a 15 = cero, uno, dos, tres, cuatro, cinco, seis, siete, ocho, nueve, diez, once, doce, trece, catorce, quince ; 16 a 29 = uma palavra só (dieciséis, diecisiete, veinte, veintiuno, veintidós) ; 30 a 99 = dezena + y + unidade (treinta y uno, cuarenta y cinco) ; 100 = cien (sozinho) ; veintiún = forma antes de substantivo masculino (veintiún euros)
 P: cuatro = KUÁ-tro ; quince = KÍN-the ; veintidós = bein-ti-DÓS ; cuarenta = kua-REN-ta
@@ -127,9 +127,9 @@ X: Perdona, no entiendo nada. | ¿Puedes repetir más despacio, por favor? | ¿C
 Y: Desculpe, não entendo nada. | Você pode repetir mais devagar, por favor? | Quanto custa este queijo? | A conta, por favor, garçom.
 L: ___ despacio, por favor. [mais] = Más | Más despacio = mais devagar. | Mais devagar, por favor.
 M: Como se pede a conta? {La cuenta, por favor*/El cuento, por favor/La cuota, por favor} | La cuenta = a conta. El cuento é a história.
-E: No entiendo nada de nada. => No entiendo nada. | Basta uma negação com nada: no entiendo nada. | Não entendo nada.
+E: Entiendo no. => No entiendo. | A negação no vai antes do verbo. | Não entendo.
 T: Quanto custa isto? => ¿Cuánto cuesta esto? | Cuánto leva acento por ser interrogativo. ¿ abre a pergunta.
-F: Grave sua voz dizendo as 10 frases da aula, como se estivesse numa loja em Madri.
+F: Grave sua voz dizendo as frases da aula, como se estivesse numa loja em Madri.
 
 # 26
 C: No ponto de ônibus, vinte placas de trânsito parecem iguais às do português, mas apontam para o lado oposto: «embarazada» (grávida, nunca embaraçada), «exquisito» (delicioso, nunca esquisito), «rato» (momento), «oficina» (escritório). Quem não olha duas vezes entra na rua errada.

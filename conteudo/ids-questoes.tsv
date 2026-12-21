@@ -148,9 +148,10 @@ a024-x6	24	ditado	24:5	1	h2:8624a32744da	nos vemos a las ocho y cuarto	ativo
 a025-x1	25	lacuna	25:0	1	h2:de88b2c286e8	___ despacio por favor	ativo
 a025-x2	25	escolha	25:1	1	h2:7f2119d57040	como se pede a conta	ativo
 a025-x3	25	ordem	25:2	1	h2:ac7b43f27cb0	puedes repetir más despacio por favor	ativo
-a025-x4	25	erro	25:3	1	h2:e5bfb87a29bc	no entiendo nada de nada	ativo
+a025-x4	25	erro	25:3	1	h2:e5bfb87a29bc	no entiendo nada de nada	removida
 a025-x5	25	traduzir	25:4	1	h2:d58b180c94fa	quanto custa isto	ativo
 a025-x6	25	ditado	25:5	1	h2:ff2e26a3fcdb	la cuenta por favor camarero	ativo
+a025-x7	25	erro		1	h2:e8f45247b074	entiendo no	ativo
 a026-x1	26	lacuna	26:0	1	h2:27badc114db0	la tarta está ___	ativo
 a026-x2	26	escolha	26:1	1	h2:7fd76113cbe2	o que significa embarazada	ativo
 a026-x3	26	ordem	26:2	1	h2:9b0490e8b0d4	la tarta estaba exquisita	ativo
@@ -250,7 +251,7 @@ a041-x6	41	ditado	41:5	1	h2:8541b357d8d6	traigo café para toda la reunión	ativ
 a042-x1	42	lacuna	42:0	1	h2:fb97992196da	yo ___ a trabajar a las ocho	ativo
 a042-x2	42	escolha	42:1	1	h2:a64420d3d7cb	qual é a forma de ellos com o verbo poder	ativo
 a042-x3	42	ordem	42:2	1	h2:e8dd198b4551	no entiendo esta pregunta	ativo
-a042-x4	42	erro	42:3	1	h2:edf38651369f	empiezamos a las nueve	ativo
+a042-x4	42	erro	42:3	2	h2:4df99f691b19	nosotros empiezamos a las nueve	ativo
 a042-x5	42	traduzir	42:4	1	h2:317ae04cd5a6	eles dormem pouco	ativo
 a042-x6	42	ditado	42:5	1	h2:7c0027f7b3ae	sirvo café a los clientes	ativo
 a043-x1	43	lacuna	43:0	1	h2:4a556b33c056	yo siempre ___ la verdad	ativo
@@ -310,7 +311,7 @@ a051-x6	51	ditado	51:5	1	h2:2f84127bb96c	cenamos tarde a las diez de la noche	at
 a052-x1	52	lacuna	52:0	1	h2:2efff9d5b6d9	vivo en un ___ de tres habitaciones	ativo
 a052-x2	52	escolha	52:1	1	h2:3e991042c783	o que é el piso na espanha	ativo
 a052-x3	52	ordem	52:2	1	h2:3344538937d1	el salón tiene una ventana grande	ativo
-a052-x4	52	erro	52:3	1	h2:c189d0bad549	vivo en un apartamento de tres cuartos	ativo
+a052-x4	52	erro	52:3	2	h2:de03cdbe822d	vivo en un apartamento de tres habitaciones	ativo
 a052-x5	52	traduzir	52:4	1	h2:d2236d8bb1b7	a cozinha fica ao lado do corredor	ativo
 a052-x6	52	ditado	52:5	1	h2:0c27770692a0	desayunamos en la terraza	ativo
 a053-x1	53	lacuna	53:0	1	h2:ca75800078c8	necesito una ___ para la terraza	ativo
@@ -322,7 +323,7 @@ a053-x6	53	ditado	53:5	1	h2:f93d3afcb76b	necesito una silla para la terraza	ativ
 a054-x1	54	lacuna	54:0	1	h2:cc9d9637e2f4	el salón es ___ y tiene mucha luz	ativo
 a054-x2	54	escolha	54:1	1	h2:44ba1255b07c	o que significa alquilar	ativo
 a054-x3	54	ordem	54:2	1	h2:13429361f0c0	la cocina está completamente equipada	ativo
-a054-x4	54	erro	54:3	1	h2:e55b051a9810	queremos alquilar un apartamento amplio	ativo
+a054-x4	54	erro	54:3	2	h2:d0649a0f0db3	queremos alquila un piso amplio	ativo
 a054-x5	54	traduzir	54:4	1	h2:84c9eacb78eb	a cozinha está equipada	ativo
 a054-x6	54	ditado	54:5	1	h2:7347fac1fe52	queremos alquilar un piso en el centro	ativo
 a055-x1	55	lacuna	55:0	1	h2:6fdafb1cc232	la ___ está llena de comida	ativo
@@ -394,9 +395,10 @@ a065-x6	65	ditado	65:5	1	h2:8579a708207c	veo a mi madre en la puerta	ativo
 a066-x1	66	lacuna	66:0	1	h2:01999a5b82ac	___ está el baño más cercano	ativo
 a066-x2	66	escolha	66:1	1	h2:30309b1bed86	como se pergunta quanto custa	ativo
 a066-x3	66	ordem	66:2	1	h2:d2f73d6ed23b	dónde está el baño más cercano	ativo
-a066-x4	66	erro	66:3	1	h2:b67fd08e95ac	como te llamas	ativo
+a066-x4	66	erro	66:3	1	h2:b67fd08e95ac	como te llamas	removida
 a066-x5	66	traduzir	66:4	1	h2:668af27dfd81	que horas são	ativo
 a066-x6	66	ditado	66:5	1	h2:cdc4b7427add	a qué hora sale el vuelo a madrid	ativo
+a066-x7	66	erro		1	h2:2d7deec850d2	que hora es	ativo
 a067-x1	67	lacuna	67:0	1	h2:5722e0ddbe8c	escribo con un ___ azul	ativo
 a067-x2	67	escolha	67:1	1	h2:b31f341ecdaa	como se chama a borracha em espanhol	ativo
 a067-x3	67	ordem	67:2	1	h2:c94fa3e22129	la profesora escribe en la pizarra	ativo
@@ -408,7 +410,7 @@ a068-x2	68	escolha	68:1	1	h2:68b595b9c497	o que significa suspender na espanha	a
 a068-x3	68	ordem	68:2	1	h2:eaa87f2bbc7f	mañana tengo un examen de matemáticas	ativo
 a068-x4	68	erro	68:3	1	h2:b6b0e0a2223d	estudio una carrera en el colegio	ativo
 a068-x5	68	traduzir	68:4	1	h2:caa5d30ae33a	passei na prova	ativo
-a068-x6	68	ditado	68:5	1	h2:b598e8e7b312	mi hermano suspendió el examen de inglés	ativo
+a068-x6	68	ditado	68:5	2	h2:d036df362921	mi hermano suspendió el examen de historia	ativo
 a069-x1	69	lacuna	69:0	1	h2:7d0e87d4e2b1	mi ___ tiene la pantalla rota	ativo
 a069-x2	69	escolha	69:1	1	h2:6ff40ccd3388	como se diz mouse na espanha	ativo
 a069-x3	69	ordem	69:2	1	h2:d333bbb485e1	necesito un ratón nuevo para el trabajo	ativo
@@ -475,7 +477,7 @@ a079-x3	79	ordem	79:2	1	h2:39cf26e9bbc8	tengo fiebre y tos desde ayer	ativo
 a079-x4	79	erro	79:3	1	h2:971bfc016d55	me duele los pies	ativo
 a079-x5	79	traduzir	79:4	1	h2:6de9cb46646d	estou com febre	ativo
 a079-x6	79	ditado	79:5	1	h2:7d625adc9381	voy al centro de salud para pedir cita	ativo
-a080-x1	80	lacuna	80:0	1	h2:76fb0b8b691b	los fines de semana ___ con mis amigos	ativo
+a080-x1	80	lacuna	80:0	2	h2:37febd5adb29	los fines de semana ___ con mis amigos	ativo
 a080-x2	80	escolha	80:1	1	h2:13dd041cd923	o que significa quedamos mañana na espanha	ativo
 a080-x3	80	ordem	80:2	1	h2:61a57fed7fc1	los fines de semana quedo con mis amigos	ativo
 a080-x4	80	erro	80:3	1	h2:198c1b7be09b	me gusta cocino	ativo
@@ -585,7 +587,7 @@ a097-x3	97	ordem	97:2	1	h2:de577e6b9878	ese tío es muy simpático	ativo
 a097-x4	97	erro	97:3	1	h2:68166bcb754b	esa película es muy guaya	ativo
 a097-x5	97	traduzir	97:4	1	h2:7b8940088cfb	vou pegar o ônibus	ativo
 a097-x6	97	ditado	97:5	1	h2:33327e13ca73	esta película es muy guay	ativo
-a098-x1	98	lacuna	98:0	1	h2:b27f029a17b1	___ te apetece un café	ativo
+a098-x1	98	lacuna	98:0	2	h2:eaace2e0caaa	___ apetece un café	ativo
 a098-x2	98	escolha	98:1	1	h2:d2f24a5e1600	como se diz estou com vontade	ativo
 a098-x3	98	ordem	98:2	1	h2:85eb468d7590	bueno a ver te apetece un café	ativo
 a098-x4	98	erro	98:3	1	h2:a83a38ac3e9e	tú apetece un café	ativo
@@ -643,7 +645,7 @@ a107-x1	107	lacuna	107:0	1	h2:56ed567c8fb5	cuando ___ te llamaré	ativo
 a107-x2	107	escolha	107:1	1	h2:6a599db01593	qual frase usa corretamente hasta que no futuro	ativo
 a107-x3	107	ordem	107:2	1	h2:0608981ea13e	cuando llego al auditorio siempre saludo	ativo
 a107-x4	107	erro	107:3	1	h2:8c08202cabde	cuando llego mañana te llamo	ativo
-a107-x5	107	traduzir	107:4	1	h2:c43164d78e2e	antes que comece	ativo
+a107-x5	107	traduzir	107:4	2	h2:ad5fb0833e6c	antes que ele comece	ativo
 a107-x6	107	ditado	107:5	1	h2:44bc758c30c1	antes de que empiece apaga el móvil	ativo
 a108-x1	108	lacuna	108:0	1	h2:ad33a809f074	busco un lugar donde ___ trabajar	ativo
 a108-x2	108	escolha	108:1	1	h2:c5f52547172d	qual frase tem lugar conhecido	ativo

@@ -1,7 +1,7 @@
-# Palácio do Inglês
+# Palácio do Espanhol
 
-Site estático e interativo para aprender inglês com vídeos do YouTube e o **Método de Loci** (Palácio da Memória).
-O percurso original organiza 264 aulas em 53 dias de até cinco aulas. Com **Meu plano**, você define o ritmo. Cada aula fica ancorada em um ponto fixo do cômodo.
+Site estático e interativo para aprender espanhol da Espanha com vídeos do YouTube e o **Método de Loci** (Palácio da Memória).
+O percurso organiza 123 aulas em 25 dias, com até cinco aulas por dia, distribuídas em 8 ambientes. Com **Meu plano**, você define o ritmo. Cada aula fica ancorada em um ponto fixo do cômodo.
 
 | Ponto | Móvel | O que ancora |
 |---|---|---|
@@ -19,7 +19,7 @@ Na seção **Prompts** (`#prompts`) o app gera, a partir do que você já estudo
 
 ## Corrigir uma frase
 
-Em **Sua frase**, escolha **Verificar resposta**. O app confere padrões conhecidos no próprio navegador. Nas aulas 1 a 6 há regras específicas da tarefa. Na aula 1, por exemplo, a verificação procura uma declaração negativa com *he* ou *she*, *doesn’t* e verbo na forma base. Se houver erro, revise a orientação e tente outra vez. O app registra quando você usou ajuda.
+Em **Sua frase**, escolha **Verificar resposta**. As regras locais de verificação em inglês foram removidas: o navegador não julga mais o espanhol ([ADR 0032](docs/adr/0032-origem-do-palacio-do-espanhol.md)). Por enquanto, use a análise externa (IA) ou **Continuar sem avaliação**. O app registra quando você usou ajuda.
 
 Para frases fora dos padrões conhecidos, escolha a análise externa ou **Continuar sem avaliação**. Você pode seguir para a fala sem registrar acerto. Veja a [ADR 0028](docs/adr/0028-motor-local-correcao.md).
 
@@ -78,18 +78,18 @@ assets/vendor/ts-fsrs-6.0.1/  biblioteca FSRS copiada (MIT), com licenças e ori
 conteudo/ids-questoes.tsv     IDs permanentes de exercícios e pausas (gerado e mantido pelo build)
 docs/adr/                     decisões de arquitetura
 tests/                        testes: unit (Node), conteudo (Python), navegador (Playwright)
-data/curso.json               curso completo gerado (264 aulas) — não edite à mão
+data/curso.json               curso completo gerado (123 aulas) — não edite à mão
 conteudo/semana-01..08.txt    conteúdo das aulas, uma semana por arquivo
-planilha/                     planilha original das 264 aulas (links, ambientes, transcrições)
+planilha/                     planilha original das 123 aulas (links, ambientes, transcrições)
 scripts/build_curso.py        junta planilha + conteúdo e valida tudo → data/curso.json
 scripts/baixar-legendas.sh    baixa as legendas dos vídeos com yt-dlp
 ```
 
 ## O curso
 
-- **53 dias, 8 ambientes**, 5 aulas por dia (o Dia 53 tem 4). Cada semana é um ambiente do palácio, com seus 5 pontos: Sua Casa, Comércio da Rua, Escritório, Restaurante, Aeroporto, Clínica, Centro da Cidade e Auditório.
+- **25 dias, 8 ambientes**, 5 aulas por dia (o dia 25 tem 3). Cada semana é um ambiente do palácio, com seus 5 pontos: Sua Casa, Comércio da Rua, Escritório, Restaurante, Aeroporto, Clínica, Centro da Cidade e Auditório.
 - **10 exercícios por aula**: 6 da própria aula (lacuna, múltipla escolha, montar a frase, achar o erro, traduzir e ditado) e 4 de revisão (uma pergunta sobre a cena do palácio e 3 exercícios de aulas anteriores, priorizando os que você errou). O que você erra volta no fim da rodada.
-- **Aulas 1 a 10** usam os exemplos da transcrição do vídeo (Coluna K da planilha). **Aulas 11 a 264** foram escritas a partir do tema da aula, porque a planilha não tem transcrição para elas.
+- **Aulas 1 a 5** usam os exemplos da transcrição do vídeo (Coluna K da planilha). **Aulas 6 a 123** foram escritas a partir do tema da aula, porque a planilha não tem transcrição para elas.
 
 ## Editar ou adicionar conteúdo
 
@@ -112,10 +112,10 @@ F: tarefa da frase própria
 Depois de editar, gere o curso de novo (o script para com uma mensagem clara se algo estiver mal formado):
 
 ```bash
-python3 scripts/build_curso.py planilha/plano_estudos_ingles_264_aulas.csv
+python3 scripts/build_curso.py planilha/plano_estudos_espanhol_123_aulas.csv
 ```
 
-Para deixar os exercícios fiéis aos vídeos, rode `./scripts/baixar-legendas.sh` (precisa de `yt-dlp` e `jq`) e use as legendas para reescrever os exemplos das aulas.
+O `scripts/baixar-legendas.sh` ainda baixa legendas em inglês (herança do Palácio do Inglês). Não o use para o espanhol sem adaptar.
 
 ## Como a correção funciona
 
