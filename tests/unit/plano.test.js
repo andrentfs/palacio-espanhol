@@ -41,7 +41,7 @@ test('retomada, velocidade, fila parcial e etapas liberadas',()=>{
   assert.equal(A.retomar(s,326),0);
   assert.equal(montar(p,{1:s}).semana[0].itens[0].etapa,2);
   s.status='concluido';
-  assert.equal(montar(p,{1:s}).semana[0].itens[0].id,2);
+  assert.equal(montar(p,{1:s}).semana[0].itens[0].id,aulas[1].id);
 });
 
 test('vídeo longo atravessa pausas e dias, sem adiantar exercícios nem duplicar minutos',()=>{

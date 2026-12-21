@@ -1,197 +1,285 @@
-// Ambiente 5 — Aeroporto, Hotel e Viagens: Portão de embarque, Poltrona do avião, Balcão do check-in, Painel de voos, Janela do quarto de hotel
-// Aulas 61 a 75 (dias 13 a 15). Espanhol da Espanha. Sem pausas no vídeo (Q) por enquanto.
+// Ambiente 5 — Aeroporto, Hotel e Viagens. Aulas 76 a 95. Espanhol da Espanha.
+// O número depois de # é o id permanente da aula (conteudo/ids-aulas.tsv), não a posição no curso.
 
-# 61
-C: No portão de embarque, uma esteira transporta palavras longas que encolhem ao passar sob o arco de segurança: bueno vira buen, malo vira mal, grande vira gran, primero vira primer, alguno vira algún. Elas só encolhem quando vêm antes de um substantivo masculino singular.
-A: Arco de segurança = antes do substantivo masculino ; Bueno, malo, primero, tercero = perdem a última sílaba ; Grande vira gran antes de substantivo
-R: bueno, malo = buen, mal (antes de substantivo masculino singular: un buen viaje, un mal día) ; primero, tercero = primer, tercer (el primer vuelo) ; uno, alguno, ninguno = un, algún, ningún (algún problema) ; grande = gran (antes de singular: un gran hotel) ; santo = san (San Pedro), exceto Santo Tomás, Santo Domingo
-P: buen = BUÊN ; mal = MAL ; primer = pri-MÊR ; gran = GRAN
-X: Que tengas un buen viaje. | Fue un mal día en el aeropuerto. | Es el primer vuelo de la mañana. | Madrid es una gran ciudad.
-Y: Que você tenha uma boa viagem. | Foi um dia ruim no aeroporto. | É o primeiro voo da manhã. | Madri é uma grande cidade.
-L: Que tengas un ___ viaje. [bom] = buen | Bueno vira buen antes de substantivo masculino: buen viaje. | Que você tenha uma boa viagem.
-M: Qual é a forma correta? {Un buen vuelo*/Un bueno vuelo/Un buena vuelo} | Bueno + substantivo masculino singular = buen.
-E: Es el primero vuelo del día. => Es el primer vuelo del día. | Primero vira primer antes de substantivo masculino. | É o primeiro voo do dia.
-T: Foi um mau dia. => Fue un mal día. | Malo vira mal antes de masculino singular.
-F: Escreva cinco frases com buen, mal, gran, primer e algún, todas sobre uma viagem.
+// Aula 76: Objeto directo e indirecto juntos
+# 88
+C: No portão de embarque, duas mãos entregam coisas: uma entrega «me lo das» (você me dá isso), a outra responde «te lo doy». Quando duas partículas de pronome aparecem, o pronome do OBJETO INDIRETO vem primeiro (me, te, se), e o do DIRETO depois (lo, la, los, las): «Me lo das». Com le ou les + lo vira «se lo».
+A: Primeiro quem recebe = me, te, se ; Depois a coisa = lo, la, los, las ; Le + lo = se lo
+R: ordem = pronome indireto + pronome direto (me lo das) ; me lo, te lo, se lo = me o, te o, lhe o ; nos lo, os lo, se lo = nos o, vos o, lhes o ; le ou les + lo = se lo (nunca le lo) ; no imperativo e no infinitivo os pronomes se juntam ao verbo (dámelo, dímelo)
+P: me lo das = me lo DAS ; se lo digo = se lo DÍ-go ; dámelo = DÁ-me-lo ; dímelo = DÍ-me-lo
+X: ¿Me das la toalla? Sí, te la doy. | Se lo digo mañana al médico. | Dímelo ahora, por favor. | Nos lo envían por correo electrónico.
+Y: Você me dá a toalha? Sim, eu a dou a você. | Eu o digo amanhã ao médico. | Diga-me isso agora, por favor. | Eles nos enviam isso por e-mail.
+L: Se ___ digo mañana al médico. [o] = lo | Se lo = lhe o. | Digo-lhe isso amanhã ao médico.
+M: Como se diz «dá-me isso»? {Dámelo*/Dálome/Medalo} | No imperativo os pronomes grudam: dámelo.
+E: Le lo digo mañana. => Se lo digo mañana. | Le + lo vira se lo. | Digo-lhe isso amanhã.
+T: Eu te dou isso amanhã. => Te lo doy mañana. | Te lo: te + lo.
+F: Escreva cinco frases com dois pronomes (me lo, te la, se lo, nos las), cada uma sobre algo que você dá.
 
-# 62
-C: Na poltrona do avião, duas balanças comparam bagagens: «más pesada que» (mais pesada que) e «menos pesada que» (menos pesada que). Um par de malas iguais usa «tan... como» (tão... quanto). E uma mala mágica quebra a regra: «mejor» (melhor) e «peor» (pior) não usam más.
-A: Más... que e menos... que = mais e menos ; Tan... como = igual ; Mejor e peor = irregulares
-R: más + adjetivo + que = mais... que (más caro que) ; menos + adjetivo + que = menos... que (menos rápido que) ; tan + adjetivo + como = tão... quanto (tan alto como) ; tanto, tanta + substantivo + como = tanto... quanto (tanto dinero como) ; mejor, peor = melhor, pior (sem más) ; mayor, menor = mais velho, mais novo
-P: más que = MÁS ke ; tan como = TAN KÔ-mo ; mejor = me-RRÔR ; peor = pe-ÔR
-X: Este vuelo es más barato que el otro. | Mi maleta es menos grande que la tuya. | El hotel es tan cómodo como el apartamento. | Este asiento es mejor que aquel.
-Y: Este voo é mais barato que o outro. | Minha mala é menos grande que a sua. | O hotel é tão confortável quanto o apartamento. | Este assento é melhor que aquele.
-L: Este vuelo es ___ barato que el otro. [mais] = más | Más + adjetivo + que. | Este voo é mais barato que o outro.
-M: Como se diz «melhor» em espanhol? {Mejor*/Más bueno/Más mejor} | Mejor é a forma irregular de bueno. Não se diz «más mejor».
-E: Este hotel es más mejor que el otro. => Este hotel es mejor que el otro. | Mejor já é comparativo. Não leva más. | Este hotel é melhor que o outro.
-T: Meu voo é mais longo que o seu. => Mi vuelo es más largo que el tuyo. | Más largo que... Tuyo = seu (de você).
-F: Compare, em voz alta, dois lugares que você conhece usando más, menos, tan y mejor.
+// Aula 77: Los posesivos tónicos
+# 89
+C: Na poltrona do avião, um chaveiro com formas longas descansa depois do substantivo: mío, tuyo, suyo, nuestro, vuestro, suyo. Diferente de mi e tu, que vêm antes, estes vêm depois ou no lugar do substantivo: «un amigo mío», «el libro es mío», «¿es tuyo?». Eles concordam com a coisa possuída.
+A: Mío, tuyo, suyo = depois do substantivo ; Nuestro, vuestro = também no lugar do substantivo ; Concordam com a coisa = mía, mías, tuyos
+R: mío, tuyo, suyo = meu, teu, seu (depois do substantivo ou no lugar dele) ; nuestro, vuestro = nosso, vosso ; concordam com a coisa: mío, mía, míos, mías ; el mío, la tuya, los suyos = o meu, a tua, os dele (com artigo, no lugar do substantivo) ; un amigo mío = um amigo meu
+P: mío = MÍ-o ; tuya = TÚ-ya ; suyos = SÚ-yos ; vuestras = BUÊS-tras
+X: Este abrigo es mío, no tuyo. | Un amigo mío es médico. | ¿Estas pastillas son tuyas? | Nuestra casa es más grande que la vuestra.
+Y: Este casaco é meu, não seu. | Um amigo meu é médico. | Estes comprimidos são seus? | Nossa casa é maior que a de vocês.
+L: Este abrigo es ___, no tuyo. [meu] = mío | Mío concorda com abrigo: masculino singular. | Este casaco é meu, não seu.
+M: Qual frase está correta? {Un amigo mío*/Un mi amigo/Un amigo de mí} | Depois do substantivo se usa mío: un amigo mío.
+E: Este abrigo es mi. => Este abrigo es mío. | Sozinho depois de ser se usa a forma longa: mío. | Este casaco é meu.
+T: Aquele casaco é meu. => Ese abrigo es mío. / Aquel abrigo es mío. | Mío = meu, forma longa.
+F: Escreva cinco frases com formas longas (mío, tuya, suyos, nuestro, vuestras) sobre coisas que estão perto de você.
 
-# 63
-C: No balcão do check-in, uma maleta passeia por vários lugares: está encima de la mesa, debajo de la silla, al lado de la puerta, delante del mostrador, detrás de la cola, entre dos viajeros, cerca de la salida, lejos del control. Cada preposição de lugar é uma carimbada em uma etiqueta da mala.
-A: Encima e debajo = em cima e embaixo ; Delante, detrás, al lado = frente, trás, ao lado ; Cerca, lejos, entre = perto, longe, entre
-R: en = em, dentro de (en la mesa, en el avión) ; encima de, debajo de = em cima de, embaixo de ; delante de, detrás de = na frente de, atrás de ; al lado de = ao lado de ; entre = entre (entre dos personas) ; cerca de, lejos de = perto de, longe de ; enfrente de = em frente a
-P: encima = en-THÍ-ma ; debajo = de-BÁ-rro ; detrás = de-TRÁS ; enfrente = en-FREN-te
-X: Mi maleta está encima de la mesa. | El control de seguridad está al lado de la puerta. | La salida está enfrente del mostrador. | Hay una cafetería cerca del embarque.
-Y: Minha mala está em cima da mesa. | O controle de segurança fica ao lado da porta. | A saída fica em frente ao balcão. | Há uma cafeteria perto do embarque.
-L: Mi maleta está ___ de la mesa. [embaixo] = debajo | Debajo de = embaixo de. | Minha mala está embaixo da mesa.
-M: Como se diz «ao lado de»? {Al lado de*/A lado de/Al lado} | Al lado de + substantivo.
-E: El control está al lado la puerta. => El control está al lado de la puerta. | Falta o de: al lado de la puerta. | O controle fica ao lado da porta.
-T: Há uma cafeteria perto do portão. => Hay una cafetería cerca del embarque. | Cerca de + el = cerca del.
-F: Descreva o lugar onde você está, usando seis preposições de lugar.
+// Aula 78: POR vs PARA
+# 90
+C: No balcão do check-in, uma seta mostra «para» (destino, prazo, finalidade) e outra mostra «por» (causa, meio, troca, trajeto, duração). Quem treina «para» ficar forte; quem sai «por» razão de saúde. Quem paga «por» dez euros; quem chega «para» as nove. O balcão mostra dois caminhos e um só sentido por vez.
+A: Para = destino, prazo, finalidade ; Por = causa, meio, troca, trajeto ; Dois caminhos = para onde, por quê
+R: para = destino (voy para Madrid) ; para = finalidade (estudio para aprender) ; para = prazo (para mañana) ; por = causa (lo hago por ti) ; por = meio (por teléfono) ; por = troca (pago diez euros por la clase) ; por = trajeto (paso por el parque)
+P: para = PÁ-ra ; por = POR ; por qué = por KÊ ; para qué = PÁ-ra KÊ
+X: Estudio español para viajar a Madrid. | Pago veinte euros por la clase de yoga. | Paso por el parque todos los días. | Esta receta es para mañana.
+Y: Estudo espanhol para viajar a Madri. | Pago vinte euros pela aula de yoga. | Passo pelo parque todos os dias. | Esta receita é para amanhã.
+L: Estudio español ___ viajar a Madrid. [para] = para | Para + infinitivo = finalidade. | Estudo espanhol para viajar a Madri.
+M: Qual preposição indica troca de dinheiro? {Por*/Para/A} | Pago diez euros por la clase.
+E: Pago veinte euros para la clase. => Pago veinte euros por la clase. | Troca ou preço usa por. | Pago vinte euros pela aula.
+T: Eu estudo para aprender. => Estudio para aprender. | Para + infinitivo = finalidade.
+F: Escreva três frases com para e três com por sobre sua rotina, mostrando a diferença.
 
-# 64
-C: No painel de voos, um relógio mostra a hora (a las ocho), o mês (en mayo), o ano (en 2026), o tempo que dura (durante tres horas) e o ponto de partida (desde las seis, hasta las nueve). As preposições de tempo se alinham como horários.
-A: A las ocho = horas ; En mayo e en 2026 = meses e anos ; Desde e hasta = ponto inicial e final
-R: a + hora = às (a las ocho) ; en + mês, ano, estação = em (en mayo, en 2026, en verano) ; por la mañana, por la tarde, por la noche = de manhã, de tarde, à noite ; desde = desde (desde las seis) ; hasta = até (hasta las nueve) ; durante = durante (durante el vuelo) ; de... a... = de... a... (de lunes a viernes)
-P: desde = DES-de ; hasta = ÁS-ta ; durante = du-RAN-te ; por la tarde = por la TAR-de
-X: El vuelo sale a las ocho de la mañana. | Viajo a España en mayo. | Trabajo desde las nueve hasta las cinco. | Duermo durante el vuelo.
-Y: O voo sai às oito da manhã. | Viajo para a Espanha em maio. | Trabalho das nove às cinco. | Durmo durante o voo.
-L: El vuelo sale ___ las ocho. [às] = a | A + hora: a las ocho. | O voo sai às oito.
-M: Como se diz «em maio»? {En mayo*/A mayo/De mayo} | Meses usam en: en mayo.
-E: Viajo en las ocho. => Viajo a las ocho. | Horas usam a: a las ocho. | Viajo às oito.
-T: Eu viajo em junho. => Viajo en junio. | En + mês.
-F: Diga em voz alta seu horário de trabalho ou estudo, de segunda a sexta, usando a, de... a, desde e hasta.
+// Aula 79: Otros usos de SER y ESTAR
+# 16
+C: No painel de voos, a placa «ESTAR» mostra um mapa com um alfinete: é onde as coisas estão (el pan está en la mesa). Embaixo, uma carinha muda de humor a cada minuto: contente, cansado, ocupado. Estar é lugar e estado do momento, e por isso o alfinete e a carinha nunca ficam parados.
+A: Alfinete no mapa = lugar (está en) ; Carinha que muda = estado temporário ; Placa com seis formas = estoy, estás, está, estamos, estáis, están
+R: estoy, estás, está = eu estou, tu estás, ele está ; estamos, estáis, están = nós estamos, vocês estais, eles estão ; estar = lugar (está en Madrid, estoy en casa) ; estar = estado temporário (estoy cansado, está contento) ; estar + gerúndio = ação em curso (estoy comiendo)
+P: estoy = es-TÓI ; estás = es-TÁS ; estamos = es-TÁ-mos ; estáis = es-TÁIS
+X: Estoy en la panadería con mi madre. | El pan está en la mesa. | Estamos muy contentos hoy. | ¿Dónde estáis vosotros ahora?
+Y: Estou na padaria com minha mãe. | O pão está na mesa. | Estamos muito contentes hoje. | Onde vocês estão agora?
+L: El pan ___ en la mesa. [está] = está | Para localização se usa estar: el pan está en la mesa. | O pão está na mesa.
+M: Qual verbo se usa para dizer onde você está? {Estar*/Ser/Tener} | Localização pede estar: estoy en casa.
+E: Yo soy en la panadería. => Yo estoy en la panadería. / Estoy en la panadería. | Para dizer onde se está usa-se estar, não ser. | Eu estou na padaria.
+T: Nós estamos muito contentes. => Estamos muy contentos. / Nosotros estamos muy contentos. | Estamos = nós estamos. O adjetivo concorda: contentos.
+F: Diga em voz alta onde você está agora e como você se sente, usando estoy.
 
-# 65
-C: Na janela do quarto de hotel, cinco preposições pequenas se penduram nas cortinas, cada uma com um uso especial: de (posse e origem), con (junto de), sin (sem), para (finalidade) e a (direção e o «a pessoal»). Quem abre a cortina vê um exemplo de cada.
-A: De = posse, origem, material ; Con e sin = com e sem ; A pessoal = antes de pessoa direta
-R: de = de (posse, origem, material: el libro de Ana, soy de Brasil, de madera) ; con = com (con mi amigo) ; sin = sem (sin azúcar) ; para = para, finalidade (para viajar) ; a = para, direção (voy a Madrid) ; a pessoal = a + pessoa como objeto direto (veo a Ana)
-P: sin = SIN ; con = KON ; para = PÁ-ra ; a = A
-X: El hotel es de mi tío. | Quiero un café sin azúcar. | Voy a Madrid con mi hermana. | Veo a mi madre en la puerta.
-Y: O hotel é do meu tio. | Quero um café sem açúcar. | Vou a Madri com minha irmã. | Vejo a minha mãe na porta.
-L: Quiero un café ___ azúcar. [sem] = sin | Sin = sem. | Quero um café sem açúcar.
-M: Qual frase usa o «a pessoal» corretamente? {Veo a mi madre*/Veo mi madre/Veo de mi madre} | Antes de pessoa que é objeto direto se usa a: veo a mi madre.
-E: Veo mi hermano en la puerta. => Veo a mi hermano en la puerta. | Falta o a pessoal antes de pessoa. | Vejo meu irmão na porta.
-T: Eu vou a Madri com minha irmã. => Voy a Madrid con mi hermana. | Con = com; a = direção.
-F: Escreva cinco frases, cada uma com uma das cinco preposições da aula.
+// Aula 80: El género de las cosas
+# 128
+C: Na janela do quarto de hotel, duas malas recolhem as palavras pelo final. A mala azul (el) engole as que terminam em -or, -aje e -an: el amor, el viaje, el pan. A mala rosa (la) engole -ción, -dad e -umbre: la canción, la ciudad, la costumbre. O «viaje» sempre tenta pular para a mala errada.
+A: Mala azul = -or, -aje, -an (el) ; Mala rosa = -ción, -dad, -umbre (la) ; Viaje na mala azul = el viaje
+R: masculino = -o, -or, -aje, -an (el piano, el dolor, el viaje, el pan) ; feminino = -a, -ción, -sión, -dad, -tad, -tud, -umbre, -ez (la canción, la amistad, la costumbre) ; números, cores e dias = masculinos (el dos, el rojo, el lunes) ; letras = femininas (la eñe) ; exceções = la flor, el corazón, la mano, el día, el problema
+P: viaje = bi-Á-rre ; costumbre = kos-TÚM-bre ; amistad = a-mis-TÁD ; corazón = ko-ra-THÓN
+X: El viaje a España fue increíble. | La costumbre de cenar tarde es española. | El color de la pared es bonito. | Me duele el corazón.
+Y: A viagem à Espanha foi incrível. | O costume de jantar tarde é espanhol. | A cor da parede é bonita. | Meu coração dói.
+L: ___ viaje fue muy largo. [a] = El | Palavras em -aje são masculinas em espanhol: el viaje. | A viagem foi muito longa.
+M: Qual palavra é feminina em espanhol? {Costumbre*/Viaje/Color} | As palavras em -umbre são femininas: la costumbre.
+E: Me gusta la color verde. => Me gusta el color verde. | Color e os nomes de cores são masculinos. | Eu gosto da cor verde.
+T: A mensagem é curta. => El mensaje es corto. | Mensaje termina em -aje: masculino, e o adjetivo concorda.
+F: Liste dois exemplos de cada final (-ción, -dad, -aje, -or) com o artigo certo e leia em voz alta.
 
-# 66
-C: No balcão do check-in, uma pilha de cartões traz as 50 perguntas mais comuns do dia a dia. Em cada cartão, uma pergunta cabe numa linha: ¿Cómo te llamas?, ¿De dónde eres?, ¿Qué hora es?, ¿Dónde está el baño?, ¿Cuánto cuesta?, ¿Puedes ayudarme? O balcão responde com respostas curtas.
-A: Cartões = perguntas comuns ; Respostas curtas = frases prontas ; Escuta ativa = pegar a pergunta antes de traduzir
-R: ¿cómo te llamas? = como você se chama? ; ¿de dónde eres? = de onde você é? ; ¿qué hora es? = que horas são? ; ¿dónde está el baño? = onde fica o banheiro? ; ¿cuánto cuesta? = quanto custa? ; ¿puedes ayudarme? = você pode me ajudar? ; ¿qué significa...? = o que significa...?
-P: ¿puedes ayudarme? = PUÊ-des a-yu-DÁR-me ; ¿qué significa? = ke sig-ni-FÍ-ka ; ¿dónde está? = DÓN-de es-TÁ ; ¿cuánto? = KUÁN-to
-X: ¿Puedes ayudarme con la maleta, por favor? | ¿Dónde está el baño más cercano? | ¿Qué significa esta palabra en español? | ¿A qué hora sale el vuelo a Madrid?
-Y: Você pode me ajudar com a mala, por favor? | Onde fica o banheiro mais próximo? | O que significa esta palavra em espanhol? | A que horas sai o voo para Madri?
-L: ¿___ está el baño más cercano? [onde] = Dónde | Dónde leva acento: ¿dónde está? | Onde fica o banheiro mais próximo?
-M: Como se pergunta «quanto custa»? {¿Cuánto cuesta?*/¿Cuándo cuesta?/¿Qué cuesta?} | Cuánto = quanto. Cuándo = quando.
-E: ¿Que hora es? => ¿Qué hora es? | Em perguntas, qué leva acento. | Que horas são?
-T: Que horas são? => ¿Qué hora es? | Hora é singular e feminino em espanhol: ¿qué hora es?
-F: Grave sua voz fazendo dez perguntas da aula a um amigo imaginário e responda cada uma.
+// Aula 81: El género de personas y animales I
+# 129
+C: No portão de embarque, os passageiros mostram o cartão para o artigo. O médico troca o -o por -a e vira la médica; o professor ganha um -a e vira la profesora; o dentista não muda nada, só o artigo: el dentista, la dentista. E um casal chega com nomes bem diferentes: el hombre e la mujer.
+A: Médico, médica = troca o -o por -a ; Profesor, profesora = ganha um -a ; El, la dentista = só o artigo muda
+R: -o → -a = el gato, la gata; el médico, la médica ; -or, -n, -s + a = el profesor, la profesora; el bailarín, la bailarina ; -ista, -ante = iguais (el, la ciclista; el, la cantante) ; pares diferentes = el hombre, la mujer; el padre, la madre ; um gênero só = la persona, la víctima (valem para homem e mulher)
+P: mujer = mu-RRÉR ; hombre = ÔM-bre ; dentista = den-TÍS-ta ; bailarina = bai-la-RÍ-na
+X: La doctora habla con el paciente. | Mi hermana es una cantante famosa. | El dentista y la dentista trabajan juntos. | Ese hombre es una buena persona.
+Y: A doutora fala com o paciente. | Minha irmã é uma cantora famosa. | O dentista e a dentista trabalham juntos. | Esse homem é uma boa pessoa.
+L: Ana es ___ dentista muy buena. [uma] = una | Dentista não muda; quem mostra o gênero é o artigo. | Ana é uma dentista muito boa.
+M: Qual é o feminino de «profesor»? {Profesora*/Profesoresa/La profesor} | As palavras em -or ganham -a.
+E: Carlos es un buen persona. => Carlos es una buena persona. | Persona é sempre feminino, mesmo falando de um homem. | Carlos é uma boa pessoa.
+T: A mulher é cantora. => La mujer es cantante. | Cantante serve para os dois sexos.
+F: Diga a profissão de cinco pessoas da sua família, com el ou la.
 
-# 67
-C: Na poltrona do avião, uma sala de aula em miniatura aparece na bandeja: la pizarra (lousa), el bolígrafo (caneta), el cuaderno (caderno), la mochila (mochila), el libro (livro), el lápiz (lápis), la goma (borracha), la regla (régua). Cada item tem um lugar e uma etiqueta.
-A: Pizarra e libro = lousa e livro ; Bolígrafo e lápiz = caneta e lápis ; Mochila e cuaderno = mochila e caderno
-R: la pizarra = a lousa ; el bolígrafo = a caneta ; el cuaderno = o caderno ; la mochila = a mochila ; el libro = o livro ; el lápiz = o lápis ; la goma = a borracha ; la regla = a régua
-P: bolígrafo = bo-LÍ-gra-fo ; cuaderno = kua-DÊR-no ; mochila = mo-TCHÍ-la ; goma = GÔ-ma
-X: Escribo con un bolígrafo azul. | La profesora escribe en la pizarra. | Mi mochila está llena de libros. | Necesito una goma para borrar esto.
-Y: Escrevo com uma caneta azul. | A professora escreve na lousa. | Minha mochila está cheia de livros. | Preciso de uma borracha para apagar isto.
-L: Escribo con un ___ azul. [caneta] = bolígrafo | Bolígrafo é a caneta esferográfica. | Escrevo com uma caneta azul.
-M: Como se chama a «borracha» em espanhol? {La goma*/El goma/La goma de goma} | La goma = a borracha de apagar.
-E: La profesor escribe en la pizarra. => La profesora escribe en la pizarra. | Professora é feminino: la profesora. | A professora escreve na lousa.
-T: Preciso de um caderno. => Necesito un cuaderno. | Cuaderno é masculino.
-F: Faça uma lista, em espanhol, do que está na sua mochila ou bolsa agora.
+// Aula 82: Cuándo escribir LL - Y (yeísmo)
+# 6
+C: Na poltrona do avião, uma chave (llave) e uma chuva (lluvia) fazem o mesmo som que a letra Y: para a maioria dos espanhóis, LL e Y soam iguais, algo entre «i» e um «dj» curtinho. Na rua (calle), um frango (pollo) canta «yo».
+A: Llave e lluvia = LL soa como Y ; Calle e pollo = mesmo som, no meio da palavra ; Yo e playa = Y no início ou no meio
+R: ll = na maior parte da Espanha soa como y (llave, lluvia, calle) ; y no início ou no meio = mesmo som (yo, playa, mayo) ; y sozinha = som de i, e significa «e» (tú y yo) ; y no fim da palavra = som de i (hoy, estoy) ; LH do português (filho) = não é o som da maioria
+P: llave = YÁ-be ; calle = KÁ-ye ; pollo = PÓ-yo ; yo = YÔ
+X: La llave está en la calle. | Hoy llueve en la playa. | Yo como pollo en mayo. | Ella se llama Guillermina.
+Y: A chave está na rua. | Hoje chove na praia. | Eu como frango em maio. | Ela se chama Guillermina.
+L: Hoy ___ mucho en la calle. [chove] = llueve | Llueve se escreve com ll e soa YUÊ-be. | Hoje chove muito na rua.
+M: Como soa o «ll» na maior parte da Espanha? {Como o y*/Como o LH de «filho»/Como o L de «lua»} | Isso se chama yeísmo: ll e y soam iguais para a maioria dos falantes.
+E: La yave está en la mesa. => La llave está en la mesa. | Chave se escreve llave, com ll, mesmo soando como y. | A chave está na mesa.
+T: A chave está na rua. => La llave está en la calle. | Chave = llave; rua = calle (os dois com ll).
+F: Escreva três frases curtas com llave, calle e pollo e leia em voz alta.
 
-# 68
-C: No portão de embarque, os viajantes carregam diplomas: el colegio (escola), el instituto (ensino médio), la universidad (universidade), la asignatura (matéria), el examen (prova), la carrera (curso universitário), la beca (bolsa) e la matrícula (inscrição). Quem passa na prova (aprobar) sobe o degrau; quem não passa (suspender) recebe o carimbo vermelho.
-A: Colegio, instituto, universidad = etapas ; Asignatura, examen, carrera = matéria, prova, curso ; Aprobar e suspender = passar e reprovar
-R: el colegio = a escola ; el instituto = o ensino médio ; la universidad = a universidade ; la asignatura = a matéria ; el examen = a prova ; la carrera = o curso universitário ; aprobar = passar (em uma prova) ; suspender = reprovar ; la beca = a bolsa de estudos
-P: asignatura = a-sig-na-TÚ-ra ; examen = ek-SÁ-men ; carrera = ka-RRÊ-ra ; suspender = sus-pen-DÊR
-X: Estudio una carrera en la universidad. | Mañana tengo un examen de matemáticas. | Aprobé todas las asignaturas este año. | Mi hermano suspendió el examen de historia.
-Y: Estudo um curso na universidade. | Amanhã tenho uma prova de matemática. | Passei em todas as matérias este ano. | Meu irmão reprovou na prova de história.
-L: Mañana tengo un ___ de matemáticas. [prova] = examen | Examen é a prova. | Amanhã tenho uma prova de matemática.
-M: O que significa «suspender» na Espanha? {Reprovar em uma prova*/Suspender uma aula/Adiar uma prova} | Suspender = reprovar. Aprobar = passar.
-E: Estudio una carrera en el colegio. => Estudio una carrera en la universidad. | Carrera é o curso superior, na universidad. | Estudo um curso na universidade.
-T: Passei na prova. => Aprobé el examen. | Aprobé = eu passei.
-F: Conte em voz alta sua trajetória de estudos: colegio, instituto e universidad, ou o equivalente que você viveu.
+// Aula 83: Verbo SOLER
+# 91
+C: No balcão do check-in, um relógio de sol tem um ponteiro que repete a mesma sombra todos os dias: soler + infinitivo. «Suelo tomar un café a las ocho» é «costumo tomar café às oito». O verbo muda o→ue (suelo, sueles, suele, solemos, soléis, suelen) e só existe no presente e no imperfecto.
+A: Soler = costumar ; Muda o→ue = suelo, sueles, suele ; Sempre + infinitivo = soler + infinitivo
+R: soler + infinitivo = costumar (suelo madrugar) ; presente = suelo, sueles, suele, solemos, soléis, suelen ; imperfecto = solía (de niño solía jugar en la calle) ; não se usa em outros tempos compostos ; equivale a normalmente, generalmente
+P: suelo = SUÊ-lo ; solemos = so-LÊ-mos ; solía = so-LÍ-a ; madrugar = ma-dru-GÁR
+X: Suelo tomar un café a las ocho. | Los domingos solemos comer en casa de mi abuela. | De niño solía jugar en la plaza. | ¿Sueles ir al banco por la mañana?
+Y: Costumo tomar um café às oito. | Aos domingos costumamos almoçar na casa da minha avó. | Quando criança, eu costumava brincar na praça. | Você costuma ir ao banco de manhã?
+L: ___ tomar un café a las ocho. [costumo] = Suelo | Soler muda o→ue: suelo. | Costumo tomar um café às oito.
+M: Qual é a forma de «nosotros» de soler? {Solemos*/Suelemos/Soliamos} | Nosotros e vosotros não mudam o radical: solemos, soléis.
+E: Yo solo ir al banco los lunes. => Yo suelo ir al banco los lunes. | Solo é «apenas»; soler muda o→ue. | Costumo ir ao banco às segundas.
+T: Você costuma comer em casa? => ¿Sueles comer en casa? | Soler + infinitivo.
+F: Escreva cinco hábitos seus com soler e diga em voz alta dois que você tinha na infância.
 
-# 69
-C: No balcão do check-in, uma mesa de escritório em miniatura espera ao lado do relógio de ponto: el ordenador (computador), la pantalla (tela), el teclado (teclado), el ratón (mouse), la impresora (impressora), el escritorio (mesa de trabalho), la carpeta (pasta), la grapadora (grampeador). Cada item pisca quando alguém diz o nome.
-A: Ordenador e pantalla = computador e tela ; Teclado e ratón = teclado e mouse ; Impresora e carpeta = impressora e pasta
-R: el ordenador = o computador (Espanha) ; la pantalla = a tela ; el teclado = o teclado ; el ratón = o mouse ; la impresora = a impressora ; el escritorio = a mesa de trabalho ; la carpeta = a pasta ; la grapadora = o grampeador
-P: ordenador = or-de-na-DÔR ; pantalla = pan-TÁ-ya ; ratón = rra-TÓN ; grapadora = gra-pa-DÓ-ra
-X: Mi ordenador tiene la pantalla rota. | Necesito un ratón nuevo para el trabajo. | La impresora no funciona hoy. | Guardo los documentos en una carpeta.
-Y: Meu computador está com a tela quebrada. | Preciso de um mouse novo para o trabalho. | A impressora não funciona hoje. | Guardo os documentos em uma pasta.
-L: Mi ___ tiene la pantalla rota. [computador] = ordenador | Na Espanha se diz ordenador. | Meu computador está com a tela quebrada.
-M: Como se diz «mouse» na Espanha? {Ratón*/Mouse/Ratero} | Ratón é o animal e o mouse do computador.
-E: Mi computadora no funciona. => Mi ordenador no funciona. | Na Espanha se diz ordenador, não computadora. | Meu computador não funciona.
-T: Preciso de um teclado novo. => Necesito un teclado nuevo. | Teclado é masculino.
-F: Descreva sua mesa de trabalho em voz alta, com cinco objetos e onde cada um está.
+// Aula 84: Significados de VOLVER
+# 92
+C: No painel de voos, uma moeda gira e volta: volver a + infinitivo. «Vuelvo a llamar» é «volto a ligar», isto é, repito a ação. Sozinho, volver (o→ue) é voltar: «Vuelvo a casa». A moeda sempre cai no mesmo lugar.
+A: Volver = voltar ; Volver a + infinitivo = fazer de novo ; Muda o→ue = vuelvo, vuelves
+R: volver (o→ue) = voltar (vuelvo, vuelves, vuelve, volvemos, volvéis, vuelven) ; volver a + infinitivo = fazer de novo (vuelvo a llamar) ; particípio irregular = vuelto ; devolver = devolver (devuelvo el libro) ; revolver = remexer
+P: vuelvo = BUÊL-bo ; volvemos = bol-BÊ-mos ; vuelto = BUÊL-to ; devolver = de-bol-BÉR
+X: Vuelvo a casa a las seis. | Mañana vuelvo a llamar al banco. | Ya hemos vuelto de las vacaciones. | Tengo que devolver este libro a la biblioteca.
+Y: Volto para casa às seis. | Amanhã volto a ligar para o banco. | Já voltamos das férias. | Tenho que devolver este livro à biblioteca.
+L: Mañana ___ a llamar al banco. [volto] = vuelvo | Volver a + infinitivo = repetir. | Amanhã volto a ligar para o banco.
+M: Como se diz «voltar a tentar»? {Volver a intentar*/Volver intentar/Volver de intentar} | A preposição a é obrigatória.
+E: Vuelvo llamar mañana. => Vuelvo a llamar mañana. | Falta a: volver a + infinitivo. | Volto a ligar amanhã.
+T: Eles voltam às seis. => Vuelven a las seis. | A las seis = às seis.
+F: Escreva cinco frases com volver, três de «voltar» e duas de «fazer de novo».
 
-# 70
-C: Na janela do quarto de hotel, uma fila de crachás de profissões pende de ganchos: médico, enfermero, abogado, ingeniero, profesor, camarero, cocinero e policía. Cada crachá tem duas versões: masculina em -o e feminina em -a. Só policía e periodista mudam o artigo e não a letra.
-A: Médico e enfermero = saúde ; Abogado e ingeniero = lei e engenharia ; Profesor, camarero, cocinero = ensino e restaurante
-R: médico, médica = médico, médica ; enfermero, enfermera = enfermeiro, enfermeira ; abogado, abogada = advogado, advogada ; ingeniero, ingeniera = engenheiro, engenheira ; profesor, profesora = professor, professora ; camarero, camarera = garçom, garçonete ; el policía, la policía = o, a policial (a mesma forma)
-P: enfermero = en-fer-MÊ-ro ; abogado = a-bo-GÁ-do ; ingeniero = in-rre-NIÊ-ro ; camarero = ka-ma-RÊ-ro
-X: Mi hermana es médica en un hospital. | Mi padre es abogado desde hace veinte años. | La camarera trae la cuenta. | ¿A qué te dedicas tú?
-Y: Minha irmã é médica em um hospital. | Meu pai é advogado há vinte anos. | A garçonete traz a conta. | O que você faz da vida?
-L: Mi hermana es ___ en un hospital. [médica] = médica | Médico no feminino: médica. | Minha irmã é médica em um hospital.
-M: Como se pergunta a profissão de alguém? {¿A qué te dedicas?*/¿Qué eres de profesión de?/¿Cómo trabajas?} | ¿A qué te dedicas? = o que você faz?
-E: Mi madre es profesor. => Mi madre es profesora. | Mulher: profesora. | Minha mãe é professora.
-T: Meu pai é advogado. => Mi padre es abogado. | Profissão com ser, sem artigo: es abogado.
-F: Diga em voz alta a profissão de cinco pessoas que você conhece, no masculino ou no feminino.
+// Aula 85: Usos de SE
+# 93
+C: Na janela do quarto de hotel, uma cortina com uma partícula só (se) cobre seis portas: se reflexivo (se lava), se recíproco (se abrazan), se de mudança (se enfada), se pronominal fixo (se arrepiente), se acidental (se me cayó), se impessoal (se vive bien aquí). Cada porta mostra uma cena diferente com a mesma palavra.
+A: Se = seis portas ; Reflexivo e recíproco = ele a si, um ao outro ; Acidental e impessoal = o que acontece
+R: se reflexivo = ele a si mesmo (se lava) ; se recíproco = um ao outro (se abrazan) ; se pronominal = verbos com se (arrepentirse, quejarse) ; se acidental = ocorreu sem culpa (se me cayó el móvil) ; se impessoal = qualquer pessoa (se vive bien) ; se passivo = coisa feita (se venden pisos) ; se no lugar de le + lo = se lo doy
+P: se lava = se LÁ-ba ; se abrazan = se a-BRÁ-thán ; se me cayó = se me ka-YÓ ; se venden = se BÊN-den
+X: Mi hermano se levanta temprano. | Los novios se abrazan en la puerta. | Se me ha caído el móvil en el banco. | Se venden pisos en el centro.
+Y: Meu irmão se levanta cedo. | Os noivos se abraçam na porta. | Deixei cair o celular no banco. | Vendem-se apartamentos no centro.
+L: Mi hermano ___ levanta temprano. [se] = se | Levantarse é reflexivo. | Meu irmão se levanta cedo.
+M: Qual é o «se» de «se me cayó el móvil»? {Acidental*/Reflexivo/Recíproco} | Mostra algo que aconteceu sem querer.
+E: Los novios abrazan en la puerta. => Los novios se abrazan en la puerta. | Falta o se recíproco. | Os noivos se abraçam na porta.
+T: Aqui se vive bem. => Aquí se vive bien. | Se impessoal + verbo na 3ª pessoa.
+F: Escreva uma frase para cada um dos seis usos de se.
 
-# 71
-C: No portão de embarque, mais crachás chegam: arquitecto, periodista, electricista, fontanero, albañil, programador, panadero, peluquero, mecánico e dentista. Os terminados em -ista não mudam entre masculino e feminino (el, la dentista); os outros trocam -o por -a.
-A: Arquitecto e periodista = projeto e imprensa ; Electricista e fontanero = elétrica e encanamento ; Programador e dentista = tecnologia e saúde
-R: arquitecto, arquitecta = arquiteto, arquiteta ; periodista = jornalista (el, la periodista) ; electricista = eletricista (el, la electricista) ; fontanero = encanador ; albañil = pedreiro (el, la albañil) ; programador, programadora = programador, programadora ; panadero, peluquero, mecánico = padeiro, cabeleireiro, mecânico ; dentista = dentista (el, la dentista)
-P: albañil = al-ba-NHÍL ; fontanero = fon-ta-NÊ-ro ; peluquero = pe-lu-KÊ-ro ; electricista = e-lek-tri-THÍS-ta
-X: Mi tío es fontanero en Sevilla. | La dentista trabaja por las tardes. | Quiero ser programador de software. | Mi vecina es periodista de televisión.
-Y: Meu tio é encanador em Sevilha. | A dentista trabalha à tarde. | Quero ser programador de software. | Minha vizinha é jornalista de televisão.
-L: Mi tío es ___ en Sevilla. [encanador] = fontanero | Fontanero é encanador na Espanha. | Meu tio é encanador em Sevilha.
-M: Qual profissão é a mesma forma no masculino e no feminino? {Periodista*/Arquitecto/Peluquero} | Os terminados em -ista não mudam: el periodista, la periodista.
-E: Mi madre es la dentisto. => Mi madre es dentista. | Dentista não muda. Sem artigo na profissão. | Minha mãe é dentista.
-T: Eu quero ser programador. => Quiero ser programador. | Quiero ser + profissão, sem artigo.
-F: Escreva cinco frases: duas sobre sua profissão (ou a que você quer ter) e três sobre pessoas próximas.
+// Aula 86: SE impersonales vs pasivas reflejas
+# 94
+C: No portão de embarque, duas placas pregam a mesma regra com palavras diferentes: «Se vive bien» (qualquer pessoa vive bem) e «Se venden pisos» (apartamentos são vendidos). Na primeira o verbo fica no singular; na segunda, concorda com a coisa vendida. A diferença está no que vem depois do verbo.
+A: Se vive bien = impessoal, verbo no singular ; Se venden pisos = passiva, verbo concorda ; Com pessoa = «a» e singular
+R: se impessoal = verbo na 3ª singular (se vive bien, se trabaja mucho) ; se passiva = concorda com o sujeito (se vende un piso, se venden pisos) ; com pessoa direta = se + a + 3ª singular (se ayuda a los niños) ; equivale à voz passiva (se habla español = fala-se espanhol)
+P: se vende = se BÊN-de ; se venden = se BÊN-den ; se habla = se Á-bla ; se ayuda = se a-YÚ-da
+X: En España se come tarde. | Se vende un piso en la plaza mayor. | Se venden dos pisos en el centro. | Se busca camarero para el fin de semana.
+Y: Na Espanha se come tarde. | Vende-se um apartamento na praça principal. | Vendem-se dois apartamentos no centro. | Procura-se garçom para o fim de semana.
+L: Se ___ dos pisos en el centro. [vendem] = venden | O sujeito pisos é plural. | Vendem-se dois apartamentos no centro.
+M: Qual frase está correta? {Se venden pisos*/Se vende pisos/Se vendes pisos} | Passiva: o verbo concorda com pisos.
+E: Se vende dos pisos en el centro. => Se venden dos pisos en el centro. | Dos pisos é plural. | Vendem-se dois apartamentos no centro.
+T: Fala-se espanhol aqui. => Aquí se habla español. | Habla concorda com español (singular).
+F: Escreva três placas de rua com se impessoal e três com se passivo.
 
-# 72
-C: Na poltrona do avião, o mapa de uma cidade se desdobra na bandeja: la calle (rua), la plaza (praça), el parque, el semáforo (semáforo), la esquina (esquina), el ayuntamiento (prefeitura), la estación (estação), el museo (museu), la iglesia (igreja), el puente (ponte). Cada um tem um alfinete numerado.
-A: Calle, plaza, parque = espaços ; Semáforo e esquina = cruzamento ; Ayuntamiento, museo, iglesia = prédios públicos
-R: la calle = a rua ; la plaza = a praça ; el parque = o parque ; el semáforo = o semáforo ; la esquina = a esquina ; el ayuntamiento = a prefeitura ; la estación = a estação ; el museo = o museu ; la iglesia = a igreja ; el puente = a ponte
-P: ayuntamiento = a-yun-ta-MIÊN-to ; estación = es-ta-THIÓN ; semáforo = se-MÁ-fo-ro ; iglesia = i-GLÊ-sia
-X: El ayuntamiento está en la plaza mayor. | Gira a la derecha en el semáforo. | El museo está cerca de la estación. | Vivo en una calle muy tranquila.
-Y: A prefeitura fica na praça principal. | Vire à direita no semáforo. | O museu fica perto da estação. | Moro em uma rua muito tranquila.
-L: El ___ está en la plaza mayor. [prefeitura] = ayuntamiento | Ayuntamiento = prefeitura. | A prefeitura fica na praça principal.
-M: Como se diz «semáforo» em espanhol? {Semáforo*/Señal/Faro} | Semáforo = semáforo. O mesmo em ambos.
-E: Voy a la prefectura. => Voy al ayuntamiento. | Na Espanha, prefeitura = ayuntamiento. | Vou à prefeitura.
-T: A estação fica perto da praça. => La estación está cerca de la plaza. | Cerca de + la = cerca de la.
-F: Descreva em voz alta o caminho da sua casa até o mercado, usando as palavras da cidade.
+// Aula 87: Reglas de acentuación
+# 95
+C: Na poltrona do avião, quatro teclas regem a pronúncia: agudas (acento na última), llanas (penúltima), esdrújulas (antepenúltima) e sobresdrújulas. A regra é simples: as llanas terminadas em n, s ou vogal não levam til; as agudas terminadas em n, s ou vogal levam; as esdrújulas sempre.
+A: Aguda = última sílaba tônica ; Llana = penúltima ; Esdrújula = antepenúltima, sempre com acento
+R: aguda leva til se termina em n, s ou vogal (canción, café) ; llana leva til se NÃO termina em n, s ou vogal (árbol, lápiz) ; esdrújula sempre leva til (teléfono, música) ; hiato com i ou u tônicos leva til (día, país) ; interrogativos com til (qué, cómo, dónde) ; til diacrítico (sí/si, tú/tu, él/el)
+P: canción = kan-THIÓN ; árbol = ÁR-bol ; teléfono = te-LÊ-fo-no ; día = DÍ-a
+X: La canción es muy bonita. | El árbol está en la plaza. | Mi teléfono no funciona. | Tú tienes tu tarjeta en el bolso.
+Y: A canção é muito bonita. | A árvore está na praça. | Meu telefone não funciona. | Você tem seu cartão na bolsa.
+L: El ___ está en la plaza. [árvore] = árbol | Llana que não termina em n, s ou vogal leva til. | A árvore está na praça.
+M: Qual palavra é esdrújula? {Teléfono*/Canción/Árbol} | Esdrújula tem o acento na antepenúltima sílaba.
+E: La cancion es muy bonita. => La canción es muy bonita. | Aguda terminada em n leva til. | A canção é muito bonita.
+T: O telefone está aqui. => El teléfono está aquí. | Teléfono é esdrújula; aquí é aguda terminada em vogal.
+F: Escreva cinco palavras de cada tipo (aguda, llana, esdrújula) e coloque o til onde precisa.
 
-# 73
-C: Na janela do quarto de hotel, uma rua inteira de lojinhas está iluminada: la panadería, la carnicería, la pescadería, la frutería, la farmacia, la librería, el estanco, la zapatería, la peluquería e el supermercado. Cada loja tem uma placa com o final -ería: onde se vende ou se faz algo.
-A: -ería = lugar onde se vende ; Panadería, carnicería, pescadería = pão, carne, peixe ; Farmacia, librería, estanco = remédio, livro, tabaco
-R: la panadería = a padaria ; la carnicería = o açougue ; la pescadería = a peixaria ; la frutería = a quitanda de frutas ; la farmacia = a farmácia ; la librería = a livraria ; el estanco = a loja de tabaco e selos ; la zapatería = a sapataria ; la peluquería = o salão de cabeleireiro ; el supermercado = o supermercado
-P: carnicería = kar-ni-the-RÍ-a ; pescadería = pes-ka-de-RÍ-a ; zapatería = tha-pa-te-RÍ-a ; estanco = es-TAN-ko
-X: Compro el pan en la panadería. | La farmacia cierra a las nueve. | Voy a la librería a comprar un libro. | Mi hermana trabaja en una peluquería.
-Y: Compro o pão na padaria. | A farmácia fecha às nove. | Vou à livraria comprar um livro. | Minha irmã trabalha em um salão de cabeleireiro.
-L: Compro el pan en la ___. [padaria] = panadería | Panadería termina em -ería: onde se vende pão. | Compro o pão na padaria.
-M: Onde se compra carne? {En la carnicería*/En la panadería/En la pescadería} | Carnicería = açougue.
-E: Compro el pan en la carnicería. => Compro el pan en la panadería. | Pan se compra na padaria. | Compro o pão na padaria.
-T: A farmácia fecha às nove. => La farmacia cierra a las nueve. | Cerrar muda e→ie: cierra.
-F: Escreva uma lista de compras com cinco itens e diga em que loja comprar cada um.
+// Aula 88: Top 10 verbos falsos amigos
+# 130
+C: No balcão do check-in, dez verbos tentam embarcar com documento falso. «Contestar» diz que discorda, mas só responde; «quitar» diz que paga a dívida, mas só tira a mala da esteira; «borrar» diz que mancha, mas apaga; «asistir» veio ver o show, não ajudar. A atendente confere um por um.
+A: Contestar no telefone = responder ; Quitar da esteira = tirar ; Borrar com borracha = apagar
+R: contestar = responder, atender ; quitar = tirar (quítate los zapatos) ; borrar = apagar ; tirar = jogar fora, puxar ; asistir a = ir a, comparecer ; coger = pegar (na Espanha) ; molestar = incomodar ; presumir de = gabar-se de ; advertir = avisar
+P: contestar = kon-tes-TÁR ; quitar = ki-TÁR ; borrar = bo-RRÁR ; asistir = a-sis-TÍR
+X: Nadie contesta al teléfono. | Tengo que borrar fotos del móvil. | Vamos a asistir a un concierto. | Quítate los zapatos, por favor.
+Y: Ninguém atende o telefone. | Preciso apagar fotos do celular. | Vamos a um show. | Tire os sapatos, por favor.
+L: Necesito ___ este mensaje. [apagar] = borrar | Borrar = apagar. «Apagar» em espanhol se usa para luz, fogo e aparelhos. | Preciso apagar esta mensagem.
+L: Voy a ___ la basura. [jogar fora] = tirar | Tirar la basura = jogar o lixo fora. | Vou jogar o lixo fora.
+M: O que significa «quitar la mesa»? {Tirar as coisas da mesa*/Pagar a mesa/Quebrar a mesa} | Quitar = tirar, retirar.
+M: O que significa «tirar la basura»? {Jogar o lixo*/Tirar o lixo do saco/Recolher o lixo} | Tirar = jogar, atirar. Tirar la basura = jogar o lixo fora.
+E: ¿Puedes responder el teléfono? => ¿Puedes contestar al teléfono? / ¿Puedes coger el teléfono? | Atender o telefone é contestar al teléfono ou coger el teléfono. | Você pode atender o telefone?
+T: Ele não me incomoda. => No me molesta. / Él no me molesta. | Molestar = incomodar.
+F: Escreva quatro frases do seu trabalho com contestar, borrar, asistir e tirar.
 
-# 74
-C: No balcão do check-in, um carrinho de supermercado desliza pelo corredor: el carrito (carrinho), la cesta (cesta), la caja (caixa), la bolsa (sacola), el pasillo (corredor), la oferta (promoção), la etiqueta (etiqueta) e el precio (preço). No final, o caixa pergunta: «¿Paga con tarjeta o en efectivo?».
-A: Carrito e cesta = o que carrega ; Caja e bolsa = pagar e levar ; Con tarjeta ou en efectivo = formas de pagar
-R: el carrito = o carrinho ; la cesta = a cesta ; la caja = o caixa ; la bolsa = a sacola ; el pasillo = o corredor ; la oferta = a promoção ; el precio = o preço ; pagar con tarjeta = pagar com cartão ; pagar en efectivo = pagar em dinheiro
-P: carrito = ka-RRÍ-to ; caja = KÁ-rra ; tarjeta = tar-RRÊ-ta ; efectivo = e-fek-TÍ-bo
-X: Cojo un carrito en la entrada. | ¿Paga con tarjeta o en efectivo? | Esta oferta termina el domingo. | Necesito una bolsa más grande.
-Y: Pego um carrinho na entrada. | O senhor paga com cartão ou em dinheiro? | Esta promoção termina no domingo. | Preciso de uma sacola maior.
-L: ¿Paga con ___ o en efectivo? [cartão] = tarjeta | Tarjeta = cartão. | O senhor paga com cartão ou em dinheiro?
-M: Como se diz «em dinheiro» ao pagar? {En efectivo*/En dinero/En cash} | En efectivo = em dinheiro vivo.
-E: Pago en tarjeta. => Pago con tarjeta. | O cartão se paga com: con tarjeta. | Pago com cartão.
-T: Preciso de uma sacola. => Necesito una bolsa. | Bolsa = sacola, saco.
-F: Escreva em espanhol o que você diria ao caixa de um supermercado: cumprimento, pagamento e despedida.
+// Aula 89: Top 10 adjetivos falsos amigos
+# 131
+C: No painel de voos, as letras giram e trocam o destino das palavras: «embarazada» pousa em grávida, «constipado» em resfriado, «exquisito» em delicioso, «largo» em comprido e «simpático» em agradável. Quem lê com olhos de português ou de inglês perde o avião.
+A: Embarazada = grávida ; Exquisito = delicioso ; Largo = comprido
+R: embarazada = grávida (envergonhado = avergonzado) ; constipado = resfriado ; exquisito = delicioso (esquisito = raro) ; largo = comprido (largo em português = ancho) ; simpático = agradável ; actual = de agora ; sensible = sensível (sensato, razoável = sensato) ; pronto = logo, em breve
+P: embarazada = em-ba-ra-THÁ-da ; exquisito = eks-ki-SÍ-to ; largo = LÁR-go ; constipado = kons-ti-PÁ-do
+X: La tarta estaba exquisita. | Mi hermana está embarazada de seis meses. | Estoy constipado desde el lunes. | El pasillo es largo y muy ancho.
+Y: O bolo estava delicioso. | Minha irmã está grávida de seis meses. | Estou resfriado desde segunda-feira. | O corredor é comprido e muito largo.
+L: La paella está ___. [deliciosa] = exquisita | Exquisito é elogio: muito gostoso. | A paella está deliciosa.
+M: O que significa «estar constipado» na Espanha? {Estar resfriado*/Estar com prisão de ventre/Estar nervoso} | Constipado = resfriado. Prisão de ventre é estreñimiento.
+E: Me siento embarazado por el error. => Me siento avergonzado por el error. | Embarazada é só grávida. Envergonhado = avergonzado. | Estou envergonhado pelo erro.
+E: Es una persona exquisita, no habla con nadie. => Es una persona rara, no habla con nadie. | Esquisito (estranho) se diz raro. | É uma pessoa esquisita, não fala com ninguém.
+T: Até logo! => ¡Hasta pronto! / ¡Hasta luego! | Pronto = em breve; pronto em português é listo.
+F: Escreva uma frase com cada par: largo e ancho, exquisito e raro.
 
-# 75
-C: Na janela do quarto de hotel, uma varanda com mesa traz um cardápio: la carta (cardápio), el menú del día (prato do dia), el primero (entrada), el segundo (prato principal), el postre (sobremesa), la cuenta (conta) e la propina (gorjeta). O garçom, camarero, espera um pedido: «¿Qué van a tomar?».
-A: Carta e menú del día = cardápio e prato do dia ; Primero, segundo, postre = entrada, principal, sobremesa ; Cuenta e propina = conta e gorjeta
-R: la carta = o cardápio ; el menú del día = o prato do dia (preço fixo, na Espanha) ; el primero, el segundo, el postre = entrada, prato principal, sobremesa ; ¿qué van a tomar? = o que vão querer? ; la cuenta = a conta ; la propina = a gorjeta ; reservar una mesa = reservar uma mesa
-P: carta = KÁR-ta ; postre = PÓS-tre ; cuenta = KUÊN-ta ; propina = pro-PÍ-na
-X: Quiero reservar una mesa para dos personas. | De primero tomo una sopa de verduras. | ¿Nos trae la carta, por favor? | La cuenta, por favor, y la propina va aparte.
-Y: Quero reservar uma mesa para duas pessoas. | De entrada tomo uma sopa de verduras. | Pode nos trazer o cardápio, por favor? | A conta, por favor, e a gorjeta vai à parte.
-L: ¿Nos trae la ___, por favor? [cardápio] = carta | Carta = cardápio no restaurante. | Pode nos trazer o cardápio, por favor?
-M: O que é «el menú del día» na Espanha? {Prato do dia com preço fixo*/O menu de sobremesas/O cardápio de bebidas} | O menú del día inclui primero, segundo, postre e bebida.
-E: De postre tomo una sopa. => De primero tomo una sopa. | A sopa é um primero (entrada). O postre é a sobremesa, no fim. | De entrada tomo uma sopa.
-T: A conta, por favor. => La cuenta, por favor. | La cuenta = a conta.
-F: Faça um pedido imaginário em um restaurante na Espanha: mesa, primero, segundo, postre e conta.
+// Aula 90: Vocabulario de la geografía
+# 132
+C: Pela janela do quarto de hotel aparece um mapa vivo: a costa, com praia de areia; uma ilha sozinha no mar; um rio que nasce na montanha, atravessa o vale e termina no mar; e, lá em cima, a cima de um vulcão soltando fumaça. Cada parte acende quando você diz o nome.
+A: Costa e playa = onde a terra encontra o mar ; Río até o mar = nacimiento, desembocadura ; Topo do vulcão = la cima
+R: el mar, el océano, la costa, la playa = mar, oceano, costa, praia ; la isla, el archipiélago, la península = ilha, arquipélago, península ; el río, el lago, la cascada = rio, lago, cachoeira ; la montaña, la cima, el pie, el valle = montanha, topo, pé, vale ; la cordillera, el volcán, el desierto, la selva = cordilheira, vulcão, deserto, selva
+P: isla = ÍS-la ; montaña = mon-TÁ-nha ; río = RRÍ-o ; volcán = bol-KÁN
+X: La isla está rodeada de mar. | Subimos hasta la cima de la montaña. | El río más largo de la península es el Tajo. | Hay un volcán en Tenerife.
+Y: A ilha está rodeada de mar. | Subimos até o topo da montanha. | O rio mais longo da península é o Tejo. | Há um vulcão em Tenerife.
+L: Mallorca es una ___. [ilha] = isla | Isla = ilha: terra cercada de mar por todos os lados. | Maiorca é uma ilha.
+M: Como se chama o ponto mais alto da montanha? {La cima*/El pie/El valle} | La cima = o topo. El pie = a parte de baixo.
+E: La playa es rodeada de montañas. => La playa está rodeada de montañas. | Situação e lugar pedem estar: está rodeada. | A praia está rodeada de montanhas.
+T: O rio nasce na montanha. => El río nace en la montaña. | Nacer: nace.
+F: Descreva a geografia da sua região com cinco palavras da aula.
+
+// Aula 91: Diferencias España vs América Latina
+# 96
+C: No portão de embarque, dois mapas se sobrepõem: o da Espanha e o da América Latina. O vosotros (vosotros habláis) só existe no mapa espanhol; do outro lado, ustedes cobre tudo. A letra z/c também muda: na Espanha, «cielo» soa «thielo» (distinción); na América Latina, «sielo» (seseo).
+A: Vosotros = só na Espanha ; Distinción = z e c soam «th» ; Seseo = z e c soam «s»
+R: vosotros = vocês (informal, Espanha) ; ustedes = vocês (América Latina, e formal na Espanha) ; z, ce, ci = «th» na Espanha (distinción) ; = «s» na América (seseo) ; coger = pegar (Espanha), vulgar em vários países da América ; ordenador (Espanha), computadora (América) ; coche (Espanha), carro (América)
+P: vosotros = bo-SÓ-tros ; cielo = THIÊ-lo (Espanha) ; gracias = GRÁ-thias ; zapato = tha-PÁ-to
+X: Vosotros habláis muy rápido. | En España decimos coche y ordenador. | Gracias por vuestra ayuda. | Nosotros no usamos vosotros en América.
+Y: Vocês falam muito rápido. | Na Espanha dizemos coche e ordenador. | Obrigado pela ajuda de vocês. | Nós não usamos vosotros na América.
+L: ___ habláis muy rápido. [vocês] = Vosotros | Vosotros usa -áis, -éis, -ís. | Vocês falam muito rápido.
+M: Qual palavra é típica da Espanha? {Ordenador*/Computadora/Carro} | Na Espanha: coche, ordenador. Na América: carro, computadora.
+E: Ustedes habláis muy rápido. => Vosotros habláis muy rápido. | Habláis é de vosotros; com ustedes o verbo fica em hablan. | Vocês falam muito rápido.
+T: Obrigado pela ajuda de vocês. => Gracias por vuestra ayuda. | Vuestra = de vocês (Espanha).
+F: Leia em voz alta uma frase com vosotros e a mesma com ustedes, trocando a conjugação.
+
+// Aula 92: Expresiones de España (vale, tío, guay)
+# 97
+C: Na poltrona do avião, quatro expressões da Espanha piscam como cartazes: «vale» (ok), «tío/tía» (cara, amigo), «coger» (pegar) e «guay» (legal). Quem as usa soa nativo, mas cada uma tem uma regra: «vale» é concordo, «tío» não é só tio, «coger» muda de sentido na América, «guay» não muda de gênero.
+A: Vale = ok ; Tío = cara, amigo ; Guay = legal
+R: vale = ok, combinado (¿Quedamos a las ocho? Vale.) ; tío, tía = cara, fulano (Qué tío más simpático) ; coger = pegar, apanhar (coger el autobús) ; guay = legal, ótimo (una película guay) ; mola = é legal (me mola) ; flipar = ficar impressionado (flipo contigo) ; estar hecho polvo = estar exausto
+P: vale = BÁ-le ; tío = TÍ-o ; guay = GUAI ; flipar = fli-PÁR
+X: ¿Quedamos a las ocho? Vale. | Ese tío es muy simpático. | Voy a coger el autobús al centro. | Esta película es muy guay.
+Y: Nos encontramos às oito? Ok. | Esse cara é muito simpático. | Vou pegar o ônibus até o centro. | Este filme é muito legal.
+L: Esta película es muy ___. [legal] = guay | Guay não muda de gênero. | Este filme é muito legal.
+M: O que significa «vale» ao responder? {Ok, combinado*/Barato/Valioso} | Vale = ok, combinado, tudo bem.
+E: Esa película es muy guaya. => Esa película es muy guay. | Guay é invariável. | Esse filme é muito legal.
+T: Vou pegar o ônibus. => Voy a coger el autobús. | Na Espanha, coger é pegar.
+F: Responda a cinco convites ou propostas em voz alta usando vale, guay ou me mola.
+
+// Aula 93: Diálogo real de España
+# 98
+C: No balcão do check-in, dois amigos conversam e uma legenda corre embaixo: «¿Qué tal, tío? —Pues hecho polvo. —Pues vale, vamos a tomar algo». Você não precisa entender tudo; basta seguir a melodia: saudação, resposta, convite, aceitação. É um diálogo real, com pausas e palavras de preenchimento (pues, bueno, a ver).
+A: Saudação e resposta = qué tal, pues bien ; Convite e aceitação = vamos, vale ; Preenchimento = pues, bueno, a ver
+R: ¿qué tal? = tudo bem? ; ¿cómo estás? = como você está? ; pues = bem, pois ; bueno = bem, tá ; a ver = vamos ver ; vamos a tomar algo = vamos tomar algo ; ¿te apetece? = você quer? (Espanha) ; me apetece = estou com vontade
+P: ¿qué tal? = ke TAL ; pues = PUÊS ; a ver = a BÊR ; te apetece = te a-pe-THÊ
+X: ¿Qué tal, tío? Pues bien, ¿y tú? | Bueno, a ver, ¿te apetece un café? | Vale, vamos a tomar algo. | Pues me apetece mucho, la verdad.
+Y: Tudo bem, cara? Bem, e você? | Bom, vamos ver, você quer um café? | Ok, vamos tomar algo. | Bem, estou com muita vontade, na verdade.
+L: ¿___ apetece un café? [você quer] = Te | Apetecer usa te, me, le. | Você quer um café?
+M: Como se diz «estou com vontade»? {Me apetece*/Yo apetezco/Apetezco} | Apetecer funciona como gustar: me apetece.
+E: ¿Tú apetece un café? => ¿Te apetece un café? | Apetecer usa o pronome, não tú. | Você quer um café?
+T: Estou com vontade de um café. => Me apetece un café. | Me apetece + substantivo.
+F: Escreva um diálogo de seis falas entre dois amigos que combinam de se encontrar na Espanha.
+
+// Aula 94: ¿Por qué pronuncio así la B y la V?
+# 99
+C: No painel de voos, duas pontes de papel unem lados opostos: a letra B (be) e a letra V (uve) soam igual em espanhol: [b]. Uma placa avisa: «vaca» e «baca» soam igual; «tubo» e «tuvo» também. A diferença só aparece na escrita, e o aluno aprende pela ortografia da palavra.
+A: B e V = mesmo som ; Vaca e baca = iguais ao ouvir ; Diferenciar = pela escrita
+R: b e v soam igual (vaca = baca) ; antes de b ou p escreve-se m (embarcar, empezar) ; -aba = imperfecto (hablaba) ; -ívoro, -ívora (carnívoro) ; verbos tener e estar no indefinido (tuve, estuve) ; saber, haber, deber (-bía: sabía, había) ; hay que saber a ortografia de cada palavra
+P: vaca = BÁ-ka ; tuvo = TU-bo ; tubo = TU-bo ; uve = Ú-be
+X: Voy a viajar a Valencia en barco. | Tuve que beber mucha agua. | Estuvo en Barcelona el verano pasado. | Vivo en un barrio muy bonito.
+Y: Vou viajar a Valência de barco. | Tive que beber muita água. | Esteve em Barcelona no verão passado. | Moro em um bairro muito bonito.
+L: Voy a viajar a ___ en barco. [Valência] = Valencia | Valencia se escreve com v. | Vou viajar a Valência de barco.
+M: Como se pronuncia a letra V em espanhol? {Igual à B*/Como o v do português/Como o f} | Em espanhol, b e v têm o mesmo som.
+E: Estube en Barcelona el verano pasado. => Estuve en Barcelona el verano pasado. | Estuve usa v. | Estive em Barcelona no verão passado.
+T: Moro em um bairro bonito. => Vivo en un barrio bonito. | Vivo e barrio com v e b.
+F: Escreva dez palavras com b ou v e verifique cada uma em um dicionário.
+
+// Aula 95: El Camino de Santiago
+# 100
+C: Na janela do quarto de hotel, uma seta amarela mostra o Camino de Santiago, que atravessa a Espanha de leste a oeste. Os peregrinos usam palavras próprias: el peregrino, el albergue, la vieira (concha), la credencial, la etapa. Eles caminham «hacia Santiago» e dizem «¡Buen Camino!» aos outros.
+A: Peregrino e albergue = quem caminha e onde dorme ; Vieira = concha ; Etapa = trecho diário
+R: el peregrino = o peregrino ; el albergue = o albergue ; la vieira = a concha do peregrino ; la credencial = o passaporte do peregrino ; la etapa = a etapa ; ¡Buen Camino! = bom caminho! ; caminar hacia Santiago = caminhar em direção a Santiago
+P: peregrino = pe-re-GRÍ-no ; albergue = al-BÉR-ge ; vieira = BIÊ-i-ra ; etapa = e-TÁ-pa
+X: Muchos peregrinos caminan hacia Santiago. | Dormimos en un albergue muy sencillo. | La vieira es el símbolo del Camino. | Cada etapa tiene unos veinte kilómetros.
+Y: Muitos peregrinos caminham em direção a Santiago. | Dormimos em um albergue muito simples. | A concha é o símbolo do Caminho. | Cada etapa tem uns vinte quilômetros.
+L: Dormimos en un ___ muy sencillo. [albergue] = albergue | Albergue é onde o peregrino dorme. | Dormimos em um albergue muito simples.
+M: O que significa «¡Buen Camino!»? {Bom caminho!*/Boa viagem de volta!/Bom dia!} | É a saudação dos peregrinos.
+E: Muchos peregrino caminan hacia Santiago. => Muchos peregrinos caminan hacia Santiago. | Muchos pede plural: peregrinos. | Muitos peregrinos caminham em direção a Santiago.
+T: Cada etapa tem vinte quilômetros. => Cada etapa tiene veinte kilómetros. | Cada + singular.
+F: Escreva um pequeno plano de três etapas do Camino, com cidade e distância.

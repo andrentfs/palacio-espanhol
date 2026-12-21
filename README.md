@@ -1,7 +1,7 @@
 # Palácio do Espanhol
 
 Site estático e interativo para aprender espanhol da Espanha com vídeos do YouTube e o **Método de Loci** (Palácio da Memória).
-O percurso organiza 123 aulas em 25 dias, com até cinco aulas por dia, distribuídas em 8 ambientes. Com **Meu plano**, você define o ritmo. Cada aula fica ancorada em um ponto fixo do cômodo.
+O percurso organiza 148 aulas em 30 dias, com até cinco aulas por dia, distribuídas em 8 ambientes. Com **Meu plano**, você define o ritmo. Cada aula fica ancorada em um ponto fixo do cômodo.
 
 | Ponto | Móvel | O que ancora |
 |---|---|---|
@@ -78,18 +78,18 @@ assets/vendor/ts-fsrs-6.0.1/  biblioteca FSRS copiada (MIT), com licenças e ori
 conteudo/ids-questoes.tsv     IDs permanentes de exercícios e pausas (gerado e mantido pelo build)
 docs/adr/                     decisões de arquitetura
 tests/                        testes: unit (Node), conteudo (Python), navegador (Playwright)
-data/curso.json               curso completo gerado (123 aulas) — não edite à mão
+data/curso.json               curso completo gerado (148 aulas) — não edite à mão
 conteudo/semana-01..08.txt    conteúdo das aulas, uma semana por arquivo
-planilha/                     planilha original das 123 aulas (links, ambientes, transcrições)
+planilha/                     planilha das 148 aulas (ordem, links e ambientes)
 scripts/build_curso.py        junta planilha + conteúdo e valida tudo → data/curso.json
 scripts/baixar-legendas.sh    baixa as legendas dos vídeos com yt-dlp
 ```
 
 ## O curso
 
-- **25 dias, 8 ambientes**, 5 aulas por dia (o dia 25 tem 3). Cada semana é um ambiente do palácio, com seus 5 pontos: Sua Casa, Comércio da Rua, Escritório, Restaurante, Aeroporto, Clínica, Centro da Cidade e Auditório.
+- **30 dias, 8 ambientes**, 5 aulas por dia (o dia 30 tem 3). Todos os vídeos são em espanhol: a legenda em espanhol fica sempre na tela e a tradução aparece só na frase em que o aluno toca em **Não entendi**. Cada grupo de aulas é um ambiente do palácio, com seus 5 pontos: Sua Casa, Comércio da Rua, Escritório, Restaurante, Aeroporto, Clínica, Centro da Cidade e Auditório.
 - **10 exercícios por aula**: 6 da própria aula (lacuna, múltipla escolha, montar a frase, achar o erro, traduzir e ditado) e 4 de revisão (uma pergunta sobre a cena do palácio e 3 exercícios de aulas anteriores, priorizando os que você errou). O que você erra volta no fim da rodada.
-- **Aulas 2 e 3** usam os exemplos da transcrição do vídeo (Coluna K da planilha). As **demais aulas** foram escritas a partir do tema da aula, porque a planilha não tem transcrição para elas.
+- **Id e número da aula são coisas diferentes.** O id (`# 11` nos arquivos de conteúdo, registrado em `conteudo/ids-aulas.tsv`) nunca muda: o progresso do aluno fica preso a ele. O número que aparece na tela e no link é a posição na planilha. Veja `docs/adr/0033-lista-de-148-aulas-e-id-permanente.md`.
 
 ## Editar ou adicionar conteúdo
 
@@ -112,7 +112,7 @@ F: tarefa da frase própria
 Depois de editar, gere o curso de novo (o script para com uma mensagem clara se algo estiver mal formado):
 
 ```bash
-python3 scripts/build_curso.py planilha/plano_estudos_espanhol_123_aulas.csv
+python3 scripts/build_curso.py planilha/plano_estudos_espanhol_148_aulas.csv
 ```
 
 O `scripts/baixar-legendas.sh` ainda baixa legendas em inglês (herança do Palácio do Inglês). Não o use para o espanhol sem adaptar.

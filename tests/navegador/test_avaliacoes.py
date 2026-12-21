@@ -84,7 +84,7 @@ def test_importar_por_texto_com_previa_e_confirmacao(pagina):
     prev = p.inner_text('#ai-previa')
     assert 'externa e não verificada' in prev and 'Revisão de dificuldades' in prev
     dl = p.locator('#ai-previa .av-dl').inner_text()
-    assert re.search(r'Aulas relacionadas\s+2', dl) and re.search(r'Exercícios feitos\s+3', dl) and re.search(r'Modalidade\s+Revisão', dl)
+    assert re.search(r'Aulas relacionadas\s+4', dl) and re.search(r'Exercícios feitos\s+3', dl) and re.search(r'Modalidade\s+Revisão', dl)
     assert '1 acerto(s) independente(s) · 1 com ajuda · 1 erro(s)' in prev
     assert 'terceira pessoa do singular' in prev and 'Revisar a aula 2' in prev
     assert 'Não cria cartões' in prev

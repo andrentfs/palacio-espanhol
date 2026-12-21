@@ -1,6 +1,7 @@
 /* F4 — apresentação sem acesso ao banco ou a serviços externos. */
 (function (P) {
   'use strict';
+  const num = id => { const f = globalThis.Palacio && globalThis.Palacio.numAula; return f ? f(id) : id; };   // número exibido da aula
   const A = P.aprendizagem;
   const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const numero = n => n.toLocaleString('pt-BR', { maximumFractionDigits: 1 });
@@ -10,8 +11,8 @@
   const qtd = (n, um, varios) => `${n} ${n === 1 ? um : varios}`;
   const resumo = x => `${x.independentes} sem ajuda · ${x.assistidos} com ajuda · ${qtd(x.erros, 'erro', 'erros')}`;
   const opcoes = (itens, atual) => itens.map(([v, nome]) => `<option value="${esc(v)}"${v === atual ? ' selected' : ''}>${esc(nome)}</option>`).join('');
-  const aula = (id, nome) => `<a href="#aula-${Number(id)}">${esc(nome)}</a>`;
-  const porAula = ids => ids.map(id => aula(id, 'Aula ' + id)).join(' · ');
+  const aula = (id, nome) => `<a href="#aula-${Number(num(id))}">${esc(nome)}</a>`;
+  const porAula = ids => ids.map(id => aula(id, 'Aula ' + num(id))).join(' · ');
 
   function placar(x) {
     const n = A.avaliados(x);
@@ -115,8 +116,8 @@
       <div class="ap-hoje">
         <div><small>PRÓXIMO PASSO</small><h2>${revisar ? qtd(r.disponiveis, 'aula para revisar', 'aulas para revisar') : titulo ? esc(titulo) : 'Curso concluído'}</h2>
         <p>${contexto}</p>
-        <div class="row"><a class="btn honey" href="${revisar ? '#revisao' : titulo ? '#aula-' + id : '#palacio'}">${revisar ? 'Revisar agora' : titulo ? 'Abrir aula ' + id : 'Ver Palácio'} →</a>
-        ${titulo ? `<a href="#prompts" data-foco-ap="${id}">Preparar prompt da aula ${id}</a>` : ''}</div></div>
+        <div class="row"><a class="btn honey" href="${revisar ? '#revisao' : titulo ? '#aula-' + num(id) : '#palacio'}">${revisar ? 'Revisar agora' : titulo ? 'Abrir aula ' + num(id) : 'Ver Palácio'} →</a>
+        ${titulo ? `<a href="#prompts" data-foco-ap="${id}">Preparar prompt da aula ${num(id)}</a>` : ''}</div></div>
         <div class="ap-curso"><b>${m.concluidas} de ${m.total} aulas concluídas</b><progress aria-label="Conclusão do curso" max="${m.total}" value="${m.concluidas}"></progress>
         <a href="#revisao">${qtd(r.total, 'cartão', 'cartões')} · ${r.disponiveis} para revisar agora</a>
         ${r.proxima ? `<small>Próximo vencimento agendado em ${data(r.proxima)}</small>` : ''}

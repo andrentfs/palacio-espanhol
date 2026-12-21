@@ -1,197 +1,214 @@
-// Ambiente 4 — Restaurante, Café e Tapas: Porta do café, Banqueta do balcão, Mesa do jantar, Balcão de tapas, Varanda com vista
-// Aulas 46 a 60 (dias 10 a 12). Espanhol da Espanha. Sem pausas no vídeo (Q) por enquanto.
+// Ambiente 4 — Restaurante, Café e Tapas. Aulas 61 a 75. Espanhol da Espanha.
+// O número depois de # é o id permanente da aula (conteudo/ids-aulas.tsv), não a posição no curso.
 
-# 46
-C: Na porta do café, três garçons apontam para três distâncias: ESTE (perto de mim, na minha mão), ESE (perto de você, aí na sua mesa) e AQUEL (longe de nós dois, lá na outra ponta do salão). Cada um traz um prato diferente e só entrega ao cliente certo.
-A: Garçom na minha mão = este (aqui) ; Garçom na sua mesa = ese (aí) ; Garçom na ponta do salão = aquel (lá)
-R: este, esta, estos, estas = perto de quem fala (este café) ; ese, esa, esos, esas = perto de quem escuta (esa mesa) ; aquel, aquella, aquellos, aquellas = longe dos dois (aquel bar) ; esto, eso, aquello = sem gênero, para ideias ou objetos desconhecidos ; os demonstrativos concordam em gênero e número com o substantivo
-P: este = ÊS-te ; esa = Ê-sa ; aquel = a-KÊL ; aquellas = a-KÊ-yas
-X: Este café está muy caliente. | Esa mesa de la esquina es nuestra. | Aquellos camareros trabajan aquí. | ¿Qué es eso, por favor?
-Y: Este café está muito quente. | Aquela mesa da esquina é nossa. | Aqueles garçons trabalham aqui. | O que é isso, por favor?
-L: ___ café está muy caliente. [este, perto de mim] = Este | Este = perto de quem fala. | Este café está muito quente.
-M: Qual demonstrativo indica algo longe de quem fala e de quem escuta? {Aquel*/Este/Ese} | Aquel = longe dos dois, lá.
-E: Esta libro es muy bueno. => Este libro es muy bueno. | Libro é masculino: este libro. Esta é feminino. | Este livro é muito bom.
-T: Aquela mesa é nossa. => Aquella mesa es nuestra. / Esa mesa es nuestra. | Aquella = longe. Mesa é feminino.
-F: Olhe ao redor, aponte para três coisas a distâncias diferentes e diga em voz alta: este, ese, aquel.
+// Aula 61: Tiendas y comercios
+# 73
+C: Na porta do café, uma rua inteira de lojinhas está iluminada: la panadería, la carnicería, la pescadería, la frutería, la farmacia, la librería, el estanco, la zapatería, la peluquería e el supermercado. Cada loja tem uma placa com o final -ería: onde se vende ou se faz algo.
+A: -ería = lugar onde se vende ; Panadería, carnicería, pescadería = pão, carne, peixe ; Farmacia, librería, estanco = remédio, livro, tabaco
+R: la panadería = a padaria ; la carnicería = o açougue ; la pescadería = a peixaria ; la frutería = a quitanda de frutas ; la farmacia = a farmácia ; la librería = a livraria ; el estanco = a loja de tabaco e selos ; la zapatería = a sapataria ; la peluquería = o salão de cabeleireiro ; el supermercado = o supermercado
+P: carnicería = kar-ni-the-RÍ-a ; pescadería = pes-ka-de-RÍ-a ; zapatería = tha-pa-te-RÍ-a ; estanco = es-TAN-ko
+X: Compro el pan en la panadería. | La farmacia cierra a las nueve. | Voy a la librería a comprar un libro. | Mi hermana trabaja en una peluquería.
+Y: Compro o pão na padaria. | A farmácia fecha às nove. | Vou à livraria comprar um livro. | Minha irmã trabalha em um salão de cabeleireiro.
+L: Compro el pan en la ___. [padaria] = panadería | Panadería termina em -ería: onde se vende pão. | Compro o pão na padaria.
+M: Onde se compra carne? {En la carnicería*/En la panadería/En la pescadería} | Carnicería = açougue.
+E: Compro el pan en la carnicería. => Compro el pan en la panadería. | Pan se compra na padaria. | Compro o pão na padaria.
+T: A farmácia fecha às nove. => La farmacia cierra a las nueve. | Cerrar muda e→ie: cierra.
+F: Escreva uma lista de compras com cinco itens e diga em que loja comprar cada um.
 
-# 47
-C: No balcão do café, seis chaveiros pendem de seis ganchos: MI (meu), TU (teu), SU (dele, dela, seu), NUESTRO (nosso), VUESTRO (vosso, vocês na Espanha) e SU outra vez (deles, delas, de vocês formal). Os chaveiros de nuestro e vuestro têm gênero e número: nuestra, nuestros, nuestras.
-A: Mi, tu, su = meu, teu, seu ; Nuestro e vuestro = nosso, vosso ; Su de novo = deles
-R: mi, mis = meu, minha, meus, minhas ; tu, tus = teu, tua, teus, tuas ; su, sus = dele, dela, seu, de vocês (formal), deles ; nuestro, nuestra, nuestros, nuestras = nosso, nossa, nossos, nossas ; vuestro, vuestra, vuestros, vuestras = de vocês (informal, Espanha)
-P: mi = MI ; tu = TU ; vuestro = BUÊS-tro ; nuestras = NUÊS-tras
-X: Mi café está en la barra. | Tu hermano trabaja en el bar. | Nuestra casa está cerca del parque. | Vuestros amigos llegan tarde.
-Y: Meu café está no balcão. | Seu irmão trabalha no bar. | Nossa casa fica perto do parque. | Os amigos de vocês chegam tarde.
-L: ___ casa está cerca del parque. [nossa] = Nuestra | Nuestra concorda com casa: feminino singular. | Nossa casa fica perto do parque.
-M: Qual é o possessivo de «vocês» na Espanha? {Vuestro*/Su/Tuyo} | Vuestro é o possessivo de vosotros.
-E: Nuestro casa es grande. => Nuestra casa es grande. | O possessivo concorda com o que é possuído: casa é feminino, então nuestra. | Nossa casa é grande.
-T: Os amigos de vocês chegam tarde. => Vuestros amigos llegan tarde. | Vuestros concorda com amigos (masculino plural).
-F: Escreva seis frases curtas com cada possessivo: mi, tu, su, nuestro, vuestro e su (deles).
+// Aula 62: En el supermercado
+# 74
+C: Na banqueta do balcão, um carrinho de supermercado desliza pelo corredor: el carrito (carrinho), la cesta (cesta), la caja (caixa), la bolsa (sacola), el pasillo (corredor), la oferta (promoção), la etiqueta (etiqueta) e el precio (preço). No final, o caixa pergunta: «¿Paga con tarjeta o en efectivo?».
+A: Carrito e cesta = o que carrega ; Caja e bolsa = pagar e levar ; Con tarjeta ou en efectivo = formas de pagar
+R: el carrito = o carrinho ; la cesta = a cesta ; la caja = o caixa ; la bolsa = a sacola ; el pasillo = o corredor ; la oferta = a promoção ; el precio = o preço ; pagar con tarjeta = pagar com cartão ; pagar en efectivo = pagar em dinheiro
+P: carrito = ka-RRÍ-to ; caja = KÁ-rra ; tarjeta = tar-RRÊ-ta ; efectivo = e-fek-TÍ-bo
+X: Cojo un carrito en la entrada. | ¿Paga con tarjeta o en efectivo? | Esta oferta termina el domingo. | Necesito una bolsa más grande.
+Y: Pego um carrinho na entrada. | O senhor paga com cartão ou em dinheiro? | Esta promoção termina no domingo. | Preciso de uma sacola maior.
+L: ¿Paga con ___ o en efectivo? [cartão] = tarjeta | Tarjeta = cartão. | O senhor paga com cartão ou em dinheiro?
+M: Como se diz «em dinheiro» ao pagar? {En efectivo*/En dinero/En cash} | En efectivo = em dinheiro vivo.
+E: Pago en tarjeta. => Pago con tarjeta. | O cartão se paga com: con tarjeta. | Pago com cartão.
+T: Preciso de uma sacola. => Necesito una bolsa. | Bolsa = sacola, saco.
+F: Escreva em espanhol o que você diria ao caixa de um supermercado: cumprimento, pagamento e despedida.
 
-# 48
-C: Na banqueta do balcão, o possessivo MI senta sem artigo ao lado: «mi café», não «el mi café» como em português. Quando o dono é da outra pessoa, a banqueta ao lado diz SU, mas é confuso: su café pode ser dele, dela, de usted, de ellos. Para esclarecer, o garçom diz «el café de él».
-A: Possessivo sem artigo = mi café ; Su ambíguo = dele, dela, de usted ; De él, de ella = esclarece
-R: mi casa = minha casa (sem artigo antes do possessivo) ; o possessivo concorda com a coisa, não com o dono (nuestra casa) ; su = dele, dela, de usted, deles, de ustedes ; para esclarecer = el coche de él, el coche de ella ; formas tônicas (mío, tuyo) vêm depois do substantivo (un amigo mío)
-P: mío = MÍ-o ; tuyo = TÚ-yo ; suyo = SÚ-yo ; de ella = de Ê-ya
-X: Mi hermana trabaja en este restaurante. | Su coche está aparcado en la calle. | El abrigo de él es negro. | Nuestros padres viven en Sevilla.
-Y: Minha irmã trabalha neste restaurante. | O carro dele está estacionado na rua. | O casaco dele é preto. | Nossos pais moram em Sevilha.
-L: El coche ___ ella es rojo. [dela] = de | Para esclarecer o dono se usa de ella: el coche de ella. | O carro dela é vermelho.
-M: Como se diz «a minha casa»? {Mi casa*/La mi casa/Mi la casa} | Sem artigo antes do possessivo: mi casa.
-E: La mi hermana vive en Madrid. => Mi hermana vive en Madrid. | Em espanhol não se usa artigo antes do possessivo. | Minha irmã mora em Madri.
-T: O carro dela. => El coche de ella. / Su coche. | De ella esclarece quem é a dona.
-F: Escreva cinco frases com possessivos e use «de él» ou «de ella» quando o su pode ficar ambíguo.
+// Aula 63: Comer en un restaurante
+# 75
+C: Na mesa do jantar, uma toalha xadrez traz um cardápio: la carta (cardápio), el menú del día (prato do dia), el primero (entrada), el segundo (prato principal), el postre (sobremesa), la cuenta (conta) e la propina (gorjeta). O garçom, camarero, espera um pedido: «¿Qué van a tomar?».
+A: Carta e menú del día = cardápio e prato do dia ; Primero, segundo, postre = entrada, principal, sobremesa ; Cuenta e propina = conta e gorjeta
+R: la carta = o cardápio ; el menú del día = o prato do dia (preço fixo, na Espanha) ; el primero, el segundo, el postre = entrada, prato principal, sobremesa ; ¿qué van a tomar? = o que vão querer? ; la cuenta = a conta ; la propina = a gorjeta ; reservar una mesa = reservar uma mesa
+P: carta = KÁR-ta ; postre = PÓS-tre ; cuenta = KUÊN-ta ; propina = pro-PÍ-na
+X: Quiero reservar una mesa para dos personas. | De primero tomo una sopa de verduras. | ¿Nos trae la carta, por favor? | La cuenta, por favor, y la propina va aparte.
+Y: Quero reservar uma mesa para duas pessoas. | De entrada tomo uma sopa de verduras. | Pode nos trazer o cardápio, por favor? | A conta, por favor, e a gorjeta vai à parte.
+L: ¿Nos trae la ___, por favor? [cardápio] = carta | Carta = cardápio no restaurante. | Pode nos trazer o cardápio, por favor?
+M: O que é «el menú del día» na Espanha? {Prato do dia com preço fixo*/O menu de sobremesas/O cardápio de bebidas} | O menú del día inclui primero, segundo, postre e bebida.
+E: De postre tomo una sopa. => De primero tomo una sopa. | A sopa é um primero (entrada). O postre é a sobremesa, no fim. | De entrada tomo uma sopa.
+T: A conta, por favor. => La cuenta, por favor. | La cuenta = a conta.
+F: Faça um pedido imaginário em um restaurante na Espanha: mesa, primero, segundo, postre e conta.
 
-# 49
-C: Na mesa do jantar, três pratos de tamanhos diferentes: MUY, que só serve adjetivos e advérbios (muy rápido, muy bueno), MUCHO, que serve substantivos e verbos (mucha gente, trabajo mucho), e POCO, o prato pequeno, que é o oposto. Quem serve MUY com um substantivo derruba o prato.
-A: Prato MUY = antes de adjetivo e advérbio ; Prato MUCHO = substantivo e verbo ; Prato POCO = o oposto, pouco
-R: muy + adjetivo ou advérbio = muito (muy bueno, muy rápido) ; mucho + verbo = muito (trabajo mucho) ; mucho, mucha, muchos, muchas + substantivo (mucha gente) ; poco, poca, pocos, pocas = pouco (poca agua) ; muy nunca varia, mucho concorda com o substantivo
-P: muy = MUI ; mucho = MÚ-tcho ; poco = PÓ-ko ; muchas = MÚ-tchas
-X: Este restaurante es muy bueno. | Hay mucha gente en la terraza. | Como poco pan por la noche. | Trabajo mucho, pero duermo poco.
-Y: Este restaurante é muito bom. | Há muita gente no terraço. | Como pouco pão à noite. | Trabalho muito, mas durmo pouco.
-L: Este restaurante es ___ bueno. [muito] = muy | Muy vem antes de adjetivo: muy bueno. | Este restaurante é muito bom.
-M: Qual frase está correta? {Hay mucha gente*/Hay muy gente/Hay muchos gente} | Gente é substantivo feminino: mucha gente.
-E: Es mucho bueno. => Es muy bueno. | Antes de adjetivo se usa muy, não mucho. | É muito bom.
-T: Eu como pouco pão. => Como poco pan. | Poco + substantivo masculino: poco pan.
-F: Escreva três frases com muy, três com mucho e três com poco sobre a sua semana.
+// Aula 64: Los medios de transporte
+# 76
+C: No balcão de tapas, uma estação de transporte em miniatura apita: el metro, el autobús, el tren, el tranvía, el taxi, la bici e el avión. No quadro de horários, as palavras da estação aparecem: el billete (passagem), la parada (ponto), el andén (plataforma). Na Espanha, Cercanías é o trem dos subúrbios.
+A: Metro, autobús, tren, tranvía = transporte público ; Billete, parada, andén = passagem, ponto, plataforma ; Cercanías = trem dos subúrbios
+R: el metro, el autobús, el tren, el tranvía = o metrô, o ônibus, o trem, o bonde ; el taxi, la bici, la moto = o táxi, a bicicleta, a moto ; el billete = a passagem (na Espanha) ; la parada = o ponto de ônibus ; el andén = a plataforma ; Cercanías = trem dos subúrbios ; ir en + transporte = ir de (voy en metro)
+P: billete = bi-YÊ-te ; andén = an-DÊN ; autobús = au-to-BÚS ; tranvía = tran-BÍ-a
+X: Voy al trabajo en metro. | El autobús para en la plaza. | Necesito un billete de tren para Sevilla. | Cojo el tranvía todos los días.
+Y: Vou ao trabalho de metrô. | O ônibus para na praça. | Preciso de uma passagem de trem para Sevilha. | Pego o bonde todos os dias.
+L: Necesito un ___ de tren para Sevilla. [passagem] = billete | Na Espanha, passagem = billete. | Preciso de uma passagem de trem para Sevilha.
+M: Qual é a preposição usada com transporte? {En*/De/Por} | Voy en metro, voy en autobús.
+E: Voy de metro al trabajo. => Voy en metro al trabajo. | O meio de transporte usa en. | Vou de metrô ao trabalho.
+T: O ônibus para na praça. => El autobús para en la plaza. | Parar = parar; para (verbo) soa igual a para (preposição).
+F: Diga em voz alta como você chega a cinco lugares diferentes, usando ir en + transporte.
 
-# 50
-C: No balcão de tapas, um cartaz proíbe tudo com sete palavras: NO, NUNCA, NADA, NADIE, NINGÚN, TAMPOCO e NI. Em espanhol, a regra é natural: se a negação vem depois do verbo, o verbo também leva NO. «No viene nadie», «no como nada», «no voy nunca». A dupla negação é a regra, não o erro.
-A: Cartaz com sete negações = no, nunca, nada, nadie, ningún, tampoco, ni ; Depois do verbo = no + verbo + negação ; Dupla negação = natural
-R: no = não (no como carne) ; nunca = nunca (no voy nunca) ; nada = nada (no veo nada) ; nadie = ninguém (no viene nadie) ; ningún, ninguna = nenhum, nenhuma (no tengo ningún problema) ; tampoco = também não (yo tampoco) ; ni... ni = nem... nem (ni café ni té)
-P: nadie = NÁ-die ; ningún = nin-GÚN ; tampoco = tam-PÓ-ko ; nunca = NÚN-ka
-X: No como nada por la mañana. | Nadie viene a cenar hoy. | No tengo ningún problema con eso. | Yo tampoco bebo café.
-Y: Não como nada de manhã. | Ninguém vem jantar hoje. | Não tenho nenhum problema com isso. | Eu também não bebo café.
-L: No veo ___ en la mesa. [nada] = nada | Depois do verbo com no, a negação aparece: no veo nada. | Não vejo nada na mesa.
-M: Como se diz «ninguém vem»? {Nadie viene*/No viene alguien/Ningún viene} | Nadie = ninguém. Também se pode dizer no viene nadie.
-E: No como algo. => No como nada. | Em frase negativa se usa nada, não algo. | Não como nada.
-T: Eu também não bebo café. => Yo tampoco bebo café. / Tampoco bebo café. | Tampoco = também não.
-F: Escreva cinco frases negativas usando nada, nadie, nunca, ningún e tampoco.
+// Aula 65: Viajar en avión
+# 77
+C: Na varanda com vista, a cabine de um avião aparece entre as mesas: el vuelo (voo), la tarjeta de embarque (cartão de embarque), facturar el equipaje (despachar a bagagem), la aduana (alfândega), el retraso (atraso), la puerta de embarque (portão), despegar (decolar), aterrizar (pousar). Um aviso toca: «Su vuelo lleva retraso».
+A: Vuelo e tarjeta de embarque = voo e cartão ; Facturar e aduana = despachar e alfândega ; Despegar e aterrizar = decolar e pousar
+R: el vuelo = o voo ; la tarjeta de embarque = o cartão de embarque ; facturar el equipaje = despachar a bagagem ; la aduana = a alfândega ; el retraso = o atraso ; la puerta de embarque = o portão de embarque ; despegar, aterrizar = decolar, pousar ; el pasaporte = o passaporte
+P: aduana = a-DUÁ-na ; retraso = rre-TRÁ-so ; facturar = fak-tu-RÁR ; aterrizar = a-te-rri-THÁR
+X: El vuelo lleva una hora de retraso. | Tengo que facturar dos maletas. | La puerta de embarque es la número veinte. | El avión aterriza a las diez de la noche.
+Y: O voo está com uma hora de atraso. | Tenho que despachar duas malas. | O portão de embarque é o número vinte. | O avião pousa às dez da noite.
+L: Tengo que ___ dos maletas. [despachar] = facturar | Facturar = despachar bagagem. | Tenho que despachar duas malas.
+M: O que significa «aterrizar»? {Pousar*/Decolar/Embarcar} | Aterrizar = pousar. Despegar = decolar.
+E: El avión despega a las diez de la noche en Madrid. => El avión aterriza a las diez de la noche en Madrid. | Aterrizar é pousar, despegar é decolar. A frase original mudava o sentido. | O avião pousa às dez da noite em Madri.
+T: O voo está com atraso. => El vuelo lleva retraso. / El vuelo va con retraso. | Llevar retraso = estar atrasado.
+F: Escreva em espanhol o que você diria no balcão do aeroporto: voo, bagagem, atraso e portão.
 
-# 51
-C: Na varanda com vista, o relógio mostra o dia inteiro de alguém: despertarse, levantarse, ducharse, desayunar, ir al trabajo, comer, cenar, acostarse. Cada hora aparece em uma cestinha de pão, e quem entra na varanda conta o seu dia sem pressa.
-A: Despertarse e levantarse = acordar e levantar ; Desayunar, comer, cenar = café, almoço, jantar ; Acostarse = deitar
-R: despertarse = acordar ; levantarse = levantar-se ; ducharse = tomar banho ; desayunar = tomar o café da manhã ; comer = almoçar (na Espanha, comer é a refeição principal, às 14h) ; cenar = jantar ; acostarse = ir para a cama
-P: desayunar = de-sa-yu-NÁR ; cenar = the-NÁR ; ducharse = du-TCHÁR-se ; acostarse = a-kos-TÁR-se
-X: Me despierto a las siete de la mañana. | Desayuno café con tostadas todos los días. | Comemos a las dos de la tarde. | Cenamos tarde, a las diez de la noche.
-Y: Eu acordo às sete da manhã. | Tomo café com torradas todos os dias. | Almoçamos às duas da tarde. | Jantamos tarde, às dez da noite.
-L: Yo ___ café con tostadas todos los días. [tomo café da manhã] = desayuno | Desayunar = tomar o café da manhã. | Eu tomo café com torradas todos os dias.
-M: Na Espanha, qual é a refeição que se faz às 14h? {Comer, o almoço*/Cenar/Desayunar} | Comer é a refeição principal, normalmente às 14h.
-E: Cenamos a las dos de la tarde. => Comemos a las dos de la tarde. | Cenar é jantar; ao meio-dia se come. | Almoçamos às duas da tarde.
-T: Eu me levanto às sete. => Me levanto a las siete. | Levantarse é reflexivo.
-F: Diga em voz alta a sua rotina de um dia comum, da hora em que acorda até a hora em que dorme.
+// Aula 66: En un hotel
+# 78
+C: Na porta do café, uma recepção de hotel aparece como um enfeite: la recepción (recepção), la habitación individual o doble (quarto), la llave o la tarjeta (chave), el desayuno incluido (café da manhã incluso), el ascensor (elevador) e el wifi (wi-fi). O recepcionista pede: «Su documento, por favor».
+A: Reservar e registrarse = reservar e fazer o check-in ; Habitación individual ou doble = tipo de quarto ; Desayuno incluido = café da manhã incluso
+R: reservar una habitación = reservar um quarto ; habitación individual, doble = quarto de solteiro, de casal ; registrarse = fazer o check-in ; dejar la habitación = fazer o check-out ; el desayuno incluido = café da manhã incluso ; el ascensor = o elevador ; la tarjeta = a chave em cartão ; ¿a qué hora es el desayuno? = a que horas é o café da manhã?
+P: habitación = a-bi-ta-THIÓN ; recepción = rre-thep-THIÓN ; ascensor = as-then-SÓR ; desayuno = de-sa-YÚ-no
+X: Quiero reservar una habitación doble. | ¿El desayuno está incluido en el precio? | La tarjeta de la habitación no funciona. | Debemos dejar la habitación antes de las doce.
+Y: Quero reservar um quarto de casal. | O café da manhã está incluso no preço? | O cartão do quarto não funciona. | Devemos deixar o quarto antes do meio-dia.
+L: Quiero reservar una habitación ___. [de casal] = doble | Habitación doble = quarto de casal ou com duas camas. | Quero reservar um quarto de casal.
+M: Como se diz «fazer o check-out»? {Dejar la habitación*/Salir el hotel/Reservar la habitación} | Dejar la habitación = fazer o check-out.
+E: El desayuno está incluso. => El desayuno está incluido. | Em espanhol se usa incluido. | O café da manhã está incluso.
+T: O cartão do quarto não funciona. => La tarjeta de la habitación no funciona. | Tarjeta = cartão. Habitación = quarto.
+F: Simule em voz alta uma reserva de hotel na Espanha: tipo de quarto, noites e pedido de café da manhã.
 
-# 52
-C: Na porta do café, uma planta da casa se abre como uma casa de bonecas: el salón (sala de estar), la cocina, el dormitorio, el baño, el pasillo, la terraza. Na Espanha, o apartamento se chama piso, e a palavra «apartamento» soa menos natural.
-A: Salón e cocina = sala e cozinha ; Dormitorio e baño = quarto e banheiro ; Piso = apartamento
-R: el piso = o apartamento (também o andar) ; el salón = a sala de estar ; la cocina = a cozinha ; el dormitorio = o quarto ; el baño, el aseo = o banheiro, o lavabo ; el pasillo = o corredor ; la terraza = o terraço
-P: piso = PÍ-so ; salón = sa-LÓN ; dormitorio = dor-mi-TÓ-rio ; terraza = te-RRÁ-tha
-X: Vivo en un piso de tres habitaciones. | El salón tiene una ventana grande. | La cocina está al lado del pasillo. | Desayunamos en la terraza.
-Y: Moro em um apartamento de três quartos. | A sala tem uma janela grande. | A cozinha fica ao lado do corredor. | Tomamos café da manhã no terraço.
-L: Vivo en un ___ de tres habitaciones. [apartamento] = piso | Na Espanha, apartamento = piso. | Moro em um apartamento de três quartos.
-M: O que é «el piso» na Espanha? {O apartamento*/O chão/O andar de baixo} | Piso = apartamento, e também o andar de um prédio.
-E: Vivo en un apartamento de tres habitaciones. => Vivo en un piso de tres habitaciones. | Na Espanha, a palavra comum é piso. | Moro em um apartamento de três quartos.
-T: A cozinha fica ao lado do corredor. => La cocina está al lado del pasillo. | Al lado de + el = al lado del.
-F: Descreva sua casa em voz alta, cômodo por cômodo, usando piso, salón, cocina, dormitorio e baño.
+// Aula 67: Centros sanitarios y medicamentos
+# 79
+C: Na banqueta do balcão, um corpo humano aparece cheio de etiquetas: me duele la cabeza (dor de cabeça), tengo fiebre (febre), tengo tos (tosse), estoy resfriado ou tengo gripe (gripe), la receta (receita), la pastilla (comprimido) e el jarabe (xarope). Um cartaz avisa: «En la farmacia me dan algo».
+A: Me duele + parte do corpo = dor ; Fiebre, tos, gripe = sintomas ; Receta, pastilla, jarabe = remédios
+R: me duele la cabeza = me dói a cabeça (singular) ; me duelen los pies = me doem os pés (plural) ; tengo fiebre, tos, gripe = tenho febre, tosse, gripe ; la receta = a receita médica ; la pastilla = o comprimido ; el jarabe = o xarope ; el centro de salud = o posto de saúde ; pedir cita = marcar consulta
+P: duele = DUÊ-le ; fiebre = FIÊ-bre ; receta = rre-THÊ-ta ; jarabe = rra-RÁ-be
+X: Me duele mucho la cabeza hoy. | Tengo fiebre y tos desde ayer. | El médico me da una receta. | Voy al centro de salud para pedir cita.
+Y: Estou com muita dor de cabeça hoje. | Estou com febre e tosse desde ontem. | O médico me dá uma receita. | Vou ao posto de saúde para marcar uma consulta.
+L: Me ___ la cabeza hoy. [dói] = duele | Doler muda o→ue: duele, duelen. | Dói-me a cabeça hoje.
+M: Como se diz «dói-me os pés»? {Me duelen los pies*/Me duele los pies/Me dolen los pies} | Pies é plural: duelen.
+E: Me duele los pies. => Me duelen los pies. | O verbo concorda com o que dói: pies é plural. | Me doem os pés.
+T: Estou com febre. => Tengo fiebre. | Sintomas usam tener.
+F: Imagine uma consulta médica: diga em voz alta três sintomas que você tem e o que o médico vai receitar.
 
-# 53
-C: Na mesa do jantar, cada móvel levanta a mão: la mesa, la silla, el sofá, la cama, el armario, la estantería, la lámpara. Um espelho (el espejo) e um cortinado (la cortina) completam o cenário. Cada móvel tem seu artigo: la mesa, el sofá.
-A: La mesa e la silla = mesa e cadeira ; El sofá e la cama = sofá e cama ; El armario e el espejo = armário e espelho
-R: la mesa = a mesa ; la silla = a cadeira ; el sofá = o sofá ; la cama = a cama ; el armario = o armário ; la estantería = a estante ; el espejo = o espelho ; la lámpara = a luminária
-P: silla = SÍ-ya ; armario = ar-MÁ-rio ; estantería = es-tan-te-RÍ-a ; espejo = es-PÊ-rro
-X: La mesa está en el centro del salón. | Hay una lámpara encima de la cama. | El armario es muy grande. | Necesito una silla para la terraza.
-Y: A mesa está no centro da sala. | Há uma luminária em cima da cama. | O armário é muito grande. | Preciso de uma cadeira para o terraço.
-L: Necesito una ___ para la terraza. [cadeira] = silla | Silla é feminino: una silla. | Preciso de uma cadeira para o terraço.
-M: Qual é a palavra para «armário»? {Armario*/Armadura/Arma} | Armario = armário.
-E: El mesa está en el salón. => La mesa está en el salón. | Mesa é feminino: la mesa. | A mesa está na sala.
-T: A cama é muito grande. => La cama es muy grande. | Cama é feminino.
-F: Aponte para cinco móveis da sua casa e diga o nome de cada um com o artigo.
+// Aula 68: Tiempo libre y ocio I
+# 80
+C: Na mesa do jantar, uma agenda de passatempos está pendurada: leer, ver series, cocinar, pasear, escuchar música, ir al cine e quedar con amigos. Na Espanha, «quedar» significa marcar de se encontrar: «¿Quedamos mañana?». Um relógio ao lado diz a que horas.
+A: Leer e ver series = ler e assistir séries ; Cocinar e pasear = cozinhar e passear ; Quedar con amigos = marcar com amigos
+R: leer = ler ; ver series, ver películas = assistir a séries, filmes ; cocinar = cozinhar ; pasear = passear ; escuchar música = ouvir música ; ir al cine = ir ao cinema ; quedar con amigos = encontrar amigos (marcar) ; ¿quedamos mañana? = nos vemos amanhã? ; me gusta + infinitivo = gosto de
+P: pasear = pa-se-ÁR ; cocinar = ko-thi-NÁR ; películas = pe-LÍ-ku-las ; quedamos = ke-DÁ-mos
+X: Me gusta ver series por la noche. | Los fines de semana quedo con mis amigos. | ¿Quedamos mañana para tomar un café? | Mi hermana cocina muy bien.
+Y: Gosto de assistir a séries à noite. | Nos fins de semana me encontro com meus amigos. | Podemos nos encontrar amanhã para tomar um café? | Minha irmã cozinha muito bem.
+L: Los fines de semana ___ con mis amigos. [encontro] = quedo | Quedar con alguien = marcar e encontrar. | Nos fins de semana encontro meus amigos.
+M: O que significa «quedamos mañana» na Espanha? {Nos encontramos amanhã*/Ficamos amanhã/Moramos amanhã} | Quedar con alguien é marcar um encontro.
+E: Me gusta cocino. => Me gusta cocinar. | Depois de me gusta vem o infinitivo: cocinar. | Eu gosto de cozinhar.
+T: Eu gosto de ouvir música. => Me gusta escuchar música. | Gustar + infinitivo.
+F: Diga em voz alta cinco coisas que você gosta de fazer no tempo livre e uma coisa que nunca faz.
 
-# 54
-C: Na varanda com vista, um casal visita um piso à venda. O corretor mostra: «El salón es amplio, la cocina está equipada, el dormitorio tiene armario empotrado y el baño tiene ducha». Cada frase passa rápido, e o casal só precisa pegar as palavras da casa que já conhece, sem traduzir.
-A: Corretor fala rápido = escuta natural ; Casal só pesca as palavras que já conhece ; Piso à venda = vocabulário da casa na Espanha
-R: amplio = espaçoso ; equipada = equipada ; armario empotrado = armário embutido ; ducha = chuveiro ; alquilar = alugar ; comprar = comprar ; escuta = pegue as palavras que você já conhece primeiro
-P: amplio = ÁM-plio ; empotrado = em-po-TRÁ-do ; ducha = DÚ-tcha ; alquilar = al-ki-LÁR
-X: El salón es amplio y tiene mucha luz. | La cocina está completamente equipada. | El dormitorio tiene un armario empotrado. | Queremos alquilar un piso en el centro.
-Y: A sala é espaçosa e tem muita luz. | A cozinha está completamente equipada. | O quarto tem um armário embutido. | Queremos alugar um apartamento no centro.
-L: El salón es ___ y tiene mucha luz. [espaçoso] = amplio | Amplio = espaçoso, em casas. | A sala é espaçosa e tem muita luz.
-M: O que significa «alquilar»? {Alugar*/Comprar/Vender} | Alquilar = alugar.
-E: Queremos alquila un piso amplio. => Queremos alquilar un piso amplio. | Depois de queremos, o verbo vai no infinitivo. | Queremos alugar um apartamento espaçoso.
-T: A cozinha está equipada. => La cocina está equipada. | Estar + adjetivo: o estado da cozinha.
-F: Procure um anúncio de piso em espanhol e liste cinco palavras da casa que você entendeu sem traduzir.
+// Aula 69: Tiempo libre y ocio II
+# 81
+C: No balcão de tapas, um painel de esportes aparece na parede: jugar al fútbol, correr, nadar, ir al gimnasio, montar en bici, hacer senderismo, hacer yoga e jugar al pádel. Em espanhol, alguns esportes pedem «jugar a», outros «hacer», e outros um verbo próprio.
+A: Jugar al fútbol e al pádel = esportes com bola ; Hacer yoga e senderismo = hacer + atividade ; Correr, nadar, montar = verbos próprios
+R: jugar al fútbol, al tenis, al pádel = jogar futebol, tênis, pádel (jugar a + el = al) ; hacer yoga, hacer senderismo = fazer yoga, trilha ; correr, nadar = correr, nadar ; montar en bici = andar de bicicleta ; ir al gimnasio = ir à academia ; jugar muda u→ue: juego, juegas, juega
+P: senderismo = sen-de-RÍS-mo ; pádel = PÁ-del ; juego = RRUÊ-go ; gimnasio = rrim-NÁ-sio
+X: Juego al fútbol los domingos. | Mi hermana hace yoga por la mañana. | Vamos a hacer senderismo en la sierra. | Voy al gimnasio tres veces por semana.
+Y: Jogo futebol aos domingos. | Minha irmã faz yoga de manhã. | Vamos fazer trilha na serra. | Vou à academia três vezes por semana.
+L: Juego ___ fútbol los domingos. [ao] = al | Jugar + a + el = al: jugar al fútbol. | Jogo futebol aos domingos.
+M: Como se diz «fazer yoga»? {Hacer yoga*/Jugar yoga/Correr yoga} | Hacer + atividade: hacer yoga.
+E: Juego fútbol los domingos. => Juego al fútbol los domingos. | Jugar leva a: jugar al fútbol. | Jogo futebol aos domingos.
+T: Eu corro de manhã. => Corro por la mañana. | Correr é regular.
+F: Escreva três frases sobre os esportes que você faz e com que frequência.
 
-# 55
-C: Na porta do café, uma cozinha em miniatura mostra os eletrodomésticos: la nevera (o refrigerador), la lavadora (a máquina de lavar), el lavavajillas (a lava-louças), el microondas, el horno e la aspiradora. Cada aparelho apita com um aviso do seu nome.
-A: Nevera e horno = geladeira e forno ; Lavadora e lavavajillas = lava-roupa e lava-louças ; Microondas e aspiradora = micro-ondas e aspirador
-R: la nevera, el frigorífico = a geladeira (na Espanha, as duas palavras) ; la lavadora = a máquina de lavar roupa ; el lavavajillas = a lava-louças ; el microondas = o micro-ondas ; el horno = o forno ; la aspiradora = o aspirador de pó
-P: nevera = ne-BÊ-ra ; lavadora = la-ba-DÓ-ra ; lavavajillas = la-ba-ba-RRÍ-yas ; aspiradora = as-pi-ra-DÓ-ra
-X: La nevera está llena de comida. | Pon la ropa en la lavadora. | El horno tarda veinte minutos en calentarse. | Necesito una aspiradora nueva.
-Y: A geladeira está cheia de comida. | Ponha a roupa na máquina de lavar. | O forno demora vinte minutos para esquentar. | Preciso de um aspirador novo.
-L: La ___ está llena de comida. [geladeira] = nevera | Nevera ou frigorífico: os dois valem na Espanha. | A geladeira está cheia de comida.
-M: Como se diz «máquina de lavar roupa»? {Lavadora*/Lavavajillas/Lavandería} | Lavadora = máquina de lavar roupa. Lavavajillas lava a louça.
-E: Pon la ropa en el lavavajillas. => Pon la ropa en la lavadora. | A roupa vai na lavadora. O lavavajillas lava louça. | Ponha a roupa na máquina de lavar.
-T: O forno esquenta rápido. => El horno se calienta rápido. | Calentarse muda e→ie: se calienta.
-F: Nomeie em voz alta cinco eletrodomésticos da sua casa e diga para que cada um serve.
+// Aula 70: Pretérito perfecto compuesto (clave España)
+# 82
+C: Na varanda com vista, um relógio de bolso tem um fecho de dois lados: HABER no fecho (he, has, ha, hemos, habéis, han) e o particípio na corrente (hablado, comido, vivido). Dois lados que se unem formam o pretérito perfeito: he hablado, he comido, he vivido. Na Espanha, é o tempo do que aconteceu hoje, esta semana, este ano.
+A: Fecho do relógio = haber (he, has, ha...) ; Corrente = particípio (-ado, -ido) ; Hoje, esta semana, este ano = tempo do perfeito
+R: haber + particípio = he, has, ha, hemos, habéis, han + hablado, comido, vivido ; -ar = -ado (hablado), -er e -ir = -ido (comido, vivido) ; irregulares = hecho, dicho, visto, puesto, escrito, vuelto, abierto, roto ; usa-se com hoy, esta semana, este año, ya, todavía no, alguna vez ; haber e particípio nunca se separam (he ya comido, não)
+P: he hablado = e a-BLÁ-do ; hemos comido = É-mos ko-MÍ-do ; han hecho = an Ê-tcho ; has visto = as BÍS-to
+X: Hoy he trabajado mucho en la clínica. | Esta semana hemos visto a muchos pacientes. | ¿Has estado alguna vez en Sevilla? | Todavía no he comido nada.
+Y: Hoje trabalhei muito na clínica. | Esta semana vimos muitos pacientes. | Você já esteve alguma vez em Sevilha? | Ainda não comi nada.
+L: Hoy ___ trabajado mucho. [eu] = he | Haber com yo: he. | Hoje trabalhei muito.
+L: Esta semana hemos ___ a muchos pacientes. [visto] = visto | Ver tem particípio irregular: visto. | Esta semana vimos muitos pacientes.
+M: Qual é o particípio de «hacer»? {Hecho*/Hacido/Hecido} | Hacer: hecho. Verbos irregulares: dicho, visto, puesto, escrito, vuelto, abierto, roto.
+E: Hoy he comí mucho. => Hoy he comido mucho. | Depois de he vem o particípio comido, não comí. | Hoje comi muito.
+T: Eu já vi esse filme. => Ya he visto esta película. | Ya + he visto.
+F: Escreva cinco frases sobre o que você já fez hoje, usando he, has, ha, hemos ou han.
 
-# 56
-C: Na mesa do jantar, uma tabela de afazeres fica pregada na parede: fregar los platos, barrer, hacer la cama, tender la ropa, planchar, sacar la basura, pasar la aspiradora. Cada tarefa tem um carimbo, e quem completa uma marca com um tique.
-A: Fregar e barrer = lavar a louça e varrer ; Hacer la cama e tender la ropa = arrumar a cama e estender a roupa ; Planchar e sacar la basura = passar roupa e levar o lixo
-R: fregar los platos = lavar a louça ; barrer = varrer ; hacer la cama = arrumar a cama ; tender la ropa = estender a roupa ; planchar = passar roupa ; sacar la basura = levar o lixo para fora ; pasar la aspiradora = passar o aspirador
-P: fregar = fre-GÁR ; barrer = ba-RRÊR ; tender = ten-DÊR ; planchar = plan-TCHÁR
-X: Por la mañana hago la cama. | Mi hermano friega los platos después de cenar. | Los sábados barremos todo el piso. | ¿Quién saca la basura hoy?
-Y: De manhã eu arrumo a cama. | Meu irmão lava a louça depois do jantar. | Aos sábados varremos o apartamento inteiro. | Quem leva o lixo para fora hoje?
-L: Mi hermano ___ los platos después de cenar. [lava] = friega | Fregar muda e→ie: friego, friegas, friega. | Meu irmão lava a louça depois do jantar.
-M: Como se diz «arrumar a cama»? {Hacer la cama*/Preparar la cama/Armar la cama} | Em espanhol se «faz» a cama: hacer la cama.
-E: Hago el cama por la mañana. => Hago la cama por la mañana. | Cama é feminino: la cama. | Eu arrumo a cama de manhã.
-T: Quem leva o lixo para fora? => ¿Quién saca la basura? | Sacar la basura = levar o lixo para fora.
-F: Escreva uma lista de cinco tarefas de casa que você faz, cada uma com um dia da semana.
+// Aula 71: Pretérito perfecto vs indefinido
+# 83
+C: Na porta do café, dois relógios competem: o PERFECTO COMPUESTO (he comido) marca o dia de hoje e o PRETÉRITO INDEFINIDO (comí) marca o que terminou em um tempo passado fechado, como ontem, la semana pasada, en 2020. Na Espanha, a regra é o tempo: ainda estou dentro do período? Então perfecto.
+A: Relógio de hoje = perfecto (he comido) ; Relógio fechado = indefinido (comí) ; Marcadores diferem = hoy, esta semana · ayer, el año pasado
+R: pretérito perfecto = ação em um período que ainda não acabou (hoy, esta semana, este año, ya) ; indefinido = ação em um período que acabou (ayer, anoche, el año pasado, en 2020) ; hoy he comido pasta ; ayer comí pasta ; na América Latina, o indefinido é mais usado, mesmo com hoy
+P: he comido = e ko-MÍ-do ; comí = ko-MÍ ; anoche = a-NÔ-tche ; el año pasado = el Á-nho pa-SÁ-do
+X: Hoy he visitado a un amigo. | Ayer visité a mi abuela. | Esta mañana no he desayunado todavía. | El año pasado viajé a Argentina.
+Y: Hoje visitei um amigo. | Ontem visitei minha avó. | Esta manhã ainda não tomei café. | No ano passado viajei para a Argentina.
+L: Ayer ___ a mi abuela. [visitei] = visité | Ayer é período fechado: indefinido visité. | Ontem visitei minha avó.
+M: Qual marcador pede o indefinido? {Ayer*/Hoy/Esta semana} | Ayer indica um passado fechado.
+E: Ayer he visitado a mi abuela. => Ayer visité a mi abuela. | Com ayer se usa o indefinido, não o perfecto. | Ontem visitei minha avó.
+T: Hoje eu comi pasta. => Hoy he comido pasta. | Hoy ainda está dentro do dia: perfecto.
+F: Escreva três frases com hoje e três com ontem, cada uma com o tempo certo.
 
-# 57
-C: Na banqueta do balcão, uma árvore genealógica pende em um quadro: los padres (el padre, la madre), los hermanos, los abuelos, los tíos, los primos, los sobrinos, los cuñados e los suegros. O quadro tem fotos em moldura, e cada foto leva um nome em português.
-A: Padres e hermanos = pais e irmãos ; Abuelos, tíos, primos = avós, tios, primos ; Cuñados e suegros = cunhados e sogros
-R: el padre, la madre = o pai, a mãe (los padres = os pais) ; el hermano, la hermana = o irmão, a irmã ; el abuelo, la abuela = o avô, a avó ; el tío, la tía, el primo, la prima = tio, tia, primo, prima ; el cuñado, el suegro = o cunhado, o sogro ; el marido, la mujer = o marido, a esposa ; el hijo, la hija = o filho, a filha
-P: hermano = er-MÁ-no ; abuelo = a-BUÊ-lo ; sobrino = so-BRÍ-no ; suegro = SUÊ-gro
-X: Mi padre trabaja en un banco. | Tengo dos hermanas y un hermano. | Mis abuelos viven en un pueblo pequeño. | Mi cuñado es muy simpático.
-Y: Meu pai trabalha em um banco. | Tenho duas irmãs e um irmão. | Meus avós moram em uma cidade pequena. | Meu cunhado é muito simpático.
-L: Mis ___ viven en un pueblo pequeño. [avós] = abuelos | Abuelos pode ser avôs, ou o avô e a avó juntos. | Meus avós moram em uma cidade pequena.
-M: Como se diz «os pais» (pai e mãe) em espanhol? {Los padres*/Los padrinos/Las madres} | Los padres significa pai e mãe.
-E: Mi marido es hermana de mi madre. => Mi tía es hermana de mi madre. | A irmã da mãe é a tia (tía). | Minha tia é irmã da minha mãe.
-T: Eu tenho duas irmãs. => Tengo dos hermanas. | Hermanas está no plural e concorda com dos.
-F: Apresente em voz alta sua família em seis frases, cada uma com um parente diferente.
+// Aula 72: Pretérito indefinido vs imperfecto
+# 84
+C: Na banqueta do balcão, dois pintores trabalham em uma paisagem: o pintor do INDEFINIDO desenha o que aconteceu e terminou, em traços fortes (visité, comí, viví); o pintor do IMPERFECTO pinta o cenário e os hábitos, em traços suaves (visitaba, comía, vivía). Um conta a ação; o outro mostra como era o fundo.
+A: Traços fortes = indefinido, ação pontual ; Traços suaves = imperfecto, descrição e hábito ; Dois pintores = ação e cenário
+R: indefinido -ar = -é, -aste, -ó, -amos, -asteis, -aron (hablé) ; indefinido -er e -ir = -í, -iste, -ió, -imos, -isteis, -ieron (comí) ; imperfecto -ar = -aba, -abas, -aba, -ábamos, -abais, -aban ; imperfecto -er e -ir = -ía, -ías, -ía, -íamos, -íais, -ían ; ser (era) e ir (iba) são irregulares no imperfecto
+P: hablé = a-BLÊ ; comió = ko-MIÓ ; hablaba = a-BLÁ-ba ; comía = ko-MÍ-a
+X: Ayer comí con mi familia. | Cuando era niño, vivía en un pueblo. | Mientras comía, sonó el teléfono. | Siempre íbamos a la playa en verano.
+Y: Ontem comi com a minha família. | Quando eu era criança, morava em uma cidade pequena. | Enquanto eu comia, o telefone tocou. | Sempre íamos à praia no verão.
+L: Cuando ___ niño, vivía en un pueblo. [eu era] = era | Ser no imperfecto: era, eras, era... | Quando eu era criança, morava em uma cidade pequena.
+L: Ayer ___ con mi familia. [comi] = comí | Comer no indefinido com yo: comí. | Ontem comi com a minha família.
+M: Qual tempo descreve hábitos do passado? {Imperfecto*/Indefinido/Perfecto} | Hábitos e descrições usam imperfecto.
+E: Ayer comía con mi familia. => Ayer comí con mi familia. | Ayer marca um fato concluído: indefinido. | Ontem comi com a minha família.
+T: Quando eu era criança, eu vivia em Madri. => Cuando era niño, vivía en Madrid. / Cuando era niña, vivía en Madrid. | Imperfecto: era e vivía.
+F: Conte em voz alta uma lembrança de infância (imperfecto) e um dia especial (indefinido).
 
-# 58
-C: Na varanda com vista, um retrato falado vai se montando: alto ou bajo, delgado ou robusto, pelo largo, corto, rizado ou liso, ojos azules, marrones o verdes, rubio o moreno. A moldura traz ainda las gafas (óculos) e la barba (barba).
-A: Alto, bajo, delgado = altura e corpo ; Pelo y ojos = cabelo e olhos ; Gafas e barba = detalhes
-R: alto, bajo = alto, baixo ; delgado, robusto = magro, forte ; pelo largo, corto, rizado, liso = cabelo longo, curto, cacheado, liso ; ojos azules, marrones, verdes = olhos azuis, castanhos, verdes ; rubio, moreno = loiro, moreno (de pele ou cabelo escuro) ; llevar gafas, barba = usar óculos, barba ; joven, mayor = jovem, mais velho
-P: delgado = del-GÁ-do ; rizado = rri-THÁ-do ; marrones = ma-RRÔ-nes ; rubio = RRÚ-bio
-X: Mi hermana es alta y delgada. | Tiene el pelo largo y rizado. | Mi padre lleva gafas y barba. | Los ojos de mi abuelo son azules.
-Y: Minha irmã é alta e magra. | Ela tem o cabelo longo e cacheado. | Meu pai usa óculos e barba. | Os olhos do meu avô são azuis.
-L: Mi hermana es alta y ___. [magra] = delgada | Delgada = magra, no feminino. | Minha irmã é alta e magra.
-M: Como se diz «cabelo cacheado»? {Pelo rizado*/Pelo liso/Pelo corto} | Rizado = cacheado. Liso = liso.
-E: Mi hermana tiene ojos azul. => Mi hermana tiene ojos azules. | Ojos é plural: azules. | Minha irmã tem olhos azuis.
-T: Meu pai usa óculos. => Mi padre lleva gafas. | Gafas é plural e llevar significa usar.
-F: Descreva uma pessoa que você conhece em quatro frases, de forma que alguém a reconheça.
+// Aula 73: Escucha natural: Nunca estoy contento
+# 85
+C: Na mesa do jantar, um convidado fala sem parar, contando uma história curta: «Siempre estaba descontento. Un día, de repente, cambió de trabajo». Você não precisa de cada palavra: basta seguir os marcadores de tempo que mostram o que era e o que aconteceu: siempre, un día, de repente, mientras, cuando.
+A: Siempre e mientras = cenário (imperfecto) ; Un día e de repente = fatos (indefinido) ; Cuando = junta os dois
+R: siempre, mientras, cuando era niño = cenário (imperfecto) ; un día, de repente, entonces = fato pontual (indefinido) ; ayer, anoche, el año pasado = fechado (indefinido) ; ouvir a história = siga os marcadores, depois os verbos ; estar descontento = estar insatisfeito
+P: descontento = des-kon-TEN-to ; de repente = de rre-PEN-te ; entonces = en-TON-thes ; mientras = MIEN-tras
+X: Siempre estaba cansado después del trabajo. | Un día, de repente, cambió de trabajo. | Mientras caminaba, vio a un viejo amigo. | Entonces decidió cambiar de vida.
+Y: Ele sempre estava cansado depois do trabalho. | Um dia, de repente, mudou de emprego. | Enquanto caminhava, viu um velho amigo. | Então decidiu mudar de vida.
+L: ___ día, cambió de trabajo. [um] = Un | Un día marca o fato da história. | Um dia, mudou de emprego.
+M: O que indica «de repente»? {Um fato inesperado*/Um hábito/Uma descrição} | De repente anuncia o fato que interrompe.
+E: Mientras caminó, vio a un amigo. => Mientras caminaba, vio a un amigo. | Mientras acompanha o imperfecto: caminaba. | Enquanto caminhava, viu um amigo.
+T: Ele sempre estava cansado. => Siempre estaba cansado. | Imperfecto de estar: estaba.
+F: Ouça um áudio curto em espanhol e anote só as palavras de tempo que você entender (siempre, un día, de repente).
 
-# 59
-C: Na mesa do jantar, um cabide gigante exibe as roupas: la camiseta, la camisa, los pantalones, los vaqueros (jeans), la falda, el vestido, la chaqueta, el jersey, el abrigo, los calcetines e las zapatillas. Na Espanha, el jersey é suéter e zapatillas são tênis.
-A: Camiseta e camisa = camiseta e camisa ; Pantalones e vaqueros = calças e jeans ; Jersey e zapatillas = suéter e tênis
-R: la camiseta, la camisa = a camiseta, a camisa ; los pantalones, los vaqueros = a calça, o jeans ; la falda, el vestido = a saia, o vestido ; la chaqueta, el abrigo = a jaqueta, o casaco ; el jersey = o suéter ; los calcetines = as meias ; las zapatillas = os tênis, os chinelos
-P: camiseta = ka-mi-SÊ-ta ; vaqueros = ba-KÊ-ros ; chaqueta = tcha-KÊ-ta ; zapatillas = tha-pa-TÍ-yas
-X: Llevo una camiseta blanca y vaqueros. | Hace frío, ponte el abrigo. | Me gustan estas zapatillas negras. | Necesito un jersey de lana.
-Y: Visto uma camiseta branca e jeans. | Está frio, coloque o casaco. | Eu gosto destes tênis pretos. | Preciso de um suéter de lã.
-L: Hace frío, ponte el ___. [casaco] = abrigo | Abrigo = casaco pesado. | Está frio, coloque o casaco.
-M: Como se diz «jeans» na Espanha? {Vaqueros*/Pantalones de jeans/Tejanos de jean} | Na Espanha se diz vaqueros.
-E: Llevo un camisa blanca. => Llevo una camisa blanca. | Camisa é feminino: una camisa. | Visto uma camisa branca.
-T: Eu gosto destes tênis. => Me gustan estas zapatillas. | Gustar concorda com o plural: gustan.
-F: Descreva em voz alta o que você está vestindo agora, peça por peça.
+// Aula 74: Pronombres objeto directo
+# 86
+C: No balcão de tapas, uma bandeja leva el vaso, la cuenta e el plato. O garçom confirma com pronomes curtos: «¿Ves el vaso? Sí, lo veo». Os pronomes lo, la, los, las ficam antes do verbo, ou grudam no infinitivo: lo voy a tomar, voy a tomarlo.
+A: Lo e la = o e a (objeto direto) ; Los e las = os e as ; Antes do verbo ou grudados no infinitivo
+R: lo, la = o, a (objeto direto singular) ; los, las = os, as (objeto direto plural) ; antes do verbo conjugado = lo veo, la compro ; depois do infinitivo ou gerúndio = quiero verlo, estoy viéndolo ; com a pessoa = leísmo: le veo (a Juan) é aceito na Espanha
+P: lo veo = lo BÊ-o ; la compro = la KÔM-pro ; los tomo = los TÔ-mo ; las traigo = las TRÁI-go
+X: ¿Ves el termómetro? Sí, lo veo. | Compro las pastillas y las tomo hoy. | Quiero verlo mañana, doctor. | La receta la tengo aquí.
+Y: Você vê o termômetro? Sim, eu o vejo. | Compro os comprimidos e os tomo hoje. | Quero vê-lo amanhã, doutor. | A receita, eu a tenho aqui.
+L: Compro las pastillas y ___ tomo hoy. [as] = las | Pastillas é feminino plural: las. | Compro os comprimidos e os tomo hoje.
+M: Como se responde «¿Ves la receta?» com pronome? {Sí, la veo*/Sí, lo veo/Sí, le veo} | Receta é feminino: la.
+E: ¿Compras las pastillas? Sí, lo compro. => ¿Compras las pastillas? Sí, las compro. | Pastillas é feminino plural: las. | Você compra os comprimidos? Sim, eu os compro.
+T: Eu o vejo amanhã. => Lo veo mañana. | Lo = o.
+F: Responda em voz alta cinco perguntas do tipo «¿Ves la mesa?» usando lo, la, los ou las.
 
-# 60
-C: Na janela da varanda, um termômetro gigante mostra o clima: hace calor (calor), hace frío (frio), hace sol (sol), hace viento (vento), llueve (chove), nieva (neva), está nublado (nublado). Em espanhol, o clima «faz»: hace + substantivo. Já a chuva e a neve têm verbos próprios.
-A: Hace + substantivo = calor, frío, sol, viento ; Llueve e nieva = verbos da chuva e da neve ; Está nublado = estado do céu
-R: hace calor, hace frío = está quente, está frio ; hace sol, hace viento = faz sol, faz vento ; llueve = chove (llover, o→ue) ; nieva = neva (nevar, e→ie) ; está nublado = está nublado ; ¿qué tiempo hace? = como está o tempo? ; grados = graus (hace veinte grados)
-P: hace = Á-the ; llueve = YUÊ-be ; nieva = NIÊ-ba ; nublado = nu-BLÁ-do
-X: Hoy hace mucho calor en Sevilla. | En Madrid llueve poco en verano. | Mañana va a hacer viento y frío. | ¿Qué tiempo hace en tu ciudad?
-Y: Hoje faz muito calor em Sevilha. | Em Madri chove pouco no verão. | Amanhã vai fazer vento e frio. | Como está o tempo na sua cidade?
-L: Hoy ___ mucho calor en Sevilla. [faz] = hace | Para o clima se usa hace: hace calor. | Hoje faz muito calor em Sevilha.
-M: Como se diz «está chovendo» de forma habitual? {Llueve*/Hace lluvia/Está llover} | Llueve = chove. O verbo llover muda o→ue.
-E: Hoy es mucho calor. => Hoy hace mucho calor. | Para o clima se usa hacer, não ser: hace calor. | Hoje faz muito calor.
-T: Está frio hoje. => Hoy hace frío. | Hacer + frío = está frio.
-F: Descreva o tempo de hoje e o que você veste, em três frases.
+// Aula 75: Pronombres objeto indirecto
+# 87
+C: Na varanda com vista, o garçom distribui coisas: «Le doy el agua», «Les doy las servilletas». Os pronomes le e les mostram a quem se dá: a ele, a ela, a usted, a eles. Quando o objeto aparece junto, le vira se: «Se lo doy».
+A: Le = a ele, a ela, a usted ; Les = a eles, a ustedes ; Le + lo vira se lo
+R: le = a ele, a ela, a você (formal) ; les = a eles, a elas, a vocês (formal) ; me, te, nos, os = a mim, a ti, a nós, a vós ; le e les ficam antes do verbo conjugado (le doy) ; se lo, se la = le ou les + lo ou la (se lo doy)
+P: le doy = le DÓI ; les envío = les en-BÍ-o ; se lo doy = se lo DÓI ; os digo = os DÍ-go
+X: Le doy el agua al entrenador. | Les enviamos la receta a los pacientes. | A mi hermana le gusta nadar. | Te explico el ejercicio ahora.
+Y: Dou a água ao treinador. | Enviamos a receita aos pacientes. | Minha irmã gosta de nadar. | Explico o exercício a você agora.
+L: ___ doy el agua al entrenador. [a ele] = Le | Le = a ele. | Dou a água ao treinador.
+M: Qual pronome indica «a eles»? {Les*/Le/Los} | Les = a eles, a elas.
+E: Le doy las toallas a los clientes. => Les doy las toallas a los clientes. | Clientes é plural: les. | Dou as toalhas aos clientes.
+T: Eu dou a água a ele. => Le doy el agua. | Le = a ele.
+F: Escreva cinco frases com le ou les e diga a quem cada coisa é dada.

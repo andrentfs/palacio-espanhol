@@ -63,12 +63,12 @@ def test_configuracao_aparece_no_prompt(pagina):
 def test_prompt_se_adapta_ao_progresso_e_explica_o_motivo(pagina):
     pg, p = abrir(pagina, estado=COM_ERROS)
     corpo = p.inner_text('.panel:has(#pr-rec-t)')
-    assert 'Aula 2' in corpo and 'erro recorrente' in corpo
+    assert 'Aula 4' in corpo and 'erro recorrente' in corpo
     t = gerar(p)
-    assert '### Aula 2' in t and '3 erro(s)' in t
+    assert '### Aula 4' in t and '3 erro(s)' in t
     # foco manual por aula e por tema
     p.select_option('#pr-foco', 'aula'); p.select_option('#pr-aula', '3')
-    assert '### Aula 3' in gerar(p)
+    assert '### Aula 5' in gerar(p)
     p.select_option('#pr-foco', 'tema')
     p.fill('#pr-tema', 'zzzxxqq')
     p.click('#pr-gerar'); p.wait_for_selector('#pr-texto')

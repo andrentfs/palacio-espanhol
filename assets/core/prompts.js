@@ -11,6 +11,7 @@
   if (typeof module === 'object' && module.exports) module.exports = m;
   else (raiz.Palacio = raiz.Palacio || {})[nome] = m;
 })(typeof globalThis !== 'undefined' ? globalThis : this, 'prompts', function (raiz) {
+  const num = id => { const f = globalThis.Palacio && globalThis.Palacio.numAula; return f ? f(id) : id; };   // número exibido da aula
   const dep = n => (typeof module === 'object' && module.exports) ? require(`./${n}.js`) : raiz.Palacio[n];
   const sessao = dep('sessao'), evidencias = dep('evidencias'), dificuldades = dep('dificuldades'), estrategia = dep('estrategia'), dados = dep('dados'), avaliacoes = dep('avaliacoes');
 
@@ -88,7 +89,7 @@
   }
   function blocoAula(f, aula, amb, qs, o, ext) {
     const L = [];
-    L.push(`### Aula ${aula.id} — ${aula.titulo} (Dia ${aula.dia}${amb ? `, ambiente "${amb.nome}"` : ''})`);
+    L.push(`### Aula ${num(aula.id)} — ${aula.titulo} (${num(aula.id) === aula.id ? '' : `no JSON, "aula": ${aula.id}; `}Dia ${aula.dia}${amb ? `, ambiente "${amb.nome}"` : ''})`);
     L.push(`Regra: ${dados.cortar(aula.regra.map(r => r.join(': ')).join('; '), o.regraMax)}`);
     if (o.exemplos > 0) L.push(`Exemplos do curso: ${(aula.exemplos || []).slice(0, o.exemplos).join(' | ')}`);
     L.push(`Evidências: ${linhaEvidencia(f, qs).join('; ')}.`);
@@ -249,7 +250,7 @@
     // início sem histórico: a proficiência anterior é DESCONHECIDA; a aula de partida é só um ponto de partida configurável
     const partida = !rec.semProgresso ? '' : [
       `Ainda não há progresso registrado no app, e isso não diz nada sobre o meu nível: minha proficiência anterior é DESCONHECIDA (posso já saber espanhol fora do app).`,
-      `A Aula ${rec.foco[0].aula} é apenas o ponto de partida do curso (configurável), não é um diagnóstico.`,
+      `A Aula ${num(rec.foco[0].aula)} é apenas o ponto de partida do curso (configurável), não é um diagnóstico.`,
       mod === 'plano' ? 'Inclua no plano uma verificação inicial curta (2 ou 3 perguntas) antes de assumir qualquer nível e ajuste o resto a partir das minhas respostas.'
         : 'Comece com uma verificação inicial curta (2 ou 3 perguntas) para descobrir o que já sei e ajuste a partir das minhas respostas; se eu já conhecer o conteúdo, sugira seguir para a aula seguinte do curso.',
     ].join(' ');
@@ -257,8 +258,8 @@
     let panorama = '';
     if (mod === 'plano') {
       const t = rec.totais, L = [`Panorama (somente leitura do app): ${t.concluidas} de ${t.noCurso} aulas concluídas; ${t.vencidas} revisão(ões) vencida(s); ${t.pendentes} primeira(s) revisão(ões) pendente(s).`];
-      if (rec.pendencias.length) L.push(`Aulas com revisão vencida${t.vencidas > rec.pendencias.length ? ` (as ${rec.pendencias.length} de maior prioridade, de ${t.vencidas} no total)` : ''}: ${rec.pendencias.join(', ')}.`);
-      if (rec.proximas.length) L.push(`Próximas aulas ainda não estudadas: ${rec.proximas.map(x => `${x.id} (${x.titulo})`).join(', ')}.`);
+      if (rec.pendencias.length) L.push(`Aulas com revisão vencida${t.vencidas > rec.pendencias.length ? ` (as ${rec.pendencias.length} de maior prioridade, de ${t.vencidas} no total)` : ''}: ${rec.pendencias.map(num).join(', ')}.`);
+      if (rec.proximas.length) L.push(`Próximas aulas ainda não estudadas: ${rec.proximas.map(x => `${num(x.id)} (${x.titulo})`).join(', ')}.`);
       panorama = L.join('\n');
     }
 
@@ -267,7 +268,7 @@
       const foco = rec.foco.slice(0, n);
       const removidas = rec.foco.slice(n).map(f => f.aula).sort((a, b) => a - b);
       const reducao = [...aplicados];
-      if (removidas.length) reducao.push(`${removidas.length === 1 ? 'a aula' : 'as aulas'} ${removidas.join(', ')} ${removidas.length === 1 ? 'saiu' : 'saíram'} do foco (menor prioridade)`);
+      if (removidas.length) reducao.push(`${removidas.length === 1 ? 'a aula' : 'as aulas'} ${removidas.map(num).join(', ')} ${removidas.length === 1 ? 'saiu' : 'saíram'} do foco (menor prioridade)`);
       const temSinal = foco.some(f => f.motivos.some(x => x.tipo !== 'sem_evidencia'));
       const cab = [
         `Você será meu tutor de espanhol nesta sessão. Sou brasileiro, estou aprendendo espanhol com o curso "Palácio do Espanhol" e uso este prompt de forma opcional.`,

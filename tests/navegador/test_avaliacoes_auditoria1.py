@@ -4,7 +4,7 @@ import json
 
 import pytest
 
-from conftest import falha_gravacao, texto_exportado
+from conftest import NUM, falha_gravacao, texto_exportado
 from test_avaliacoes import ID, ID2, NATIVO, retorno, texto, abrir_av, conferir, confirmar, importar_ok, sessoes, nativo
 
 CANAL_OFF = "window.BroadcastChannel = undefined;"
@@ -271,7 +271,7 @@ def test_CONC_alteracao_local_durante_a_importacao_nao_gera_conflito(pagina):
     a.evaluate("window.__atrasoMs = 1500")
     a.evaluate("document.querySelector('#ai-confirmar').click()")
     a.wait_for_function("window.__atrasada === true")
-    a.evaluate("location.hash = '#aula-4'"); a.wait_for_selector('[data-act=viu]')
+    a.evaluate(f"location.hash = '#aula-{NUM[4]}'"); a.wait_for_selector('[data-act=viu]')
     a.click('[data-act=viu]')                                         # alteração local enquanto a importação ainda não terminou
     a.wait_for_function("window.__atrasada === false", timeout=10000)
     a.wait_for_timeout(500)

@@ -1,197 +1,298 @@
-// Ambiente 2 — Comércio da Rua e Vizinhança: Porta da padaria, Banco da praça, Balcão do mercadinho, Vitrine da loja, Ponto de ônibus
-// Aulas 16 a 30 (dias 4 a 6). Espanhol da Espanha. Sem pausas no vídeo (Q) por enquanto.
+// Ambiente 2 — Comércio da Rua e Vizinhança. Aulas 21 a 40. Espanhol da Espanha.
+// O número depois de # é o id permanente da aula (conteudo/ids-aulas.tsv), não a posição no curso.
 
-# 16
-C: Na porta da padaria, a placa «ESTAR» mostra um mapa com um alfinete: é onde as coisas estão (el pan está en la mesa). Embaixo, uma carinha muda de humor a cada minuto: contente, cansado, ocupado. Estar é lugar e estado do momento, e por isso o alfinete e a carinha nunca ficam parados.
-A: Alfinete no mapa = lugar (está en) ; Carinha que muda = estado temporário ; Placa com seis formas = estoy, estás, está, estamos, estáis, están
-R: estoy, estás, está = eu estou, tu estás, ele está ; estamos, estáis, están = nós estamos, vocês estais, eles estão ; estar = lugar (está en Madrid, estoy en casa) ; estar = estado temporário (estoy cansado, está contento) ; estar + gerúndio = ação em curso (estoy comiendo)
-P: estoy = es-TÓI ; estás = es-TÁS ; estamos = es-TÁ-mos ; estáis = es-TÁIS
-X: Estoy en la panadería con mi madre. | El pan está en la mesa. | Estamos muy contentos hoy. | ¿Dónde estáis vosotros ahora?
-Y: Estou na padaria com minha mãe. | O pão está na mesa. | Estamos muito contentes hoje. | Onde vocês estão agora?
-L: El pan ___ en la mesa. [está] = está | Para localização se usa estar: el pan está en la mesa. | O pão está na mesa.
-M: Qual verbo se usa para dizer onde você está? {Estar*/Ser/Tener} | Localização pede estar: estoy en casa.
-E: Yo soy en la panadería. => Yo estoy en la panadería. / Estoy en la panadería. | Para dizer onde se está usa-se estar, não ser. | Eu estou na padaria.
-T: Nós estamos muito contentes. => Estamos muy contentos. / Nosotros estamos muy contentos. | Estamos = nós estamos. O adjetivo concorda: contentos.
-F: Diga em voz alta onde você está agora e como você se sente, usando estoy.
+// Aula 21: Cómo funcionan los verbos
+# 31
+C: Na porta da padaria, três crachás pendem do teto, cada um com uma terminação: -AR (hablar), -ER (comer) e -IR (vivir). O padeiro tira a terminação como quem tira o casaco e põe outra roupa: hablo, hablas, habla, hablamos, habláis, hablan.
+A: Três crachás = -ar, -er, -ir ; Tira a terminação, põe outra = hablo, hablas, habla ; Seis pessoas = yo, tú, él, nosotros, vosotros, ellos
+R: -ar (hablar) = hablo, hablas, habla, hablamos, habláis, hablan ; -er (comer) = como, comes, come, comemos, coméis, comen ; -ir (vivir) = vivo, vives, vive, vivimos, vivís, viven ; yo = sempre termina em -o ; o pronome costuma ser omitido porque a terminação já diz quem fala
+P: hablo = Á-blo ; comemos = ko-MÊ-mos ; vivís = bi-BÍS ; habláis = a-BLÁIS
+X: Yo hablo español en la oficina. | Mi jefe come con nosotros. | Vosotros vivís en un piso grande. | Ellas hablan con los clientes.
+Y: Eu falo espanhol no escritório. | Meu chefe come com a gente. | Vocês moram em um apartamento grande. | Elas falam com os clientes.
+L: Yo ___ español en la oficina. [falo] = hablo | Yo + -ar = -o: hablo. | Eu falo espanhol no escritório.
+M: Qual é a forma de «nosotros» com o verbo comer? {Comemos*/Comamos/Comimos} | -er com nosotros = -emos: comemos.
+E: Yo hablas español. => Yo hablo español. | Yo termina sempre em -o. Hablas é a forma de tú. | Eu falo espanhol.
+T: Nós vivemos em Madri. => Vivimos en Madrid. / Nosotros vivimos en Madrid. | Vivir com nosotros = vivimos.
+F: Conjugue em voz alta os verbos hablar, comer e vivir nas seis pessoas.
 
-# 17
-C: No banco da praça, dois irmãos gêmeos se sentam: SER, de terno, repete «eu sou assim, sempre»; ESTAR, de camiseta, diz «eu estou assim, agora». Quando a palavra muda de sentido (aburrido, listo, malo), é só trocar o irmão que está falando.
-A: SER de terno = como é, sempre ; ESTAR de camiseta = como está, agora ; Aburrido, listo, malo = o sentido muda com o verbo
-R: ser + adjetivo = característica que define (es alto, es simpático) ; estar + adjetivo = estado ou resultado (está cansado, está abierto) ; es aburrido = é chato · está aburrido = está entediado ; es listo = é esperto · está listo = está pronto ; es malo = é mau · está malo = está doente
-P: aburrido = a-bu-RRÍ-do ; listo = LÍS-to ; malo = MÁ-lo ; cansado = kan-SÁ-do
-X: Mi vecino es muy simpático. | Hoy estoy un poco cansado. | La comida ya está lista. | Es listo, pero está aburrido.
-Y: Meu vizinho é muito simpático. | Hoje estou um pouco cansado. | A comida já está pronta. | Ele é esperto, mas está entediado.
-L: La comida ya ___ lista. [está] = está | «Estar listo» significa estar pronto, algo temporário. | A comida já está pronta.
-M: Qual frase quer dizer «ele está doente»? {Está malo*/Es malo/Tiene malo} | Está malo = está doente. Es malo = é uma pessoa má.
-E: Estoy español. => Soy español. | Nacionalidade é uma característica permanente: ser. | Eu sou espanhol.
-T: Meu vizinho é muito simpático. => Mi vecino es muy simpático. | Característica da pessoa: ser.
-F: Escreva duas frases com o mesmo adjetivo, uma com ser e outra com estar, e explique a diferença.
+// Aula 22: Presente verbos regulares
+# 32
+C: No banco da praça, uma moça se alonga com as terminações dos verbos regulares: -o, -as, -a, -amos, -áis, -an para -ar; -o, -es, -e, -emos, -éis, -en para -er; -o, -es, -e, -imos, -ís, -en para -ir. Cada alongamento pede uma pessoa.
+A: Alongamento 1 = yo termina em -o ; Alongamentos 2 a 6 = as terminações mudam por pessoa ; Sequência inteira = conjugação completa
+R: trabajar = trabajo, trabajas, trabaja, trabajamos, trabajáis, trabajan ; beber = bebo, bebes, bebe, bebemos, bebéis, beben ; escribir = escribo, escribes, escribe, escribimos, escribís, escriben ; -ar e -er só se diferenciam em nosotros e vosotros ; verbos regulares seguem a terminação sem mudar a raiz
+P: trabajo = tra-BÁ-rro ; bebes = BÊ-bes ; escribimos = es-kri-BÍ-mos ; trabajáis = tra-ba-RRÁIS
+X: Yo trabajo en una empresa tecnológica. | Tú bebes agua en las reuniones. | Escribimos correos todos los días. | Vosotros trabajáis mucho esta semana.
+Y: Eu trabalho em uma empresa de tecnologia. | Você bebe água nas reuniões. | Escrevemos e-mails todos os dias. | Vocês trabalham muito esta semana.
+L: Tú ___ agua en las reuniones. [bebes] = bebes | Beber + tú = -es: bebes. | Você bebe água nas reuniões.
+M: Qual é a forma de «ellos» com o verbo trabajar? {Trabajan*/Trabajamos/Trabajáis} | Ellos, ellas e ustedes terminam em -an (verbos em -ar).
+E: Nosotros escribemos correos. => Nosotros escribimos correos. | Escribir é -ir: nosotros termina em -imos, não -emos. | Escrevemos e-mails.
+T: Eu escrevo e-mails todos os dias. => Escribo correos todos los días. / Yo escribo correos todos los días. | Escribir (-ir) com yo = escribo.
+F: Escreva cinco frases sobre sua rotina de trabalho, usando verbos regulares no presente.
 
-# 18
-C: No balcão do mercadinho há quatro bonequinhos: EL de colete e LA de saia (os definidos, que apontam para algo específico), UN e UNA de camiseta lisa (os indefinidos, que apresentam algo novo). Quando chegam em plural, ganham um S nas costas: los, las, unos, unas.
-A: EL e LA = o, a (específico) ; UN e UNA = um, uma (novo) ; Plural ganha S = los, las, unos, unas
-R: el, la = o, a (el libro, la casa) ; los, las = os, as (los libros, las casas) ; un, una = um, uma (un libro, una casa) ; unos, unas = uns, umas (unos libros, unas casas) ; el agua = a água (el antes de a tônica, mas continua feminino: el agua fría)
-P: el = EL ; la = LA ; un = UN ; unas = Ú-nas
-X: Quiero el pan y la leche. | Compro unos tomates en el mercado. | El agua está muy fría. | Tengo una cita en la farmacia.
-Y: Quero o pão e o leite. | Compro uns tomates no mercado. | A água está muito fria. | Tenho um compromisso na farmácia.
-L: Quiero ___ pan, por favor. [um] = un | Pan é masculino: el pan, un pan. | Quero um pão, por favor.
-M: Qual artigo vai com «mesa»? {La*/El/Los} | Mesa é feminino e singular: la mesa.
-E: Quiero un leche. => Quiero una leche. / Quiero la leche. | Leche é feminino em espanhol (la leche), ao contrário do português (o leite). | Quero um leite.
-T: Eu quero os tomates. => Quiero los tomates. | Los = os (masculino plural). Tomates termina em -s.
-F: Diga em voz alta cinco coisas que você tem em casa, cada uma com el, la, un ou una.
+// Aula 23: Presente de indicativo regulares (España)
+# 33
+C: No balcão do mercadinho, todos falam rápido e usam vosotros: «¿Qué coméis?», «¿Dónde vivís?», «¿Trabajáis aquí?». A cada vosotros que passa, o balcão balança com os acentos de -áis, -éis e -ís. Quem escuta aprende a reconhecer a pergunta antes de entender cada palavra.
+A: Vosotros = -áis, -éis, -ís ; Conversa rápida = escuta antes de traduzir ; Acento na última sílaba = habláis, coméis, vivís
+R: vosotros -ar = -áis (habláis, trabajáis) ; vosotros -er = -éis (coméis, bebéis) ; vosotros -ir = -ís (vivís, escribís) ; na Espanha vosotros é o plural informal ; na América Latina se usa ustedes (hablan, comen, viven)
+P: habláis = a-BLÁIS ; coméis = ko-MÊIS ; vivís = bi-BÍS ; ustedes = us-TÊ-des
+X: ¿Qué coméis vosotros en la oficina? | ¿Dónde vivís ahora, chicos? | Vosotros trabajáis con nosotros desde enero. | ¿Habláis español con vuestros clientes?
+Y: O que vocês comem no escritório? | Onde vocês moram agora, pessoal? | Vocês trabalham conosco desde janeiro. | Vocês falam espanhol com seus clientes?
+L: ¿Dónde ___ vosotros ahora? [moram] = vivís | Vosotros + -ir = -ís: vivís. | Onde vocês moram agora?
+M: Qual é a forma de «vosotros» com o verbo comer? {Coméis*/Comen/Comemos} | Vosotros + -er = -éis: coméis.
+E: Vosotros hablan español. => Vosotros habláis español. | Com vosotros o verbo termina em -áis. Hablan é de ellos ou ustedes. | Vocês falam espanhol.
+T: Vocês falam espanhol? => ¿Habláis español? / ¿Vosotros habláis español? | Vosotros habláis. O pronome pode ser omitido.
+F: Pergunte a três amigos imaginários o que eles comem, onde moram e onde trabalham, usando vosotros.
 
-# 19
-C: Na vitrine da loja há pares de bonecos trocados de roupa: «el puente» veste terno (masculino em espanhol, feminino em português) e «la leche» veste vestido. Quem nasce em português vai para o lado errado e precisa ouvir a vitrine: o gênero muda de um idioma para o outro.
-A: El puente = a ponte (masculino em espanhol) ; La leche = o leite (feminino em espanhol) ; El color e la sal = a cor e o sal
-R: el puente = a ponte (masculino) ; la leche = o leite (feminino) ; la sangre = o sangue (feminino) ; el color, el viaje = a cor, a viagem (masculino) ; la sal, la nariz = o sal, o nariz (feminino)
-P: puente = PUÊN-te ; leche = LÊ-tche ; sangre = SAN-gre ; nariz = na-RITH (th)
-X: El puente es muy largo. | Me gusta mucho la leche. | La sangre es roja. | El viaje fue largo y cansado.
-Y: A ponte é muito longa. | Eu gosto muito do leite. | O sangue é vermelho. | A viagem foi longa e cansativa.
-L: ___ leche está en la nevera. [o] = La | Leche é feminino em espanhol: la leche. | O leite está na geladeira.
-M: Qual é o gênero de «puente» em espanhol? {Masculino*/Feminino/Neutro} | El puente: masculino, diferente do português (a ponte).
-E: La color es rojo. => El color es rojo. | Color é masculino em espanhol: el color. | A cor é vermelha.
-T: O sangue é vermelho. => La sangre es roja. | Sangre é feminino em espanhol, e o adjetivo concorda: roja.
-F: Pegue cinco palavras que mudam de gênero (leche, sangre, puente, color, sal) e diga cada uma com o artigo certo.
+// Aula 24: Hablar español con ser, estar y tener
+# 34
+C: Na vitrine da loja, alguém escreveu três linhas no vidro: SER (soy, eres, es), ESTAR (estoy, estás, está) e TENER (tengo, tienes, tiene). A terceira linha fica toda rabiscada com expressões: tener hambre, tener frío, tener sueño, tener que + verbo. Tener é verbo de posse e de sensações.
+A: Linha 1 = ser, o que sou ; Linha 2 = estar, onde e como estou ; Linha 3 = tener, o que tenho e o que sinto
+R: tener = tengo, tienes, tiene, tenemos, tenéis, tienen ; tener + sensação = tengo hambre, tengo sed, tengo frío, tengo calor, tengo sueño ; tener que + infinitivo = ter que, precisar (tengo que trabajar) ; idade usa tener = tengo veinte años ; tener razón = ter razão ; hay = há, existe; nunca tener (hay una farmacia aquí)
+P: tengo = TÊN-go ; tienes = TIÊ-nes ; hambre = ÁM-bre ; sueño = SUÊ-nho
+X: Tengo mucha hambre después de la reunión. | Mi jefa tiene dos hijos. | Tenemos que entregar el informe hoy. | ¿Tienes frío en la oficina?
+Y: Tenho muita fome depois da reunião. | Minha chefe tem dois filhos. | Temos que entregar o relatório hoje. | Você está com frio no escritório?
+L: ___ que entregar el informe hoy. [temos] = Tenemos | Tener que + infinitivo = precisar. | Temos que entregar o relatório hoje.
+L: ¿___ wifi en la sala? [tem, existe] = Hay | Para existência se usa hay, nunca tener. | Tem wi-fi na sala?
+M: Como se diz «eu estou com fome»? {Tengo hambre*/Estoy hambre/Soy hambre} | Em espanhol se «tem» fome: tengo hambre.
+M: Como se diz «tem uma farmácia aqui»? {Hay una farmacia aquí*/Tiene una farmacia aquí/Está una farmacia aquí} | «Tem» no sentido de existir se diz hay.
+E: Estoy sueño. => Tengo sueño. | Sensações usam tener: tengo sueño, hambre, frío. | Estou com sono.
+E: Tiene muchos coches en la calle. => Hay muchos coches en la calle. | Para existência se usa hay, não tener. | Há muitos carros na rua.
+T: Eu tenho que trabalhar. => Tengo que trabajar. | Tener que + infinitivo.
+T: Tem café na máquina? => ¿Hay café en la máquina? | Hay é existência. Não varia no plural.
+F: Diga em voz alta cinco frases com tener: três sensações, uma posse e uma obrigação.
 
-# 20
-C: No ponto de ônibus, os passageiros viram plural pela porta da frente: os terminados em vogal ganham um S (casa → casas), os de consoante levam ES (ciudad → ciudades) e o Z, na porta de trás, troca de roupa e vira C (lápiz → lápices). Os de acento ficam sem ou com acento conforme precisam: canción → canciones.
-A: Vogal + S = casas, libros ; Consoante + ES = ciudades, papeles ; Z vira C = lápices, luces
-R: terminada em vogal = + s (casa, casas) ; terminada em consoante = + es (ciudad, ciudades) ; terminada em z = z vira c + es (lápiz, lápices) ; terminada em -ión = perde o acento (canción, canciones) ; joven e examen = ganham acento no plural (jóvenes, exámenes)
-P: ciudades = thiu-DÁ-des ; lápices = LÁ-pi-thes ; canciones = kan-THIÔ-nes ; jóvenes = RRÔ-be-nes
-X: Hay muchas ciudades bonitas en España. | Los lápices están en la mesa. | Me gustan las canciones de amor. | Los jóvenes viajan mucho.
-Y: Há muitas cidades bonitas na Espanha. | Os lápis estão na mesa. | Eu gosto das canções de amor. | Os jovens viajam muito.
-L: Hay muchas ___ bonitas en España. [cidades] = ciudades | Ciudad termina em d: plural com es. | Há muitas cidades bonitas na Espanha.
-M: Qual é o plural de «lápiz»? {lápices*/lápizes/lápiz}  | Palavras em z trocam z por c: lápices.
-E: Me gustan las canciónes. => Me gustan las canciones. | Canción perde o acento no plural: canciones. | Eu gosto das canções.
-T: Os jovens viajam. => Los jóvenes viajan. | Joven ganha acento no plural: jóvenes.
-F: Escreva o plural de: casa, libro, ciudad, papel, lápiz, canción, joven, examen.
+// Aula 25: Presente verbos irregulares (mapa general)
+# 40
+C: No ponto de ônibus, o mapa de irregularidades tem quatro zonas coloridas: azul para o yo diferente (hago), verde para a vogal que ditonga (e→ie, o→ue), laranja para o e→i (pido) e vermelho para os verbos soltos (ir, ser, estar). Cada zona avisa que os verbos de nosotros e vosotros ficam fora da mudança.
+A: Zona azul = yo irregular (hago, pongo) ; Zona verde e laranja = vogal que muda (e→ie, o→ue, e→i) ; Zona vermelha = verbos soltos (ir, ser, estar)
+R: yo irregular = hago, pongo, salgo, traigo, veo, sé ; e→ie = pensar (pienso), querer (quiero), entender (entiendo) ; o→ue = poder (puedo), dormir (duermo), volver (vuelvo) ; e→i = pedir (pido), seguir (sigo) ; nosotros e vosotros não mudam a vogal (podemos, podéis) ; poder, querer, hacer, venir = puedo, quiero, hago, vengo
+P: pienso = PIÊN-so ; duermo = DUÊR-mo ; pido = PÍ-do ; sigo = SÍ-go
+X: Pienso en el proyecto todo el día. | Duermo siete horas cada noche. | Pido un café con leche. | Volvemos a la oficina a las cuatro.
+Y: Penso no projeto o dia todo. | Durmo sete horas por noite. | Peço um café com leite. | Voltamos ao escritório às quatro.
+L: Yo ___ siete horas cada noche. [durmo] = duermo | Dormir muda o→ue: duermo. | Eu durmo sete horas por noite.
+L: ¿___ venir a la reunión? [você pode] = Puedes | Poder + tú = puedes (o→ue). | Você pode vir à reunião?
+M: Qual é a forma de «yo» com «pensar»? {Pienso*/Penso/Piensao} | Pensar muda e→ie: pienso.
+M: Qual é a forma de «yo» com o verbo hacer? {Hago*/Hacho/Hazo} | Hacer é irregular só em yo: hago.
+E: Nosotros duermemos poco. => Nosotros dormimos poco. | Em nosotros a vogal não muda: dormimos, não duermimos. | Nós dormimos pouco.
+E: Yo quero hablar contigo. => Yo quiero hablar contigo. | Querer muda e→ie: quiero. | Eu quero falar com você.
+T: Eu peço um café. => Pido un café. | Pedir muda e→i: pido.
+T: Eu posso vir amanhã. => Puedo venir mañana. | Puedo + infinitivo = posso + verbo.
+F: Anote 10 verbos irregulares e escreva ao lado a forma do yo de cada um.
 
-# 21
-C: No ponto de ônibus, um placar luminoso conta de 0 a 100: cero, uno, dos... até diez, de dezesseis a vinte e nove os números viram uma palavra só (veintidós). A partir dos 30, eles se separam com y: treinta y uno, cuarenta y dos. Em 100 acende a palavra cien.
-A: 0 a 15 = palavras próprias ; 16 a 29 = uma palavra só (dieciséis, veintidós) ; 30 em diante = treinta y uno (com y)
-R: 0 a 15 = cero, uno, dos, tres, cuatro, cinco, seis, siete, ocho, nueve, diez, once, doce, trece, catorce, quince ; 16 a 29 = uma palavra só (dieciséis, diecisiete, veinte, veintiuno, veintidós) ; 30 a 99 = dezena + y + unidade (treinta y uno, cuarenta y cinco) ; 100 = cien (sozinho) ; veintiún = forma antes de substantivo masculino (veintiún euros)
-P: cuatro = KUÁ-tro ; quince = KÍN-the ; veintidós = bein-ti-DÓS ; cuarenta = kua-REN-ta
-X: Mi teléfono tiene nueve cifras. | Tengo veintiún años y mi hermana treinta y cinco. | El billete cuesta cuarenta euros. | Cien personas esperan el autobús.
-Y: Meu telefone tem nove dígitos. | Tenho vinte e um anos e minha irmã trinta e cinco. | A passagem custa quarenta euros. | Cem pessoas esperam o ônibus.
-L: Mi hermana tiene ___ años. [trinta e cinco] = treinta y cinco | De 30 em diante: dezena + y + unidade. | Minha irmã tem trinta e cinco anos.
-M: Como se escreve 22? {Veintidós*/Veinte y dos/Veintedós} | De 16 a 29 se escreve em uma só palavra: veintidós.
-E: Tengo veinte y cinco años. => Tengo veinticinco años. | De 21 a 29 escreve-se junto: veinticinco. | Tenho vinte e cinco anos.
-T: Eu tenho quarenta euros. => Tengo cuarenta euros. | Cuarenta termina em -enta. Euros sem artigo.
-F: Diga em voz alta seu número de telefone, dígito por dígito, em espanhol.
+// Aula 26: Presentes irregulares I: cambios en YO
+# 41
+C: Na porta da padaria, a catraca cobra o «pedágio do yo»: só deixa passar quem muda a forma. Hacer vira hago, poner vira pongo, salir vira salgo, traer vira traigo, ver vira veo, saber vira sé, dar vira doy. Os outros fregueses do grupo passam sem pedágio.
+A: Pedágio do yo = hago, pongo, salgo, traigo ; Ver, dar, saber = veo, doy, sé ; Resto da conjugação = regular
+R: hacer = hago ; poner = pongo ; salir = salgo ; traer = traigo ; ver = veo ; dar = doy ; saber = sé ; conocer = conozco ; traducir = traduzco ; as outras pessoas são regulares (haces, pones, sales)
+P: pongo = PÔN-go ; salgo = SÁL-go ; conozco = ko-NÓTH-ko ; traduzco = tra-DÚTH-ko
+X: Pongo el ordenador sobre la mesa. | Salgo de la oficina a las seis. | No sé la respuesta, pero conozco al director. | Traigo café para toda la reunión.
+Y: Ponho o computador sobre a mesa. | Saio do escritório às seis. | Não sei a resposta, mas conheço o diretor. | Trago café para toda a reunião.
+L: Yo ___ de la oficina a las seis. [saio] = salgo | Salir é irregular em yo: salgo. | Eu saio do escritório às seis.
+M: Qual é a forma de «yo» com o verbo saber? {Sé*/Sabo/Sapo} | Saber é irregular em yo: sé (com acento).
+E: Yo conoco al jefe. => Yo conozco al jefe. | Na forma do yo: conozco. | Eu conheço o chefe.
+T: Eu trago café. => Traigo café. | Traer em yo: traigo.
+F: Escreva as formas do yo de: hacer, poner, salir, traer, ver, dar, saber, conocer.
 
-# 22
-C: Na porta da padaria, o placar sobe: ciento, doscientos, trescientos... cada centena traz uma coroa. As três coroas esquisitas são a quinientos (500), a setecientos (700) e a novecientos (900), que ganham outra roupa. E a placa gigante mil fecha o painel.
-A: Centenas com -ientos = doscientos, trescientos ; Três coroas especiais = quinientos, setecientos, novecientos ; Placa final = mil
-R: 100 = cien (sozinho) e ciento (com mais números: ciento diez) ; 200 a 900 = doscientos, trescientos, cuatrocientos... ; quinientos = 500 (não «cincocientos») ; setecientos = 700 e novecientos = 900 ; mil = 1.000 (sem «un»: mil euros)
-P: ciento = THIÊN-to ; quinientos = ki-NIÊN-tos ; setecientos = se-te-THIÊN-tos ; novecientos = no-be-THIÊN-tos
-X: La camiseta cuesta ciento veinte euros. | Mi coche tiene más de quinientos mil kilómetros. | El año dos mil veinticinco fue largo. | Trescientos invitados vinieron a la boda.
-Y: A camiseta custa cento e vinte euros. | Meu carro tem mais de quinhentos mil quilômetros. | O ano de dois mil e vinte e cinco foi longo. | Trezentos convidados vieram ao casamento.
-L: Mi coche cuesta ___ euros. [quinhentos] = quinientos | 500 é irregular: quinientos, não «cincocientos». | Meu carro custa quinhentos euros.
-M: Como se diz 700? {Setecientos*/Sietecientos/Sieteciento} | 700 é irregular: setecientos.
-E: Tengo cien veinte euros. => Tengo ciento veinte euros. | Com mais números depois, cien vira ciento. | Tenho cento e vinte euros.
-T: Eu pago mil euros de aluguel. => Pago mil euros de alquiler. / Yo pago mil euros de alquiler. | Mil não leva «un» na frente e não varia.
-F: Escreva por extenso em espanhol: 150, 500, 700, 900, 1.000 e o ano atual.
+// Aula 27: Presentes irregulares II: cambios vocales
+# 42
+C: No banco da praça, uma balança mede quanto cada verbo muda: no prato esquerdo, e→ie (pienso, entiendo) e o→ue (puedo, duermo); no direito, e→i (pido, sigo). Os dois pratos só pesam nas pessoas com acento na raiz. Nosotros e vosotros ficam sem pesar.
+A: Prato esquerdo = e→ie e o→ue ; Prato direito = e→i ; Fora da balança = nosotros e vosotros
+R: e→ie = pensar, entender, empezar, querer, cerrar ; o→ue = poder, volver, dormir, encontrar, contar ; e→i = pedir, seguir, servir, repetir, vestir ; muda só yo, tú, él, ellos ; nosotros e vosotros mantêm a raiz (empezamos, podéis)
+P: empiezo = em-PIÊ-tho ; entiendo = en-TIÊN-do ; encuentro = en-KUÊN-tro ; sirvo = SÍR-bo
+X: Empiezo a trabajar a las ocho. | No entiendo esta pregunta. | Encuentro mis llaves en la mesa. | Sirvo café a los clientes.
+Y: Começo a trabalhar às oito. | Não entendo esta pergunta. | Encontro minhas chaves na mesa. | Sirvo café aos clientes.
+L: Yo ___ a trabajar a las ocho. [começo] = empiezo | Empezar muda e→ie: empiezo. | Eu começo a trabalhar às oito.
+M: Qual é a forma de «ellos» com o verbo poder? {Pueden*/Podan/Podeen} | Poder: o→ue nas pessoas de tú, él e ellos: pueden.
+E: Nosotros empiezamos a las nueve. => Nosotros empezamos a las nueve. | Em nosotros a raiz não muda: empezamos, não empiezamos. | Começamos às nove.
+T: Eles dormem pouco. => Duermen poco. / Ellos duermen poco. | Dormir muda o→ue: duermen.
+F: Escreva as seis formas dos verbos pensar, poder e pedir, marcando as que mudam a vogal.
 
-# 23
-C: Na vitrine da loja, uma folhinha com sete dias de pé, todos com letra minúscula e terminando em -s, exceto sábado e domingo: lunes, martes, miércoles, jueves, viernes, sábado, domingo. Quem diz «el lunes» fala de um dia; quem diz «los lunes» fala de toda segunda-feira.
-A: Cinco dias terminados em S = lunes a viernes ; Sábado e domingo = não terminam em S ; El lunes = um dia · Los lunes = toda segunda
-R: lunes, martes, miércoles, jueves, viernes = segunda a sexta (terminam em -s) ; sábado, domingo = sábado e domingo ; escrita = os dias se escrevem com minúscula ; el lunes = nesta segunda · los lunes = às segundas, sempre ; plural = só sábado e domingo mudam (los sábados, los domingos)
-P: lunes = LÚ-nes ; miércoles = MIÉR-ko-les ; jueves = RRUÉ-bes ; sábado = SÁ-ba-do
-X: El lunes trabajo hasta las seis. | Los sábados voy al mercado con mi madre. | El jueves vamos al cine. | Hoy es miércoles y mañana es jueves.
-Y: Na segunda trabalho até as seis. | Aos sábados vou ao mercado com minha mãe. | Na quinta vamos ao cinema. | Hoje é quarta e amanhã é quinta.
-L: ___ sábados voy al mercado. [aos] = Los | Para hábito se usa los + dia: los sábados. | Aos sábados vou ao mercado.
-M: Como se escreve «segunda-feira» em espanhol? {lunes*/Lunes (com maiúscula)/lunnes} | Os dias da semana se escrevem com minúscula.
-E: Hoy es Lunes. => Hoy es lunes. | Os dias da semana não levam maiúscula em espanhol. | Hoje é segunda.
-T: Na quinta vamos ao cinema. => El jueves vamos al cine. | El jueves = nesta quinta, uma vez só.
-F: Diga em voz alta o que você faz em cada dia da semana, de lunes a domingo.
+// Aula 28: Presentes irregulares III: verbos especiales
+# 43
+C: No balcão do mercadinho, cinco convidados chegam sem convite: IR (voy, vas, va...), SER (soy, eres, es...), ESTAR (estoy, estás, está...), OÍR (oigo, oyes, oye) e DECIR (digo, dices, dice). Cada um tem suas próprias roupas e nenhuma segue o manual.
+A: IR, SER, ESTAR = sem manual ; OÍR = oigo, oyes ; DECIR = digo, dices
+R: ir = voy, vas, va, vamos, vais, van ; ser = soy, eres, es, somos, sois, son ; estar = estoy, estás, está, estamos, estáis, están ; oír = oigo, oyes, oye, oímos, oís, oyen ; decir = digo, dices, dice, decimos, decís, dicen ; ir en + transporte, ir a pie = ir de ônibus, de metrô; ir a pé
+P: oigo = ÓI-go ; oyes = Ó-yes ; digo = DÍ-go ; decimos = de-THÍ-mos
+X: No oigo bien con tanto ruido. | Siempre digo la verdad. | ¿Qué dices? No te oigo. | Decimos que sí a todo.
+Y: Não ouço bem com tanto barulho. | Eu sempre digo a verdade. | O que você diz? Não te ouço. | Dizemos que sim a tudo.
+L: Yo siempre ___ la verdad. [digo] = digo | Decir é irregular em yo: digo. | Eu sempre digo a verdade.
+L: Mi jefe ___ a Barcelona mañana. [vai] = va | Ir com él/ella = va. | Meu chefe vai a Barcelona amanhã.
+M: Qual é a forma de «tú» com decir? {Dices*/Dises/Dizes} | Decir muda e→i: dices, dice.
+M: Como se diz «eu vou de ônibus»? {Voy en autobús*/Voy de autobús/Voy por autobús} | Para meio de transporte se usa en: en autobús, en metro.
+E: Yo oyo el ruido. => Yo oigo el ruido. | Oír em yo: oigo. Oyes e oye usam y. | Eu ouço o barulho.
+E: Voy de metro a la oficina. => Voy en metro a la oficina. | O meio de transporte usa en, não de. | Vou de metrô ao escritório.
+T: Eu não ouço você. => No te oigo. | No + te + oigo.
+T: Nós vamos a pé. => Vamos a pie. | A pie = a pé.
+F: Conjugue em voz alta os cinco verbos da aula nas seis pessoas.
 
-# 24
-C: No balcão do mercadinho, um relógio de parede tem um bico: ele diz «es la una» para uma hora (singular) e «son las dos, son las tres...» para as outras. Os ponteiros mostram y media (e meia), y cuarto (e quinze) e menos cuarto (faltando quinze).
-A: Uma hora = es la una ; Duas em diante = son las dos, las tres ; Meia, quinze, menos quinze = y media, y cuarto, menos cuarto
-R: es la una = é uma hora (singular) ; son las dos, tres... = são duas, três horas (plural) ; y media = e meia (son las tres y media) ; y cuarto = e quinze (son las cinco y cuarto) ; menos cuarto = faltando quinze (son las seis menos cuarto)
-P: es la una = es la Ú-na ; son las dos = son las DÓS ; y media = i MÊ-dia ; menos cuarto = MÊ-nos KUAR-to
-X: ¿Qué hora es? Es la una. | Son las tres y media de la tarde. | Cenamos a las nueve menos cuarto. | Nos vemos a las ocho y cuarto.
-Y: Que horas são? É uma hora. | São três e meia da tarde. | Jantamos às nove menos quinze. | Nos vemos às oito e quinze.
+// Aula 29: Verbo GUSTAR
+# 44
+C: Na vitrine da loja, o verbo GUSTAR está virado de cabeça para baixo: não é «eu gosto», é «isto me agrada». Quem gosta é o pequeno «me» (a mim); a coisa que agrada vira o sujeito. Por isso, uma coisa: me gusta; várias coisas: me gustan.
+A: Coisa que agrada = sujeito ; Me, te, le, nos, os, les = quem gosta ; Uma coisa = gusta · várias = gustan
+R: me gusta = eu gosto (uma coisa ou um verbo) ; me gustan = eu gosto (várias coisas) ; me, te, le, nos, os, les = a mim, a ti, a ele, a nós, a vós, a eles ; me gusta + infinitivo (me gusta leer) ; a mí me gusta = para dar ênfase
+P: me gusta = me GUS-ta ; te gustan = te GUS-tan ; le gusta = le GUS-ta ; nos gusta = nos GUS-ta
+X: Me gusta el café de esta oficina. | Me gustan los lunes por la mañana. | ¿Te gusta trabajar en equipo? | No nos gusta llegar tarde.
+Y: Eu gosto do café deste escritório. | Eu gosto das manhãs de segunda. | Você gosta de trabalhar em equipe? | Não gostamos de chegar tarde.
+L: Me ___ las reuniones cortas. [gostam] = gustan | Gustar concorda com o que agrada, que é plural: gustan. | Eu gosto das reuniões curtas.
+M: Qual frase está correta? {Me gustan los lunes*/Me gusta los lunes/Yo gusto los lunes} | Lunes está no plural: gustan.
+E: Me gusta los cafés. => Me gustan los cafés. | O que agrada é plural: gustan. | Eu gosto dos cafés.
+T: Você gosta de trabalhar? => ¿Te gusta trabajar? | Gustar + infinitivo: gusta no singular.
+F: Escreva seis frases com me gusta ou me gustan, três com infinitivo e três com substantivo.
+
+// Aula 30: Verbos reflexivos
+# 45
+C: No ponto de ônibus, um passageiro começa o dia com uma lista de ações que ele faz em si mesmo: se levanta, se ducha, se viste, se acuesta. Os pronomes me, te, se, nos, os, se são os mesmos «cabides» que ele pendura antes do verbo. Cuidado com se acuesta e se viste: mudam a vogal.
+A: Cabides = me, te, se, nos, os, se ; Levantarse e ducharse = regulares ; Acostarse e vestirse = mudam a vogal
+R: levantarse = me levanto, te levantas, se levanta, nos levantamos, os levantáis, se levantan ; ducharse = me ducho, te duchas... (regular) ; acostarse = me acuesto, te acuestas... (o→ue) ; vestirse = me visto, te vistes... (e→i) ; o pronome vai antes do verbo conjugado
+P: me levanto = me le-BAN-to ; me ducho = me DÚ-tcho ; me acuesto = me a-KUÊS-to ; me visto = me BÍS-to
+X: Me levanto a las siete cada día. | Mi jefe se ducha antes de trabajar. | Nos acostamos a las once de la noche. | ¿A qué hora os vestís vosotros?
+Y: Me levanto às sete todos os dias. | Meu chefe toma banho antes de trabalhar. | Nos deitamos às onze da noite. | A que horas vocês se vestem?
+L: Yo me ___ a las siete. [levanto] = levanto | Levantarse: me levanto. | Eu me levanto às sete.
+M: Qual é a forma de «yo» com acostarse? {Me acuesto*/Me acosto/Me acuesta} | Acostarse muda o→ue: me acuesto.
+E: Yo levanto a las siete. => Yo me levanto a las siete. | Levantarse é reflexivo: precisa do me. | Eu me levanto às sete.
+T: Nós nos deitamos às onze. => Nos acostamos a las once. | Nosotros mantém a raiz: nos acostamos.
+F: Descreva sua rotina do dia, do acordar ao deitar, em 6 frases com verbos reflexivos.
+
+// Aula 31: Los demostrativos ESTE, ESE y AQUEL
+# 46
+C: Na porta da padaria, três padeiros apontam para três distâncias: ESTE (perto de mim, na minha mão), ESE (perto de você, aí na sua cesta) e AQUEL (longe de nós dois, lá do outro lado da rua). Cada um traz um pão diferente e só entrega ao cliente certo.
+A: Padeiro, pão na minha mão = este (aqui) ; Pão na sua cesta = ese (aí) ; Pão do outro lado da rua = aquel (lá)
+R: este, esta, estos, estas = perto de quem fala (este café) ; ese, esa, esos, esas = perto de quem escuta (esa mesa) ; aquel, aquella, aquellos, aquellas = longe dos dois (aquel bar) ; esto, eso, aquello = sem gênero, para ideias ou objetos desconhecidos ; os demonstrativos concordam em gênero e número com o substantivo
+P: este = ÊS-te ; esa = Ê-sa ; aquel = a-KÊL ; aquellas = a-KÊ-yas
+X: Este café está muy caliente. | Esa mesa de la esquina es nuestra. | Aquellos camareros trabajan aquí. | ¿Qué es eso, por favor?
+Y: Este café está muito quente. | Aquela mesa da esquina é nossa. | Aqueles garçons trabalham aqui. | O que é isso, por favor?
+L: ___ café está muy caliente. [este, perto de mim] = Este | Este = perto de quem fala. | Este café está muito quente.
+M: Qual demonstrativo indica algo longe de quem fala e de quem escuta? {Aquel*/Este/Ese} | Aquel = longe dos dois, lá.
+E: Esta libro es muy bueno. => Este libro es muy bueno. | Libro é masculino: este libro. Esta é feminino. | Este livro é muito bom.
+T: Aquela mesa é nossa. => Aquella mesa es nuestra. / Esa mesa es nuestra. | Aquella = longe. Mesa é feminino.
+F: Olhe ao redor, aponte para três coisas a distâncias diferentes e diga em voz alta: este, ese, aquel.
+
+// Aula 32: Formas de los posesivos átonos
+# 47
+C: No banco da praça, seis chaveiros pendem de seis ganchos: MI (meu), TU (teu), SU (dele, dela, seu), NUESTRO (nosso), VUESTRO (vosso, vocês na Espanha) e SU outra vez (deles, delas, de vocês formal). Os chaveiros de nuestro e vuestro têm gênero e número: nuestra, nuestros, nuestras.
+A: Mi, tu, su = meu, teu, seu ; Nuestro e vuestro = nosso, vosso ; Su de novo = deles
+R: mi, mis = meu, minha, meus, minhas ; tu, tus = teu, tua, teus, tuas ; su, sus = dele, dela, seu, de vocês (formal), deles ; nuestro, nuestra, nuestros, nuestras = nosso, nossa, nossos, nossas ; vuestro, vuestra, vuestros, vuestras = de vocês (informal, Espanha)
+P: mi = MI ; tu = TU ; vuestro = BUÊS-tro ; nuestras = NUÊS-tras
+X: Mi café está en la barra. | Tu hermano trabaja en el bar. | Nuestra casa está cerca del parque. | Vuestros amigos llegan tarde.
+Y: Meu café está no balcão. | Seu irmão trabalha no bar. | Nossa casa fica perto do parque. | Os amigos de vocês chegam tarde.
+L: ___ casa está cerca del parque. [nossa] = Nuestra | Nuestra concorda com casa: feminino singular. | Nossa casa fica perto do parque.
+M: Qual é o possessivo de «vocês» na Espanha? {Vuestro*/Su/Tuyo} | Vuestro é o possessivo de vosotros.
+E: Nuestro casa es grande. => Nuestra casa es grande. | O possessivo concorda com o que é possuído: casa é feminino, então nuestra. | Nossa casa é grande.
+T: Os amigos de vocês chegam tarde. => Vuestros amigos llegan tarde. | Vuestros concorda com amigos (masculino plural).
+F: Escreva seis frases curtas com cada possessivo: mi, tu, su, nuestro, vuestro e su (deles).
+
+// Aula 33: Usos de los posesivos átonos
+# 48
+C: No balcão do mercadinho, o possessivo MI vem numa etiqueta sem artigo ao lado: «mi café», não «el mi café» como em português. Na etiqueta seguinte, SU confunde: su café pode ser dele, dela, de usted, de ellos. Para esclarecer, o atendente diz «el café de él».
+A: Possessivo sem artigo = mi café ; Su ambíguo = dele, dela, de usted ; De él, de ella = esclarece
+R: mi casa = minha casa (sem artigo antes do possessivo) ; o possessivo concorda com a coisa, não com o dono (nuestra casa) ; su = dele, dela, de usted, deles, de ustedes ; para esclarecer = el coche de él, el coche de ella ; formas tônicas (mío, tuyo) vêm depois do substantivo (un amigo mío)
+P: mío = MÍ-o ; tuyo = TÚ-yo ; suyo = SÚ-yo ; de ella = de Ê-ya
+X: Mi hermana trabaja en este restaurante. | Su coche está aparcado en la calle. | El abrigo de él es negro. | Nuestros padres viven en Sevilla.
+Y: Minha irmã trabalha neste restaurante. | O carro dele está estacionado na rua. | O casaco dele é preto. | Nossos pais moram em Sevilha.
+L: El coche ___ ella es rojo. [dela] = de | Para esclarecer o dono se usa de ella: el coche de ella. | O carro dela é vermelho.
+M: Como se diz «a minha casa»? {Mi casa*/La mi casa/Mi la casa} | Sem artigo antes do possessivo: mi casa.
+E: La mi hermana vive en Madrid. => Mi hermana vive en Madrid. | Em espanhol não se usa artigo antes do possessivo. | Minha irmã mora em Madri.
+T: O carro dela. => El coche de ella. / Su coche. | De ella esclarece quem é a dona.
+F: Escreva cinco frases com possessivos e use «de él» ou «de ella» quando o su pode ficar ambíguo.
+
+// Aula 34: MUY, MUCHO y POCO
+# 49
+C: Na vitrine da loja, três pratos de tamanhos diferentes: MUY, que só serve adjetivos e advérbios (muy rápido, muy bueno), MUCHO, que serve substantivos e verbos (mucha gente, trabajo mucho), e POCO, o prato pequeno, que é o oposto. Quem serve MUY com um substantivo derruba o prato.
+A: Prato MUY = antes de adjetivo e advérbio ; Prato MUCHO = substantivo e verbo ; Prato POCO = o oposto, pouco
+R: muy + adjetivo ou advérbio = muito (muy bueno, muy rápido) ; mucho + verbo = muito (trabajo mucho) ; mucho, mucha, muchos, muchas + substantivo (mucha gente) ; poco, poca, pocos, pocas = pouco (poca agua) ; muy nunca varia, mucho concorda com o substantivo
+P: muy = MUI ; mucho = MÚ-tcho ; poco = PÓ-ko ; muchas = MÚ-tchas
+X: Este restaurante es muy bueno. | Hay mucha gente en la terraza. | Como poco pan por la noche. | Trabajo mucho, pero duermo poco.
+Y: Este restaurante é muito bom. | Há muita gente no terraço. | Como pouco pão à noite. | Trabalho muito, mas durmo pouco.
+L: Este restaurante es ___ bueno. [muito] = muy | Muy vem antes de adjetivo: muy bueno. | Este restaurante é muito bom.
+M: Qual frase está correta? {Hay mucha gente*/Hay muy gente/Hay muchos gente} | Gente é substantivo feminino: mucha gente.
+E: Es mucho bueno. => Es muy bueno. | Antes de adjetivo se usa muy, não mucho. | É muito bom.
+T: Eu como pouco pão. => Como poco pan. | Poco + substantivo masculino: poco pan.
+F: Escreva três frases com muy, três com mucho e três com poco sobre a sua semana.
+
+// Aula 35: Negaciones (no, tampoco, nunca, nada…)
+# 50
+C: No ponto de ônibus, um cartaz proíbe tudo com sete palavras: NO, NUNCA, NADA, NADIE, NINGÚN, TAMPOCO e NI. Em espanhol, a regra é natural: se a negação vem depois do verbo, o verbo também leva NO. «No viene nadie», «no como nada», «no voy nunca». A dupla negação é a regra, não o erro.
+A: Cartaz com sete negações = no, nunca, nada, nadie, ningún, tampoco, ni ; Depois do verbo = no + verbo + negação ; Dupla negação = natural
+R: no = não (no como carne) ; nunca = nunca (no voy nunca) ; nada = nada (no veo nada) ; nadie = ninguém (no viene nadie) ; ningún, ninguna = nenhum, nenhuma (no tengo ningún problema) ; tampoco = também não (yo tampoco) ; ni... ni = nem... nem (ni café ni té)
+P: nadie = NÁ-die ; ningún = nin-GÚN ; tampoco = tam-PÓ-ko ; nunca = NÚN-ka
+X: No como nada por la mañana. | Nadie viene a cenar hoy. | No tengo ningún problema con eso. | Yo tampoco bebo café.
+Y: Não como nada de manhã. | Ninguém vem jantar hoje. | Não tenho nenhum problema com isso. | Eu também não bebo café.
+L: No veo ___ en la mesa. [nada] = nada | Depois do verbo com no, a negação aparece: no veo nada. | Não vejo nada na mesa.
+M: Como se diz «ninguém vem»? {Nadie viene*/No viene alguien/Ningún viene} | Nadie = ninguém. Também se pode dizer no viene nadie.
+E: No como algo. => No como nada. | Em frase negativa se usa nada, não algo. | Não como nada.
+T: Eu também não bebo café. => Yo tampoco bebo café. / Tampoco bebo café. | Tampoco = também não.
+F: Escreva cinco frases negativas usando nada, nadie, nunca, ningún e tampoco.
+
+// Aula 36: ¿Bueno o buen? ¿Grande o gran? (apócope)
+# 61
+C: Na porta da padaria, uma esteira leva palavras longas que encolhem ao passar pelo forno: bueno vira buen, malo vira mal, grande vira gran, primero vira primer, alguno vira algún. Elas só encolhem quando vêm antes de um substantivo masculino singular (gran também antes de feminino).
+A: Forno = antes do substantivo masculino ; Bueno, malo, primero, tercero = perdem a última sílaba ; Grande vira gran antes de substantivo
+R: bueno, malo = buen, mal (antes de substantivo masculino singular: un buen viaje, un mal día) ; primero, tercero = primer, tercer (el primer vuelo) ; uno, alguno, ninguno = un, algún, ningún (algún problema) ; grande = gran (antes de singular: un gran hotel) ; santo = san (San Pedro), exceto Santo Tomás, Santo Domingo
+P: buen = BUÊN ; mal = MAL ; primer = pri-MÊR ; gran = GRAN
+X: Que tengas un buen viaje. | Fue un mal día en el aeropuerto. | Es el primer vuelo de la mañana. | Madrid es una gran ciudad.
+Y: Que você tenha uma boa viagem. | Foi um dia ruim no aeroporto. | É o primeiro voo da manhã. | Madri é uma grande cidade.
+L: Que tengas un ___ viaje. [bom] = buen | Bueno vira buen antes de substantivo masculino: buen viaje. | Que você tenha uma boa viagem.
+M: Qual é a forma correta? {Un buen vuelo*/Un bueno vuelo/Un buena vuelo} | Bueno + substantivo masculino singular = buen.
+E: Es el primero vuelo del día. => Es el primer vuelo del día. | Primero vira primer antes de substantivo masculino. | É o primeiro voo do dia.
+T: Foi um mau dia. => Fue un mal día. | Malo vira mal antes de masculino singular.
+F: Escreva cinco frases com buen, mal, gran, primer e algún, todas sobre uma viagem.
+
+// Aula 37: Oraciones comparativas
+# 62
+C: No banco da praça, duas balanças comparam bagagens: «más pesada que» (mais pesada que) e «menos pesada que» (menos pesada que). Um par de malas iguais usa «tan... como» (tão... quanto). E uma mala mágica quebra a regra: «mejor» (melhor) e «peor» (pior) não usam más.
+A: Más... que e menos... que = mais e menos ; Tan... como = igual ; Mejor e peor = irregulares
+R: más + adjetivo + que = mais... que (más caro que) ; menos + adjetivo + que = menos... que (menos rápido que) ; tan + adjetivo + como = tão... quanto (tan alto como) ; tanto, tanta + substantivo + como = tanto... quanto (tanto dinero como) ; mejor, peor = melhor, pior (sem más) ; mayor, menor = mais velho, mais novo
+P: más que = MÁS ke ; tan como = TAN KÔ-mo ; mejor = me-RRÔR ; peor = pe-ÔR
+X: Este vuelo es más barato que el otro. | Mi maleta es menos grande que la tuya. | El hotel es tan cómodo como el apartamento. | Este asiento es mejor que aquel.
+Y: Este voo é mais barato que o outro. | Minha mala é menos grande que a sua. | O hotel é tão confortável quanto o apartamento. | Este assento é melhor que aquele.
+L: Este vuelo es ___ barato que el otro. [mais] = más | Más + adjetivo + que. | Este voo é mais barato que o outro.
+M: Como se diz «melhor» em espanhol? {Mejor*/Más bueno/Más mejor} | Mejor é a forma irregular de bueno. Não se diz «más mejor».
+E: Este hotel es más mejor que el otro. => Este hotel es mejor que el otro. | Mejor já é comparativo. Não leva más. | Este hotel é melhor que o outro.
+T: Meu voo é mais longo que o seu. => Mi vuelo es más largo que el tuyo. | Más largo que... Tuyo = seu (de você).
+F: Compare, em voz alta, dois lugares que você conhece usando más, menos, tan y mejor.
+
+// Aula 38: Preposiciones de lugar (ubicación)
+# 63
+C: No balcão do mercadinho, uma maleta passeia por vários lugares: está encima de la mesa, debajo de la silla, al lado de la puerta, delante del mostrador, detrás de la cola, entre dos clientes, cerca de la salida, lejos de la caja. Cada preposição de lugar é uma carimbada em uma etiqueta da mala.
+A: Encima e debajo = em cima e embaixo ; Delante, detrás, al lado = frente, trás, ao lado ; Cerca, lejos, entre = perto, longe, entre
+R: en = em, dentro de (en la mesa, en el avión) ; encima de, debajo de = em cima de, embaixo de ; delante de, detrás de = na frente de, atrás de ; al lado de = ao lado de ; entre = entre (entre dos personas) ; cerca de, lejos de = perto de, longe de ; enfrente de = em frente a
+P: encima = en-THÍ-ma ; debajo = de-BÁ-rro ; detrás = de-TRÁS ; enfrente = en-FREN-te
+X: Mi maleta está encima de la mesa. | El control de seguridad está al lado de la puerta. | La salida está enfrente del mostrador. | Hay una cafetería cerca del embarque.
+Y: Minha mala está em cima da mesa. | O controle de segurança fica ao lado da porta. | A saída fica em frente ao balcão. | Há uma cafeteria perto do embarque.
+L: Mi maleta está ___ de la mesa. [embaixo] = debajo | Debajo de = embaixo de. | Minha mala está embaixo da mesa.
+M: Como se diz «ao lado de»? {Al lado de*/A lado de/Al lado} | Al lado de + substantivo.
+E: El control está al lado la puerta. => El control está al lado de la puerta. | Falta o de: al lado de la puerta. | O controle fica ao lado da porta.
+T: Há uma cafeteria perto do portão. => Hay una cafetería cerca del embarque. | Cerca de + el = cerca del.
+F: Descreva o lugar onde você está, usando seis preposições de lugar.
+
+// Aula 39: Preposiciones de tiempo
+# 64
+C: Na vitrine da loja, um relógio mostra a hora (a las ocho), o mês (en mayo), o ano (en 2026), o tempo que dura (durante tres horas) e o ponto de partida (desde las seis, hasta las nueve). As preposições de tempo se alinham como horários.
+A: A las ocho = horas ; En mayo e en 2026 = meses e anos ; Desde e hasta = ponto inicial e final
+R: a + hora = às (a las ocho) ; en + mês, ano, estação = em (en mayo, en 2026, en verano) ; por la mañana, por la tarde, por la noche = de manhã, de tarde, à noite ; desde = desde (desde las seis) ; hasta = até (hasta las nueve) ; durante = durante (durante el vuelo) ; de... a... = de... a... (de lunes a viernes) ; es la una, son las dos = é uma hora, são duas horas ; y media, y cuarto, menos cuarto = e meia, e quinze, quinze para
+P: desde = DES-de ; hasta = ÁS-ta ; durante = du-RAN-te ; por la tarde = por la TAR-de
+X: El vuelo sale a las ocho de la mañana. | Viajo a España en mayo. | Trabajo desde las nueve hasta las cinco. | Duermo durante el vuelo.
+Y: O voo sai às oito da manhã. | Viajo para a Espanha em maio. | Trabalho das nove às cinco. | Durmo durante o voo.
+L: El vuelo sale ___ las ocho. [às] = a | A + hora: a las ocho. | O voo sai às oito.
 L: ___ las cinco y media. [são] = Son | Para plural de horas se usa son las: son las cinco y media. | São cinco e meia.
+M: Como se diz «em maio»? {En mayo*/A mayo/De mayo} | Meses usam en: en mayo.
 M: Como se diz «é uma hora»? {Es la una*/Son la una/Es una la} | Uma hora é singular: es la una.
+E: Viajo en las ocho. => Viajo a las ocho. | Horas usam a: a las ocho. | Viajo às oito.
 E: Es las tres. => Son las tres. | Para qualquer hora acima de uma se usa son las. | São três horas.
+T: Eu viajo em junho. => Viajo en junio. | En + mês.
 T: São oito e quinze. => Son las ocho y cuarto. | y cuarto = e quinze.
-F: Diga em voz alta a hora atual, de três maneiras: exata, y media ou y cuarto, e menos cuarto.
+F: Diga em voz alta seu horário de trabalho ou estudo, de segunda a sexta, usando a, de... a, desde e hasta.
 
-# 25
-C: Na vitrine da loja há uma mala cheia de bilhetinhos para a sobrevivência: «Por favor», «Gracias», «De nada», «No entiendo», «¿Puedes repetir?», «Más despacio, por favor», «¿Cuánto cuesta?», «La cuenta, por favor». É só abrir a mala e tirar o bilhete certo.
-A: Mala de bilhetinhos = frases de sobrevivência ; «No entiendo» e «¿Puedes repetir?» = quando não entendo ; «¿Cuánto cuesta?» e «La cuenta» = pagar
-R: por favor, gracias, de nada = por favor, obrigado, de nada ; perdona = perdão (tú), perdone = perdão (usted) ; no entiendo = não entendo ; ¿puedes repetir? = você pode repetir? ; más despacio, por favor = mais devagar, por favor ; ¿cuánto cuesta? = quanto custa? ; la cuenta, por favor = a conta, por favor
-P: gracias = GRÁ-thias ; no entiendo = no en-TIÊN-do ; despacio = des-PÁ-thio ; cuenta = KUÊN-ta
-X: Perdona, no entiendo nada. | ¿Puedes repetir más despacio, por favor? | ¿Cuánto cuesta este queso? | La cuenta, por favor, camarero.
-Y: Desculpe, não entendo nada. | Você pode repetir mais devagar, por favor? | Quanto custa este queijo? | A conta, por favor, garçom.
-L: ___ despacio, por favor. [mais] = Más | Más despacio = mais devagar. | Mais devagar, por favor.
-M: Como se pede a conta? {La cuenta, por favor*/El cuento, por favor/La cuota, por favor} | La cuenta = a conta. El cuento é a história.
-E: Entiendo no. => No entiendo. | A negação no vai antes do verbo. | Não entendo.
-T: Quanto custa isto? => ¿Cuánto cuesta esto? | Cuánto leva acento por ser interrogativo. ¿ abre a pergunta.
-F: Grave sua voz dizendo as frases da aula, como se estivesse numa loja em Madri.
-
-# 26
-C: No ponto de ônibus, vinte placas de trânsito parecem iguais às do português, mas apontam para o lado oposto: «embarazada» (grávida, nunca embaraçada), «exquisito» (delicioso, nunca esquisito), «rato» (momento), «oficina» (escritório). Quem não olha duas vezes entra na rua errada.
-A: Embarazada = grávida ; Exquisito = delicioso ; Rato e oficina = momento e escritório
-R: embarazada = grávida (não é «embaraçada») ; exquisito = delicioso (não é «esquisito») ; rato = momento (un rato = um tempinho) ; oficina = escritório (não é só oficina mecânica) ; largo = longo (não é «largo») ; pelo = cabelo ; taza = xícara ; apellido = sobrenome
-P: embarazada = em-ba-ra-THÁ-da ; exquisito = es-ki-SÍ-to ; oficina = o-fi-THÍ-na ; apellido = a-pe-YÍ-do
-X: Mi hermana está embarazada de seis meses. | La tarta estaba exquisita. | Trabajo en una oficina del centro. | Espera un rato, por favor.
-Y: Minha irmã está grávida de seis meses. | O bolo estava delicioso. | Trabalho em um escritório do centro. | Espere um momento, por favor.
-L: La tarta está ___. [deliciosa] = exquisita | Exquisito é elogio: delicioso. | O bolo está delicioso.
-M: O que significa «embarazada»? {Grávida*/Embaraçada/Envergonhada} | Embarazada = grávida. Embaraçada em espanhol é «avergonzada».
-E: Estoy embarazado por la fiesta. => Estoy avergonzado por la fiesta. | Embarazado só se usa para gravidez. «Envergonhado» se diz avergonzado. | Estou envergonhado pela festa.
-T: Eu trabalho em um escritório. => Trabajo en una oficina. | Oficina = escritório.
-F: Escreva cinco frases, cada uma com um falso amigo da aula, e leia em voz alta.
-
-# 27
-C: Na vitrine da loja, um professor de óculos segura uma placa: «cola» (fila, cauda, cola), «tirar» (jogar fora), «pronto» (logo), «salsa» (molho), «contestar» (responder). Cada placa tem duas faces: a que você acha que é e a que é de verdade.
-A: Cola = fila ; Tirar = jogar fora ; Pronto = logo
-R: cola = fila (hacer cola), também cola e cauda ; tirar = jogar (tirar la basura = jogar o lixo) ; pronto = logo, rápido (hasta pronto = até logo) ; salsa = molho (salsa de tomate) ; contestar = responder (contestar al teléfono = atender)
-P: cola = KÔ-la ; tirar = ti-RÁR ; pronto = PRÔN-to ; salsa = SÁL-sa
-X: Hay mucha cola en el supermercado. | Voy a tirar la basura ahora. | Hasta pronto, nos vemos el lunes. | Me gusta la salsa de tomate.
-Y: Há muita fila no supermercado. | Vou jogar o lixo agora. | Até logo, nos vemos na segunda. | Eu gosto do molho de tomate.
-L: Hay mucha ___ en el supermercado. [fila] = cola | Hacer cola = fazer fila. | Há muita fila no supermercado.
-M: O que significa «tirar la basura»? {Jogar o lixo*/Tirar o lixo do saco/Recolher o lixo} | Tirar = jogar, atirar. Tirar la basura = jogar o lixo fora.
-E: Voy a tirar el pronto. => Voy a tirar la basura. | Tirar la basura = jogar o lixo. | Vou jogar o lixo.
-T: Até logo! => ¡Hasta pronto! / ¡Hasta luego! | Hasta pronto = até breve.
-F: Escreva três frases com cola, tirar e pronto, cada uma com o sentido em espanhol, e leia em voz alta.
-
-# 28
-C: Na porta da padaria, cinco crachás de segurança pendem do teto, cada um com uma palavra «armadilha»: embarazada, exquisito, constipado (resfriado), rato (momento) e sobre (envelope). Se você usar como em português, o segurança sacode a cabeça.
-A: Embarazada = grávida ; Constipado = resfriado ; Sobre = envelope
-R: embarazada = grávida ; exquisito = delicioso ; constipado = resfriado (estoy constipado) ; rato = momento (un rato) ; sobre = envelope (e também «sobre» = sobre, em cima de)
-P: constipado = kons-ti-PÁ-do ; sobre = SÔ-bre ; envelope = en-be-LÔ-pe ; resfriado = res-FRIÁ-do
-X: Estoy constipado desde el lunes. | Pon la carta en el sobre. | Esta paella está exquisita. | Mi hermana está embarazada.
-Y: Estou resfriado desde segunda. | Coloque a carta no envelope. | Esta paella está deliciosa. | Minha irmã está grávida.
-L: Estoy ___ desde el lunes. [resfriado] = constipado | Constipado é resfriado na Espanha. | Estou resfriado desde segunda.
-M: O que significa «estar constipado» na Espanha? {Estar resfriado*/Estar com prisão de ventre/Estar nervoso} | Constipado = resfriado. Prisão de ventre é estreñido.
-E: Mi hermana está constipada de seis meses. => Mi hermana está embarazada de seis meses. | Constipada é resfriada. Para gravidez se usa embarazada. | Minha irmã está grávida de seis meses.
-T: Minha irmã está grávida. => Mi hermana está embarazada. | Embarazada = grávida.
-F: Conte para alguém em espanhol, em voz alta, o que cada uma das cinco palavras significa.
-
-# 29
-C: No balcão do mercadinho há oito sacolas com ponto de interrogação: qué, cuál, quién, cómo, dónde, cuándo, cuánto e por qué. Cada uma traz um acento no desenho, e a pergunta sempre abre de cabeça para baixo (¿). A sacola «porque» (sem acento, junto) responde à pergunta.
-A: Oito sacolas = qué, cuál, quién, cómo, dónde, cuándo, cuánto, por qué ; Pergunta abre com ¿ e fecha com ? ; Porque sem acento = resposta
-R: qué = o que ; cuál = qual ; quién = quem ; cómo = como ; dónde = onde ; cuándo = quando ; cuánto = quanto ; por qué = por quê (pergunta) e porque = porque (resposta)
-P: cuál = KUÁL ; quién = KIÊN ; dónde = DÓN-de ; por qué = por KÊ
-X: ¿Qué quieres comer hoy? | ¿Dónde está la farmacia? | ¿Cuánto cuesta este queso? | ¿Por qué vienes tarde?
-Y: O que você quer comer hoje? | Onde fica a farmácia? | Quanto custa este queijo? | Por que você vem tarde?
-L: ¿___ está la farmacia? [onde] = Dónde | Dónde leva acento e é interrogativo. | Onde fica a farmácia?
-M: Qual palavra pergunta o motivo? {Por qué*/Porque/Porqué} | Por qué, separado e com acento, é pergunta. Porque, junto, é resposta.
-E: ¿Como te llamas? => ¿Cómo te llamas? | Os interrogativos levam acento: cómo. | Como você se chama?
-T: Quando você chega? => ¿Cuándo llegas? | Cuándo leva acento e a pergunta abre com ¿.
-F: Escreva uma pergunta com cada palavra: qué, cuál, quién, cómo, dónde, cuándo, cuánto, por qué.
-
-# 30
-C: No ponto de ônibus, dois desconhecidos conversam. Você não precisa entender cada palavra: basta pegar as perguntas básicas que se repetem: «¿Cómo te llamas?», «¿De dónde eres?», «¿Cuántos años tienes?», «¿A qué te dedicas?», «¿Dónde vives?». Quem pergunta não traduz: só ouve a música.
-A: Cinco perguntas básicas = nome, origem, idade, profissão, onde mora ; Escuta sem traduzir = pegar o sentido ; Respostas curtas = me llamo, soy de, tengo, trabajo, vivo
-R: ¿cómo te llamas? = como você se chama? ; ¿de dónde eres? = de onde você é? ; ¿cuántos años tienes? = quantos anos você tem? ; ¿a qué te dedicas? = o que você faz da vida? ; ¿dónde vives? = onde você mora?
-P: te llamas = te YÁ-mas ; eres = Ê-res ; tienes = TIÊ-nes ; te dedicas = te de-DÍ-kas
-X: ¿Cómo te llamas y de dónde eres? | ¿Cuántos años tienes tú? | ¿A qué te dedicas en Madrid? | ¿Dónde vives ahora?
-Y: Como você se chama e de onde você é? | Quantos anos você tem? | O que você faz da vida em Madri? | Onde você mora agora?
-L: ¿De ___ eres? [onde] = dónde | De dónde = de onde. O dónde leva acento. | De onde você é?
-M: Como se pergunta a idade de alguém? {¿Cuántos años tienes?*/¿Cuántos años eres?/¿Qué años tienes?} | Idade usa tener: tienes años.
-E: ¿Cuántos años eres? => ¿Cuántos años tienes? | A idade se pergunta com tener, nunca com ser. | Quantos anos você tem?
-T: Onde você mora? => ¿Dónde vives? | Dónde leva acento. Vives = você mora.
-F: Faça as cinco perguntas a você mesmo, em voz alta, e responda a cada uma com uma frase completa.
+// Aula 40: Otros usos de las preposiciones
+# 65
+C: No ponto de ônibus, cinco preposições pequenas se penduram nos ganchos do abrigo, cada uma com um uso especial: de (posse e origem), con (junto de), sin (sem), para (finalidade) e a (direção e o «a pessoal»). Quem puxa um gancho vê um exemplo de cada.
+A: De = posse, origem, material ; Con e sin = com e sem ; A pessoal = antes de pessoa direta
+R: de = de (posse, origem, material: el libro de Ana, soy de Brasil, de madera) ; con = com (con mi amigo) ; sin = sem (sin azúcar) ; para = para, finalidade (para viajar) ; a = para, direção (voy a Madrid) ; a pessoal = a + pessoa como objeto direto (veo a Ana)
+P: sin = SIN ; con = KON ; para = PÁ-ra ; a = A
+X: El hotel es de mi tío. | Quiero un café sin azúcar. | Voy a Madrid con mi hermana. | Veo a mi madre en la puerta.
+Y: O hotel é do meu tio. | Quero um café sem açúcar. | Vou a Madri com minha irmã. | Vejo a minha mãe na porta.
+L: Quiero un café ___ azúcar. [sem] = sin | Sin = sem. | Quero um café sem açúcar.
+M: Qual frase usa o «a pessoal» corretamente? {Veo a mi madre*/Veo mi madre/Veo de mi madre} | Antes de pessoa que é objeto direto se usa a: veo a mi madre.
+E: Veo mi hermano en la puerta. => Veo a mi hermano en la puerta. | Falta o a pessoal antes de pessoa. | Vejo meu irmão na porta.
+T: Eu vou a Madri com minha irmã. => Voy a Madrid con mi hermana. | Con = com; a = direção.
+F: Escreva cinco frases, cada uma com uma das cinco preposições da aula.

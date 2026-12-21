@@ -7,6 +7,7 @@
   if (typeof module === 'object' && module.exports) module.exports = m;
   else (raiz.Palacio = raiz.Palacio || {})[nome] = m;
 })(typeof globalThis !== 'undefined' ? globalThis : this, 'estrategia', function (raiz) {
+  const num = id => { const f = globalThis.Palacio && globalThis.Palacio.numAula; return f ? f(id) : id; };   // número exibido da aula
   const dep = n => (typeof module === 'object' && module.exports) ? require(`./${n}.js`) : raiz.Palacio[n];
   const dif = dep('dificuldades'), dados = dep('dados');
 
@@ -51,7 +52,7 @@
 
     if (modo === 'aula') {
       const c = classes.get(config.aula);
-      if (c) { pool = [c]; criterio = `aula escolhida por você (${config.aula})`; if (!c.aula.iniciada) avisos.push(`A aula ${config.aula} ainda não foi estudada no app: o prompt a apresenta como conteúdo ainda não visto aqui e não diagnostica o seu nível.`); }
+      if (c) { pool = [c]; criterio = `aula escolhida por você (${num(config.aula)})`; if (!c.aula.iniciada) avisos.push(`A aula ${num(config.aula)} ainda não foi estudada no app: o prompt a apresenta como conteúdo ainda não visto aqui e não diagnostica o seu nível.`); }
       else { avisos.push(`A aula ${config.aula} não existe no curso; usei o foco automático.`); modo = 'auto'; }
     } else if (modo === 'tema') {
       const t = norm(config.tema);
@@ -81,7 +82,7 @@
     // Ausência de histórico não diz nada sobre a proficiência anterior: a aula 1 é só o ponto de partida configurável.
     const semProgresso = !!g.semProgresso;
     if (!pool.length) {
-      const primeira = lista.slice().sort((a, b) => a.aula.id - b.aula.id)[0];
+      const primeira = lista.slice().sort((a, b) => num(a.aula.id) - num(b.aula.id))[0];
       if (primeira) pool = [primeira];
       criterio = 'ponto de partida do curso (a primeira aula); não é um diagnóstico do seu nível';
     }
@@ -93,13 +94,13 @@
     });
     for (const f of foco) {
       const ms = f.motivos.map(m => m.motivo).slice(0, 3).join('; ');
-      explicacao.push(`Aula ${f.aula} (${f.titulo}): ${ms || (f.evidencia.iniciada ? 'estudada, sem sinais de dificuldade' : 'ainda não estudada')}.`);
+      explicacao.push(`Aula ${num(f.aula)} (${f.titulo}): ${ms || (f.evidencia.iniciada ? 'estudada, sem sinais de dificuldade' : 'ainda não estudada')}.`);
     }
     if (!avisos.length && g.temLegado && !g.temEventos) avisos.push('Seu progresso vem só da versão 1: há contagens agregadas de erros, sem o detalhe de cada tentativa.');
 
     // contexto do plano: pendências do FSRS e próximas aulas (só leitura)
     const pendencias = lista.filter(c => c.aula.fsrs.situacao === 'vencida').sort(ordemAula).slice(0, 5).map(c => c.aula.id);
-    const proximas = lista.filter(c => !c.aula.iniciada).map(c => c.aula.id).sort((a, b) => a - b).slice(0, 3)
+    const proximas = lista.filter(c => !c.aula.iniciada).map(c => c.aula.id).sort((a, b) => num(a) - num(b)).slice(0, 3)
       .map(id => ({ id, titulo: (curso.aulas.find(x => x.id === id) || {}).titulo || '' }));
     return { modalidade: config.modalidade, criterio, foco, explicacao, avisos, semProgresso, pendencias, proximas, totais: { concluidas: g.concluidas, iniciadas: g.iniciadas, noCurso: g.aulasNoCurso, vencidas: g.vencidas, pendentes: g.pendentes } };
   }

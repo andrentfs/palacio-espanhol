@@ -1,5 +1,6 @@
 (function (P) {
   'use strict';
+  const num = id => { const f = globalThis.Palacio && globalThis.Palacio.numAula; return f ? f(id) : id; };   // número exibido da aula
   const dias = ['Dom','Seg','Ter','Qua','Qui','Sex','Sáb'];
   const nome = ['','Assistir','Praticar','Escrever sua frase','Falar'];
   const pad = n => String(n).padStart(2,'0');
@@ -39,8 +40,8 @@
       bloco:+f.get('bloco'), pausa:+f.get('pausa'), objetivo:f.get('objetivo'), ritmo:f.get('ritmo'), conversa:f.has('conversa') };
   }
   function titulo(x, esc) {
-    if (x.tipo==='aula') return nome[x.etapa]+' · Aula '+x.id+(esc?' — '+esc(x.titulo):'');
-    return {pausa:'Intervalo',revisao:'Revisão espaçada',reforco:'Reforçar a aula '+x.id,conversa:'Conversação com IA'}[x.tipo];
+    if (x.tipo==='aula') return nome[x.etapa]+' · Aula '+num(x.id)+(esc?' — '+esc(x.titulo):'');
+    return {pausa:'Intervalo',revisao:'Revisão espaçada',reforco:'Reforçar a aula '+num(x.id),conversa:'Conversação com IA'}[x.tipo];
   }
   function resumoDia(d, minutos) {
     const atual = d.itens.findIndex(x => x.inicio + x.min > minutos);
@@ -56,7 +57,7 @@
     const inicio=p.config.inicio;
     const horario=d.meta ? ' · '+hora(inicio)+'–'+hora(inicio+d.meta)+(inicio+d.meta>=1440?' (+1)':'') : '';
     function destino(x) {
-      return x.tipo==='revisao'?'#revisao':x.tipo==='conversa'?'#prompts':x.tipo==='pausa'?'#plano':'#aula-'+x.id;
+      return x.tipo==='revisao'?'#revisao':x.tipo==='conversa'?'#prompts':x.tipo==='pausa'?'#plano':'#aula-'+num(x.id);
     }
     function linha(x,i) {
       const fonte = x.etapa===1 && P.duracoes.estimativas[aulas.get(x.id).video.id];
@@ -89,7 +90,7 @@
       </div><div class="panel"><h2>Como calculamos</h2>
         <p>Vídeos a ${p.config.velocidade.toLocaleString('pt-BR')}×, descontando os trechos já vistos até liberar a prática. O tempo de prática estimado é de ${Math.ceil(m.medias[1])} min por aula.</p>
         <p>Usamos o tempo ativo das aulas concluídas e ajustamos a previsão. Pausas e abas ocultas ficam de fora.</p>
-        ${sinais.alvo?`<p>Reforço da aula ${sinais.alvo} · ${sinais.externo?'sugestão da IA externa':'dificuldade na prática'}.</p>`:''}
+        ${sinais.alvo?`<p>Reforço da aula ${num(sinais.alvo)} · ${sinais.externo?'sugestão da IA externa':'dificuldade na prática'}.</p>`:''}
         <a href="#progresso">Ver meu progresso →</a></div></aside></div>`;
   }
   P.planoTela = { resumoDia, formulario, ler, html, dur, data };

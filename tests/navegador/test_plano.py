@@ -186,16 +186,41 @@ def test_horarios_do_palacio_seguem_edicao_e_folga(pagina):
     assert not p.locator('.checkins b').count()
 
 
-def test_traducao_centralizada(pagina):
-    pg = pagina(init=PLAYER)
-    p = pg.abrir('aula-1')
+PLAYER_TOCANDO = PLAYER.replace('getPlayerState() {return 2;}', """getPlayerState() {return this.st || 2;}
+    getCurrentTime() {return this.t || 0;}
+    getDuration() {return 300;}
+    playVideo() {this.st = 1;}
+    pauseVideo() {this.st = 2;}
+    seekTo(t) {this.t = t;}
+    mute() {} unMute() {} unloadModule() {}""")
+
+
+def test_nao_entendi_traduz_so_a_frase(pagina):
+    """A legenda em espanhol não desliga; a tradução pausa o vídeo, vale para uma frase e some depois."""
+    pg = pagina(init=PLAYER_TOCANDO)
+    p = pg.abrir('aula-31')
+    p.wait_for_function('window.videoTeste')
+    frase = p.evaluate("""async () => {
+      const c = (await (await fetch('data/curso.json')).json()).aulas.find(a => a.id === 31);
+      const l = await (await fetch(`data/legendas/${c.video.id}.json`)).json();
+      const f = l[5]; videoTeste.t = f[1] + 0.2; videoTeste.st = 1; return f;
+    }""")
+    p.wait_for_function("t => document.querySelector('#vcap').textContent === t", arg=frase[3])
+    assert not p.locator('[data-act=cc]').count()
+    assert p.locator('#vpt').is_hidden()
     p.click('[data-act=pt]')
-    p.wait_for_selector('#vpt')
-    p.eval_on_selector('#vpt-t', "(el) => el.textContent = 'Uma frase de exemplo.'")
-    for largura in (1280,390):
-        p.set_viewport_size({'width':largura, 'height':900})
+    assert p.inner_text('#vpt-es') == frase[3] and p.inner_text('#vpt-t') == frase[4]
+    assert p.evaluate('videoTeste.st') == 2
+    for largura in (1280, 390):
+        p.set_viewport_size({'width': largura, 'height': 900})
         p.wait_for_function("""() => {
           const centro = s => {const r=document.querySelector(s).getBoundingClientRect();return r.x+r.width/2};
           return Math.abs(centro('.video')-centro('#vpt-t'))<1 &&
+            document.documentElement.scrollWidth <= innerWidth &&
             getComputedStyle(document.querySelector('#vpt-t')).textAlign==='center';
         }""")
+        p.screenshot(path=f'/tmp/nao-entendi-{largura}.png')
+    p.click('[data-act=pt-ouvir]')
+    assert p.evaluate('videoTeste.st') == 1 and p.evaluate('videoTeste.t') <= frase[1]
+    p.evaluate('t => { videoTeste.t = t; }', frase[2] + 3)
+    p.wait_for_selector('#vpt', state='hidden')

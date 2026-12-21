@@ -1,197 +1,282 @@
-// Ambiente 7 — Centro da Cidade e Banco
-// Aulas 91 a 105 (dias 19 a 21). Espanhol da Espanha. Sem pausas no vídeo (Q) por enquanto.
+// Ambiente 7 — Centro da Cidade, Banco e Serviços. Aulas 111 a 130. Espanhol da Espanha.
+// O número depois de # é o id permanente da aula (conteudo/ids-aulas.tsv), não a posição no curso.
 
-# 91
-C: Na praça do centro, um relógio de sol tem um ponteiro que repete a mesma sombra todos os dias: soler + infinitivo. «Suelo tomar un café a las ocho» é «costumo tomar café às oito». O verbo muda o→ue (suelo, sueles, suele, solemos, soléis, suelen) e só existe no presente e no imperfecto.
-A: Soler = costumar ; Muda o→ue = suelo, sueles, suele ; Sempre + infinitivo = soler + infinitivo
-R: soler + infinitivo = costumar (suelo madrugar) ; presente = suelo, sueles, suele, solemos, soléis, suelen ; imperfecto = solía (de niño solía jugar en la calle) ; não se usa em outros tempos compostos ; equivale a normalmente, generalmente
-P: suelo = SUÊ-lo ; solemos = so-LÊ-mos ; solía = so-LÍ-a ; madrugar = ma-dru-GÁR
-X: Suelo tomar un café a las ocho. | Los domingos solemos comer en casa de mi abuela. | De niño solía jugar en la plaza. | ¿Sueles ir al banco por la mañana?
-Y: Costumo tomar um café às oito. | Aos domingos costumamos almoçar na casa da minha avó. | Quando criança, eu costumava brincar na praça. | Você costuma ir ao banco de manhã?
-L: ___ tomar un café a las ocho. [costumo] = Suelo | Soler muda o→ue: suelo. | Costumo tomar um café às oito.
-M: Qual é a forma de «nosotros» de soler? {Solemos*/Suelemos/Soliamos} | Nosotros e vosotros não mudam o radical: solemos, soléis.
-E: Yo solo ir al banco los lunes. => Yo suelo ir al banco los lunes. | Solo é «apenas»; soler muda o→ue. | Costumo ir ao banco às segundas.
-T: Você costuma comer em casa? => ¿Sueles comer en casa? | Soler + infinitivo.
-F: Escreva cinco hábitos seus com soler e diga em voz alta dois que você tinha na infância.
+// Aula 111: El estilo indirecto: Fundamentos
+# 135
+C: Na porta giratória do banco, um recado entra de um jeito e sai de outro. Entra: «Eres la mujer de mi vida». A porta gira e sai: «Mi pareja me dijo que era la mujer de su vida». O presente virou passado, «mi» virou «su» e, no meio da porta, apareceu um QUE.
+A: A porta gira = estilo directo vira indirecto ; QUE no meio = verbo de dizer + que ; Mi vira su = pronomes, lugar e tempo mudam
+R: estrutura = decir, comentar, contar + que + mensagem ; dice que = o tempo não muda (dice que está cansado) ; dijo que = o presente vira imperfecto (dijo que estaba cansado) ; pessoas mudam = mi vida → su vida ; lugar e tempo mudam = aquí → allí, hoy → ese día, mañana → al día siguiente, ayer → el día anterior
+P: dijo = DÍ-rro ; dice = DÍ-the ; siguiente = si-GUIÊN-te ; anterior = an-te-RIÓR
+X: Marta dijo que hacía mucho calor. | Me dijo que estaba cansado. | Ana dijo que al día siguiente empezaban sus vacaciones. | Dice que vive cerca del banco.
+Y: Marta disse que fazia muito calor. | Ele me disse que estava cansado. | Ana disse que no dia seguinte começavam as férias dela. | Ele diz que mora perto do banco.
+L: «Estoy cansado.» → Dijo que ___ cansado. [estava] = estaba | Dijo no passado: o presente vira imperfecto. | «Estou cansado.» → Disse que estava cansado.
+M: «Mañana empiezan mis vacaciones», disse Ana na segunda. Na sexta você conta: Ana dijo que ___ empezaban sus vacaciones. {al día siguiente*/mañana/ayer} | O «amanhã» dela já não é o seu: al día siguiente.
+E: Marta me dijo está enferma. => Marta me dijo que estaba enferma. / Marta me dijo que está enferma. | O que é obrigatório em espanhol. | Marta me disse que estava doente.
+T: Ele diz que mora aqui. => Dice que vive aquí. / Él dice que vive aquí. | Dice que + mesmo tempo verbal.
+F: Conte três coisas que alguém lhe disse hoje, começando com me dijo que.
 
-# 92
-C: Na calçada em frente ao banco, uma moeda gira e volta: volver a + infinitivo. «Vuelvo a llamar» é «volto a ligar», isto é, repito a ação. Sozinho, volver (o→ue) é voltar: «Vuelvo a casa». A moeda sempre cai no mesmo lugar.
-A: Volver = voltar ; Volver a + infinitivo = fazer de novo ; Muda o→ue = vuelvo, vuelves
-R: volver (o→ue) = voltar (vuelvo, vuelves, vuelve, volvemos, volvéis, vuelven) ; volver a + infinitivo = fazer de novo (vuelvo a llamar) ; particípio irregular = vuelto ; devolver = devolver (devuelvo el libro) ; revolver = remexer
-P: vuelvo = BUÊL-bo ; volvemos = bol-BÊ-mos ; vuelto = BUÊL-to ; devolver = de-bol-BÉR
-X: Vuelvo a casa a las seis. | Mañana vuelvo a llamar al banco. | Ya hemos vuelto de las vacaciones. | Tengo que devolver este libro a la biblioteca.
-Y: Volto para casa às seis. | Amanhã volto a ligar para o banco. | Já voltamos das férias. | Tenho que devolver este livro à biblioteca.
-L: Mañana ___ a llamar al banco. [volto] = vuelvo | Volver a + infinitivo = repetir. | Amanhã volto a ligar para o banco.
-M: Como se diz «voltar a tentar»? {Volver a intentar*/Volver intentar/Volver de intentar} | A preposição a é obrigatória.
-E: Vuelvo llamar mañana. => Vuelvo a llamar mañana. | Falta a: volver a + infinitivo. | Volto a ligar amanhã.
-T: Eles voltam às seis. => Vuelven a las seis. | A las seis = às seis.
-F: Escreva cinco frases com volver, três de «voltar» e duas de «fazer de novo».
+// Aula 112: Clase de español: Estilo indirecto
+# 136
+C: Na cadeira de espera, uma tabela de conversão fica colada no encosto. À esquerda, o que a pessoa falou; à direita, como você conta depois: viajo vira viajaba, viajé vira había viajado, viajaré vira viajaría. Só duas linhas não mudam: o condicional e o imperfecto, que ficam sentados.
+A: Viajé → había viajado = um passo atrás ; Viajaré → viajaría = futuro vira condicional ; Ficam sentados = imperfecto e condicional
+R: presente → imperfecto = viajo → dijo que viajaba ; indefinido e perfecto → pluscuamperfecto = salió → dijo que había salido ; futuro → condicional = viajaré → dijo que viajaría ; imperfecto e condicional = não mudam (podría → dijo que podría) ; ir a = voy a salir → dijo que iba a salir
+P: había = a-BÍ-a ; viajaría = bia-rra-RÍ-a ; salido = sa-LÍ-do ; podría = po-DRÍ-a
+X: Juan dijo que viajaría a Francia. | Me dijeron que el avión ya había salido. | Dijo que no podría venir. | Ella dijo que iba a salir temprano.
+Y: Juan disse que viajaria para a França. | Disseram-me que o avião já tinha saído. | Disse que não poderia vir. | Ela disse que ia sair cedo.
+L: «Viajaré a Francia.» → Dijo que ___ a Francia. [viajaria] = viajaría | Futuro vira condicional. | «Viajarei à França.» → Disse que viajaria à França.
+M: «El avión salió.» → Dijo que el avión ___. {había salido*/salía/saldría} | O indefinido recua para o pluscuamperfecto.
+E: Dijo que viajará ayer. => Dijo que había viajado ayer. / Dijo que viajó ayer. | Para um fato anterior: había viajado. | Disse que tinha viajado ontem.
+T: Ela disse que não poderia vir. => Dijo que no podría venir. / Ella dijo que no podría venir. | O condicional não muda.
+F: Pegue cinco frases de uma conversa sua e passe todas para o estilo indirecto com dijo que.
 
-# 93
-C: No banco, uma cortina com uma partícula só (se) cobre seis portas: se reflexivo (se lava), se recíproco (se abrazan), se de mudança (se enfada), se pronominal fixo (se arrepiente), se acidental (se me cayó), se impessoal (se vive bien aquí). Cada porta mostra uma cena diferente com a mesma palavra.
-A: Se = seis portas ; Reflexivo e recíproco = ele a si, um ao outro ; Acidental e impessoal = o que acontece
-R: se reflexivo = ele a si mesmo (se lava) ; se recíproco = um ao outro (se abrazan) ; se pronominal = verbos com se (arrepentirse, quejarse) ; se acidental = ocorreu sem culpa (se me cayó el móvil) ; se impessoal = qualquer pessoa (se vive bien) ; se passivo = coisa feita (se venden pisos) ; se no lugar de le + lo = se lo doy
-P: se lava = se LÁ-ba ; se abrazan = se a-BRÁ-thán ; se me cayó = se me ka-YÓ ; se venden = se BÊN-den
-X: Mi hermano se levanta temprano. | Los novios se abrazan en la puerta. | Se me ha caído el móvil en el banco. | Se venden pisos en el centro.
-Y: Meu irmão se levanta cedo. | Os noivos se abraçam na porta. | Deixei cair o celular no banco. | Vendem-se apartamentos no centro.
-L: Mi hermano ___ levanta temprano. [se] = se | Levantarse é reflexivo. | Meu irmão se levanta cedo.
-M: Qual é o «se» de «se me cayó el móvil»? {Acidental*/Reflexivo/Recíproco} | Mostra algo que aconteceu sem querer.
-E: Los novios abrazan en la puerta. => Los novios se abrazan en la puerta. | Falta o se recíproco. | Os noivos se abraçam na porta.
-T: Aqui se vive bem. => Aquí se vive bien. | Se impessoal + verbo na 3ª pessoa.
-F: Escreva uma frase para cada um dos seis usos de se.
+// Aula 113: Escucha + estilo indirecto: Reciclaje
+# 137
+C: No guichê do caixa, uma senhora conta como descobriu a reciclagem. Você anota o que ela disse em quatro lixeiras coloridas: azul para papel y cartón, amarela para envases y plástico, verde para vidrio e marrom para restos orgânicos. Cada bilhete começa com «me dijo que» ou «me preguntó si».
+A: Amarela = envases y plástico ; Azul = papel y cartón ; Bilhetes = me dijo que, me preguntó si
+R: reciclar, la basura, el contenedor = reciclar, o lixo, a lixeira grande ; el envase, el envoltorio = a embalagem, o invólucro ; el vidrio, el cartón, el plástico = o vidro, o papelão, o plástico ; preguntó si = perguntou se (pergunta de sim ou não) ; preguntó qué, dónde, cómo = pergunta com palavra interrogativa, com acento ; escuta = siga a história pelos verbos no passado
+P: reciclar = re-thi-KLÁR ; vidrio = BÍ-drio ; envase = em-BÁ-se ; basura = ba-SÚ-ra
+X: La señora me dijo que reciclaba el papel. | Le pregunté qué hacía con el cartón. | Me preguntó si separaba la basura en casa. | Cada caja viene envuelta en plástico.
+Y: A senhora me disse que reciclava o papel. | Perguntei a ela o que fazia com o papelão. | Ela me perguntou se eu separava o lixo em casa. | Cada caixa vem embrulhada em plástico.
+L: Me preguntó ___ reciclaba en casa. [se] = si | Pergunta de sim ou não: preguntó si. | Perguntou-me se eu reciclava em casa.
+M: Na Espanha, onde se joga uma garrafa de plástico? {En el contenedor amarillo*/En el contenedor azul/En el contenedor verde} | Amarillo = envases de plástico, latas y briks.
+E: Le pregunté que hacía con el cartón. => Le pregunté qué hacía con el cartón. | A pergunta indireta mantém o acento: qué. | Perguntei a ele o que fazia com o papelão.
+T: Ela me disse que reciclava tudo. => Me dijo que reciclaba todo. / Ella me dijo que reciclaba todo. / Me dijo que lo reciclaba todo. | Dijo que + imperfecto.
+F: Conte uma conversa sobre lixo e reciclagem com três frases de dijo que e uma de preguntó si.
 
-# 94
-C: Na praça do centro, duas placas pregam a mesma regra com palavras diferentes: «Se vive bien» (qualquer pessoa vive bem) e «Se venden pisos» (apartamentos são vendidos). Na primeira o verbo fica no singular; na segunda, concorda com a coisa vendida. A diferença está no que vem depois do verbo.
-A: Se vive bien = impessoal, verbo no singular ; Se venden pisos = passiva, verbo concorda ; Com pessoa = «a» e singular
-R: se impessoal = verbo na 3ª singular (se vive bien, se trabaja mucho) ; se passiva = concorda com o sujeito (se vende un piso, se venden pisos) ; com pessoa direta = se + a + 3ª singular (se ayuda a los niños) ; equivale à voz passiva (se habla español = fala-se espanhol)
-P: se vende = se BÊN-de ; se venden = se BÊN-den ; se habla = se Á-bla ; se ayuda = se a-YÚ-da
-X: En España se come tarde. | Se vende un piso en la plaza mayor. | Se venden dos pisos en el centro. | Se busca camarero para el fin de semana.
-Y: Na Espanha se come tarde. | Vende-se um apartamento na praça principal. | Vendem-se dois apartamentos no centro. | Procura-se garçom para o fim de semana.
-L: Se ___ dos pisos en el centro. [vendem] = venden | O sujeito pisos é plural. | Vendem-se dois apartamentos no centro.
-M: Qual frase está correta? {Se venden pisos*/Se vende pisos/Se vendes pisos} | Passiva: o verbo concorda com pisos.
-E: Se vende dos pisos en el centro. => Se venden dos pisos en el centro. | Dos pisos é plural. | Vendem-se dois apartamentos no centro.
-T: Fala-se espanhol aqui. => Aquí se habla español. | Habla concorda com español (singular).
-F: Escreva três placas de rua com se impessoal e três com se passivo.
+// Aula 114: Superlativos irregulares y especiales
+# 111
+C: No mural da prefeitura, três degraus de uma escada mostram o grau do adjetivo: grande, más grande, el más grande. O superlativo relativo compara com um grupo (el más alto de la clase); o absoluto intensifica sem comparar (altísimo, muy alto). Alguns são irregulares: el mejor, el peor, óptimo, pésimo.
+A: El más... de = superlativo relativo ; -ísimo = superlativo absoluto ; Mejor e peor = irregulares
+R: relativo = el, la, los, las + más ou menos + adjetivo + de (el más alto de la clase) ; absoluto = -ísimo (altísimo, riquísimo) ; muy + adjetivo ; irregulares = el mejor, el peor, el mayor, el menor ; óptimo, pésimo, máximo, mínimo
+P: altísimo = al-TÍ-si-mo ; riquísimo = rri-KÍ-si-mo ; el mejor = el me-RRÔR ; pésimo = PÉ-si-mo
+X: Es el edificio más alto de Madrid. | Esta sala es grandísima. | Ese es el mejor restaurante de la ciudad. | La conferencia fue pésima.
+Y: É o prédio mais alto de Madri. | Esta sala é enorme. | Esse é o melhor restaurante da cidade. | A conferência foi péssima.
+L: Es el edificio ___ alto de Madrid. [mais] = más | Superlativo relativo: el más... de. | É o prédio mais alto de Madri.
+M: Como se diz «muito rico» com -ísimo? {Riquísimo*/Riquissimo/Muy riquísimo} | -ísimo já é intensivo; não use muy.
+E: Es el edificio más alto que Madrid. => Es el edificio más alto de Madrid. | Superlativo usa de. | É o prédio mais alto de Madri.
+T: É o melhor restaurante. => Es el mejor restaurante. | El mejor.
+F: Escreva cinco superlativos sobre o lugar onde você mora, usando relativo e absoluto.
 
-# 95
-C: No caixa eletrônico, quatro teclas regem a pronúncia: agudas (acento na última), llanas (penúltima), esdrújulas (antepenúltima) e sobresdrújulas. A regra é simples: as llanas terminadas em n, s ou vogal não levam til; as agudas terminadas em n, s ou vogal levam; as esdrújulas sempre.
-A: Aguda = última sílaba tônica ; Llana = penúltima ; Esdrújula = antepenúltima, sempre com acento
-R: aguda leva til se termina em n, s ou vogal (canción, café) ; llana leva til se NÃO termina em n, s ou vogal (árbol, lápiz) ; esdrújula sempre leva til (teléfono, música) ; hiato com i ou u tônicos leva til (día, país) ; interrogativos com til (qué, cómo, dónde) ; til diacrítico (sí/si, tú/tu, él/el)
-P: canción = kan-THIÓN ; árbol = ÁR-bol ; teléfono = te-LÊ-fo-no ; día = DÍ-a
-X: La canción es muy bonita. | El árbol está en la plaza. | Mi teléfono no funciona. | Tú tienes tu tarjeta en el bolso.
-Y: A canção é muito bonita. | A árvore está na praça. | Meu telefone não funciona. | Você tem seu cartão na bolsa.
-L: El ___ está en la plaza. [árvore] = árbol | Llana que não termina em n, s ou vogal leva til. | A árvore está na praça.
-M: Qual palavra é esdrújula? {Teléfono*/Canción/Árbol} | Esdrújula tem o acento na antepenúltima sílaba.
-E: La cancion es muy bonita. => La canción es muy bonita. | Aguda terminada em n leva til. | A canção é muito bonita.
-T: O telefone está aqui. => El teléfono está aquí. | Teléfono é esdrújula; aquí é aguda terminada em vogal.
-F: Escreva cinco palavras de cada tipo (aguda, llana, esdrújula) e coloque o til onde precisa.
+// Aula 115: Verbos que cambian con pronombre
+# 112
+C: Na saída para a praça, um verbo muda de sentido ao ganhar o pronome se: ir/irse, dormir/dormirse, comer/comerse, morir/morirse, quedar/quedarse. «Voy a la plaza» é só ir; «Me voy» é ir embora. «Duermo» é dormir; «me duermo» é pegar no sono. O se dá a ideia de completude ou de ação interna.
+A: Ir e irse = ir e ir embora ; Dormir e dormirse = dormir e pegar no sono ; Quedar e quedarse = marcar e ficar
+R: ir = ir (voy al auditorio) ; irse = ir embora (me voy) ; dormir = dormir ; dormirse = pegar no sono ; comer = comer ; comerse = comer tudo ; quedar = marcar (quedamos) ; quedarse = ficar (me quedo en casa) ; volver = voltar ; volverse = tornar-se
+P: me voy = me BÓI ; me quedo = me KÊ-do ; me duermo = me DUÊR-mo ; me lo como = me lo KÔ-mo
+X: Me voy a casa porque es tarde. | Me quedo en el auditorio hasta el final. | Me dormí durante la conferencia. | Se comió toda la tarta.
+Y: Vou embora para casa porque é tarde. | Fico no auditório até o final. | Peguei no sono durante a conferência. | Comeu o bolo inteiro.
+L: Me ___ a casa porque es tarde. [vou embora] = voy | Irse: me voy. | Vou embora para casa porque é tarde.
+M: O que significa «me quedo»? {Eu fico*/Eu marco/Eu volto} | Quedarse = ficar.
+E: Voy a casa porque es tarde. => Me voy a casa porque es tarde. | Para ir embora, usa-se irse. | Vou embora para casa.
+T: Ele comeu o bolo todo. => Se comió toda la tarta. | Comerse = comer tudo.
+F: Escreva cinco pares de frases com e sem se (ir/irse, dormir/dormirse etc.), mostrando a diferença.
 
-# 96
-C: No centro da praça, dois mapas se sobrepõem: o da Espanha e o da América Latina. O vosotros (vosotros habláis) só existe no mapa espanhol; do outro lado, ustedes cobre tudo. A letra z/c também muda: na Espanha, «cielo» soa «thielo» (distinción); na América Latina, «sielo» (seseo).
-A: Vosotros = só na Espanha ; Distinción = z e c soam «th» ; Seseo = z e c soam «s»
-R: vosotros = vocês (informal, Espanha) ; ustedes = vocês (América Latina, e formal na Espanha) ; z, ce, ci = «th» na Espanha (distinción) ; = «s» na América (seseo) ; coger = pegar (Espanha), vulgar em vários países da América ; ordenador (Espanha), computadora (América) ; coche (Espanha), carro (América)
-P: vosotros = bo-SÓ-tros ; cielo = THIÊ-lo (Espanha) ; gracias = GRÁ-thias ; zapato = tha-PÁ-to
-X: Vosotros habláis muy rápido. | En España decimos coche y ordenador. | Gracias por vuestra ayuda. | Nosotros no usamos vosotros en América.
-Y: Vocês falam muito rápido. | Na Espanha dizemos coche e ordenador. | Obrigado pela ajuda de vocês. | Nós não usamos vosotros na América.
-L: ___ habláis muy rápido. [vocês] = Vosotros | Vosotros usa -áis, -éis, -ís. | Vocês falam muito rápido.
-M: Qual palavra é típica da Espanha? {Ordenador*/Computadora/Carro} | Na Espanha: coche, ordenador. Na América: carro, computadora.
-E: Ustedes habláis muy rápido. => Vosotros habláis muy rápido. | Habláis é de vosotros; com ustedes o verbo fica em hablan. | Vocês falam muito rápido.
-T: Obrigado pela ajuda de vocês. => Gracias por vuestra ayuda. | Vuestra = de vocês (Espanha).
-F: Leia em voz alta uma frase com vosotros e a mesma com ustedes, trocando a conjugação.
+// Aula 116: Verbos de cambio
+# 113
+C: Na porta giratória do banco, uma lousa lista os verbos de mudança: ponerse (mudança temporária de humor), volverse (mudança brusca), hacerse (resultado do esforço), quedarse (permanência), convertirse en (transformação total), llegar a ser (processo longo). Cada um é um caminho diferente para dizer «tornar-se».
+A: Ponerse = humor, estado ; Hacerse e llegar a ser = esforço e processo ; Convertirse en = transformar-se
+R: ponerse + adjetivo = mudança temporária (me pongo nervioso) ; volverse + adjetivo = mudança brusca (se volvió loco) ; hacerse + substantivo = resultado de esforço (se hizo médico) ; quedarse + adjetivo = permanecer (me quedé solo) ; convertirse en = transformar-se (se convirtió en ingeniero) ; llegar a ser = chegar a ser
+P: ponerse = po-NÉR-se ; volverse = bol-BÉR-se ; hacerse = a-THÉR-se ; convertirse = kon-ber-TÍR-se
+X: Me pongo nervioso antes de hablar. | Se hizo médico después de muchos años. | Se quedó solo en el auditorio. | Se convirtió en un gran periodista.
+Y: Fico nervoso antes de falar. | Tornou-se médico depois de muitos anos. | Ficou sozinho no auditório. | Tornou-se um grande jornalista.
+L: Me ___ nervioso antes de hablar. [fico] = pongo | Ponerse = mudança temporária. | Fico nervoso antes de falar.
+M: Qual verbo indica esforço? {Hacerse*/Ponerse/Quedarse} | Hacerse = tornar-se por esforço.
+E: Me hago nervioso antes de hablar. => Me pongo nervioso antes de hablar. | Nervosismo é temporário: ponerse. | Fico nervoso antes de falar.
+T: Ele se tornou médico. => Se hizo médico. | Hacerse + profissão.
+F: Escreva cinco frases com ponerse, hacerse, volverse, quedarse e convertirse en.
 
-# 97
-C: Na vitrine do banco, quatro expressões da Espanha piscam como cartazes: «vale» (ok), «tío/tía» (cara, amigo), «coger» (pegar) e «guay» (legal). Quem as usa soa nativo, mas cada uma tem uma regra: «vale» é concordo, «tío» não é só tio, «coger» muda de sentido na América, «guay» não muda de gênero.
-A: Vale = ok ; Tío = cara, amigo ; Guay = legal
-R: vale = ok, combinado (¿Quedamos a las ocho? Vale.) ; tío, tía = cara, fulano (Qué tío más simpático) ; coger = pegar, apanhar (coger el autobús) ; guay = legal, ótimo (una película guay) ; mola = é legal (me mola) ; flipar = ficar impressionado (flipo contigo) ; estar hecho polvo = estar exausto
-P: vale = BÁ-le ; tío = TÍ-o ; guay = GUAI ; flipar = fli-PÁR
-X: ¿Quedamos a las ocho? Vale. | Ese tío es muy simpático. | Voy a coger el autobús al centro. | Esta película es muy guay.
-Y: Nos encontramos às oito? Ok. | Esse cara é muito simpático. | Vou pegar o ônibus até o centro. | Este filme é muito legal.
-L: Esta película es muy ___. [legal] = guay | Guay não muda de gênero. | Este filme é muito legal.
-M: O que significa «vale» ao responder? {Ok, combinado*/Barato/Valioso} | Vale = ok, combinado, tudo bem.
-E: Esa película es muy guaya. => Esa película es muy guay. | Guay é invariável. | Esse filme é muito legal.
-T: Vou pegar o ônibus. => Voy a coger el autobús. | Na Espanha, coger é pegar.
-F: Responda a cinco convites ou propostas em voz alta usando vale, guay ou me mola.
+// Aula 117: Palabras homófonas con B y V
+# 114
+C: Na cadeira de espera, uma fila de palavras usa o som de b e v. Uma lousa lista homófonos: «vaya» (do verbo ir) e «valla» (cerca), «tubo» (tubo) e «tuvo» (teve), «hojear» (folhear) e «ojear» (olhar), «bello» (belo) e «vello» (pelo). O som é o mesmo; só o contexto e a escrita decidem.
+A: Vaya e valla = verbo e cerca ; Tubo e tuvo = objeto e verbo ; Bello e vello = adjetivo e substantivo
+R: vaya (verbo ir) e valla (cerca) ; tubo (objeto) e tuvo (de tener) ; bello (belo) e vello (pelo) ; botar (jogar fora) e votar (votar) ; baca (bagageiro) e vaca (vaca) ; sabia (sábia) e savia (seiva)
+P: vaya = BÁ-ya ; valla = BÁ-ya ; tubo = TU-bo ; tuvo = TU-bo
+X: Quiero que vayas al auditorio. | La valla rodea el escenario. | Tuvo un problema con el micrófono. | El tubo del escenario está roto.
+Y: Quero que você vá ao auditório. | A cerca rodeia o palco. | Teve um problema com o microfone. | O tubo do palco está quebrado.
+L: Quiero que ___ al auditorio. [vás] = vayas | Vayas é do verbo ir. | Quero que você vá ao auditório.
+M: Qual palavra significa «cerca»? {Valla*/Vaya/Baya} | Valla = cerca.
+E: La vaya rodea el escenario. => La valla rodea el escenario. | Cerca é valla. | A cerca rodeia o palco.
+T: Ele teve um problema. => Tuvo un problema. | Tuvo é do verbo tener.
+F: Escreva uma frase para cada par de homófonos da aula (vaya/valla, tubo/tuvo, bello/vello).
 
-# 98
-C: No café do centro, dois amigos conversam e uma legenda corre embaixo: «¿Qué tal, tío? —Pues hecho polvo. —Pues vale, vamos a tomar algo». Você não precisa entender tudo; basta seguir a melodia: saudação, resposta, convite, aceitação. É um diálogo real, com pausas e palavras de preenchimento (pues, bueno, a ver).
-A: Saudação e resposta = qué tal, pues bien ; Convite e aceitação = vamos, vale ; Preenchimento = pues, bueno, a ver
-R: ¿qué tal? = tudo bem? ; ¿cómo estás? = como você está? ; pues = bem, pois ; bueno = bem, tá ; a ver = vamos ver ; vamos a tomar algo = vamos tomar algo ; ¿te apetece? = você quer? (Espanha) ; me apetece = estou com vontade
-P: ¿qué tal? = ke TAL ; pues = PUÊS ; a ver = a BÊR ; te apetece = te a-pe-THÊ
-X: ¿Qué tal, tío? Pues bien, ¿y tú? | Bueno, a ver, ¿te apetece un café? | Vale, vamos a tomar algo. | Pues me apetece mucho, la verdad.
-Y: Tudo bem, cara? Bem, e você? | Bom, vamos ver, você quer um café? | Ok, vamos tomar algo. | Bem, estou com muita vontade, na verdade.
-L: ¿___ apetece un café? [você quer] = Te | Apetecer usa te, me, le. | Você quer um café?
-M: Como se diz «estou com vontade»? {Me apetece*/Yo apetezco/Apetezco} | Apetecer funciona como gustar: me apetece.
-E: ¿Tú apetece un café? => ¿Te apetece un café? | Apetecer usa o pronome, não tú. | Você quer um café?
-T: Estou com vontade de um café. => Me apetece un café. | Me apetece + substantivo.
-F: Escreva um diálogo de seis falas entre dois amigos que combinam de se encontrar na Espanha.
+// Aula 118: Elementos y objetos de la ciudad
+# 115
+C: No guichê do caixa, um mapa da cidade mostra o vocabulário avançado: la glorieta (rotatória), el atasco (engarrafamento), la rotonda, el carril bus, la acera (calçada), el paso de peatones (faixa de pedestres), el aparcamiento (estacionamento), la boca de metro (entrada do metrô). Cada palavra é uma placa com seta.
+A: Atasco e glorieta = engarrafamento e rotatória ; Acera e paso de peatones = calçada e faixa ; Aparcamiento = estacionamento
+R: el atasco = o engarrafamento ; la glorieta = a rotatória ; la acera = a calçada ; el paso de peatones = a faixa de pedestres ; el aparcamiento = o estacionamento ; aparcar = estacionar ; el carril bus = a faixa de ônibus ; la boca de metro = a entrada do metrô
+P: atasco = a-TÁS-ko ; glorieta = glo-RIÊ-ta ; acera = a-THÊ-ra ; aparcar = a-par-KÁR
+X: Hay un atasco enorme en la glorieta. | No puedo aparcar cerca del auditorio. | Cruza por el paso de peatones. | La boca de metro está en la acera de enfrente.
+Y: Há um engarrafamento enorme na rotatória. | Não posso estacionar perto do auditório. | Atravesse pela faixa de pedestres. | A entrada do metrô fica na calçada em frente.
+L: Hay un ___ enorme en la glorieta. [engarrafamento] = atasco | Atasco = engarrafamento. | Há um engarrafamento enorme na rotatória.
+M: Como se diz «estacionar» na Espanha? {Aparcar*/Estacionar/Parquear} | Aparcar é o mais usado na Espanha.
+E: No puedo estacionar cerca. => No puedo aparcar cerca. | Na Espanha, aparcar. | Não posso estacionar perto.
+T: Atravesse na faixa. => Cruza por el paso de peatones. | Cruzar por.
+F: Descreva em voz alta o trajeto da sua casa até o trabalho, citando acera, atasco, aparcar e glorieta.
 
-# 99
-C: No banco, duas pontes de papel unem lados opostos: a letra B (be) e a letra V (uve) soam igual em espanhol: [b]. Uma placa avisa: «vaca» e «baca» soam igual; «tubo» e «tuvo» também. A diferença só aparece na escrita, e o aluno aprende pela ortografia da palavra.
-A: B e V = mesmo som ; Vaca e baca = iguais ao ouvir ; Diferenciar = pela escrita
-R: b e v soam igual (vaca = baca) ; antes de b ou p escreve-se m (embarcar, empezar) ; -aba = imperfecto (hablaba) ; -ívoro, -ívora (carnívoro) ; verbos tener e estar no indefinido (tuve, estuve) ; saber, haber, deber (-bía: sabía, había) ; hay que saber a ortografia de cada palavra
-P: vaca = BÁ-ka ; tuvo = TU-bo ; tubo = TU-bo ; uve = Ú-be
-X: Voy a viajar a Valencia en barco. | Tuve que beber mucha agua. | Estuvo en Barcelona el verano pasado. | Vivo en un barrio muy bonito.
-Y: Vou viajar a Valência de barco. | Tive que beber muita água. | Esteve em Barcelona no verão passado. | Moro em um bairro muito bonito.
-L: Voy a viajar a ___ en barco. [Valência] = Valencia | Valencia se escreve com v. | Vou viajar a Valência de barco.
-M: Como se pronuncia a letra V em espanhol? {Igual à B*/Como o v do português/Como o f} | Em espanhol, b e v têm o mesmo som.
-E: Estube en Barcelona el verano pasado. => Estuve en Barcelona el verano pasado. | Estuve usa v. | Estive em Barcelona no verão passado.
-T: Moro em um bairro bonito. => Vivo en un barrio bonito. | Vivo e barrio com v e b.
-F: Escreva dez palavras com b ou v e verifique cada uma em um dicionário.
+// Aula 119: Vocabulario conducción (España)
+# 116
+C: No mural da prefeitura, um cartaz de autoescola ensina a dirigir na Espanha: primeiro el cinturón, depois la llave para arrancar, as mãos no volante e os pés nos três pedais, embrague, freno e acelerador. Embaixo, um aviso vermelho: quem não respeita as señales leva una multa.
+A: Cinto e chave = cinturón e arrancar ; Três pedais = embrague, freno, acelerador ; Aviso vermelho = la multa
+R: conducir = dirigir (conduzco, conduces) ; arrancar = dar partida ; el volante, el claxon = volante, buzina ; el embrague, el freno, el acelerador = embreagem, freio, acelerador ; cambiar de marcha = trocar de marcha ; aparcar = estacionar ; el carné de conducir = a carteira de motorista ; la gasolinera = o posto ; el maletero = o porta-malas
+P: conducir = kon-du-THÍR ; conduzco = kon-DÚTH-ko ; cinturón = thin-tu-RÓN ; aparcar = a-par-KÁR
+X: Ponte el cinturón antes de arrancar. | No conduzco por la noche. | En la próxima rotonda, gira a la derecha. | Me han puesto una multa por aparcar mal.
+Y: Coloque o cinto antes de dar partida. | Não dirijo à noite. | Na próxima rotatória, vire à direita. | Levei uma multa por estacionar mal.
+L: Mi padre ___ muy bien. [dirige] = conduce | Conducir = dirigir. Só o yo muda: conduzco. | Meu pai dirige muito bem.
+M: O que é «el maletero»? {O porta-malas*/O carregador de malas/O volante} | No carro, maletero = porta-malas.
+E: Yo conduco despacio. => Yo conduzco despacio. / Conduzco despacio. | Yo com conducir: conduzco, com zc. | Eu dirijo devagar.
+T: Eu não posso estacionar aqui. => No puedo aparcar aquí. / Yo no puedo aparcar aquí. | Na Espanha, estacionar = aparcar.
+F: Explique em voz alta, em cinco passos, como sair com o carro, usando ponerse el cinturón, arrancar e girar.
 
-# 100
-C: Na praça, uma seta amarela mostra o Camino de Santiago, que atravessa a Espanha de leste a oeste. Os peregrinos usam palavras próprias: el peregrino, el albergue, la vieira (concha), la credencial, la etapa. Eles caminham «hacia Santiago» e dizem «¡Buen Camino!» aos outros.
-A: Peregrino e albergue = quem caminha e onde dorme ; Vieira = concha ; Etapa = trecho diário
-R: el peregrino = o peregrino ; el albergue = o albergue ; la vieira = a concha do peregrino ; la credencial = o passaporte do peregrino ; la etapa = a etapa ; ¡Buen Camino! = bom caminho! ; caminar hacia Santiago = caminhar em direção a Santiago
-P: peregrino = pe-re-GRÍ-no ; albergue = al-BÉR-ge ; vieira = BIÊ-i-ra ; etapa = e-TÁ-pa
-X: Muchos peregrinos caminan hacia Santiago. | Dormimos en un albergue muy sencillo. | La vieira es el símbolo del Camino. | Cada etapa tiene unos veinte kilómetros.
-Y: Muitos peregrinos caminham em direção a Santiago. | Dormimos em um albergue muito simples. | A concha é o símbolo do Caminho. | Cada etapa tem uns vinte quilômetros.
-L: Dormimos en un ___ muy sencillo. [albergue] = albergue | Albergue é onde o peregrino dorme. | Dormimos em um albergue muito simples.
-M: O que significa «¡Buen Camino!»? {Bom caminho!*/Boa viagem de volta!/Bom dia!} | É a saudação dos peregrinos.
-E: Muchos peregrino caminan hacia Santiago. => Muchos peregrinos caminan hacia Santiago. | Muchos pede plural: peregrinos. | Muitos peregrinos caminham em direção a Santiago.
-T: Cada etapa tem vinte quilômetros. => Cada etapa tiene veinte kilómetros. | Cada + singular.
-F: Escreva um pequeno plano de três etapas do Camino, com cidade e distância.
+// Aula 120: Las verduras y las hortalizas (España)
+# 138
+C: Na saída para a praça há uma banca de verduras separada pela parte da planta que se come: frutos (pimiento, calabacín, berenjena), folhas (espinacas, repollo), raízes (zanahoria, remolacha), bulbos (cebolla, ajo) e flores (coliflor, brócoli). O feirante grita: «¡Un manojo de espárragos, guapa!».
+A: Raízes = zanahoria, remolacha, rábano ; Bulbos = cebolla, ajo, puerro ; Frutos = pimiento, calabacín, pepino, berenjena
+R: el pimiento, el pepino = o pimentão, o pepino ; el calabacín, la calabaza, la berenjena = a abobrinha, a abóbora, a berinjela ; la zanahoria, la remolacha = a cenoura, a beterraba ; las espinacas, el repollo, la coliflor = o espinafre, o repolho, a couve-flor ; las judías verdes, los guisantes = a vagem, as ervilhas ; el ajo, el puerro, las setas = o alho, o alho-poró, os cogumelos
+P: zanahoria = tha-na-Ô-ria ; calabacín = ka-la-ba-THÍN ; berenjena = be-ren-RRÊ-na ; guisantes = gui-SÁN-tes
+X: Quiero medio kilo de zanahorias. | La ensalada lleva pepino y cebolla. | En España, las judías verdes se comen con patatas. | No me gusta la coliflor.
+Y: Quero meio quilo de cenouras. | A salada leva pepino e cebola. | Na Espanha, a vagem se come com batatas. | Não gosto de couve-flor.
+L: Compra un kilo de ___. [cenouras] = zanahorias | Zanahoria: o h não se pronuncia. | Compre um quilo de cenouras.
+M: O que é «calabacín»? {Abobrinha*/Abóbora/Cabaça} | Calabacín = abobrinha; calabaza = abóbora.
+E: El ensalada lleva ajo. => La ensalada lleva ajo. | Ensalada é feminino: la ensalada. | A salada leva alho.
+T: Eu quero duas cebolas. => Quiero dos cebollas. / Yo quiero dos cebollas. | Cebolla com ll.
+F: Escreva a lista de compras de uma salada e de uma sopa com oito verduras.
 
-# 101
-C: No banco, um cofre tem um cartão: «Si tuviera dinero, compraría una casa». O CONDICIONAL (compraría, viviría, iría) é o tempo do que aconteceria. Ele se forma com o infinitivo inteiro + -ía, -ías, -ía, -íamos, -íais, -ían: comprar + ía = compraría. Irregulares: tendría, podría, haría, diría, saldría, vendría.
-A: Infinitivo + ía = condicional ; Irregulares = tendría, podría, haría ; Usos = cortesia, hipótese
-R: infinitivo + -ía, -ías, -ía, -íamos, -íais, -ían (compraría, viviría) ; irregulares = tener tendría, poder podría, hacer haría, decir diría, salir saldría, venir vendría, querer querría, saber sabría ; usos = cortesia (¿podría ayudarme?), hipótese (sería lindo), conselho (yo iría)
-P: compraría = kom-pra-RÍ-a ; tendría = ten-DRÍ-a ; podría = po-DRÍ-a ; haría = a-RÍ-a
-X: Compraría una casa si tuviera dinero. | ¿Podría ayudarme con esta cuenta? | Yo iría al banco mañana. | Me gustaría abrir una cuenta nueva.
-Y: Compraria uma casa se tivesse dinheiro. | Poderia me ajudar com esta conta? | Eu iria ao banco amanhã. | Eu gostaria de abrir uma conta nova.
-L: ¿___ ayudarme con esta cuenta? [poderia] = Podría | Poder no condicional: podría. | Poderia me ajudar com esta conta?
-M: Qual é o condicional de «tener»? {Tendría*/Teneria/Tenería} | Tener é irregular: tendr + ía.
-E: Yo haceria eso mañana. => Yo haría eso mañana. | Hacer é irregular: haría. | Eu faria isso amanhã.
-T: Eu gostaria de abrir uma conta. => Me gustaría abrir una cuenta. | Me gustaría = eu gostaria.
-F: Escreva cinco frases de cortesia com condicional, como se fosse falar com um funcionário do banco.
+// Aula 121: Adjetivos que cambian con ser y estar I
+# 139
+C: Na porta giratória do banco, cada volta troca o verbo e muda a pessoa. Entra «es listo» (esperto), sai «está listo» (pronto). Entra «es rico» (tem dinheiro), sai «está rico» (o bolo está gostoso). Entra «es malo» (mau), sai «está malo» (doente). O adjetivo é o mesmo; quem gira é o verbo.
+A: Volta com SER = jeito, qualidade ; Volta com ESTAR = estado, sabor, saúde ; Listo = esperto ou pronto
+R: listo = ser: esperto · estar: pronto ; rico = ser: rico em dinheiro · estar: gostoso ; bueno = ser: bondoso, de qualidade · estar: gostoso, curado, atraente (coloquial) ; malo = ser: mau, prejudicial · estar: doente, estragado ; atento = ser: gentil · estar: prestando atenção ; vivo, despierto = ser: esperto · estar: vivo, acordado
+P: listo = LÍS-to ; rico = RRÍ-ko ; despierto = des-PIÊR-to ; atento = a-TÊN-to
+X: ¿Estás listo para salir? | Este pastel está muy rico. | Mi hijo es muy listo. | No vino al trabajo porque está malo.
+Y: Você está pronto para sair? | Este bolo está muito gostoso. | Meu filho é muito esperto. | Ele não veio ao trabalho porque está doente.
+L: ¿Ya ___ listos para salir? [vocês estão] = estáis / están | Pronto = estar listo. | Vocês já estão prontos para sair?
+M: O que quer dizer «la sopa está rica»? {A sopa está gostosa*/A sopa é cara/A sopa é nutritiva} | Estar rico, com comida = estar gostoso.
+E: Hoy no trabajo, soy malo. => Hoy no trabajo, estoy malo. / Hoy no trabajo, estoy mala. | Doente = estar malo. Ser malo é ser mau. | Hoje não trabalho, estou doente.
+T: Ela é muito esperta. => Es muy lista. / Ella es muy lista. | Esperto = ser listo.
+F: Escreva pares de frases com ser e estar para listo, rico e malo.
 
-# 102
-C: Em cima da mesa do gerente, duas balanças pesam possibilidades. A da esquerda: «Si tengo tiempo, voy al banco» (condição real, indicativo). A da direita: «Si tuviera tiempo, iría al banco» (hipótese irreal, imperfecto de subjuntivo + condicional). A palavra si sempre chama o verbo certo.
-A: Si + presente = condição real ; Si + imperfecto de subjuntivo = hipótese ; Nunca si + condicional
-R: si + presente de indicativo + presente ou futuro = condição real (si llueve, me quedo) ; si + imperfecto de subjuntivo + condicional = hipótese presente (si tuviera, iría) ; si + pluscuamperfecto de subjuntivo + condicional composto = passado irreal (si hubiera sabido, habría ido) ; nunca si + condicional (erro comum)
-P: tuviera = tu-BIÊ-ra ; iría = i-RÍ-a ; hubiera = u-BIÊ-ra ; habría = a-BRÍ-a
-X: Si tengo tiempo, voy al banco. | Si tuviera tiempo, iría al banco ahora. | Si llueve, me quedo en casa. | Si hubiera sabido, habría venido antes.
-Y: Se eu tiver tempo, vou ao banco. | Se eu tivesse tempo, iria ao banco agora. | Se chover, fico em casa. | Se eu soubesse, teria vindo antes.
-L: Si ___ tiempo, iría al banco. [tivesse] = tuviera | Imperfecto de subjuntivo: tuviera. | Se eu tivesse tempo, iria ao banco.
-M: Qual é correta? {Si tuviera dinero, compraría*/Si tendría dinero, compraría/Si tendría dinero, compro} | Si nunca é seguido de condicional.
-E: Si tendría tiempo, iría al banco. => Si tuviera tiempo, iría al banco. | Depois de si, imperfecto de subjuntivo, não condicional. | Se eu tivesse tempo, iria ao banco.
-T: Se chover, fico em casa. => Si llueve, me quedo en casa. | Condição real: indicativo.
-F: Escreva três condições reais e três hipóteses sobre seu dinheiro ou seu tempo.
+// Aula 122: Adjetivos que cambian con ser y estar II
+# 140
+C: Na cadeira de espera, a mesma pessoa muda de cor. É branca de pele (es blanca), mas levou um susto e está pálida (está blanca). Está vermelha de vergonha, «está verde» porque ainda sabe pouco e, depois de duas horas na fila, «está negra» de raiva. Ao lado, a porta «está cerrada».
+A: Está verde = imaturo, sem experiência ; Está negro = furioso ; Está blanca = pálida
+R: verde = ser: da cor verde · estar: sem maturidade, sem experiência ; negro = ser: da cor · estar: furioso, ou muito sujo ; abierto, cerrado = ser: pessoa aberta, fechada · estar: porta aberta, fechada ; aburrido = ser: chato · estar: entediado ; callado = ser: de poucas palavras · estar: em silêncio agora ; grave = ser: sério · estar: muito doente ; seco = ser: seco no trato · estar: sem água
+P: verde = BÊR-de ; cerrado = the-RRÁ-do ; callado = ka-LHÁ-do ; grave = GRÁ-be
+X: La tienda está cerrada los domingos. | Mi jefe está negro con el retraso. | Estás muy callado hoy, ¿qué te pasa? | Todavía estoy verde en este trabajo.
+Y: A loja fica fechada aos domingos. | Meu chefe está furioso com o atraso. | Você está muito calado hoje, o que foi? | Ainda sou inexperiente neste trabalho.
+L: El banco ya ___ cerrado. [está] = está | Porta e loja fechadas: estar cerrado. | O banco já está fechado.
+M: «El paciente está grave» significa que ele... {está muito doente*/é uma pessoa séria/está bravo} | Estar grave = estado de saúde. Ser grave = ser sério.
+E: Soy aburrido, no hay nada que hacer. => Estoy aburrido, no hay nada que hacer. / Estoy aburrida, no hay nada que hacer. | Entediado = estar aburrido. Ser aburrido = ser chato. | Estou entediado, não há nada para fazer.
+T: Meu irmão é muito calado. => Mi hermano es muy callado. | Jeito da pessoa: ser callado.
+F: Explique, com um exemplo cada, a diferença entre ser e estar com abierto, aburrido e callado.
 
-# 103
-C: Na calçada, duas portas dividem a rua. Uma diz INDICATIVO: certeza e fatos (Sé que vienes). A outra diz SUBJUNTIVO: desejo, dúvida, emoção, ordem (Quiero que vengas). A regra é simples: se você afirma a realidade, indicativo; se você expressa o que não é certo, subjuntivo.
-A: Indicativo = certeza e fatos ; Subjuntivo = desejo, dúvida, emoção ; Quiero que = abre subjuntivo
-R: indicativo = realidade (sé que vienes, creo que es verdad) ; subjuntivo = desejo, dúvida, emoção, ordem (quiero que vengas, dudo que venga, me alegro de que vengas) ; creer que + indicativo ; no creer que + subjuntivo ; es verdad que + indicativo ; no es verdad que + subjuntivo
-P: sé que = SÉ ke ; quiero que = KIÊ-ro ke ; dudo que = DÚ-do ke ; vengas = BÊN-gas
-X: Sé que vienes mañana. | Quiero que vengas conmigo al banco. | Dudo que tenga tiempo hoy. | Creo que es verdad.
-Y: Sei que você vem amanhã. | Quero que você venha comigo ao banco. | Duvido que ele tenha tempo hoje. | Acho que é verdade.
-L: Quiero que ___ conmigo al banco. [venhas] = vengas | Querer que + subjuntivo. | Quero que você venha comigo ao banco.
-M: Qual frase pede subjuntivo? {Dudo que tenga tiempo*/Creo que tiene tiempo/Sé que tiene tiempo} | Dudo que + subjuntivo.
-E: Quiero que vienes conmigo. => Quiero que vengas conmigo. | Querer que pede subjuntivo. | Quero que você venha comigo.
-T: Duvido que ele venha. => Dudo que venga. | Dudar que + subjuntivo.
-F: Escreva cinco frases com indicativo (certeza) e cinco com subjuntivo (desejo ou dúvida).
+// Aula 123: Expresiones meteorológicas coloquiales
+# 141
+C: No guichê do caixa, a fila só fala do tempo. Um cliente entra encharcado: «¡Llueve a cántaros!», e atrás dele alguém vira um cântaro de água. Outro bate os dentes: «¡Hace un frío que pela!», descascando uma laranja. E um cachorro molhado resume tudo: «Hace un día de perros».
+A: Cântaro virado = llueve a cántaros ; Laranja descascada = un frío que pela ; Cachorro molhado = un día de perros
+R: llover a cántaros, a mares = chover canivetes, muito forte ; hace un día de perros = está um tempo horrível ; hace un frío que pela = está um frio de rachar ; hace un sol de justicia = está um sol de rachar ; caen chuzos de punta = cai um temporal
+P: cántaros = KÁN-ta-ros ; llueve = LHUÊ-be ; pela = PÊ-la ; justicia = rrus-TÍ-thia
+X: No salgas, está lloviendo a cántaros. | Hace un frío que pela. | Hace un sol de justicia en agosto. | ¡Vaya día de perros!
+Y: Não saia, está chovendo muito forte. | Está um frio de rachar. | Em agosto faz um sol de rachar. | Que tempo horrível!
+L: Hoy llueve a ___. [chuva muito forte] = cántaros / mares | Llover a cántaros ou a mares = chover muito. | Hoje chove muito forte.
+M: «Hace un día de perros» quer dizer que... {o tempo está péssimo*/é dia de passear com o cachorro/está quente} | Un día de perros = dia de tempo horrível.
+E: Está un frío que pela. => Hace un frío que pela. | O tempo em espanhol usa hacer: hace frío. | Está um frio de rachar.
+T: Está chovendo muito forte. => Está lloviendo a cántaros. / Está lloviendo a mares. / Llueve a cántaros. / Está lloviendo mucho. | Llover a cántaros é a versão natural.
+F: Conte como está o tempo hoje usando uma expressão da aula, mesmo exagerando.
 
-# 104
-C: Na entrada do banco, um quadro de conjugação mostra o subjuntivo se montando: pega-se a primeira pessoa do presente (hablo), tira-se o -o e troca-se a vogal. -ar vira -e (hable, hables), -er e -ir viram -a (coma, viva). A troca é um espelho: o verbo -ar usa e; o verbo -er e -ir usa a.
-A: Hablo → hable = espelho ; Como → coma = espelho ; Irregulares = sea, esté, vaya, sepa
-R: presente de subjuntivo = yo do presente - o + e (-ar) ou a (-er, -ir) ; hablar = hable, hables, hable, hablemos, habléis, hablen ; comer = coma, comas, coma, comamos, comáis, coman ; irregulares = ser sea, estar esté, ir vaya, saber sepa, dar dé ; verbos com mudança = quiero → quiera ; pongo → ponga
-P: hable = Á-ble ; coma = KÔ-ma ; vaya = BÁ-ya ; sea = SÊ-a
-X: Quiero que hables más despacio. | Espero que comas bien hoy. | Ojalá que no llueva mañana. | Es importante que vayas al banco temprano.
-Y: Quero que você fale mais devagar. | Espero que você coma bem hoje. | Tomara que não chova amanhã. | É importante que você vá ao banco cedo.
-L: Quiero que ___ más despacio. [fales] = hables | Hablar: tu hables. | Quero que você fale mais devagar.
-M: Qual é o presente de subjuntivo de «ir»? {Vaya*/Vea/Vaye} | Ir é irregular: vaya, vayas, vaya...
-E: Espero que comes bien. => Espero que comas bien. | -er usa a no subjuntivo. | Espero que você coma bem.
-T: É importante que ele fale. => Es importante que hable. | Es importante que + subjuntivo.
-F: Conjugue em voz alta o presente de subjuntivo de hablar, comer e vivir, nas seis pessoas.
+// Aula 124: Cómo diferenciar los tipos de subjuntivo
+# 142
+C: No mural da prefeitura, uma linha do tempo mostra os quatro subjuntivos com uma só frase: «Espero que salga bien» (amanhã), «Espero que haya salido bien» (hoje, já aconteceu), «Esperaba que saliera bien» (antigamente) e «Ojalá hubiera salido bien» (não saiu). É só ver onde você está na linha.
+A: Salga = presente ou futuro ; Haya salido = passado ligado ao agora ; Hubiera salido = passado que não aconteceu
+R: presente = agora ou futuro (espero que venga) ; perfecto = haya + particípio, passado recente (espero que haya llegado) ; imperfecto = depois de verbo no passado, ou hipótese (quería que viniera) ; pluscuamperfecto = hubiera + particípio, passado irreal (ojalá hubiera venido) ; mesmo gatilho = o tempo muda, a razão do subjuntivo não
+P: salga = SÁL-ga ; haya = Á-ya ; saliera = sa-LIÊ-ra ; hubiera = u-BIÊ-ra
+X: Espero que te haya salido bien el examen. | Quiero que vengas mañana. | Quería que me llamaras ayer. | Ojalá hubiera estudiado más.
+Y: Espero que você tenha ido bem na prova. | Quero que você venha amanhã. | Eu queria que você me ligasse ontem. | Quem dera eu tivesse estudado mais.
+L: Espero que ya ___ llegado a casa. [tenha, ele] = haya | Haya + particípio = tenha + particípio. | Espero que ele já tenha chegado em casa.
+M: Quero falar de amanhã. Qual uso? {Espero que venga*/Espero que haya venido/Esperaba que viniera} | Futuro depois de espero que: presente de subjuntivo.
+E: Quería que vienes. => Quería que vinieras. | Verbo principal no passado pede imperfecto de subjuntivo. | Eu queria que você viesse.
+T: Tomara que ele venha. => Ojalá venga. / Ojalá que venga. | Ojalá + presente: ainda é possível.
+F: Escreva a mesma ideia (um exame, uma viagem) nos quatro tempos do subjuntivo.
 
-# 105
-C: Na saída do banco, um painel de emoções acende lâmpadas: me alegro de que, siento que, es una pena que, ojalá, tal vez. Cada lâmpada pede subjuntivo. «Ojalá» é a mais curta e mais poderosa: «Ojalá venga» é «tomara que ele venha». O painel apaga quando o falante tem certeza.
-A: Emoção = me alegro de que ; Desejo = ojalá ; Dúvida = tal vez, quizás
-R: me alegro de que + subjuntivo = fico feliz que ; siento que + subjuntivo = sinto que ; es una pena que + subjuntivo = é uma pena que ; ojalá (que) + subjuntivo = tomara que ; tal vez, quizás + subjuntivo (dúvida) ; acaso, a lo mejor + indicativo ; a lo mejor viene (indicativo) vs tal vez venga (subjuntivo)
-P: ojalá = o-rra-LÁ ; quizás = ki-THÁS ; tal vez = tal BÊTH ; a lo mejor = a lo me-RRÔR
-X: Me alegro de que vengas a la fiesta. | Ojalá que haga buen tiempo mañana. | Tal vez llegue tarde al banco. | A lo mejor viene con su hermano.
-Y: Fico feliz que você venha à festa. | Tomara que faça bom tempo amanhã. | Talvez eu chegue tarde ao banco. | Talvez ele venha com o irmão.
-L: Ojalá que ___ buen tiempo mañana. [faça] = haga | Ojalá + subjuntivo. | Tomara que faça bom tempo amanhã.
-M: Qual expressão pede indicativo? {A lo mejor*/Ojalá/Tal vez} | A lo mejor + indicativo; tal vez + subjuntivo.
-E: Ojalá que viene mañana. => Ojalá que venga mañana. | Ojalá pede subjuntivo. | Tomara que ele venha amanhã.
-T: Talvez eu chegue tarde. => Tal vez llegue tarde. | Tal vez + subjuntivo.
-F: Escreva cinco desejos ou dúvidas seus começando com ojalá, tal vez, a lo mejor, me alegro de que e siento que.
+// Aula 125: Pretérito perfecto de subjuntivo
+# 143
+C: Na saída para a praça, cada pessoa que passa carrega um HAYA na mão esquerda e um particípio na direita: haya comido, hayas visto, hayan cancelado. Uma moça triste lê o cartaz do show: «Qué pena que lo hayan cancelado». O que ela sente é agora; o cancelamento foi hoje de manhã.
+A: Mão esquerda = haya, hayas, haya, hayamos, hayáis, hayan ; Mão direita = particípio que não muda ; Sinto agora, aconteceu antes = haya + particípio
+R: formação = haya, hayas, haya, hayamos, hayáis, hayan + particípio ; passado recente = me alegro de que hayas venido ; experiência = no conozco a nadie que haya estado allí ; futuro terminado = cuando hayas terminado, avísame ; irregulares = hecho, dicho, visto, puesto, escrito, vuelto
+P: hayas = Á-yas ; hayamos = a-YÁ-mos ; hecho = Ê-tcho ; visto = BÍS-to
+X: Me alegro de que hayas venido. | Qué pena que lo hayan cancelado. | No creo que haya salido todavía. | Cuando hayas terminado, avísame.
+Y: Fico feliz que você tenha vindo. | Que pena que cancelaram. | Não acho que ele já tenha saído. | Quando tiver terminado, me avise.
+L: Me alegro de que ___ venido. [você tenha] = hayas | Tú: hayas + particípio. | Fico feliz que você tenha vindo.
+M: Qual completa «No creo que ___ la película»? {hayan visto*/han visto/hayan vido} | No creo que pede subjuntivo; o particípio de ver é visto.
+E: Qué pena que han cancelado el concierto. => Qué pena que hayan cancelado el concierto. | Emoção (qué pena que) pede subjuntivo. | Que pena que cancelaram o show.
+T: Espero que ela tenha chegado bem. => Espero que haya llegado bien. / Espero que ella haya llegado bien. | Haya + particípio.
+F: Reaja a três notícias da semana com me alegro de que ou qué pena que + haya.
+
+// Aula 126: Cuándo y cómo usar imperfecto de subjuntivo
+# 144
+C: Na porta giratória do banco, um funcionário tira o -RON das palavras que entram: hablaron, comieron, tuvieron. Do outro lado, elas saem com -RA: hablara, comiera, tuviera. Quem prefere sai pela porta do lado com -SE: hablase, comiese. As duas saídas dão na mesma rua.
+A: Entra hablaron, sai hablara = tira -ron, põe -ra ; Porta do lado = -se, mesmo valor ; Tuvieron → tuviera = os irregulares seguem o indefinido
+R: raiz = 3ª pessoa do plural do indefinido sem -ron (hablaron → habla-) ; terminações = -ra, -ras, -ra, -ramos, -rais, -ran ; também = -se, -ses, -se, -semos, -seis, -sen ; irregulares = tuviera, fuera, hiciera, dijera, viniera ; usos = quería que, ojalá difícil, si irreal, como si
+P: hablara = a-BLÁ-ra ; tuviera = tu-BIÊ-ra ; fuera = FUÊ-ra ; quisiera = ki-SIÊ-ra
+X: Quería que hablaras con el director. | Ojalá ganara la lotería. | Me pidió que viniera temprano. | Habla como si fuera de aquí.
+Y: Eu queria que você falasse com o diretor. | Quem dera eu ganhasse na loteria. | Pediu que eu viesse cedo. | Ele fala como se fosse daqui.
+L: Me pidió que ___ temprano. [viesse, eu] = viniera / viniese | Vinieron → viniera. | Pediu que eu viesse cedo.
+M: Qual é a base do imperfecto de subjuntivo? {A 3ª pessoa do plural do indefinido*/A 1ª pessoa do presente/O infinitivo} | Hablaron → hablara.
+E: Quería que habla con el director. => Quería que hablara con el director. / Quería que hablase con el director. | Depois de quería que vem o imperfecto de subjuntivo. | Eu queria que ele falasse com o diretor.
+T: Quem dera eu tivesse mais tempo. => Ojalá tuviera más tiempo. / Ojalá tuviese más tiempo. | Ojalá + imperfecto: desejo difícil agora.
+F: Conjugue em voz alta tener, ser e hablar no imperfecto de subjuntivo e faça uma frase com cada um.
+
+// Aula 127: Pretérito imperfecto de subjuntivo: usos
+# 145
+C: Na cadeira de espera, uma pessoa segura uma balança de tempos verbais. Se o primeiro prato leva «me dijo que» ou «me gustaría que», o segundo só equilibra com o imperfecto de subjuntivo: «me dijo que le acompañara», «me gustaría que vinieras». Com o presente, a balança cai.
+A: Prato do passado = me dijo que, quería que ; Prato da cortesia = me gustaría que, sería genial que ; Segundo prato = acompañara, vinieras
+R: verbo principal no passado = me pidió que fuera ; condicional = me gustaría que vinieras (fala do presente ou do futuro) ; dúvida sobre o passado = es posible que quisiera quedar ; quisiera = pedido educado (quisiera un café) ; como si = sempre com imperfecto (como si nada pasara)
+P: acompañara = a-kom-pa-NHÁ-ra ; vinieras = bi-NIÊ-ras ; quisiera = ki-SIÊ-ra ; gustaría = gus-ta-RÍ-a
+X: Me gustaría que vinieras conmigo. | Juan me dijo que le acompañara. | Sería genial que le dieras una sorpresa. | Quisiera hacer una pregunta.
+Y: Eu gostaria que você viesse comigo. | Juan me disse para acompanhá-lo. | Seria ótimo que você fizesse uma surpresa para ele. | Eu gostaria de fazer uma pergunta.
+L: Me gustaría que ___ conmigo. [você viesse] = vinieras / vinieses | Condicional + que + imperfecto de subjuntivo. | Eu gostaria que você viesse comigo.
+M: Complete: «Sería genial que ___ a la fiesta». {vinieras*/vienes/vendrás} | Sería + adjetivo + que pede imperfecto de subjuntivo.
+E: Me gustaría que vienes mañana. => Me gustaría que vinieras mañana. / Me gustaría que vinieses mañana. | Mesmo falando de amanhã, me gustaría que pede vinieras. | Eu gostaria que você viesse amanhã.
+T: Ela me pediu que eu ligasse. => Me pidió que llamara. / Me pidió que la llamara. / Ella me pidió que llamara. | Pidió no passado + llamara.
+F: Faça três pedidos educados com me gustaría que e quisiera.
+
+// Aula 128: 5 usos del pluscuamperfecto de subjuntivo
+# 146
+C: No guichê do caixa, um extrato lista só o que não aconteceu: «Ojalá hubiera venido» (não veio), «Me habría gustado que hubieras estado» (não esteve), «Como si no hubiera pasado nada» (e passou). Cada linha leva o carimbo HUBIERA + particípio, com tinta que já secou.
+A: Carimbo = hubiera + particípio ; Tinta seca = passado que não muda mais ; Ojalá hubiera = quem dera tivesse
+R: formação = hubiera, hubieras, hubiera, hubiéramos, hubierais, hubieran + particípio ; desejo impossível = ojalá hubiera venido ; hipótese sobre o passado = es posible que no hubiera terminado ; avaliação = habría estado bien que hubiéramos llevado algo ; condição irreal = si lo hubiera sabido ; comparação = como si no hubiera pasado nada
+P: hubiera = u-BIÊ-ra ; hubiéramos = u-BIÊ-ra-mos ; venido = be-NÍ-do ; ojalá = o-rra-LÁ
+X: Ojalá Lucía hubiera venido a la fiesta. | Ojalá lo hubiera sabido antes. | Actúa como si no hubiera pasado nada. | Habría estado bien que hubiéramos llevado unos pasteles.
+Y: Quem dera a Lucía tivesse vindo à festa. | Quem dera eu soubesse disso antes. | Ele age como se nada tivesse acontecido. | Teria sido bom se tivéssemos levado uns doces.
+L: Ojalá lo ___ sabido antes. [tivesse, eu] = hubiera / hubiese | Desejo sobre o passado: ojalá + hubiera + particípio. | Quem dera eu tivesse sabido antes.
+M: «Ojalá hubiera venido» significa que a pessoa... {não veio*/talvez venha/veio} | Hubiera + particípio: passado que não aconteceu.
+E: Ojalá habría estudiado más. => Ojalá hubiera estudiado más. / Ojalá hubiese estudiado más. | Ojalá nunca vai com condicional. | Quem dera eu tivesse estudado mais.
+T: Como se nada tivesse acontecido. => Como si no hubiera pasado nada. / Como si no hubiese pasado nada. / Como si nada hubiera pasado. | Como si + hubiera + particípio.
+F: Escreva três desejos sobre coisas do passado que não aconteceram, com ojalá hubiera.
+
+// Aula 129: Pluscuamperfecto de subjuntivo: hipótesis
+# 147
+C: No mural da prefeitura, a história de Carmen tem dois caminhos desenhados. No de baixo, o que aconteceu: deu aulas de inglês e virou professora de espanhol. No de cima, pontilhado, o que não aconteceu: «Si no hubiera dado esas clases, no habría sido profesora de español».
+A: Caminho pontilhado = si hubiera..., habría... ; Caminho cheio = o que aconteceu de verdade ; Dois verbos com particípio = causa e consequência no passado
+R: si + hubiera + particípio, habría + particípio = se tivesse..., teria... ; consequência também = hubiera + particípio (si lo hubiera sabido, hubiera ido) ; negativa = si no hubiera... = se não tivesse... ; pergunta = ¿qué habría pasado si...? ; trabajar por cuenta ajena, por cuenta propia = ser empregado, ser autônomo
+P: habría = a-BRÍ-a ; hubiera dado = u-BIÊ-ra DÁ-do ; sido = SÍ-do ; ajena = a-RRÊ-na
+X: Si hubiera estudiado más, habría aprobado. | ¿Qué habría pasado si hubieras aceptado? | Si no hubiera dado esas clases, no habría sido profesora. | Habría sido más fácil con ayuda.
+Y: Se eu tivesse estudado mais, teria passado. | O que teria acontecido se você tivesse aceitado? | Se eu não tivesse dado essas aulas, não teria sido professora. | Teria sido mais fácil com ajuda.
+L: Si hubiera estudiado, ___ aprobado. [teria] = habría / hubiera | Consequência no passado irreal: habría + particípio. | Se eu tivesse estudado, teria passado.
+M: Qual frase é uma hipótese impossível sobre o passado? {Si hubiera ido, te habría visto*/Si voy, te veo/Si fuera, te vería} | Hubiera + habría: o passado já não muda.
+E: Si habría sabido, habría ido. => Si hubiera sabido, habría ido. / Si lo hubiera sabido, habría ido. | Depois do si nunca vai condicional. | Se eu tivesse sabido, teria ido.
+T: Se você tivesse me ligado, eu teria vindo. => Si me hubieras llamado, habría venido. / Si me hubieras llamado, yo habría venido. | Hubieras llamado + habría venido.
+F: Conte uma decisão da sua vida e diga o que teria acontecido se você tivesse feito o contrário.
+
+// Aula 130: Si hubiera / Si no hubiera (tipo 3)
+# 148
+C: Na saída para a praça, um professor senta e pensa na vida com duas placas. Uma diz SI FUERA (agora): «Si no fuera profesor, sería cocinero». A outra diz SI HUBIERA (antes): «Si no me hubiera ido de Erasmus, hoy viviría en otra ciudad». A segunda começa no passado e termina no presente.
+A: Placa SI FUERA = hipótese sobre agora ; Placa SI HUBIERA = hipótese sobre o passado ; Passado que chega até hoje = si hubiera..., + sería, viviría
+R: tipo 2 (agora) = si + imperfecto de subjuntivo, condicional (si fuera rico, viajaría) ; tipo 3 (passado) = si hubiera..., habría... ; mista = si hubiera..., condicional simples: consequência hoje (si no me hubiera ido, sería otra persona) ; dedicarse a = trabalhar com ; irse de Erasmus = fazer intercâmbio universitário na Europa
+P: fuera = FUÊ-ra ; sería = se-RÍ-a ; dedicaría = de-di-ka-RÍ-a ; viviría = bi-bi-RÍ-a
+X: Si no fuera profesor, sería cocinero. | ¿A qué te dedicarías si pudieras elegir? | Si no me hubiera ido, viviría en otra ciudad. | Si hubiera aceptado el trabajo, ahora ganaría más.
+Y: Se eu não fosse professor, seria cozinheiro. | Com o que você trabalharia se pudesse escolher? | Se eu não tivesse ido, moraria em outra cidade. | Se eu tivesse aceitado o emprego, agora ganharia mais.
+L: Si no ___ profesor, sería músico. [fosse, eu] = fuera / fuese | Hipótese sobre agora: si + fuera. | Se eu não fosse professor, seria músico.
+M: «Si no me hubiera ido, hoy ___ en otra ciudad.» {viviría*/habría vivido/viviera} | A consequência é hoje: condicional simples.
+E: Si sería rico, viajaría mucho. => Si fuera rico, viajaría mucho. / Si fuese rico, viajaría mucho. | Si + fuera, nunca si + sería. | Se eu fosse rico, viajaria muito.
+T: Se eu pudesse, moraria na Espanha. => Si pudiera, viviría en España. / Si pudiese, viviría en España. | Si pudiera + condicional.
+F: Diga com o que você trabalharia se não tivesse a sua profissão e por quê.

@@ -6,6 +6,7 @@
   if (typeof module === 'object' && module.exports) module.exports = m;
   else (raiz.Palacio = raiz.Palacio || {})[nome] = m;
 })(typeof globalThis !== 'undefined' ? globalThis : this, 'promptsTela', function (raiz) {
+  const num = id => { const f = globalThis.Palacio && globalThis.Palacio.numAula; return f ? f(id) : id; };   // número exibido da aula
   const dep = n => (typeof module === 'object' && module.exports) ? require(`./${n}.js`) : raiz.Palacio[n];
   const sessao = dep('sessao');
   const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -24,7 +25,7 @@
     const mods = sessao.MODALIDADES.map(m => `<label class="pmod"><input type="radio" name="pr-modalidade" value="${m.id}" data-pr="modalidade"${m.id === c.modalidade ? ' checked' : ''}><span><b>${esc(m.nome)}</b><small class="muted">${esc(m.ajuda)}</small></span></label>`).join('');
     const sel = (id, lista, atual, rotulo, dica) => campo(`pr-${id}`, rotulo, `<select id="pr-${id}" data-pr="${id}"${dica ? ` aria-describedby="pr-${id}-d"` : ''}>${opcoes(lista, atual)}</select>`, dica);
     const foco = sel('foco', [{ id: 'auto', nome: 'Automático (recomendado)' }, { id: 'aula', nome: 'Uma aula' }, { id: 'tema', nome: 'Um tema' }, { id: 'dificuldade', nome: 'Um tipo de dificuldade' }], c.foco, 'Foco', 'No automático o app escolhe com base no seu histórico.');
-    const extra = c.foco === 'aula' ? campo('pr-aula', 'Aula', `<select id="pr-aula" data-pr="aula">${modelo.aulas.map(a => `<option value="${a.id}"${a.id === c.aula ? ' selected' : ''}>Aula ${a.id} — ${esc(a.titulo)}</option>`).join('')}</select>`)
+    const extra = c.foco === 'aula' ? campo('pr-aula', 'Aula', `<select id="pr-aula" data-pr="aula">${modelo.aulas.map(a => `<option value="${a.id}"${a.id === c.aula ? ' selected' : ''}>Aula ${num(a.id)} — ${esc(a.titulo)}</option>`).join('')}</select>`)
       : c.foco === 'tema' ? campo('pr-tema', 'Tema', `<input id="pr-tema" data-pr="tema" class="wide" type="text" maxlength="60" value="${esc(c.tema)}" autocomplete="off" aria-describedby="pr-tema-d">`, 'Uma palavra do título, da regra ou dos exemplos (por exemplo "past").')
         : c.foco === 'dificuldade' ? sel('dificuldade', sessao.DIFICULDADES, c.dificuldade, 'Tipo de dificuldade') : '';
     const correcao = c.modalidade === 'avaliacao' ? sel('correcao', sessao.CORRECOES, c.correcao, 'Correção') : '';

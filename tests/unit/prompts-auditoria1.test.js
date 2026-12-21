@@ -47,9 +47,9 @@ test('P1-01: ausência de histórico não vira "iniciante": proficiência anteri
   }
 });
 test('P1-01: a aula inicial é configurável e não é diagnóstico; sem progresso a verificação inicial vem antes', () => {
-  const r = gerar(estado.vazio(), { modalidade: 'tutor', foco: 'aula', aula: 7 });
-  assert.equal(r.recomendacao.foco[0].aula, 7);
-  assert.match(r.texto, /Aula 7 —/);
+  const r = gerar(estado.vazio(), { modalidade: 'tutor', foco: 'aula', aula: 9 });
+  assert.equal(r.recomendacao.foco[0].aula, 9);
+  assert.match(r.texto, /Aula 9 —/);
   assert.match(r.texto, /não é um diagnóstico/);
   // com histórico, nenhuma dessas frases aparece
   const com = gerar(trajetoria('e'), { modalidade: 'tutor' }).texto;
@@ -214,7 +214,7 @@ test('P2-01: o plano preserva panorama, pendências e próximas aulas (com títu
     assert.match(r.texto, /Aulas com revisão vencida \(as 5 de maior prioridade, de 30 no total\): [\d, ]+\./);
     const prox = r.texto.match(/Próximas aulas ainda não estudadas: (.+)\./);
     assert.ok(prox, `${d}: faltou o resumo das próximas aulas`);
-    for (const id of [31, 32, 33]) assert.ok(prox[1].includes(`${id} (${CURSO.aulas.find(a => a.id === id).titulo})`), `${d}: aula ${id} sem título`);
+    for (const id of CURSO.aulas.map(a => a.id).filter(id => !e.aulas[id]).sort((a, b) => a - b).slice(0, 3)) assert.ok(prox[1].includes(`${id} (${CURSO.aulas.find(a => a.id === id).titulo})`), `${d}: aula ${id} sem título`);
     assert.ok(r.caracteres <= prompts.MAX_CARACTERES);
   }
 });

@@ -63,7 +63,7 @@ def test_copiar_na_aba_A_depois_de_importar_na_B_sem_aviso_nao_entrega_o_velho(p
     nada_entregue(a)
     assert a.evaluate('Palacio.depuracao.revisao()') == b.evaluate('Palacio.depuracao.revisao()'), 'o fluxo normal de sincronização adotou a revisão nova'
     novo = gerar(a)
-    assert novo != velho and '### Aula 5' in novo
+    assert novo != velho and '### Aula 6' in novo
     a.click('[data-act=pr-copiar]')
     a.wait_for_function('window.__copiou.length === 1')
     assert a.evaluate('window.__copiou') == [novo], 'o que chega à área de transferência é exatamente o prompt novo'
@@ -89,7 +89,7 @@ def test_gerar_na_aba_A_atrasada_usa_o_progresso_salvo_e_nao_o_velho(pagina):
     importar(b, OUTRO)
     assert a.evaluate('Palacio.depuracao.revisao()') < b.evaluate('Palacio.depuracao.revisao()')
     novo = gerar(a)
-    assert '### Aula 5' in novo and '3 erro(s)' not in novo, 'o prompt foi gerado do progresso velho da aba A'
+    assert '### Aula 6' in novo and '3 erro(s)' not in novo, 'o prompt foi gerado do progresso velho da aba A'
     assert a.evaluate('Palacio.depuracao.revisao()') == b.evaluate('Palacio.depuracao.revisao()')
     assert a.evaluate('Palacio.depuracao.previaRev()') == a.evaluate('Palacio.depuracao.revisao()'), 'a prévia está ligada à revisão que a originou'
 

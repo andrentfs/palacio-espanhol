@@ -1,7 +1,7 @@
-// Ambiente 1 — Sua Casa: Porta de entrada, Sofá da sala, Mesa de centro, Estante com TV, Janela com relógio
-// Aulas 1 a 15 (dias 1 a 3). Espanhol da Espanha. Sem pausas no vídeo (Q) por enquanto: os tempos ainda não foram conferidos.
-// Aulas 1 a 5: a cena e os exemplos partem do resumo de transcrição da planilha.
+// Ambiente 1 — Sua Casa. Aulas 1 a 20. Espanhol da Espanha.
+// O número depois de # é o id permanente da aula (conteudo/ids-aulas.tsv), não a posição no curso.
 
+// Aula 1: El alfabeto español: introducción
 # 1
 C: Ao abrir a porta de entrada, um alfabeto de madeira balança no teto. O Ñ usa um chapéu de palha (o til) e faz NH; o H senta mudo no capacho, sem fazer barulho; e a J raspa a garganta, como quem limpa a voz.
 A: Ñ de chapéu de palha = som de NH ; H mudo no capacho = não se pronuncia ; J raspando a garganta = som raspado
@@ -14,9 +14,51 @@ M: Qual é o som da letra ñ em «mañana»? {NH, como em «ninho»*/N simples/L
 E: Hola se escribe sin hache. => Hola se escribe con hache. | A H não soa, mas se escreve: hola, hombre, hotel. | Hola se escreve com H.
 T: Eu me chamo Ana. => Me llamo Ana. / Yo me llamo Ana. | Me llamo + nome. O pronome yo é opcional.
 F: Soletre seu nome em voz alta em espanhol, letra por letra (a, be, ce, de...).
+Q: 0:30.5 > 0:36.8 | Ouça: quantas letras tem o alfabeto espanhol? {Veintisiete (27)*/Veintitrés (23)/Treinta (30)} | «Está formado por veintisiete letras»: 27.
+Q: 1:23.6 > 1:29.8 | O que ela diz da letra H? {No tiene sonido*/Suena como la J/Es una vocal} | «Es una letra que no tiene sonido»: o H não se pronuncia.
+Q: 1:33.0 > 1:41.6 | As letras em espanhol são masculinas ou femininas? {Femininas: la a, la b*/Masculinas: el a, el b/Depende da letra} | «Las letras son de género femenino»: la a, la b, la c.
 
+// Aula 2: Pronunciación en español: El alfabeto
+# 4
+C: No sofá da sala, o Ramón, cuja língua vibra como um motor (R forte), senta ao lado do jamón, que só raspa a garganta e não vibra nada. Entre os dois, o Ñ de chapéu de palha faz NH. Uma almofada bordada diz: «Ramón come jamón».
+A: Ramón = língua vibrando como motor ; jamón = garganta raspada, sem vibrar ; Almofada «Ramón come jamón» = par para treinar
+R: r no início da palavra = vibrante forte (rato, rosa, Ramón) ; rr = vibrante forte (perro, carro) ; j = raspado na garganta, sem vibrar (jamón, Juan) ; Juan e Julia = j raspado, nunca o J do português ; r e j = letras diferentes, com sons diferentes ; ñ = som de NH (niño, año); sem o til a palavra muda ; t e d = secos, na ponta dos dentes; nunca «tchi» nem «dji» (tío, día)
+P: Ramón = rra-MÓN (a língua vibra) ; jamón = rra-MÓN (a garganta raspa) ; Juan = RRUAN ; Julia = RRÚ-lia
+X: Ramón come jamón. | El perro corre por el parque. | Juan juega con Julia. | Rosa tiene un coche rojo.
+Y: Ramón come presunto. | O cachorro corre pelo parque. | Juan brinca com Julia. | Rosa tem um carro vermelho.
+L: Juan ___ con Julia. [brinca] = juega | O j de juega é raspado: RRUÊ-ga. | Juan brinca com Julia.
+L: Mi hijo tiene seis ___. [anos] = años | Ano se escreve año, com ñ. Sem o til a palavra muda de sentido. | Meu filho tem seis anos.
+L: Mi ___ vive en Madrid. [tio] = tío | Tío leva T seco e acento no í: TÍ-o. | Meu tio mora em Madri.
+M: Qual é a diferença entre «Ramón» e «jamón»? {R vibra a língua, J raspa a garganta*/São iguais/O J vibra a língua} | O R inicial vibra a ponta da língua; o J só raspa a garganta.
+M: Como se pronuncia «di» em «día»? {D firme + i, sem «dji»*/Como «dji» do português/Como «tchi»} | Em espanhol, di e ti não palatalizam: DÍ-a, TÍ-o.
+E: El ramón es muy rico. => El jamón es muy rico. | Jamón (presunto) começa com J. Ramón é um nome de pessoa. | O presunto é muito gostoso.
+E: Mi nino tiene seis años. => Mi niño tiene seis años. | Niño (menino) leva ñ. Sem o til seria nino, que não existe. | Meu menino tem seis anos.
+T: Rosa tem um carro vermelho. => Rosa tiene un coche rojo. / Rosa tiene un carro rojo. | Na Espanha se diz coche; carro é mais usado na América Latina.
+F: Diga em voz alta, cinco vezes seguidas: «Ramón come jamón» e depois «Juan juega con Julia».
+Q: 2:43.3 > 2:52.3 | O que ela diz da letra H? {Nunca suena*/Suena fuerte/Suena como la R} | «La H nunca suena»: hamburguesa, hola.
+Q: 4:24.1 > 4:32.3 | Quantos sons tem o R? {Dos: fuerte y suave*/Uno/Tres} | «Existen dos sonidos: R fuerte y suave».
+Q: 5:25.8 > 5:43.1 | Como se pronuncia a V? {Igual que la B*/Como em português/Como la F} | «Pronunciamos la V como pronunciamos la B»: Valencia, verano.
+
+// Aula 3: Cómo se pronuncian las vocales
+# 124
+C: Na mesa de centro, cinco tigelas de cores diferentes fazem barulho quando você bate nelas com a colher: A, E, I, O, U. Cada uma dá um som só, curto e limpo, sempre igual. A tigela do E tenta virar «i» e a do O tenta virar «u» no fim da palavra, mas a colher não deixa.
+A: Cinco tigelas = cinco sons, sempre iguais ; E que não vira «i» = leche termina em «e» de verdade ; O que não vira «u» = gato termina em «o» de verdade
+R: a, e, i, o, u = cinco vogais, cinco sons, sempre iguais ; e no fim = continua «e» (leche, noche), nunca «i» como em português ; o no fim = continua «o» (gato, libro), nunca «u» ; sem vogal nasal = an, en, on soam vogal + n (pan, bien) ; mesma duração = com ou sem acento, a vogal é curta e clara
+P: leche = LÊ-tche (fim em «ê», não «i») ; gato = GÁ-to (fim em «ô», não «u») ; uno = Ú-no ; noche = NÔ-tche
+X: La leche está en la mesa de centro. | El gato come poco por la noche. | Este libro es muy interesante. | Uno, dos, tres, cuatro y cinco.
+Y: O leite está na mesa de centro. | O gato come pouco à noite. | Este livro é muito interessante. | Um, dois, três, quatro e cinco.
+L: Buenas ___, hasta mañana. [noites] = noches | Noches termina com «es» bem claro: NÔ-tches, nunca «nochis». | Boa noite, até amanhã.
+M: Como soa o «e» final de «leche»? {Como «ê», bem claro*/Como «i»/Não se pronuncia} | Em espanhol a vogal final não se reduz: LÊ-tche.
+E: El gatu come poco. => El gato come poco. | O «o» final se escreve e se fala «o»: gato. | O gato come pouco.
+T: O gato está na mesa. => El gato está en la mesa. | Repare no «o» de gato e no «a» de mesa: todos claros.
+F: Leia em voz alta: leche, noche, gato, libro, cinco. Grave e confira se o final não virou «i» nem «u».
+Q: 0:15.9 > 0:19.4 | Quantas vogais tem o espanhol? {Cinco*/Siete/Doce} | «El español tiene cinco vocales». O português do Brasil tem mais sons de vogal.
+Q: 1:00.6 > 1:12.0 | O acento muda a duração da vogal? {No, siempre es la misma*/Sí, con acento es más larga/Sí, sin acento es más larga} | «Siempre tienen la misma duración, lleven acento o no».
+Q: 1:49.5 > 1:58.3 | Como ficam os lábios no A? {Bien abiertos*/Cerrados/Redondos} | «Los labios tienen que estar bien abiertos y estirados».
+
+// Aula 4: Cómo se pronuncian las letras C, Z, Q y K
 # 2
-C: No sofá, uma serpente de língua entre os dentes faz «th» quando vê a cebola e o cinema (ce, ci) e o zapato azul (z). Diante de a, o, u ela fecha a boca e faz K: casa, coche, cuchara. Uma rainha Q só aparece com o U mudo: queso, quince.
+C: Na estante com TV, uma serpente de língua entre os dentes faz «th» quando vê a cebola e o cinema (ce, ci) e o zapato azul (z). Diante de a, o, u ela fecha a boca e faz K: casa, coche, cuchara. Uma rainha Q só aparece com o U mudo: queso, quince.
 A: Serpente de língua entre os dentes = ce, ci e z soam «th» ; Casa, coche, cuchara = ca, co, cu soam K ; Rainha Q com U mudo = que, qui soam K
 R: c antes de e, i = som «th» com a língua entre os dentes na Espanha (cero, cine) ; c antes de a, o, u = som de K (casa, coche, cuna) ; z = sempre «th» na Espanha (zapato, azul, pez) ; q = sempre K, e só com u mudo (queso, quince) ; k = som de K, rara (kilo, karate)
 P: cine = THÍ-ne (th de «think», em inglês) ; zapato = tha-PÁ-to ; casa = KÁ-sa ; queso = KÉ-so
@@ -27,9 +69,13 @@ M: Na Espanha, como soa a letra c em «cine»? {Som «th», com a língua entre 
 E: Quiero un keso. => Quiero un queso. | «Queijo» se escreve com qu: queso. O K aparece só em palavras raras como kilo. | Eu quero um queijo.
 T: Eu quero cinco queijos. => Quiero cinco quesos. | Cinco leva c (som «th»). Queso leva qu, com o u mudo.
 F: Leia em voz alta, como na Espanha: cero, cena, cazar, cocina, circo, zumo.
+Q: 1:08.2 > 1:22.1 | Diante de quais vogais o C soa «th»? {E, I*/A, O, U/Todas} | «Delante de las vocales e, i»: cerilla, cien.
+Q: 2:21.0 > 2:26.8 | Como se pronuncia o Z? {Como el primer sonido de la C*/Como la K/No se pronuncia} | «La Z se pronuncia siempre como el primer sonido de la C».
+Q: 5:09.8 > 5:22.3 | Como se chama pronunciar ce, ci e z como S? {Seseo*/Yeísmo/Ceceo} | «Este hecho se llama seseo», e é aceito como correto.
 
+// Aula 5: Cómo se pronuncian las letras J y G
 # 3
-C: Na mesa de centro, uma girafa (g antes de e, i) e um jamón (j) raspam a garganta: os dois fazem o mesmo som. Ao lado, o gato, as luvas e a guitarra fazem o G duro; a guitarra tem um U mudo, mas o pingüino tem trema e o U soa.
+C: Na janela com relógio, uma girafa (g antes de e, i) e um jamón (j) raspam a garganta: os dois fazem o mesmo som. Ao lado, o gato, as luvas e a guitarra fazem o G duro; a guitarra tem um U mudo, mas o pingüino tem trema e o U soa.
 A: Girafa e jamón = mesmo som raspado (ge, gi, j) ; Gato e luvas = G duro (ga, go, gu) ; Guitarra com U mudo, pingüino com trema = gue, gui e güe, güi
 R: j = sempre som raspado na garganta (jamón, rojo, reloj) ; g antes de e, i = mesmo som do j (gente, gesto, girasol) ; g antes de a, o, u = G duro (gato, gorro, gusto) ; gue, gui = G duro, com u mudo (guerra, guitarra) ; güe, güi = o u soa (pingüino, bilingüe)
 P: jamón = rra-MÓN ; gente = RRÊN-te ; guitarra = gi-TÁ-rra ; pingüino = pin-GUÍ-no
@@ -40,22 +86,12 @@ M: Como se pronuncia o g em «gente»? {Raspado, igual ao j*/G duro, como em «g
 E: Toco la guitara. => Toco la guitarra. | Guitarra tem rr: gi-TÁ-rra. Toco é «eu toco». | Eu toco guitarra.
 T: As pessoas comem presunto. => La gente come jamón. | Gente é singular em espanhol: la gente come.
 F: Leia em voz alta: gente, gato, jirafa, guerra, pingüino, jugar, rojo.
+Q: 1:35.6 > 1:45.2 | Como é o som do J? {Fuerte, raspa la garganta*/Suave, como la Y/Mudo} | «Es un sonido fuerte que parece que raspa en la garganta».
+Q: 2:12.4 > 2:26.2 | Quantos sons tem o G? {Dos*/Uno/Tres} | «La letra g cuenta con dos sonidos».
 
-# 4
-C: Na estante com TV passa um desenho animado: o Ramón, cuja língua vibra como um motor (R forte), enfrenta o jamón, que só raspa a garganta e não vibra nada. Um letreiro pisca: «Ramón come jamón».
-A: Ramón = língua vibrando como motor ; jamón = garganta raspada, sem vibrar ; Letreiro «Ramón come jamón» = par para treinar
-R: r no início da palavra = vibrante forte (rato, rosa, Ramón) ; rr = vibrante forte (perro, carro) ; j = raspado na garganta, sem vibrar (jamón, Juan) ; Juan e Julia = j raspado, nunca o J do português ; r e j = letras diferentes, com sons diferentes
-P: Ramón = rra-MÓN (a língua vibra) ; jamón = rra-MÓN (a garganta raspa) ; Juan = RRUAN ; Julia = RRÚ-lia
-X: Ramón come jamón. | El perro corre por el parque. | Juan juega con Julia. | Rosa tiene un coche rojo.
-Y: Ramón come presunto. | O cachorro corre pelo parque. | Juan brinca com Julia. | Rosa tem um carro vermelho.
-L: Juan ___ con Julia. [brinca] = juega | O j de juega é raspado: RRUÊ-ga. | Juan brinca com Julia.
-M: Qual é a diferença entre «Ramón» e «jamón»? {R vibra a língua, J raspa a garganta*/São iguais/O J vibra a língua} | O R inicial vibra a ponta da língua; o J só raspa a garganta.
-E: El ramón es muy rico. => El jamón es muy rico. | Jamón (presunto) começa com J. Ramón é um nome de pessoa. | O presunto é muito gostoso.
-T: Rosa tem um carro vermelho. => Rosa tiene un coche rojo. / Rosa tiene un carro rojo. | Na Espanha se diz coche; carro é mais usado na América Latina.
-F: Diga em voz alta, cinco vezes seguidas: «Ramón come jamón» e depois «Juan juega con Julia».
-
+// Aula 6: Cómo se pronuncian la R y la RR
 # 5
-C: Na janela com relógio, um passarinho de metal vibra a ponta da língua como um motorzinho: rrrr. Quando o R está no começo da palavra ou é duplo (rr), o motor liga forte. Entre vogais, o motor dá só uma batidinha rápida.
+C: Na porta de entrada, um passarinho de metal vibra a ponta da língua como um motorzinho: rrrr. Quando o R está no começo da palavra ou é duplo (rr), o motor liga forte. Entre vogais, o motor dá só uma batidinha rápida.
 A: Motor ligado = r inicial e rr ; Batidinha única = r entre vogais ; Verbo terminado em r = batida suave no fim
 R: r inicial = vibrante forte (rato, rosa, reto) ; rr = vibrante forte (ahorrar, carretera, perro) ; r entre vogais = uma batida só, suave (para, oración, pero) ; r depois de consoante = batida suave (tres, brazo, droga) ; r final de verbo = suave (comer, vivir)
 P: perro = PÊ-rro (vibrante) ; pero = PÊ-ro (uma batida) ; carro = KÁ-rro ; comer = ko-MÊR (r suave)
@@ -66,48 +102,13 @@ M: Qual palavra tem o R forte, vibrante? {rosa*/para/comer} | O r no início da 
 E: Quiero un pero. => Quiero un perro. | Pero significa «mas». Perro, com rr, é o cachorro. | Eu quero um cachorro.
 T: Eu quero comer com meu irmão. => Quiero comer con mi hermano. | O h de hermano é mudo. O r final de comer é suave.
 F: Grave sua voz dizendo: perro, pero, carro, caro, ahorrar, abrir. Ouça a diferença entre rr e r.
+Q: 0:15.9 > 0:30.5 | Quais são os dois sons do R? {Uno suave y otro fuerte*/Uno largo y otro corto/Uno alto y otro bajo} | «Uno suave y otro fuerte».
+Q: 1:18.3 > 1:26.4 | No R suave, quantas vezes a língua toca o palato? {Solo una vez*/Dos veces/Muchas veces} | «La punta de la lengua solo toca una vez el paladar».
+Q: 4:27.7 > 4:42.3 | Quando sempre se usa o R forte? {Cuando hay una R doble*/Al final de palabra/Entre dos vocales} | «Siempre usamos este sonido cuando hay una R doble»: burro.
 
-# 6
-C: Na porta de entrada, uma chave (llave) e uma chuva (lluvia) fazem o mesmo som que a letra Y: para a maioria dos espanhóis, LL e Y soam iguais, algo entre «i» e um «dj» curtinho. Na rua (calle), um frango (pollo) canta «yo».
-A: Llave e lluvia = LL soa como Y ; Calle e pollo = mesmo som, no meio da palavra ; Yo e playa = Y no início ou no meio
-R: ll = na maior parte da Espanha soa como y (llave, lluvia, calle) ; y no início ou no meio = mesmo som (yo, playa, mayo) ; y sozinha = som de i, e significa «e» (tú y yo) ; y no fim da palavra = som de i (hoy, estoy) ; LH do português (filho) = não é o som da maioria
-P: llave = YÁ-be ; calle = KÁ-ye ; pollo = PÓ-yo ; yo = YÔ
-X: La llave está en la calle. | Hoy llueve en la playa. | Yo como pollo en mayo. | Ella se llama Guillermina.
-Y: A chave está na rua. | Hoje chove na praia. | Eu como frango em maio. | Ela se chama Guillermina.
-L: Hoy ___ mucho en la calle. [chove] = llueve | Llueve se escreve com ll e soa YUÊ-be. | Hoje chove muito na rua.
-M: Como soa o «ll» na maior parte da Espanha? {Como o y*/Como o LH de «filho»/Como o L de «lua»} | Isso se chama yeísmo: ll e y soam iguais para a maioria dos falantes.
-E: La yave está en la mesa. => La llave está en la mesa. | Chave se escreve llave, com ll, mesmo soando como y. | A chave está na mesa.
-T: A chave está na rua. => La llave está en la calle. | Chave = llave; rua = calle (os dois com ll).
-F: Escreva três frases curtas com llave, calle e pollo e leia em voz alta.
-
-# 7
-C: No sofá, o N de pé, de ponta de língua encostada no céu da boca, não deixa a vogal ficar nasal: «pan» soa com um N bem claro. Ao lado, o Ñ de chapéu de palha faz NH. Cada um tem seu lugar: nada e niño têm N; año e baño têm Ñ.
-A: N = ponta da língua encostada, vogal limpa ; Ñ de chapéu = som NH ; Año com chapéu e ano sem chapéu = palavras diferentes
-R: n = N claro, sem nasalizar a vogal (pan, cien, mundo) ; ñ = som NH (año, baño, niño) ; n e ñ = mudam o sentido (cana é «cabelo branco», caña é «cana») ; an, en, on = não nasalizam como em português (pan, con, en) ; año = ano, e também a idade (tengo veinte años)
-P: pan = PAN (o n soa) ; año = Á-nho ; niño = NÍ-nho ; cañón = ka-NHÓN
-X: Mi niño tiene seis años. | El baño está en el piso. | Tengo un cañón de juguete. | Mañana vamos con el niño.
-Y: Meu menino tem seis anos. | O banheiro fica no andar. | Tenho um canhão de brinquedo. | Amanhã vamos com o menino.
-L: Mi hijo tiene seis ___. [anos] = años | Ano se escreve año, com ñ. Sem o til a palavra muda de sentido. | Meu filho tem seis anos.
-M: Qual é a diferença entre «pan» em espanhol e «pã» em português? {O n soa claro, a vogal não nasaliza*/É igual ao português/O n some}  | Em espanhol o N pronuncia-se: PAN, com a língua tocando o céu da boca.
-E: Mi nino tiene seis años. => Mi niño tiene seis años. | Niño (menino) leva ñ. Sem o til seria nino, que não existe. | Meu menino tem seis anos.
-T: O banheiro fica aqui. => El baño está aquí. | Baño tem ñ. O acento de «está» distingue o verbo de «esta».
-F: Leia em voz alta: pan, año, niño, baño, mañana, cañón, nada.
-
-# 8
-C: Na mesa de centro, o T bate seco no dente, sem chiar: tío, tienes, tipo. O D de dedo fica firme no começo (día, dos), mas se afoga entre vogais (nada, todo) e quase some no fim de palavra (ciudad, verdad).
-A: T seco, língua nos dentes = sem «tchi» ; D firme no início = día, dos ; D suave entre vogais e no fim = nada, ciudad
-R: t = língua nos dentes, seco, sem chiar (tío, tienes, tipo) ; d no início = D firme (dos, día, dedo) ; d entre vogais = D suave, quase um «dh» (nada, todo) ; d no fim = muito suave (ciudad, verdad) ; di e ti = nunca viram «dji» nem «tchi» (día, tío)
-P: día = DÍ-a (D puro, sem dji) ; tío = TÍ-o (T seco, sem tchi) ; nada = NÁ-dha (d suave) ; ciudad = thiu-DÁD (d final suave)
-X: Todo el día hablo con mi tío. | Tengo tres días de vacaciones. | La ciudad es muy grande. | Mi tío vive en la ciudad.
-Y: O dia todo falo com meu tio. | Tenho três dias de férias. | A cidade é muito grande. | Meu tio mora na cidade.
-L: Mi ___ vive en Madrid. [tio] = tío | Tío leva T seco e acento no í: TÍ-o. | Meu tio mora em Madri.
-M: Como se pronuncia «di» em «día»? {D firme + i, sem «dji»*/Como «dji» do português/Como «tchi»} | Em espanhol, di e ti não palatalizam: DÍ-a, TÍ-o.
-E: Mi tio vive en Madrid. => Mi tío vive en Madrid. | Tío leva acento no í, para mostrar que o í é a sílaba forte. | Meu tio mora em Madri.
-T: Meu tio mora na cidade. => Mi tío vive en la ciudad. | Ciudad termina em d suave: thiu-DÁD.
-F: Leia em voz alta, com T seco e D suave: todo, tío, día, tipo, nada, ciudad, dos, tres.
-
+// Aula 7: Cómo se pronuncian las consonantes B, V y W
 # 9
-C: Na estante, B e V dividem o mesmo prato de sopa: os dois fazem o mesmo som, com os lábios, sem encostar o dente no lábio. A vaca e a boca soam igual. O W (uve doble) só aparece de visita, em wifi e whisky.
+C: No sofá da sala, B e V dividem o mesmo prato de sopa: os dois fazem o mesmo som, com os lábios, sem encostar o dente no lábio. A vaca e a boca soam igual. O W (uve doble) só aparece de visita, em wifi e whisky.
 A: B e V = mesmo som, só com os lábios ; Vaca e boca = soam iguais ; W = só em palavras estrangeiras
 R: b e v = o mesmo som, feito só com os lábios (vaca, boca) ; no início da palavra ou depois de n, m = som firme (bonito, un vaso) ; entre vogais = som mais suave (lavar, haba) ; v nunca encosta o dente no lábio como em português (vino = BÍ-no) ; w = uve doble, só em palavras estrangeiras (wifi, whisky)
 P: vaca = BÁ-ka ; vino = BÍ-no ; lavar = la-BÁR (b suave) ; wifi = UÍ-fi
@@ -118,9 +119,13 @@ M: Como se pronuncia o v em «vaca»? {Igual ao b, só com os lábios*/Com o den
 E: Quiero un baso de vino. => Quiero un vaso de vino. | Copo se escreve com v: vaso. Soa como b, mas a grafia é v. | Quero um copo de vinho.
 T: Eu vou beber vinho. => Voy a beber vino. | Voy a + infinitivo = «vou + verbo». Vino leva v, soando b.
 F: Leia em voz alta: vaca, boca, vino, bonito, lavar, wifi, whisky.
+Q: 0:35.6 > 0:42.2 | B e V se pronunciam igual? {Exactamente igual*/Muy diferente/Solo en América} | «Se pronuncian exactamente igual».
+Q: 1:14.1 > 1:22.3 | Como se faz o som do B e do V? {Cerrando los labios*/Con los dientes en el labio/Con la lengua entre los dientes} | «Se pronuncia cerrando los labios». O dente não encosta no lábio.
+Q: 2:43.9 > 2:56.1 | O W é comum em espanhol? {Es muy poco habitual*/Es muy habitual/No existe} | «Es muy poco habitual en español».
 
+// Aula 8: Peculiaridades fonéticas de la U
 # 10
-C: Na janela com relógio, um U tímido se esconde atrás do Q e do G: em que, qui, gue, gui ele fica mudo e não faz barulho. Mas quando um pingüino de trema chega (güe, güi), o U acorda e soa. O H aparece junto do U em huevo e faz «ue».
+C: Na mesa de centro, um U tímido se esconde atrás do Q e do G: em que, qui, gue, gui ele fica mudo e não faz barulho. Mas quando um pingüino de trema chega (güe, güi), o U acorda e soa. O H aparece junto do U em huevo e faz «ue».
 A: U escondido atrás de Q e G = que, qui, gue, gui ; Pingüino com trema = o U soa ; Huevo = hu soa como u
 R: que, qui = u mudo (queso, quince) ; gue, gui = u mudo (guerra, guitarra) ; güe, güi = o u soa (pingüino, bilingüe) ; u + vogal = u curto (cuando, bueno, cuota) ; hu + vogal = soa u (huevo = UÊ-bo, hueso)
 P: queso = KÉ-so ; guerra = GÉ-rra ; pingüino = pin-GUÍ-no ; huevo = UÊ-bo
@@ -131,9 +136,13 @@ M: O «u» de «guitarra» soa? {Não, é mudo*/Sim, sempre/Só no plural} | Em 
 E: Quiero un uevo. => Quiero un huevo. | Ovo se escreve huevo, com h inicial. A h não soa, mas se escreve. | Eu quero um ovo.
 T: Quando você vem? => ¿Cuándo vienes? | Cuándo (interrogativo) leva acento. As interrogações abrem com ¿.
 F: Leia em voz alta: queso, quince, guerra, guitarra, pingüino, huevo, cuando, bueno.
+Q: 1:03.6 > 1:10.3 | Que letra vem sempre depois do Q? {Una U muda*/Una A/Una H} | «Siempre va seguida de una U muda»: queso, quince.
+Q: 3:31.0 > 3:45.0 | Como se chamam os dois pontos em cima do Ü? {Diéresis*/Tilde/Coma} | «Se llaman en español diéresis»: pingüino, vergüenza.
+Q: 5:00.7 > 5:16.1 | Em que se transforma o O («ou») antes de palavra com som de O? {En U: uno u otro*/En E: uno e otro/En Y: uno y otro} | «Se transforma en U»: uno u otro.
 
+// Aula 9: Saludos y despedidas (España)
 # 11
-C: Na porta de entrada, um porteiro de gravata diz «¡Buenos días!» ao sol da manhã, «¡Buenas tardes!» ao sol depois do almoço e «¡Buenas noches!» à lua. Quem sai da casa recebe um «¡Adiós!» e um «¡Hasta luego!». O porteiro pergunta a todos: «¿Qué tal?».
+C: Na estante com TV, um apresentador de gravata diz «¡Buenos días!» ao sol da manhã, «¡Buenas tardes!» ao sol depois do almoço e «¡Buenas noches!» à lua. No fim do programa ele se despede com um «¡Adiós!» e um «¡Hasta luego!». A todos os convidados, pergunta: «¿Qué tal?».
 A: Sol da manhã = buenos días ; Sol depois do almoço = buenas tardes ; Lua = buenas noches
 R: hola = olá, serve para todos (formal e informal) ; buenos días = bom dia (até a hora do almoço) ; buenas tardes = boa tarde, após o almoço até escurecer (na Espanha, depois das 14h) ; buenas noches = boa noite, também para dormir ; ¿qué tal? = tudo bem?, informal ; adiós e hasta luego = tchau e até logo
 P: buenos días = BUÊ-nos DÍ-as ; buenas tardes = BUÊ-nas TÁR-des ; hasta luego = ÁS-ta LUÊ-go ; ¿qué tal? = kê TAL
@@ -144,36 +153,36 @@ M: Que saudação se usa depois do almoço na Espanha? {Buenas tardes*/Buenos d�
 E: Buenos tardes, ¿qué tal? => Buenas tardes, ¿qué tal? | Tardes é feminino: buenas tardes. Já días é masculino: buenos días. | Boa tarde, tudo bem?
 T: Bom dia, tudo bem? => Buenos días, ¿qué tal? / Buenos días, ¿cómo estás? | Bom dia = buenos días (masculino plural).
 F: Diga em voz alta, a quem estiver por perto, a saudação certa para o horário agora.
+Q: 0:22.0 > 0:30.4 | Qual é a saudação mais comum? {Hola*/Buenas noches/Adiós} | «El saludo más habitual es Hola».
+Q: 1:19.7 > 1:25.1 | O que se diz à tarde? {Buenas tardes*/Buenos tardes/Buena tarde} | «Decimos buenas tardes»: feminino e sempre no plural.
+Q: 4:38.2 > 4:47.1 | Vou ver a pessoa daqui a pouco. O que digo? {Hasta luego*/Adiós/Buenas noches} | «Hasta luego, si vas a ver a esa persona en poco tiempo».
 
-# 12
-C: No sofá, um visitante abre um crachá gigante: «Me llamo Pedro. Soy de Brasil. Tengo treinta y cinco años. Vivo en Goiânia. Trabajo como ingeniero». Cada linha é uma almofada do sofá, na ordem em que ele se apresenta.
-A: Almofada 1 = me llamo, soy de ; Almofada 2 = tengo ___ años ; Almofada 3 = vivo en, trabajo como
-R: me llamo = eu me chamo (nome) ; soy de = eu sou de (origem: soy de Brasil) ; tengo ___ años = eu tenho ___ anos (idade usa tener, nunca ser) ; vivo en = eu moro em (vivo en Madrid) ; trabajo como = eu trabalho como (profissão: trabajo como médico)
-P: me llamo = me YÁ-mo ; tengo = TÊN-go ; años = Á-nhos ; vivo = BÍ-bo
-X: Me llamo Pedro y soy brasileño. | Tengo treinta y cinco años. | Vivo en Goiânia, en Brasil. | Trabajo como ingeniero en una empresa.
-Y: Eu me chamo Pedro e sou brasileiro. | Tenho trinta e cinco anos. | Moro em Goiânia, no Brasil. | Trabalho como engenheiro em uma empresa.
-L: Me ___ Ana y vivo en Madrid. [chamo] = llamo | Me llamo = «eu me chamo» (ll soa como y). | Eu me chamo Ana e moro em Madri.
-M: Como se diz «eu tenho 35 anos»? {Tengo treinta y cinco años*/Soy treinta y cinco años/Estoy treinta y cinco años} | Em espanhol a idade usa tener: tengo años.
-E: Yo soy treinta años. => Yo tengo treinta años. / Tengo treinta años. | A idade não usa ser: se diz tengo ___ años. | Eu tenho trinta anos.
-T: Eu moro em Goiânia. => Vivo en Goiânia. / Yo vivo en Goiânia. | Vivo en + cidade. O pronome yo é opcional.
-T: Eu sou brasileira. => Soy brasileña. / Yo soy brasileña. | Brasileña leva ñ. Mulher: brasileña; homem: brasileño.
-F: Apresente-se em voz alta, em cinco frases: nome, origem, idade, onde mora e profissão.
-
+// Aula 10: Hablar de ti mismo (escuta natural)
 # 13
-C: Na mesa de centro, uma pessoa fala sem parar e, a cada frase, bate com a colher: «Me gusta... Hablo... Estudio... Estoy aprendiendo...». Você tem que ouvir de verdade, sem traduzir palavra por palavra, só pegando o sentido.
+C: Na janela com relógio, uma pessoa fala sem parar e, a cada frase, bate com a colher: «Me gusta... Hablo... Estudio... Estoy aprendiendo...». Você tem que ouvir de verdade, sem traduzir palavra por palavra, só pegando o sentido.
 A: Colher batendo = uma ideia por frase ; Me gusta = gosto de ; Estoy aprendiendo = estou aprendendo
-R: me gusta + infinitivo = eu gosto de (me gusta leer) ; me encanta = eu adoro (me encanta viajar) ; hablo, estudio, trabajo = presente do eu (termina em -o) ; estoy aprendiendo = estou aprendendo (estar + gerúndio) ; ouvir = pegar o sentido primeiro, sem traduzir palavra por palavra
+R: me gusta + infinitivo = eu gosto de (me gusta leer) ; me encanta = eu adoro (me encanta viajar) ; hablo, estudio, trabajo = presente do eu (termina em -o) ; estoy aprendiendo = estou aprendendo (estar + gerúndio) ; ouvir = pegar o sentido primeiro, sem traduzir palavra por palavra ; me llamo, soy de = eu me chamo, eu sou de ; tengo ___ años = tenho ___ anos (idade com tener) ; trabajo como = trabalho como
 P: me gusta = me GUS-ta ; me encanta = me en-KÁN-ta ; hablo = Á-blo (h mudo) ; aprendiendo = a-pren-DIÊN-do
 X: Hablo portugués y estoy aprendiendo español. | Me gusta leer por la noche. | Estudio español todos los días. | Me encanta viajar con mi familia.
 Y: Falo português e estou aprendendo espanhol. | Gosto de ler à noite. | Estudo espanhol todos os dias. | Adoro viajar com a minha família.
 L: Me ___ leer por la noche. [gosta] = gusta | Me gusta + infinitivo: me gusta leer. | Gosto de ler à noite.
+L: Me ___ Ana y vivo en Madrid. [chamo] = llamo | Me llamo = «eu me chamo» (ll soa como y). | Eu me chamo Ana e moro em Madri.
 M: Como se diz «eu gosto de viajar»? {Me gusta viajar*/Yo gusto viajar/Me gustan viajar} | Me gusta + infinitivo, sempre no singular.
+M: Como se diz «eu tenho 35 anos»? {Tengo treinta y cinco años*/Soy treinta y cinco años/Estoy treinta y cinco años} | Em espanhol a idade usa tener: tengo años.
 E: Yo gusto leer. => Me gusta leer. | Em espanhol quem gosta aparece como «me»: me gusta (algo me agrada). | Eu gosto de ler.
+E: Yo soy treinta años. => Yo tengo treinta años. / Tengo treinta años. | A idade não usa ser: se diz tengo ___ años. | Eu tenho trinta anos.
 T: Estou aprendendo espanhol. => Estoy aprendiendo español. | Estoy + gerúndio (-ando, -iendo) = «estou + -ndo».
+T: Eu moro em Goiânia. => Vivo en Goiânia. / Yo vivo en Goiânia. | Vivo en + cidade. O pronome yo é opcional.
+T: Eu sou brasileira. => Soy brasileña. / Yo soy brasileña. | Brasileña leva ñ. Mulher: brasileña; homem: brasileño.
 F: Fale 30 segundos em voz alta sobre você, usando me gusta, hablo, estudio e estoy aprendiendo.
+Q: 0:49.6 > 0:57.4 | De onde é o Juan? {De Granada*/De Madrid/De Londres} | «Soy español. Soy de Granada».
+Q: 1:28.8 > 1:36.9 | Onde o Juan está agora? {En Londres*/En Granada/En Italia} | «Ahora estoy en Inglaterra. Estoy en Londres».
+Q: 2:29.7 > 2:39.1 | De onde é o turista? {De Italia*/De España/De Inglaterra} | «¿De dónde eres? De Italia. Es un turista italiano».
+Q: 3:35.3 > 3:42.5 | O turista gosta de Londres? {Sí, le gusta mucho*/No le gusta/No lo sabe} | «Me gusta mucho Londres».
 
+// Aula 11: Pronombres personales de sujeto (vosotros)
 # 14
-C: Na estante com TV, seis bonecos assistem a um programa: «yo» no centro apontando para si; «tú» ao lado, um amigo; «usted» de gravata, mais formal; «nosotros» em grupo, de braços dados; «vosotros» no grupo da frente, amigos conversando; «ustedes» em terno, formais. «Él» e «ella» aparecem no canto.
+C: Na porta de entrada, seis bonecos esperam para entrar: «yo» no centro apontando para si; «tú» ao lado, um amigo; «usted» de gravata, mais formal; «nosotros» em grupo, de braços dados; «vosotros» no grupo da frente, amigos conversando; «ustedes» em terno, formais. «Él» e «ella» aparecem no canto.
 A: Yo, tú, él, ella = eu, tu, ele, ela ; Usted e ustedes = formal ; Nosotros e vosotros = nós e vocês (informal, na Espanha)
 R: yo, tú = eu, tu (tú é informal, para amigos) ; usted = você, formal e singular (com respeito) ; él, ella = ele, ela (él com acento, não confundir com el = o) ; nosotros, vosotros = nós, vocês informal (vosotros só na Espanha) ; ustedes = vocês formal, e em toda a América Latina ; o pronome costuma ser omitido (hablo = eu falo)
 P: tú = TÚ ; usted = us-TÊD ; vosotros = bo-SÓ-tros ; ellos = Ê-yos
@@ -185,16 +194,143 @@ E: Tú habla español. => Tú hablas español. / Usted habla español. | Tú ped
 T: Vocês falam espanhol? (amigos, na Espanha) => ¿Vosotros habláis español? / ¿Habláis español? | Vosotros habláis. O pronome pode ser omitido: ¿habláis español?
 F: Fale em voz alta uma frase para um amigo (tú) e outra para um desconhecido (usted).
 
+// Aula 12: Usos de SER y ESTAR (nivel básico)
+# 17
+C: No sofá da sala, dois irmãos gêmeos se sentam: SER, de terno, repete «eu sou assim, sempre»; ESTAR, de camiseta, diz «eu estou assim, agora». Quando a palavra muda de sentido (aburrido, listo, malo), é só trocar o irmão que está falando.
+A: SER de terno = como é, sempre ; ESTAR de camiseta = como está, agora ; Aburrido, listo, malo = o sentido muda com o verbo
+R: ser + adjetivo = característica que define (es alto, es simpático) ; estar + adjetivo = estado ou resultado (está cansado, está abierto) ; es aburrido = é chato · está aburrido = está entediado ; es listo = é esperto · está listo = está pronto ; es malo = é mau · está malo = está doente
+P: aburrido = a-bu-RRÍ-do ; listo = LÍS-to ; malo = MÁ-lo ; cansado = kan-SÁ-do
+X: Mi vecino es muy simpático. | Hoy estoy un poco cansado. | La comida ya está lista. | Es listo, pero está aburrido.
+Y: Meu vizinho é muito simpático. | Hoje estou um pouco cansado. | A comida já está pronta. | Ele é esperto, mas está entediado.
+L: La comida ya ___ lista. [está] = está | «Estar listo» significa estar pronto, algo temporário. | A comida já está pronta.
+M: Qual frase quer dizer «ele está doente»? {Está malo*/Es malo/Tiene malo} | Está malo = está doente. Es malo = é uma pessoa má.
+E: Estoy español. => Soy español. | Nacionalidade é uma característica permanente: ser. | Eu sou espanhol.
+T: Meu vizinho é muito simpático. => Mi vecino es muy simpático. | Característica da pessoa: ser.
+F: Escreva duas frases com o mesmo adjetivo, uma com ser e outra com estar, e explique a diferença.
+
+// Aula 13: Ser, estar, tener y llevar para describir personas
 # 15
-C: Na janela com relógio, o SER se apresenta com um colar de seis pedras: soy, eres, es, somos, sois, son. Cada pedra brilha para algo permanente: quem você é, de onde vem, no que trabalha, como você é, que horas são. Cuidado: ser é o que fica; estar vem depois.
-A: Colar de seis pedras = soy, eres, es, somos, sois, son ; Pedra «quem sou» = identidade e origem ; Pedra «como sou» = profissão e características
-R: soy, eres, es = eu sou, tu és, ele é (singular) ; somos, sois, son = nós somos, vocês sois, eles são ; ser = identidade, origem, profissão (soy de Brasil, es médico) ; ser = características e horas (es alta, son las tres) ; ser = também define o que alguém é («Mi madre es profesora»)
-P: soy = SÓI ; eres = Ê-res ; somos = SÔ-mos ; sois = SÓIS
-X: Yo soy de Brasil y ella es médica. | Mi hermano es muy alto. | Nosotros somos amigos desde niños. | Son las tres de la tarde.
-Y: Eu sou do Brasil e ela é médica. | Meu irmão é muito alto. | Nós somos amigos desde crianças. | São três horas da tarde.
+C: Na mesa de centro, um retrato é montado com quatro carimbos. SER carimba quem a pessoa é (es alta, es de Sevilla); ESTAR, como ela está agora (está sentada, está contenta); TENER, o que ela tem no corpo (tiene los ojos verdes); LLEVAR, o que ela está usando (lleva gafas y una falda).
+A: Carimbo SER = identidade e jeito ; Carimbo TENER = olhos, cabelo, nariz ; Carimbo LLEVAR = roupa, óculos, barba
+R: ser = soy, eres, es, somos, sois, son: identidade, origem, características (es alta) ; estar = estado e lugar agora (está cansada, está en casa) ; tener = partes do corpo e idade (tiene el pelo largo, tiene treinta años) ; llevar = o que se usa (lleva gafas, lleva barba, lleva un vestido) ; soltero, casado = na Espanha, com estar (está casado)
+P: lleva = LHÊ-ba ; tiene = TIÊ-ne ; gafas = GÁ-fas ; soy = SÓI
+X: Mi abuela es baja y tiene el pelo blanco. | Mi hermano es muy alto. | Laura lleva gafas y un vestido rojo. | Mi jefe está casado y tiene dos hijos.
+Y: Minha avó é baixa e tem o cabelo branco. | Meu irmão é muito alto. | Laura usa óculos e um vestido vermelho. | Meu chefe é casado e tem dois filhos.
 L: Mi madre ___ profesora. [é] = es | Para profissão se usa ser: mi madre es profesora. | Minha mãe é professora.
+L: Laura ___ gafas de sol. [usa] = lleva | O que a pessoa usa no corpo vai com llevar. | Laura usa óculos de sol.
 M: Qual frase está correta? {Soy de Brasil*/Estoy de Brasil/Tengo de Brasil} | A origem usa ser: soy de + lugar.
 E: Mi hermano es en casa. => Mi hermano está en casa. | Para dizer onde alguém está se usa estar, não ser. | Meu irmão está em casa.
+T: Ela tem os olhos verdes. => Tiene los ojos verdes. / Ella tiene los ojos verdes. | Partes do corpo: tener + artigo.
 T: Nós somos amigos. => Somos amigos. / Nosotros somos amigos. | Somos = nós somos. O pronome é opcional.
-T: Ela é médica. => Ella es médica. / Es médica. | Médica é feminino. Profissão com ser, sem artigo: es médica.
-F: Diga em voz alta cinco frases com ser: seu nome, sua origem, sua profissão, como você é e que horas são.
+F: Descreva uma pessoa da sua família com os quatro verbos: ser, estar, tener e llevar.
+
+// Aula 14: Artículos determinados e indeterminados
+# 18
+C: Na estante com TV há quatro bonequinhos: EL de colete e LA de saia (os definidos, que apontam para algo específico), UN e UNA de camiseta lisa (os indefinidos, que apresentam algo novo). Quando chegam em plural, ganham um S nas costas: los, las, unos, unas.
+A: EL e LA = o, a (específico) ; UN e UNA = um, uma (novo) ; Plural ganha S = los, las, unos, unas
+R: el, la = o, a (el libro, la casa) ; los, las = os, as (los libros, las casas) ; un, una = um, uma (un libro, una casa) ; unos, unas = uns, umas (unos libros, unas casas) ; el agua = a água (el antes de a tônica, mas continua feminino: el agua fría)
+P: el = EL ; la = LA ; un = UN ; unas = Ú-nas
+X: Quiero el pan y la leche. | Compro unos tomates en el mercado. | El agua está muy fría. | Tengo una cita en la farmacia.
+Y: Quero o pão e o leite. | Compro uns tomates no mercado. | A água está muito fria. | Tenho um compromisso na farmácia.
+L: Quiero ___ pan, por favor. [um] = un | Pan é masculino: el pan, un pan. | Quero um pão, por favor.
+M: Qual artigo vai com «mesa»? {La*/El/Los} | Mesa é feminino e singular: la mesa.
+E: Quiero un leche. => Quiero una leche. / Quiero la leche. | Leche é feminino em espanhol (la leche), ao contrário do português (o leite). | Quero um leite.
+T: Eu quero os tomates. => Quiero los tomates. | Los = os (masculino plural). Tomates termina em -s.
+F: Diga em voz alta cinco coisas que você tem em casa, cada uma com el, la, un ou una.
+
+// Aula 15: El género: masculino y femenino
+# 19
+C: Na janela com relógio há pares de bonecos trocados de roupa: «el puente» veste terno (masculino em espanhol, feminino em português) e «la leche» veste vestido. Quem nasce em português vai para o lado errado e precisa olhar bem pela janela: o gênero muda de um idioma para o outro.
+A: El puente = a ponte (masculino em espanhol) ; La leche = o leite (feminino em espanhol) ; El color e la sal = a cor e o sal
+R: el puente = a ponte (masculino) ; la leche = o leite (feminino) ; la sangre = o sangue (feminino) ; el color, el viaje = a cor, a viagem (masculino) ; la sal, la nariz = o sal, o nariz (feminino)
+P: puente = PUÊN-te ; leche = LÊ-tche ; sangre = SAN-gre ; nariz = na-RITH (th)
+X: El puente es muy largo. | Me gusta mucho la leche. | La sangre es roja. | El viaje fue largo y cansado.
+Y: A ponte é muito longa. | Eu gosto muito do leite. | O sangue é vermelho. | A viagem foi longa e cansativa.
+L: ___ leche está en la nevera. [o] = La | Leche é feminino em espanhol: la leche. | O leite está na geladeira.
+M: Qual é o gênero de «puente» em espanhol? {Masculino*/Feminino/Neutro} | El puente: masculino, diferente do português (a ponte).
+E: La color es rojo. => El color es rojo. | Color é masculino em espanhol: el color. | A cor é vermelha.
+T: O sangue é vermelho. => La sangre es roja. | Sangre é feminino em espanhol, e o adjetivo concorda: roja.
+F: Pegue cinco palavras que mudam de gênero (leche, sangre, puente, color, sal) e diga cada uma com o artigo certo.
+
+// Aula 16: Los plurales en español
+# 20
+C: Na porta de entrada, os convidados viram plural ao entrar: os terminados em vogal ganham um S (casa → casas), os de consoante levam ES (ciudad → ciudades) e o Z, na porta dos fundos, troca de roupa e vira C (lápiz → lápices). Os de acento ficam sem ou com acento conforme precisam: canción → canciones.
+A: Vogal + S = casas, libros ; Consoante + ES = ciudades, papeles ; Z vira C = lápices, luces
+R: terminada em vogal = + s (casa, casas) ; terminada em consoante = + es (ciudad, ciudades) ; terminada em z = z vira c + es (lápiz, lápices) ; terminada em -ión = perde o acento (canción, canciones) ; joven e examen = ganham acento no plural (jóvenes, exámenes)
+P: ciudades = thiu-DÁ-des ; lápices = LÁ-pi-thes ; canciones = kan-THIÔ-nes ; jóvenes = RRÔ-be-nes
+X: Hay muchas ciudades bonitas en España. | Los lápices están en la mesa. | Me gustan las canciones de amor. | Los jóvenes viajan mucho.
+Y: Há muitas cidades bonitas na Espanha. | Os lápis estão na mesa. | Eu gosto das canções de amor. | Os jovens viajam muito.
+L: Hay muchas ___ bonitas en España. [cidades] = ciudades | Ciudad termina em d: plural com es. | Há muitas cidades bonitas na Espanha.
+M: Qual é o plural de «lápiz»? {lápices*/lápizes/lápiz}  | Palavras em z trocam z por c: lápices.
+E: Me gustan las canciónes. => Me gustan las canciones. | Canción perde o acento no plural: canciones. | Eu gosto das canções.
+T: Os jovens viajam. => Los jóvenes viajan. | Joven ganha acento no plural: jóvenes.
+F: Escreva o plural de: casa, libro, ciudad, papel, lápiz, canción, joven, examen.
+
+// Aula 17: Los números en español del 1 al 50.000
+# 21
+C: No sofá da sala, um placar luminoso conta de 0 a 100: cero, uno, dos... até diez, de dezesseis a vinte e nove os números viram uma palavra só (veintidós). A partir dos 30, eles se separam com y: treinta y uno, cuarenta y dos. Em 100 acende a palavra cien.
+A: 0 a 15 = palavras próprias ; 16 a 29 = uma palavra só (dieciséis, veintidós) ; 30 em diante = treinta y uno (com y)
+R: 0 a 15 = cero, uno, dos, tres, cuatro, cinco, seis, siete, ocho, nueve, diez, once, doce, trece, catorce, quince ; 16 a 29 = uma palavra só (dieciséis, diecisiete, veinte, veintiuno, veintidós) ; 30 a 99 = dezena + y + unidade (treinta y uno, cuarenta y cinco) ; 100 = cien (sozinho) ; veintiún = forma antes de substantivo masculino (veintiún euros) ; ciento, doscientos, trescientos = 100 com mais números, 200, 300 ; quinientos, setecientos, novecientos = 500, 700, 900 (irregulares) ; mil, dos mil, cincuenta mil = 1.000, 2.000, 50.000
+P: cuatro = KUÁ-tro ; quince = KÍN-the ; veintidós = bein-ti-DÓS ; cuarenta = kua-REN-ta
+X: Mi teléfono tiene nueve cifras. | Tengo veintiún años y mi hermana treinta y cinco. | El billete cuesta cuarenta euros. | Cien personas esperan el autobús.
+Y: Meu telefone tem nove dígitos. | Tenho vinte e um anos e minha irmã trinta e cinco. | A passagem custa quarenta euros. | Cem pessoas esperam o ônibus.
+L: Mi hermana tiene ___ años. [trinta e cinco] = treinta y cinco | De 30 em diante: dezena + y + unidade. | Minha irmã tem trinta e cinco anos.
+L: Mi coche cuesta ___ euros. [quinhentos] = quinientos | 500 é irregular: quinientos, não «cincocientos». | Meu carro custa quinhentos euros.
+M: Como se escreve 22? {Veintidós*/Veinte y dos/Veintedós} | De 16 a 29 se escreve em uma só palavra: veintidós.
+M: Como se diz 700? {Setecientos*/Sietecientos/Sieteciento} | 700 é irregular: setecientos.
+E: Tengo veinte y cinco años. => Tengo veinticinco años. | De 21 a 29 escreve-se junto: veinticinco. | Tenho vinte e cinco anos.
+E: Tengo cien veinte euros. => Tengo ciento veinte euros. | Com mais números depois, cien vira ciento. | Tenho cento e vinte euros.
+T: Eu tenho quarenta euros. => Tengo cuarenta euros. | Cuarenta termina em -enta. Euros sem artigo.
+T: Eu pago mil euros de aluguel. => Pago mil euros de alquiler. / Yo pago mil euros de alquiler. | Mil não leva «un» na frente e não varia.
+F: Diga em voz alta seu número de telefone, dígito por dígito, em espanhol.
+
+// Aula 18: Las fechas, días y meses
+# 23
+C: Na mesa de centro há um calendário aberto. Os sete dias aparecem em letra minúscula, de lunes a domingo, e os doze meses, de enero a diciembre, também. Um lápis escreve a data de hoje com dois «de»: 5 de junio de 2026. O «el» fica na frente quando algo acontece naquele dia: el 5 de junio.
+A: Letra minúscula = lunes, enero ; Dois «de» = 5 de junio de 2026 ; El na frente = el lunes, el 5 de junio
+R: días = lunes, martes, miércoles, jueves, viernes, sábado, domingo ; meses = enero, febrero, marzo, abril, mayo, junio, julio, agosto, septiembre, octubre, noviembre, diciembre ; data = 10 de enero de 2026 ; el lunes = na segunda · los lunes = às segundas, sempre ; sem preposição = el lunes voy (nunca «en el lunes») ; mês e ano = en mayo, en 2026
+P: miércoles = MIÉR-ko-les ; jueves = RRUÊ-bes ; enero = e-NÊ-ro ; julio = RRÚ-lio
+X: Hoy es lunes, 5 de enero. | Los sábados voy al mercado con mi madre. | Se casaron el 5 de junio de 2013. | Mi cumpleaños es en octubre.
+Y: Hoje é segunda-feira, 5 de janeiro. | Aos sábados vou ao mercado com minha mãe. | Eles se casaram em 5 de junho de 2013. | Meu aniversário é em outubro.
+L: ___ sábados voy al mercado. [aos] = Los | Para hábito se usa los + dia: los sábados. | Aos sábados vou ao mercado.
+L: Nació el 10 de ___ de 1990. [janeiro] = enero | Os meses se escrevem com minúscula: enero. | Nasceu em 10 de janeiro de 1990.
+M: Como se escreve «segunda-feira» em espanhol? {lunes*/Lunes (com maiúscula)/lunnes} | Os dias da semana se escrevem com minúscula.
+E: Hoy es Lunes. => Hoy es lunes. | Os dias da semana não levam maiúscula em espanhol. | Hoje é segunda.
+E: La reunión es en el martes. => La reunión es el martes. | Antes do dia vai só o artigo, sem en. | A reunião é na terça.
+T: Na quinta vamos ao cinema. => El jueves vamos al cine. | El jueves = nesta quinta, uma vez só.
+F: Diga a data de hoje, a do seu aniversário e o que você faz em cada dia da semana.
+
+// Aula 19: Cómo se usan los interrogativos
+# 29
+C: Na estante com TV há oito sacolas com ponto de interrogação: qué, cuál, quién, cómo, dónde, cuándo, cuánto e por qué. Cada uma traz um acento no desenho, e a pergunta sempre abre de cabeça para baixo (¿). A sacola «porque» (sem acento, junto) responde à pergunta.
+A: Oito sacolas = qué, cuál, quién, cómo, dónde, cuándo, cuánto, por qué ; Pergunta abre com ¿ e fecha com ? ; Porque sem acento = resposta
+R: qué = o que ; cuál = qual ; quién = quem ; cómo = como ; dónde = onde ; cuándo = quando ; cuánto = quanto ; por qué = por quê (pergunta) e porque = porque (resposta)
+P: cuál = KUÁL ; quién = KIÊN ; dónde = DÓN-de ; por qué = por KÊ
+X: ¿Qué quieres comer hoy? | ¿Dónde está la farmacia? | ¿Cuánto cuesta este queso? | ¿Por qué vienes tarde?
+Y: O que você quer comer hoje? | Onde fica a farmácia? | Quanto custa este queijo? | Por que você vem tarde?
+L: ¿___ está la farmacia? [onde] = Dónde | Dónde leva acento e é interrogativo. | Onde fica a farmácia?
+L: ¿___ está el baño más cercano? [onde] = Dónde | Dónde leva acento: ¿dónde está? | Onde fica o banheiro mais próximo?
+M: Qual palavra pergunta o motivo? {Por qué*/Porque/Porqué} | Por qué, separado e com acento, é pergunta. Porque, junto, é resposta.
+M: Como se pergunta «quanto custa»? {¿Cuánto cuesta?*/¿Cuándo cuesta?/¿Qué cuesta?} | Cuánto = quanto. Cuándo = quando.
+E: ¿Como te llamas? => ¿Cómo te llamas? | Os interrogativos levam acento: cómo. | Como você se chama?
+E: ¿Que hora es? => ¿Qué hora es? | Em perguntas, qué leva acento. | Que horas são?
+T: Quando você chega? => ¿Cuándo llegas? | Cuándo leva acento e a pergunta abre com ¿.
+T: Que horas são? => ¿Qué hora es? | Hora é singular e feminino em espanhol: ¿qué hora es?
+F: Escreva uma pergunta com cada palavra: qué, cuál, quién, cómo, dónde, cuándo, cuánto, por qué.
+
+// Aula 20: Preguntas básicas en español (escuta)
+# 30
+C: Na janela com relógio, dois desconhecidos conversam lá fora. Você não precisa entender cada palavra: basta pegar as perguntas básicas que se repetem: «¿Cómo te llamas?», «¿De dónde eres?», «¿Cuántos años tienes?», «¿A qué te dedicas?», «¿Dónde vives?». Quem pergunta não traduz: só ouve a música.
+A: Cinco perguntas básicas = nome, origem, idade, profissão, onde mora ; Escuta sem traduzir = pegar o sentido ; Respostas curtas = me llamo, soy de, tengo, trabajo, vivo
+R: ¿cómo te llamas? = como você se chama? ; ¿de dónde eres? = de onde você é? ; ¿cuántos años tienes? = quantos anos você tem? ; ¿a qué te dedicas? = o que você faz da vida? ; ¿dónde vives? = onde você mora? ; ¿puedes repetir?, más despacio, por favor = pode repetir?, mais devagar, por favor ; no entiendo = não entendo
+P: te llamas = te YÁ-mas ; eres = Ê-res ; tienes = TIÊ-nes ; te dedicas = te de-DÍ-kas
+X: ¿Cómo te llamas y de dónde eres? | ¿Cuántos años tienes tú? | ¿A qué te dedicas en Madrid? | ¿Dónde vives ahora?
+Y: Como você se chama e de onde você é? | Quantos anos você tem? | O que você faz da vida em Madri? | Onde você mora agora?
+L: ¿De ___ eres? [onde] = dónde | De dónde = de onde. O dónde leva acento. | De onde você é?
+L: ___ despacio, por favor. [mais] = Más | Más despacio = mais devagar. | Mais devagar, por favor.
+M: Como se pergunta a idade de alguém? {¿Cuántos años tienes?*/¿Cuántos años eres?/¿Qué años tienes?} | Idade usa tener: tienes años.
+M: Como se pede a conta? {La cuenta, por favor*/El cuento, por favor/La cuota, por favor} | La cuenta = a conta. El cuento é a história.
+E: ¿Cuántos años eres? => ¿Cuántos años tienes? | A idade se pergunta com tener, nunca com ser. | Quantos anos você tem?
+T: Onde você mora? => ¿Dónde vives? | Dónde leva acento. Vives = você mora.
+T: Quanto custa isto? => ¿Cuánto cuesta esto? | Cuánto leva acento por ser interrogativo. ¿ abre a pergunta.
+F: Faça as cinco perguntas a você mesmo, em voz alta, e responda a cada uma com uma frase completa.

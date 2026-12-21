@@ -109,9 +109,9 @@ test('acertos assistidos não contam como independentes', () => {
 });
 
 test('ausência de evidência não é baixo desempenho', () => {
-  const e = novo(); concluida(e, 7);
+  const e = novo(); concluida(e, 9);
   const r = gerar(e, { modalidade: 'revisao', foco: 'dificuldade', dificuldade: 'sem_evidencia' });
-  assert.equal(r.recomendacao.foco[0].aula, 7);
+  assert.equal(r.recomendacao.foco[0].aula, 9);
   assert.match(r.texto, /ausência de evidência, não é baixo desempenho/);
   assert.equal(dificuldades.PESO.sem_evidencia, 0);
 });
@@ -180,7 +180,7 @@ test('limite de tamanho com progresso enorme e frases longas', () => {
 });
 
 test('ausência de informações inventadas: números do prompt batem com o progresso', () => {
-  const e = novo(); concluida(e, 8); const q = Q(8)[0].id; ev(e, 8, q, false); ev(e, 8, q, false); ev(e, 8, Q(8)[1].id, true);
+  const e = novo(); concluida(e, 10); const q = Q(10)[0].id; ev(e, 10, q, false); ev(e, 10, q, false); ev(e, 10, Q(10)[1].id, true);
   const t = gerar(e, { modalidade: 'revisao' }).texto;
   assert.match(t, /2 erro\(s\), 1 acerto\(s\) independente\(s\), 0 acerto\(s\) com ajuda/);
   assert.doesNotMatch(t, /voz:/);                                  // sem pontuação de voz, nada sobre voz

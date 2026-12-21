@@ -9,7 +9,7 @@ const NUCLEO = 6, META_EX = 10, REVISAO = 4;
 
 const SUPER_PROMPT = "Torne-se meu professor particular de espanhol e arquiteto do meu Palácio da Memória. Minha meta é estudar 5 aulas por dia seguindo a lista abaixo. Conduza uma aula por vez: (1) Envie o link da aula, pronúncia escrita e a Cena Visual do Palácio da Memória no móvel do cômodo; (2) Aguarde eu assistir e dizer 'pronto'; (3) Aplique 3 exercícios baseados nos exemplos reais do vídeo + criação de 1 frase minha; (4) Avalie minha frase como Correta, Compreensível mas pouco natural, ou Incorreta (dando a versão de um nativo) e só avance quando eu dominar o tema.";
 
-let DATA = null, LESSONS = [], BYID = new Map(), QBYID = new Map(), DAYS = 0;
+let DATA = null, LESSONS = [], BYID = new Map(), BYNUM = new Map(), QBYID = new Map(), DAYS = 0;
 const P = window.Palacio;      // núcleo puro: assets/core/*.js
 // GRAVAR_BLOQUEADO: motivo do modo de recuperação (nada é gravado nem apagado); EPOCA muda a cada troca
 // do progresso inteiro (importar, restaurar, apagar, adotar o de outra aba) e invalida operações pendentes.
@@ -521,7 +521,7 @@ function initArtifact() {
 /* ---------- prompts ---------- */
 const regraTxt = l => l.regra.map(r => r.join(': ')).join('; ');
 function mentorPrompt(l) {
-  return `Atue como meu Mentor de Áudio no Modo de Voz. Aula de hoje: "${l.titulo}" (Aula ${l.id}, Dia ${l.dia}, ponto ${l.ponto} do palácio: ${l.movel}, ambiente ${envOf(l).nome}).
+  return `Atue como meu Mentor de Áudio no Modo de Voz. Aula de hoje: "${l.titulo}" (Aula ${l.num}, Dia ${l.dia}, ponto ${l.ponto} do palácio: ${l.movel}, ambiente ${envOf(l).nome}).
 Cena do meu Palácio da Memória: ${l.cena}
 Regra: ${regraTxt(l)}
 Exemplos da aula: ${l.exemplos.join(' | ')}
@@ -531,7 +531,7 @@ Exemplos da aula: ${l.exemplos.join(' | ')}
 }
 function superPrompt(dia) {
   const ls = dayLessons(dia);
-  const lista = ls.map(l => `Aula ${l.id} | Ponto ${l.ponto} (${l.movel}) | ${l.titulo} | https://www.youtube.com/watch?v=${videoId(l)} | Cena: ${l.cena} | Status: ${done(l.id) ? 'Concluído' : 'Pendente'}`).join('\n');
+  const lista = ls.map(l => `Aula ${l.num} | Ponto ${l.ponto} (${l.movel}) | ${l.titulo} | https://www.youtube.com/watch?v=${videoId(l)} | Cena: ${l.cena} | Status: ${done(l.id) ? 'Concluído' : 'Pendente'}`).join('\n');
   return `${SUPER_PROMPT}\n\nDia ${dia} — ${envOfDay(dia).nome}\n${lista}`;
 }
 function askPrompt(l, q) {
@@ -1012,7 +1012,7 @@ function roomSVG(dia) {
     const l = ls.find(x => x.ponto === p.n), lbl = env.locais[p.n - 1];
     if (!l) return `<g opacity=".35"><circle class="ring" cx="${p.x}" cy="${p.y}" r="24" style="fill:var(--card);stroke:var(--ink);stroke-width:3"/>${lblSVG(p, lbl)}</g>`;
     const d = done(l.id), isNext = nx && nx.id === l.id;
-    return `<a href="#aula-${l.id}" class="pin${d ? ' done' : ''}${isNext ? ' next' : ''}" aria-label="Ponto ${p.n}, ${esc(lbl)}: ${esc(l.titulo)}">
+    return `<a href="#aula-${l.num}" class="pin${d ? ' done' : ''}${isNext ? ' next' : ''}" aria-label="Ponto ${p.n}, ${esc(lbl)}: ${esc(l.titulo)}">
       ${isNext ? `<circle class="pulse" cx="${p.x}" cy="${p.y}" r="24" fill="var(--honey)"/>` : ''}
       <circle class="ring" cx="${p.x}" cy="${p.y}" r="24"/><text x="${p.x}" y="${p.y + 1}">${d ? '✓' : p.n}</text>
       ${lblSVG(p, lbl)}</a>`;
@@ -1076,7 +1076,7 @@ function renderPalace(dia) {
       <p class="lead">Cada ponto guarda uma aula. Foco da semana: ${esc(env.foco)}.</p>
       <div class="daybar" role="progressbar" aria-valuemin="0" aria-valuemax="${ls.length}" aria-valuenow="${feitas}"><i style="transform:scaleX(${feitas / ls.length})"></i></div>
       <div class="daynums"><span>${feitas} de ${ls.length} aulas do dia</span><span>${pctTotal}% das ${DATA.total}</span></div>
-      <div class="row">${prox ? `<a class="btn honey" href="#aula-${prox.id}">${feitas ? 'Continuar' : 'Começar'}: ponto ${prox.ponto}</a>` : nx ? `<a class="btn honey" href="#dia-${nx.dia}">Ir para o Dia ${nx.dia}</a>` : `<a class="btn honey" href="#revisao">Revisar o palácio</a>`}
+      <div class="row">${prox ? `<a class="btn honey" href="#aula-${prox.num}">${feitas ? 'Continuar' : 'Começar'}: ponto ${prox.ponto}</a>` : nx ? `<a class="btn honey" href="#dia-${nx.dia}">Ir para o Dia ${nx.dia}</a>` : `<a class="btn honey" href="#revisao">Revisar o palácio</a>`}
         ${dia > 1 ? `<a class="btn ghost" href="#dia-${dia - 1}">← Dia ${dia - 1}</a>` : ''}${dia < DAYS ? `<a class="btn ghost" href="#dia-${dia + 1}">Dia ${dia + 1} →</a>` : ''}</div>
       ${checkinsHTML()}
     </div>
@@ -1085,10 +1085,10 @@ function renderPalace(dia) {
   <section class="band"><div class="wrap">
     <h2>As aulas do Dia ${dia}</h2>
     <div class="lessons">${ls.map(l => { const s = S(l.id), d = done(l.id); return `
-      <a class="lcard${d ? ' done' : ''}" href="#aula-${l.id}">
+      <a class="lcard${d ? ' done' : ''}" href="#aula-${l.num}">
         <span class="n"><span class="badge">${d ? '✓' : l.ponto}</span>${esc(l.movel)}</span>
         <h3>${esc(l.titulo)}</h3>
-        <span class="status">Aula ${l.id} · ${d ? 'concluída em ' + fmtDate(s.data) : s.viu ? 'em andamento' : 'pendente'}</span>
+        <span class="status">Aula ${l.num} · ${d ? 'concluída em ' + fmtDate(s.data) : s.viu ? 'em andamento' : 'pendente'}</span>
       </a>`; }).join('')}</div>
     <h2 style="margin-top:28px">Semana ${sem}</h2>
     <div class="days">${semDays.map(d => { const dl = dayLessons(d), f = dl.filter(l => done(l.id)).length; return `<a href="#dia-${d}" class="dchip${d === dia ? ' on' : ''}${f === dl.length ? ' full' : ''}"><b>Dia ${d}</b><span>${f}/${dl.length}</span></a>`; }).join('')}</div>
@@ -1113,7 +1113,7 @@ function poolOf(l) { return l.exercicios.map(e => e.id); }
 function pzPool(l) { return (l.paradas || []).map(p => p.id); }
 function buildQueue(l) {
   const own = poolOf(l).slice(0, NUCLEO);
-  const prev = LESSONS.filter(x => x.id < l.id);
+  const prev = LESSONS.filter(x => x.num < l.num);
   const review = [];
   if (prev.length) {
     const recent = prev.slice(-15), seed = hash('rev' + l.id);
@@ -1226,7 +1226,7 @@ function stepPractice(l, s) {
     <div class="pbar"><span><b>Exercício ${Math.min(s.pos + 1, total)} de ${total}</b>${total > META_EX ? ' (com repetições)' : ''}</span><span class="small muted">${s.primeira} acertos de primeira</span></div>
     <div class="meter"><i style="width:${s.pos / total * 100}%"></i></div>
     <div class="ex" data-ref="${esc(ref)}" data-pos="${s.pos}" data-v="${esc(e.v || '')}">
-      <div class="exhead"><div class="extag${isRev ? ' rev' : ''}">${TIPO[e.tipo]}${e.tipo === 'parada' && !isRev ? ` · aos ${mmss(e.t)}` : ''}${isRev && e.tipo !== 'cena' ? ` · revisão da aula ${src.id}: ${esc(short(src.titulo, 40))}` : ''}</div>
+      <div class="exhead"><div class="extag${isRev ? ' rev' : ''}">${TIPO[e.tipo]}${e.tipo === 'parada' && !isRev ? ` · aos ${mmss(e.t)}` : ''}${isRev && e.tipo !== 'cena' ? ` · revisão da aula ${src.num}: ${esc(short(src.titulo, 40))}` : ''}</div>
         ${e.trad ? `<button class="icon flagbtn" data-act="extr" aria-pressed="false" aria-label="Ver a frase em português" title="Ver a frase em português">${FLAG_BR}</button>` : ''}</div>
       ${body}
       ${e.trad ? `<p class="expt extr" id="extr" lang="pt-BR" hidden>${FLAG_BR} ${esc(e.trad)}</p>` : ''}
@@ -1282,13 +1282,13 @@ function renderLesson(id) {
   const l = BYID.get(id); if (!l) { location.hash = 'palacio'; return; }
   const s = S(l.id);
   let step = curStep[id] || firstOpenStep(l); if (!stepAllowed(l, step)) step = 1; curStep[id] = step;
-  const prev = BYID.get(id - 1), next = BYID.get(id + 1);
+  const prev = BYNUM.get(l.num - 1), next = BYNUM.get(l.num + 1);
   app.innerHTML = `
   <section class="band hero"><div class="wrap">
     <div class="lhead"><div>
-      <div class="crumbs"><a href="#dia-${l.dia}">Dia ${l.dia}</a> · ${esc(envOf(l).nome)} · Ponto ${l.ponto}, ${esc(l.movel)} · Aula ${l.id} de ${DATA.total}${done(l.id) ? ' · concluída em ' + fmtDate(s.data) : ''}</div>
+      <div class="crumbs"><a href="#dia-${l.dia}">Dia ${l.dia}</a> · ${esc(envOf(l).nome)} · Ponto ${l.ponto}, ${esc(l.movel)} · Aula ${l.num} de ${DATA.total}${done(l.id) ? ' · concluída em ' + fmtDate(s.data) : ''}</div>
       <h1>${esc(l.titulo)}</h1></div>
-      <div class="row" style="margin:0">${prev ? `<a class="btn ghost" href="#aula-${prev.id}">← Aula ${prev.id}</a>` : `<a class="btn ghost" href="#palacio">← Palácio</a>`}${next ? `<a class="btn ghost" href="#aula-${next.id}">Aula ${next.id} →</a>` : ''}</div>
+      <div class="row" style="margin:0">${prev ? `<a class="btn ghost" href="#aula-${prev.num}">← Aula ${prev.num}</a>` : `<a class="btn ghost" href="#palacio">← Palácio</a>`}${next ? `<a class="btn ghost" href="#aula-${next.num}">Aula ${next.num} →</a>` : ''}</div>
     </div>
     ${stepsBar(l, s, step)}
   </div></section>
@@ -1394,11 +1394,10 @@ function stepWatch(l, s) {
         <div class="video"><div id="yt"></div><button class="vshield" data-act="vplay" aria-label="Tocar ou pausar o vídeo"></button>
           <div class="vcap" id="vcap" aria-live="off"></div>
           <button class="vcover" id="vcover" data-act="vplay" aria-label="Tocar o vídeo"><span class="vcover-in"><span class="vcover-play">${ICON.play}</span><b id="vcover-t">Toque para assistir</b><span class="small" id="vcover-s">${esc(l.titulo)}</span></span></button></div>
-        ${l.video.traducao ? `<div class="vpt" id="vpt" lang="pt-BR" ${ptOn() ? '' : 'hidden'}><span class="vpt-tag">${FLAG_BR} Tradução</span><span id="vpt-t"></span></div>` : ''}
+        ${l.video.traducao ? `<div class="vpt" id="vpt" role="status" hidden><span id="vpt-es" lang="es"></span><span id="vpt-t" lang="pt-BR"></span><button class="btn small" data-act="pt-ouvir">Ouvir a frase de novo</button></div>` : ''}
         <div class="vctl"><button class="btn small" data-act="vplay" id="vplaybtn">${ICON.play} Assistir</button>
           <span class="small vtime" id="vtime">0:00</span><div class="vbar" aria-hidden="true"><i id="vprog"></i></div>
-          ${l.video.legenda ? `<button class="icon cc ${ccOn() ? 'on' : ''}" data-act="cc" aria-pressed="${ccOn()}" aria-label="Legenda em espanhol" title="Legenda em espanhol no vídeo">CC</button>` : ''}
-          ${l.video.traducao ? `<button class="icon cc pt ${ptOn() ? 'on' : ''}" data-act="pt" aria-pressed="${ptOn()}" aria-label="Tradução em português" title="Tradução em português embaixo do vídeo">${FLAG_BR}PT</button>` : ''}
+          ${l.video.traducao ? `<button class="icon cc pt" data-act="pt" id="ptbtn" aria-expanded="false" aria-controls="vpt" title="Pausa o vídeo e traduz só esta frase">${FLAG_BR}Não entendi</button>` : ''}
           <button class="icon" data-act="vfull" aria-label="Tela cheia" title="Tela cheia"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button></div>
         ${controleVelocidade()}
         ${(l.paradas || []).length ? '<div class="parada" id="parada" hidden></div>' : ''}
@@ -1503,7 +1502,6 @@ function stepSentence(l, s) {
     ${ai.dica_palacio ? `<p>${esc(ai.dica_palacio)}</p>` : ''}</div>` : '';
   return `<div class="panel correcao"><h2>Sua frase</h2>
     <p><label for="frase"><b>${esc(l.tarefa)}</b></label></p>
-    ${l.id===1 ? '<p class="muted small">Escreva uma declaração negativa sobre a rotina.</p>' : ''}
     <textarea id="frase" aria-describedby="frase-aviso" placeholder="Escribe tu frase en español…">${esc(s.frase)}</textarea>
     <div id="frase-aviso" role="status"></div>
     <div class="row"><button class="btn honey" data-act="eval-local" ${v?'hidden':''}>Verificar resposta</button></div>
@@ -1632,9 +1630,9 @@ function renderReview() {
         <div class="muted small"><b>Dia ${l.dia} · ponto ${l.ponto} · ${esc(l.movel)}</b></div>
         <h3>O que acontece aqui?</h3>
         <div class="ans"><p><b>${esc(l.titulo)}</b></p><p>${esc(l.cena)}</p><p><b>${esc(l.regra[0][0])}:</b> ${esc(l.regra[0][1])}</p></div>
-        <div class="row" style="margin-top:auto"><button class="btn ghost" data-act="flip" data-id="${l.id}">Revelar</button><a class="small" href="#aula-${l.id}">Abrir aula</a></div>
+        <div class="row" style="margin-top:auto"><button class="btn ghost" data-act="flip" data-id="${l.id}">Revelar</button><a class="small" href="#aula-${l.num}">Abrir aula</a></div>
       </div>`).join('')}</div>` : `<div class="panel"><h3>Nenhuma aula concluída ainda</h3><p>Conclua a primeira aula e ela aparece aqui para revisar. <a href="#palacio">Ir para o palácio</a></p></div>`}
-    ${erros.length ? `<h2 style="margin-top:24px">Pontos fracos</h2><div class="panel">${erros.map(x => `<p><b>${esc(expected(x.ex))}</b> <span class="muted small">· aula ${x.src.id}, ${esc(x.src.titulo)} · errou ${x.n}x</span></p>`).join('')}</div>` : ''}
+    ${erros.length ? `<h2 style="margin-top:24px">Pontos fracos</h2><div class="panel">${erros.map(x => `<p><b>${esc(expected(x.ex))}</b> <span class="muted small">· aula ${x.src.num}, ${esc(x.src.titulo)} · errou ${x.n}x</span></p>`).join('')}</div>` : ''}
     <div class="cols2" style="margin-top:18px">
       <div class="panel"><h3>Prompts</h3>
         ${atalhosPrompt('super',currentDay(),'Super Prompt 3.0 · dia '+currentDay())}
@@ -1961,7 +1959,7 @@ function resultadoHTML(r) {
       <ul class="regra">${r.questoes.map((q, i) => { const { ex: e } = getEx(q); return `<li>${TIPO[e.tipo]}: <b>${NOME_RES[r.resultados[i]]}</b></li>`; }).join('')}</ul>
       <p>Próxima revisão desta aula: <b>${quando(r.dueAt)}</b>.</p>
       <p class="muted small">A nota sai das respostas: tudo certo de primeira e sem ajuda é Bom; acertar na segunda tentativa, sem ajuda, é Difícil; errar, pular, precisar ver a regra ou responder com a tradução aberta é Errei (a tradução entrega o que você deveria lembrar). Essa regra é uma decisão de engenharia e será revista com o histórico real.</p>
-      <div class="row"><button class="btn honey" data-act="rv-seguir" id="nextbtn">${maisFila ? 'Próxima aula →' : 'Concluir'}</button><a class="btn ghost" href="#aula-${aula.id}">Abrir a aula</a></div>
+      <div class="row"><button class="btn honey" data-act="rv-seguir" id="nextbtn">${maisFila ? 'Próxima aula →' : 'Concluir'}</button><a class="btn ghost" href="#aula-${aula.num}">Abrir a aula</a></div>
     </div>
     <div class="panel"><h3>A cena e a regra</h3><p>${esc(aula.cena)}</p>${regraHTML(aula)}
       ${r.questoes.map(q => { const { ex: e } = getEx(q); return e.explica ? `<p class="small muted">${esc(e.explica)}</p>` : ''; }).join('')}
@@ -1999,11 +1997,9 @@ function fimRevisaoHTML() {
 
 /* ---------- player do YouTube ---------- */
 /* legenda própria (aulas com legenda em data/legendas) e capa que esconde a interface do YouTube */
-const CC_KEY = 'palacio-es-cc', caps = {};
-const ccOn = () => { try { return localStorage.getItem(CC_KEY) !== '0'; } catch (e) { return true; } };
-// tradução em português: desligada por padrão (o aluno tenta primeiro só com o espanhol)
-const PT_KEY = 'palacio-es-pt';
-const ptOn = () => { try { return localStorage.getItem(PT_KEY) === '1'; } catch (e) { return false; } };
+// O treino é de ouvido: a legenda em espanhol fica sempre na tela e a tradução é ajuda pontual, uma frase por vez.
+const caps = {};
+let ptFrase = null, capAtual = null;       // frase traduzida a pedido · última frase que apareceu na legenda
 const FLAG_BR = '<svg class="flag" viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="3" fill="#169c46"/><path d="M14 3 25 10 14 17 3 10z" fill="#fcd116"/><circle cx="14" cy="10" r="4.1" fill="#1f3a93"/><path d="M10.2 9.2c2.6-.6 5.3-.2 7.6 1.2" stroke="#fff" stroke-width=".8" fill="none"/></svg>';
 function ytCaptionsOff() { try { player.unloadModule('captions'); player.unloadModule('cc'); } catch (e) { /* módulo já fora */ } }
 function loadCaps(l) {
@@ -2011,11 +2007,11 @@ function loadCaps(l) {
   caps[l.video.id] = [];
   fetch(`data/legendas/${l.video.id}.json`).then(r => r.ok ? r.json() : []).then(d => { caps[l.video.id] = d; }).catch(() => {});
 }
-let capTxt = null, ptTxt = null;
+let capTxt = null;
 // cada item: [aparece, começa, termina, frase, tradução]. A frase entra quando a anterior acaba (ou antes, se houver silêncio)
 // e sai quando o professor termina de falá-la. Parado numa pausa, nada do que vem depois dela aparece.
 function vcaption(l, t) {
-  const box = $('#vcap'), ptb = $('#vpt-t');
+  const box = $('#vcap');
   const c = caps[l.video.id] || [];
   let cur = null;
   if (c.length) {
@@ -2026,9 +2022,28 @@ function vcaption(l, t) {
     while (k >= 0 && lim != null && c[k][1] >= lim - 0.05) k--;
     if (k >= 0 && (t < c[k][2] + 0.5 || (lim != null && t - c[k][1] < 20))) cur = c[k];   // parado na pergunta: a frase antes dela fica
   }
-  const txt = cur && ccOn() ? cur[3] : '', pt = cur && ptOn() ? (cur[4] || '') : '';
+  const txt = cur ? cur[3] : '';
+  if (cur) capAtual = cur;
+  if (ptFrase && (t > ptFrase[2] + 1.5 || t < ptFrase[1] - 8)) fecharTraducao();   // a frase passou: volta a ser só espanhol
   if (box && txt !== capTxt) { capTxt = txt; box.hidden = !txt; box.innerHTML = txt ? `<span>${esc(txt)}</span>` : ''; }
-  if (ptb && pt !== ptTxt) { ptTxt = pt; ptb.textContent = pt; }
+}
+/* "Não entendi": pausa e traduz só a frase que está (ou acabou de passar) na legenda. */
+function traduzirFrase(l) {
+  const t = player && player.getCurrentTime ? player.getCurrentTime() : 0;
+  if (ptFrase) { fecharTraducao(); return; }
+  if (!capAtual || t < capAtual[0] - 0.5) { toast('Toque aqui quando aparecer uma frase que você não entendeu.'); return; }
+  ptFrase = capAtual;
+  const v = $('#vpt'); if (!v) return;
+  $('#vpt-es').textContent = ptFrase[3]; $('#vpt-t').textContent = ptFrase[4] || 'Esta frase ainda não tem tradução.';
+  v.hidden = false; $('#ptbtn')?.setAttribute('aria-expanded', 'true');
+  if (player.getPlayerState() === 1) { guard = null; player.pauseVideo(); }
+}
+function fecharTraducao() { ptFrase = null; const v = $('#vpt'); if (v) v.hidden = true; $('#ptbtn')?.setAttribute('aria-expanded', 'false'); }
+function repetirFrase() {
+  if (!player || !ptFrase) return;
+  const f = ptFrase; if (pz) pzClose();
+  guard = { until: performance.now() + GUARD_MS, first: false };
+  player.seekTo(Math.max(0, f[1] - 3), true); player.playVideo(); vcover(1);   // 3 s antes: a capa sai bem na hora da frase
 }
 // Ao voltar a tocar, o YouTube mostra título, compartilhar e "Mais vídeos" por uns 3 s.
 // Então a capa fica por cima nesse tempo: ao continuar, o vídeo volta 3 s (nada se perde);
@@ -2062,7 +2077,7 @@ function vcover(state) {
   if (t) t.textContent = guarding ? (guard.first ? 'Preparando o vídeo…' : 'Voltando 3 s…') : state === 0 ? 'Fim do vídeo · ver de novo' : pz && pz.fase === 'aposta' ? 'Pausa para pergunta ↓' : pz && pz.fase === 'espera' ? 'Continue para ouvir a resposta' : state === 2 ? 'Pausado · toque para continuar' : 'Toque para assistir';
 }
 function mountPlayer(l) {
-  clearInterval(tick); clearInterval(pzTick); pz = null; player = null; capTxt = null; ptTxt = null;
+  clearInterval(tick); clearInterval(pzTick); pz = null; player = null; capTxt = null; ptFrase = null; capAtual = null;
   loadCaps(l);
   if (!$('#yt')) return;
   if (!window.YT || !window.YT.Player) {
@@ -2105,7 +2120,7 @@ function mountPlayer(l) {
     if (Math.floor(s.pct / 5) > Math.floor(pctAnterior / 5)) save();
   }, 1000);
 }
-function currentLesson() { const m = location.hash.match(/^#aula-(\d+)$/); return m ? BYID.get(+m[1]) : null; }
+function currentLesson() { const m = location.hash.match(/^#aula-(\d+)$/); return m ? BYNUM.get(+m[1]) : null; }
 
 /* ---------- ações ---------- */
 document.addEventListener('click', async ev => {
@@ -2165,18 +2180,14 @@ document.addEventListener('click', async ev => {
     if (pz && pz.fase === 'aposta') { toast('Escolha uma resposta ou toque em Pular.'); const c = $('#parada'); if (c) c.scrollIntoView({ block: 'nearest' }); }
     else if (player.getPlayerState() === 1) { guard = null; player.pauseVideo(); } else { if (pz && pz.fase === 'resultado') pzClose(); playGuarded(); }
   }
-  else if (act === 'cc') { const on = !ccOn(); try { localStorage.setItem(CC_KEY, on ? '1' : '0'); } catch (e) { /* ok */ } b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); toast(on ? 'Legenda ligada' : 'Legenda desligada'); capTxt = null; if (player && player.getCurrentTime) vcaption(l, player.getCurrentTime()); }
   else if (act === 'extr') {
     const t = $('#extr'); if (t) { t.hidden = !t.hidden; b.setAttribute('aria-pressed', !t.hidden); b.classList.toggle('on', !t.hidden); if (!t.hidden && s && s.fila) ptVisto.add(s.fila[s.pos]); }
   }
   else if (act === 'expt') {
     const t = $(`#expt-${l.id}-${b.dataset.i}`); if (t) { t.hidden = !t.hidden; b.setAttribute('aria-pressed', !t.hidden); b.classList.toggle('on', !t.hidden); }
   }
-  else if (act === 'pt') {
-    const on = !ptOn(); try { localStorage.setItem(PT_KEY, on ? '1' : '0'); } catch (e) { /* ok */ }
-    b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); const v = $('#vpt'); if (v) v.hidden = !on;
-    toast(on ? 'Tradução em português ligada' : 'Tradução desligada'); ptTxt = null; if (player && player.getCurrentTime) vcaption(l, player.getCurrentTime());
-  }
+  else if (act === 'pt') traduzirFrase(l);
+  else if (act === 'pt-ouvir') repetirFrase();
   else if (act === 'vfull') { const w = $('#vwrap'); if (document.fullscreenElement) document.exitFullscreen(); else if (w && w.requestFullscreen) w.requestFullscreen().catch(() => {}); }
   else if (act === 'pz-skip' && pz) { const id = l.paradas[pz.i].id; (s.apostasId ||= {})[id] = ''; s.reveladasId = (s.reveladasId || []).filter(x => x !== id); pzChips(l); save(); pz.fase = 'espera'; pz.escolha = '(pulou)'; playGuarded(); pzCard(); }
   else if (act === 'pz-rever' && pz && player) { const p = l.paradas[pz.i]; pzClose(); player.seekTo(Math.max(0, p.t - 3), true); playGuarded(); }
@@ -2307,10 +2318,10 @@ document.addEventListener('click', async ev => {
     if (!(await save())) { rerenderStep(l); return toast('A aula foi marcada nesta aba, mas não consegui salvar. Veja o aviso no topo.'); }
     if (ST.plano) { toast('Aula concluída! Plano atualizado.'); location.hash='plano'; return; }
     const nx = nextLesson();
-    if (!nx) { toast('Curso completo! As 123 aulas estão no palácio.'); location.hash = 'revisao'; return; }
+    if (!nx) { toast(`Curso completo! As ${DATA.total} aulas estão no palácio.`); location.hash = 'revisao'; return; }
     const diaOk = dayLessons(l.dia).every(x => done(x.id));
-    toast(diaOk ? `Dia ${l.dia} completo! Próxima aula pendente: ${nx.id}.` : `Aula concluída! Próxima: aula ${nx.id}.`);
-    location.hash = diaOk ? `dia-${nx.dia}` : `aula-${nx.id}`;
+    toast(diaOk ? `Dia ${l.dia} completo! Próxima aula pendente: ${nx.num}.` : `Aula concluída! Próxima: aula ${nx.num}.`);
+    location.hash = diaOk ? `dia-${nx.dia}` : `aula-${nx.num}`;
   }
   else if (act === 'copy-super') copy(superPrompt(+b.dataset.dia || currentDay()), b);
   else if (act === 'open-super') abrirPrompt(b,superPrompt(+b.dataset.dia),true);
@@ -2520,7 +2531,7 @@ function render() {
   clearInterval(tick);
   const h = location.hash.replace('#', '') || (ST.plano ? 'plano' : 'palacio');
   let m;
-  if ((m = h.match(/^aula-(\d+)$/))) renderLesson(+m[1]);
+  if ((m = h.match(/^aula-(\d+)$/))) renderLesson((BYNUM.get(+m[1]) || {}).id);
   else if ((m = h.match(/^dia-(\d+)$/)) && dayLessons(+m[1]).length) renderPalace(+m[1]);
   else if (h === 'revisao') renderReview();
   else if (h === 'revisar') renderRevisar();
@@ -2536,7 +2547,7 @@ const viewKind = h => /^aula-/.test(h) ? 'aula' : h === 'revisao' || h === 'revi
 let lastHash = location.hash.replace('#', '') || (ST.plano ? 'plano' : 'palacio');
 window.addEventListener('hashchange', () => {
   const h = location.hash.replace('#', '') || (ST.plano ? 'plano' : 'palacio');
-  if (h!=='aula-'+reforcoPlano?.id) reforcoPlano=null;
+  if (h!=='aula-'+P.numAula(reforcoPlano?.id)) reforcoPlano=null;
   const sameKind = viewKind(h) === viewKind(lastHash) && viewKind(h) === 'palacio';
   const dePainel = lastHash === 'progresso';
   lastHash = h;
@@ -2582,8 +2593,10 @@ window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', pai
 
 // Duas falhas diferentes, duas mensagens: aulas que não carregam (servidor) e progresso que não abre.
 fetch('data/curso.json').then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(d => {
-  DATA = d; LESSONS = d.aulas; BYID = new Map(LESSONS.map(l => [l.id, l])); DAYS = Math.max(...LESSONS.map(l => l.dia));
+  DATA = d; LESSONS = d.aulas; BYID = new Map(LESSONS.map(l => [l.id, l])); BYNUM = new Map(LESSONS.map(l => [l.num, l])); P.numAula = id => (BYID.get(+id) || {}).num ?? id;   // id: identidade permanente (progresso); num: posição atual no curso (telas e links)
+  DAYS = Math.max(...LESSONS.map(l => l.dia));
   for (const l of LESSONS) {
+    for (const e of [...l.exercicios, ...(l.paradas || [])]) if (e.opcoes) e.opcoes = perm(e.opcoes.length, hash(e.id)).map(i => e.opcoes[i]);   // a certa não fica sempre em primeiro
     l.exercicios.forEach(e => QBYID.set(e.id, { src: l, ex: e }));
     (l.paradas || []).forEach(p => QBYID.set(p.id, { src: l, ex: { tipo: 'parada', frase: p.frase, opcoes: p.opcoes, resposta: p.resposta, explica: p.explica, t: p.t, id: p.id, v: p.v } }));
   }

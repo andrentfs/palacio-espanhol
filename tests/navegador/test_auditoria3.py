@@ -7,7 +7,7 @@ evento de storage que o navegador entregaria. Só Chromium.
 """
 import json
 
-from conftest import falha_gravacao
+from conftest import NUM, falha_gravacao
 from test_revisao import TEXTO_V1, MANHA, responder, questao_atual, proxima
 from test_auditoria import esperar
 from test_auditoria2 import ESTADO_A, ESTADO_B, CONCLUIDAS
@@ -170,7 +170,7 @@ def test_C5_importar_estudar_exportar_reimportar_e_restaurar(pagina):
     p.fill('#importbox', json.dumps(antigo))                   # progresso v2 da versão anterior
     p.click('[data-act=import]')
     p.wait_for_function("document.querySelector('#toast').textContent.includes('importado')")
-    p.goto(pg.base + '/#aula-3')                               # estuda
+    p.goto(pg.base + f'/#aula-{NUM[3]}')                               # estuda
     p.wait_for_selector('.ex')
     if p.locator('#ans').count():
         p.fill('#ans', 'an')
@@ -214,7 +214,7 @@ def ida_e_volta(pg, p, fonte):
     p.wait_for_function("document.querySelector('#toast').textContent.length > 0")
     assert 'importado' in p.inner_text('#toast'), p.inner_text('#toast')
     antes = pg.estado()
-    p.goto(pg.base + '/#aula-3')
+    p.goto(pg.base + f'/#aula-{NUM[3]}')
     p.wait_for_selector('[data-act=step]')
     if not p.locator('.ex').count() and p.locator('[data-act=step][data-n="2"]:not([disabled])').count():
         p.click('[data-act=step][data-n="2"]')

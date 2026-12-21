@@ -4,7 +4,7 @@
 Uso: python3 scripts/build_curso.py planilha.csv   (gera também data/legendas/ a partir de legendas/)
 
 Formato de cada aula em conteudo/semana-XX.txt:
-  # <nº da aula>
+  # <id permanente da aula>            (conteudo/ids-aulas.tsv: id <-> vídeo; a posição no curso vem da planilha)
   C: cena do Palácio da Memória
   A: âncora ; âncora ; âncora
   R: chave = valor ; chave = valor ; chave = valor
@@ -27,28 +27,28 @@ import ids_questoes
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 
 AMBIENTES = [
-    {"n": 1, "nome": "Sua Casa", "foco": "Pronúncia, alfabeto, apresentações, SER e ESTAR, artigos, gênero e números",
+    {"n": 1, "nome": "Sua Casa", "foco": "Pronúncia, saudações, SER e ESTAR, artigos, gênero, plural, números e datas",
      "locais": ["Porta de entrada", "Sofá da sala", "Mesa de centro", "Estante com TV", "Janela com relógio"],
      "parede": "#fde7b0", "chao": "#e6b873"},
-    {"n": 2, "nome": "Comércio da Rua e Vizinhança", "foco": "Números, horas, frases essenciais, falsos amigos e perguntas",
+    {"n": 2, "nome": "Comércio da Rua e Vizinhança", "foco": "Presente regular e irregular, GUSTAR, reflexivos, possessivos, negação e preposições",
      "locais": ["Porta da padaria", "Banco da praça", "Balcão do mercadinho", "Vitrine da loja", "Ponto de ônibus"],
      "parede": "#ffd6c2", "chao": "#c9a27c"},
-    {"n": 3, "nome": "Escritório Tech em Madrid", "foco": "Presente regular e irregular, TENER, HABER, IR e verbos-chave",
+    {"n": 3, "nome": "Escritório Tech em Madrid", "foco": "Conectores, rotina, casa, família, roupas, clima e profissões",
      "locais": ["Porta da recepção", "Cadeira giratória", "Mesa de reunião", "Quadro branco", "Janela com relógio de ponto"],
      "parede": "#d9e6f4", "chao": "#aeb9c6"},
-    {"n": 4, "nome": "Restaurante, Café e Tapas", "foco": "Gustar, reflexivos, demonstrativos, possessivos, negações e vocabulário da casa",
+    {"n": 4, "nome": "Restaurante, Café e Tapas", "foco": "Compras, restaurante, viagem, saúde, lazer, passado e pronomes de objeto",
      "locais": ["Porta do café", "Banqueta do balcão", "Mesa do jantar", "Balcão de tapas", "Varanda com vista"],
      "parede": "#f7d3cc", "chao": "#a8744f"},
-    {"n": 5, "nome": "Aeroporto, Hotel e Viagens", "foco": "Comparações, preposições, perguntas comuns e vocabulário de cidade e profissões",
+    {"n": 5, "nome": "Aeroporto, Hotel e Viagens", "foco": "POR e PARA, usos de SE, acentuação, falsos amigos e cultura da Espanha",
      "locais": ["Portão de embarque", "Poltrona do avião", "Balcão do check-in", "Painel de voos", "Janela do quarto de hotel"],
      "parede": "#d3edf5", "chao": "#c3ccd3"},
-    {"n": 6, "nome": "Clínica, Academia e Bem-Estar", "foco": "Transportes, saúde, lazer, passado, pronomes de objeto e POR vs PARA",
+    {"n": 6, "nome": "Clínica, Academia e Bem-Estar", "foco": "Condicional, subjuntivo, estilo indireto e escuta natural",
      "locais": ["Porta da clínica", "Maca do consultório", "Mesa do médico", "Espelho da academia", "Janela do spa"],
      "parede": "#dbf2e8", "chao": "#bfd3ca"},
-    {"n": 7, "nome": "Centro da Cidade, Banco e Serviços", "foco": "SE, acentuação, cultura da Espanha, condicional e subjuntivo",
+    {"n": 7, "nome": "Centro da Cidade, Banco e Serviços", "foco": "Estilo indireto, vocabulário da cidade, SER e ESTAR avançado e tempos do subjuntivo",
      "locais": ["Porta giratória do banco", "Cadeira de espera", "Guichê do caixa", "Mural da prefeitura", "Saída para a praça"],
      "parede": "#e6def4", "chao": "#b8ab9b"},
-    {"n": 8, "nome": "Auditório, Imprensa e Entrevistas", "foco": "Subjuntivo, discurso indireto, naturalidade e preparação para o nível B2",
+    {"n": 8, "nome": "Auditório, Imprensa e Entrevistas", "foco": "Subjuntivo avançado, conectores, perífrases e preparação para o nível B2",
      "locais": ["Porta do auditório", "Poltrona da plateia", "Púlpito do palestrante", "Telão de notícias", "Cabine de imprensa"],
      "parede": "#ead7ef", "chao": "#8d6f86"},
 ]
@@ -62,6 +62,15 @@ CHECKINS = [
 
 def fail(msg):
     raise SystemExit(f"ERRO: {msg}")
+
+def ler_ids():
+    """conteudo/ids-aulas.tsv: vídeo -> id permanente. O id nunca muda nem é reutilizado, mesmo que a aula troque de lugar."""
+    ids = {}
+    for ln in (ROOT / "conteudo" / "ids-aulas.tsv").read_text(encoding="utf-8").splitlines()[1:]:
+        i, v = ln.split("\t")
+        if v in ids or int(i) in ids.values(): fail(f"ids-aulas.tsv: linha repetida ({ln})")
+        ids[v] = int(i)
+    return ids
 
 def split_alts(s):
     return [a.strip() for a in s.split(" / ") if a.strip()]
@@ -152,13 +161,19 @@ def main(argv=None):
     if len(argv) < 1: fail("informe o CSV da planilha")
     rows = list(csv.DictReader(open(argv[0], encoding="utf-8-sig")))
     arquivos = []                     # (caminho, conteúdo): nada é gravado antes de tudo validar
-    if len(rows) != 123: print(f"aviso: {len(rows)} aulas na planilha")
+    if len(rows) != 148: print(f"aviso: {len(rows)} aulas na planilha")
     blocks = parse_blocks()
-    aulas, faltando = [], []
+    ids = ler_ids()
+    aulas, faltando, usados = [], [], []
     for r in rows:
-        n = int(r["Nº Aula"]); b = blocks.get(n)
-        if not b: faltando.append(n); continue
-        where = f"aula {n} ({b['_src']})"
+        num = int(r["Nº Aula"])
+        vid = re.search(r"v=([\w-]{11})", r["Link YouTube"])
+        if not vid: fail(f"aula {num}: link do YouTube inválido")
+        n = ids.get(vid.group(1))                      # id permanente: é nele que o progresso do aluno fica preso
+        if not n: fail(f"aula {num}: vídeo {vid.group(1)} sem id em conteudo/ids-aulas.tsv (use um id novo, nunca um que já existiu)")
+        usados.append(n); b = blocks.get(n)
+        if not b: faltando.append(num); continue
+        where = f"aula {num}, id {n} ({b['_src']})"
         for k in "CARPXF":
             if k not in b: fail(f"{where} sem campo {k}")
         if not (b["L"] and b["M"] and b["E"] and b["T"]): fail(f"{where} precisa de pelo menos 1 L, M, E e T")
@@ -185,14 +200,12 @@ def main(argv=None):
         ponto = int(r["Ponto do Cômodo & Âncora Visual"].split(".")[0])
         sem = int(re.match(r"\s*(\d+)", r["Ambiente do Palácio"]).group(1))   # no app, "semana" é o ambiente (1 a 8)
         amb = AMBIENTES[sem - 1]
-        vid = re.search(r"v=([\w-]{11})", r["Link YouTube"])
-        if not vid: fail(f"{where} link do YouTube inválido")
         k = r.get("Transcrição (Resumo Estruturado / Foco Falado)", "").strip()
         transc = bool(k)
         canal = r["Canal"].strip()
         titulo = re.sub(r"^m\s+", "", r["Conteúdo / Tópico"].strip())
         aulas.append({
-            "id": n, "dia": int(r["Dia"]), "semana": sem, "ponto": ponto, "movel": amb["locais"][ponto - 1],
+            "id": n, "num": num, "dia": int(r["Dia"]), "semana": sem, "ponto": ponto, "movel": amb["locais"][ponto - 1],
             "titulo": titulo, "video": {"id": vid.group(1), "canal": canal, "nome": titulo, "duracao": r["Duração"].strip(), "nivel": r["Nível"].strip()},
             "fonte": "transcricao" if transc else "tema", "foco": r["Guia de Estudo & Foco Prático"].strip(),
             "cena": b["C"], "ancoras": [a.strip() for a in b["A"].split(" ; ")],
@@ -247,7 +260,9 @@ def main(argv=None):
                 if k in tr: e["trad"] = tr[k]
                 else: sem_ex += 1
         if sem_ex: print(f"aviso: {sem_ex} exercícios sem tradução")
-    sobra = sorted(set(blocks) - {int(r["Nº Aula"]) for r in rows})
+    if len(set(usados)) != len(usados): fail("vídeo repetido na planilha: duas aulas ficariam com o mesmo id")
+    if [a["num"] for a in aulas] != sorted({a["num"] for a in aulas}): fail("a coluna Nº Aula precisa estar em ordem e sem repetição")
+    sobra = sorted(set(blocks) - set(usados))
     if sobra: fail(f"conteúdo para aulas que não existem na planilha: {sobra}")
     # identidade permanente das questões (conteudo/ids-questoes.tsv): veja scripts/ids_questoes.py
     registro_tsv = ROOT / "conteudo" / "ids-questoes.tsv"

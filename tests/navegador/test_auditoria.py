@@ -8,7 +8,7 @@ import json
 
 import pytest
 
-from conftest import RAIZ, falha_gravacao
+from conftest import NUM, RAIZ, falha_gravacao
 from test_revisao import CURSO, ITENS, TEXTO_V1, V1, MANHA, SO_FONTES, responder, questao_atual, proxima
 
 V1_KEY = 'palacio-espanhol-v1'
@@ -25,12 +25,12 @@ def aula_pronta_para_concluir(**kw):
 
 
 def concluir(p, base, n):
-    p.goto(f'{base}/#aula-{n}')
+    p.goto(f'{base}/#aula-{NUM[n]}')
     p.wait_for_selector('[data-act=step][data-n="4"]')
     p.click('[data-act=step][data-n="4"]')
     p.click('[data-act=done]')
     # A aba pode estar em segundo plano, sem quadros de animação para wait_for_function.
-    p.wait_for_url(lambda url: not url.endswith(f'#aula-{n}'))
+    p.wait_for_url(lambda url: not url.endswith(f'#aula-{NUM[n]}'))
 
 
 def esperar(p, ms=400):
@@ -417,7 +417,7 @@ def test_A9_anuncio_proprio_e_foco_depois_de_pedir_ajuda(pagina):
 # (test_R_*: comportamento que já estava certo no código auditado; ficam como regressão)
 
 def test_P2_limite_de_dez_cartoes_por_sessao(pagina):
-    aulas = {str(i): {'viu': True, 'pratica': True, 'veredito': 'correta', 'status': 'concluido', 'data': '2026-11-01', 'voz': {}} for i in range(1, 13)}
+    aulas = {str(i): {'viu': True, 'pratica': True, 'veredito': 'correta', 'status': 'concluido', 'data': '2026-11-01', 'voz': {}} for i in (*range(1, 7), *range(9, 12), *range(13, 17))}
     pg = pagina(estado={'aulas': aulas, 'videos': {}, 'erros': {}}, relogio=MANHA)
     p = pg.abrir('revisar')
     for _ in range(10):

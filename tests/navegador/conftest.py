@@ -9,6 +9,7 @@ import os
 import http.server
 import json
 import pathlib
+import re
 import socketserver
 import threading
 from urllib.parse import urlparse
@@ -18,6 +19,7 @@ from playwright.sync_api import sync_playwright
 
 RAIZ = pathlib.Path(__file__).resolve().parents[2]
 KEY = 'palacio-espanhol-v1'
+NUM = {a['id']: a['num'] for a in json.loads((RAIZ / 'data/curso.json').read_text(encoding='utf-8'))['aulas']}
 
 # Domínios externos que o site já usava antes desta etapa (fontes e YouTube).
 # Nenhum teste aceita domínio fora desta lista.
@@ -151,6 +153,9 @@ class Pagina:
 
     def abrir(self, hash_='', aba=None, base=None):
         pg = aba or self.page
+        m = re.fullmatch(r'aula-(\d+)', hash_)
+        if m:                       # os testes falam em id (permanente); o link usa a posição no curso
+            hash_ = f'aula-{NUM.get(int(m[1]), int(m[1]))}'
         pg.goto(f'{base or self.base}/{("#" + hash_) if hash_ else ""}')
         pg.wait_for_selector('#app section', state='attached')
         pg.wait_for_function("document.querySelector('#meta') && !/Carregando/.test(document.querySelector('#meta').textContent)")

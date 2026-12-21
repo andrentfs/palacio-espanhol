@@ -1,199 +1,214 @@
-// Ambiente 6 — Clínica, Academia e Bem-Estar: Porta da clínica, Maca do consultório, Mesa do médico, Espelho da academia, Janela do spa
-// Aulas 76 a 90 (dias 16 a 18). Espanhol da Espanha. Sem pausas no vídeo (Q) por enquanto.
+// Ambiente 6 — Clínica, Academia e Bem-Estar. Aulas 96 a 110. Espanhol da Espanha.
+// O número depois de # é o id permanente da aula (conteudo/ids-aulas.tsv), não a posição no curso.
 
-# 76
-C: Na porta da clínica, uma estação de transporte em miniatura apita: el metro, el autobús, el tren, el tranvía, el taxi, la bici e el avión. No quadro de horários, as palavras da estação aparecem: el billete (passagem), la parada (ponto), el andén (plataforma). Na Espanha, Cercanías é o trem dos subúrbios.
-A: Metro, autobús, tren, tranvía = transporte público ; Billete, parada, andén = passagem, ponto, plataforma ; Cercanías = trem dos subúrbios
-R: el metro, el autobús, el tren, el tranvía = o metrô, o ônibus, o trem, o bonde ; el taxi, la bici, la moto = o táxi, a bicicleta, a moto ; el billete = a passagem (na Espanha) ; la parada = o ponto de ônibus ; el andén = a plataforma ; Cercanías = trem dos subúrbios ; ir en + transporte = ir de (voy en metro)
-P: billete = bi-YÊ-te ; andén = an-DÊN ; autobús = au-to-BÚS ; tranvía = tran-BÍ-a
-X: Voy al trabajo en metro. | El autobús para en la plaza. | Necesito un billete de tren para Sevilla. | Cojo el tranvía todos los días.
-Y: Vou ao trabalho de metrô. | O ônibus para na praça. | Preciso de uma passagem de trem para Sevilha. | Pego o bonde todos os dias.
-L: Necesito un ___ de tren para Sevilla. [passagem] = billete | Na Espanha, passagem = billete. | Preciso de uma passagem de trem para Sevilha.
-M: Qual é a preposição usada com transporte? {En*/De/Por} | Voy en metro, voy en autobús.
-E: Voy de metro al trabajo. => Voy en metro al trabajo. | O meio de transporte usa en. | Vou de metrô ao trabalho.
-T: O ônibus para na praça. => El autobús para en la plaza. | Parar = parar; para (verbo) soa igual a para (preposição).
-F: Diga em voz alta como você chega a cinco lugares diferentes, usando ir en + transporte.
+// Aula 96: Usos del condicional
+# 101
+C: Na porta da clínica, um cofre tem um cartão: «Si tuviera dinero, compraría una casa». O CONDICIONAL (compraría, viviría, iría) é o tempo do que aconteceria. Ele se forma com o infinitivo inteiro + -ía, -ías, -ía, -íamos, -íais, -ían: comprar + ía = compraría. Irregulares: tendría, podría, haría, diría, saldría, vendría.
+A: Infinitivo + ía = condicional ; Irregulares = tendría, podría, haría ; Usos = cortesia, hipótese
+R: infinitivo + -ía, -ías, -ía, -íamos, -íais, -ían (compraría, viviría) ; irregulares = tener tendría, poder podría, hacer haría, decir diría, salir saldría, venir vendría, querer querría, saber sabría ; usos = cortesia (¿podría ayudarme?), hipótese (sería lindo), conselho (yo iría)
+P: compraría = kom-pra-RÍ-a ; tendría = ten-DRÍ-a ; podría = po-DRÍ-a ; haría = a-RÍ-a
+X: Compraría una casa si tuviera dinero. | ¿Podría ayudarme con esta cuenta? | Yo iría al banco mañana. | Me gustaría abrir una cuenta nueva.
+Y: Compraria uma casa se tivesse dinheiro. | Poderia me ajudar com esta conta? | Eu iria ao banco amanhã. | Eu gostaria de abrir uma conta nova.
+L: ¿___ ayudarme con esta cuenta? [poderia] = Podría | Poder no condicional: podría. | Poderia me ajudar com esta conta?
+M: Qual é o condicional de «tener»? {Tendría*/Teneria/Tenería} | Tener é irregular: tendr + ía.
+E: Yo haceria eso mañana. => Yo haría eso mañana. | Hacer é irregular: haría. | Eu faria isso amanhã.
+T: Eu gostaria de abrir uma conta. => Me gustaría abrir una cuenta. | Me gustaría = eu gostaria.
+F: Escreva cinco frases de cortesia com condicional, como se fosse falar com um funcionário do banco.
 
-# 77
-C: Na maca do consultório, a cabine de um avião aparece entre os lençóis: el vuelo (voo), la tarjeta de embarque (cartão de embarque), facturar el equipaje (despachar a bagagem), la aduana (alfândega), el retraso (atraso), la puerta de embarque (portão), despegar (decolar), aterrizar (pousar). Um aviso toca: «Su vuelo lleva retraso».
-A: Vuelo e tarjeta de embarque = voo e cartão ; Facturar e aduana = despachar e alfândega ; Despegar e aterrizar = decolar e pousar
-R: el vuelo = o voo ; la tarjeta de embarque = o cartão de embarque ; facturar el equipaje = despachar a bagagem ; la aduana = a alfândega ; el retraso = o atraso ; la puerta de embarque = o portão de embarque ; despegar, aterrizar = decolar, pousar ; el pasaporte = o passaporte
-P: aduana = a-DUÁ-na ; retraso = rre-TRÁ-so ; facturar = fak-tu-RÁR ; aterrizar = a-te-rri-THÁR
-X: El vuelo lleva una hora de retraso. | Tengo que facturar dos maletas. | La puerta de embarque es la número veinte. | El avión aterriza a las diez de la noche.
-Y: O voo está com uma hora de atraso. | Tenho que despachar duas malas. | O portão de embarque é o número vinte. | O avião pousa às dez da noite.
-L: Tengo que ___ dos maletas. [despachar] = facturar | Facturar = despachar bagagem. | Tenho que despachar duas malas.
-M: O que significa «aterrizar»? {Pousar*/Decolar/Embarcar} | Aterrizar = pousar. Despegar = decolar.
-E: El avión despega a las diez de la noche en Madrid. => El avión aterriza a las diez de la noche en Madrid. | Aterrizar é pousar, despegar é decolar. A frase original mudava o sentido. | O avião pousa às dez da noite em Madri.
-T: O voo está com atraso. => El vuelo lleva retraso. / El vuelo va con retraso. | Llevar retraso = estar atrasado.
-F: Escreva em espanhol o que você diria no balcão do aeroporto: voo, bagagem, atraso e portão.
+// Aula 97: Oraciones condicionales reales
+# 102
+C: Na maca do consultório, o médico só trabalha com condições que podem acontecer de verdade. Ele aponta para a garganta: «Si te duele, tómate esto». Para a janela: «Si llueve, me quedo aquí». Tudo depois do SI vai no indicativo, e o futuro nunca deita na maca junto com o SI.
+A: Si + presente = condição possível ; Consequência = presente, futuro ou imperativo ; Futuro fora da maca = nunca «si lloverá»
+R: si + presente, presente = sempre que (si como mucho, me duele el estómago) ; si + presente, futuro = se acontecer (si llueve, me quedaré en casa) ; si + presente, imperativo = conselho (si te duele, llama al médico) ; si + passado, passado = fatos do passado (si estudiaba, aprobaba) ; nunca si + futuro = si llueve, não «si lloverá» ; en caso de que, siempre que = outros nexos, com subjuntivo
+P: si = SI (sem acento, «se») ; llueve = LHUÊ-be ; duele = DUÊ-le ; quedaré = ke-da-RÊ
+X: Si te duele la cabeza, descansa un poco. | Si llueve, me quedo en casa. | Si tengo tiempo, iré al médico mañana. | Si comes bien, te sentirás mejor.
+Y: Se sua cabeça dói, descanse um pouco. | Se chover, fico em casa. | Se eu tiver tempo, irei ao médico amanhã. | Se você comer bem, vai se sentir melhor.
+L: Si ___ tiempo, te llamo. [tiver, eu] = tengo | Condição real em espanhol: si + presente de indicativo, não futuro do subjuntivo. | Se eu tiver tempo, ligo para você.
+M: Qual frase está certa? {Si llueve, no salgo*/Si lloverá, no salgo/Si llover, no salgo} | Depois do si condicional nunca vai futuro.
+E: Si lloverá, me quedo en casa. => Si llueve, me quedo en casa. | Si + presente, mesmo falando do futuro. | Se chover, fico em casa.
+T: Se chover, fico em casa. => Si llueve, me quedo en casa. / Si llueve me quedo en casa. | Condição real: indicativo.
+F: Escreva três planos para amanhã que dependem de uma condição, usando si + presente.
 
-# 78
-C: Na mesa do médico, uma recepção de hotel aparece como um enfeite: la recepción (recepção), la habitación individual o doble (quarto), la llave o la tarjeta (chave), el desayuno incluido (café da manhã incluso), el ascensor (elevador) e el wifi (wi-fi). O recepcionista pede: «Su documento, por favor».
-A: Reservar e registrarse = reservar e fazer o check-in ; Habitación individual ou doble = tipo de quarto ; Desayuno incluido = café da manhã incluso
-R: reservar una habitación = reservar um quarto ; habitación individual, doble = quarto de solteiro, de casal ; registrarse = fazer o check-in ; dejar la habitación = fazer o check-out ; el desayuno incluido = café da manhã incluso ; el ascensor = o elevador ; la tarjeta = a chave em cartão ; ¿a qué hora es el desayuno? = a que horas é o café da manhã?
-P: habitación = a-bi-ta-THIÓN ; recepción = rre-thep-THIÓN ; ascensor = as-then-SÓR ; desayuno = de-sa-YÚ-no
-X: Quiero reservar una habitación doble. | ¿El desayuno está incluido en el precio? | La tarjeta de la habitación no funciona. | Debemos dejar la habitación antes de las doce.
-Y: Quero reservar um quarto de casal. | O café da manhã está incluso no preço? | O cartão do quarto não funciona. | Devemos deixar o quarto antes do meio-dia.
-L: Quiero reservar una habitación ___. [de casal] = doble | Habitación doble = quarto de casal ou com duas camas. | Quero reservar um quarto de casal.
-M: Como se diz «fazer o check-out»? {Dejar la habitación*/Salir el hotel/Reservar la habitación} | Dejar la habitación = fazer o check-out.
-E: El desayuno está incluso. => El desayuno está incluido. | Em espanhol se usa incluido. | O café da manhã está incluso.
-T: O cartão do quarto não funciona. => La tarjeta de la habitación no funciona. | Tarjeta = cartão. Habitación = quarto.
-F: Simule em voz alta uma reserva de hotel na Espanha: tipo de quarto, noites e pedido de café da manhã.
+// Aula 98: INDICATIVO vs SUBJUNTIVO
+# 104
+C: Na mesa do médico, duas gavetas dividem os papéis. Uma diz INDICATIVO: certeza e fatos (Sé que vienes). A outra diz SUBJUNTIVO: desejo, dúvida, emoção, ordem (Quiero que vengas). A regra é simples: se você afirma a realidade, indicativo; se você expressa o que não é certo, subjuntivo.
+A: Indicativo = certeza e fatos ; Subjuntivo = desejo, dúvida, emoção ; Quiero que = abre subjuntivo
+R: indicativo = realidade (sé que vienes, creo que es verdad) ; subjuntivo = desejo, dúvida, emoção, ordem (quiero que vengas, dudo que venga, me alegro de que vengas) ; creer que + indicativo ; no creer que + subjuntivo ; es verdad que + indicativo ; no es verdad que + subjuntivo ; formação do subjuntivo = yo do presente sem -o, com a vogal trocada (hablo → hable, como → coma) ; irregulares = sea, esté, vaya, sepa, haya, dé
+P: sé que = SÉ ke ; quiero que = KIÊ-ro ke ; dudo que = DÚ-do ke ; vengas = BÊN-gas
+X: Sé que vienes mañana. | Quiero que vengas conmigo al banco. | Dudo que tenga tiempo hoy. | Creo que es verdad.
+Y: Sei que você vem amanhã. | Quero que você venha comigo ao banco. | Duvido que ele tenha tempo hoje. | Acho que é verdade.
+L: Quiero que ___ conmigo al banco. [venhas] = vengas | Querer que + subjuntivo. | Quero que você venha comigo ao banco.
+L: Quiero que ___ más despacio. [fales] = hables | Hablar: tu hables. | Quero que você fale mais devagar.
+M: Qual frase pede subjuntivo? {Dudo que tenga tiempo*/Creo que tiene tiempo/Sé que tiene tiempo} | Dudo que + subjuntivo.
+E: Quiero que vienes conmigo. => Quiero que vengas conmigo. | Querer que pede subjuntivo. | Quero que você venha comigo.
+E: Espero que comes bien. => Espero que comas bien. | -er usa a no subjuntivo. | Espero que você coma bem.
+T: Duvido que ele venha. => Dudo que venga. | Dudar que + subjuntivo.
+F: Escreva cinco frases com indicativo (certeza) e cinco com subjuntivo (desejo ou dúvida).
 
-# 79
-C: No espelho da academia, um corpo humano aparece cheio de etiquetas: me duele la cabeza (dor de cabeça), tengo fiebre (febre), tengo tos (tosse), estoy resfriado ou tengo gripe (gripe), la receta (receita), la pastilla (comprimido) e el jarabe (xarope). Um cartaz avisa: «En la farmacia me dan algo».
-A: Me duele + parte do corpo = dor ; Fiebre, tos, gripe = sintomas ; Receta, pastilla, jarabe = remédios
-R: me duele la cabeza = me dói a cabeça (singular) ; me duelen los pies = me doem os pés (plural) ; tengo fiebre, tos, gripe = tenho febre, tosse, gripe ; la receta = a receita médica ; la pastilla = o comprimido ; el jarabe = o xarope ; el centro de salud = o posto de saúde ; pedir cita = marcar consulta
-P: duele = DUÊ-le ; fiebre = FIÊ-bre ; receta = rre-THÊ-ta ; jarabe = rra-RÁ-be
-X: Me duele mucho la cabeza hoy. | Tengo fiebre y tos desde ayer. | El médico me da una receta. | Voy al centro de salud para pedir cita.
-Y: Estou com muita dor de cabeça hoje. | Estou com febre e tosse desde ontem. | O médico me dá uma receita. | Vou ao posto de saúde para marcar uma consulta.
-L: Me ___ la cabeza hoy. [dói] = duele | Doler muda o→ue: duele, duelen. | Dói-me a cabeça hoje.
-M: Como se diz «dói-me os pés»? {Me duelen los pies*/Me duele los pies/Me dolen los pies} | Pies é plural: duelen.
-E: Me duele los pies. => Me duelen los pies. | O verbo concorda com o que dói: pies é plural. | Me doem os pés.
-T: Estou com febre. => Tengo fiebre. | Sintomas usam tener.
-F: Imagine uma consulta médica: diga em voz alta três sintomas que você tem e o que o médico vai receitar.
+// Aula 99: Usos del subjuntivo I
+# 105
+C: No espelho da academia, um painel de emoções acende lâmpadas: me alegro de que, siento que, es una pena que, ojalá, tal vez. Cada lâmpada pede subjuntivo. «Ojalá» é a mais curta e mais poderosa: «Ojalá venga» é «tomara que ele venha». O painel apaga quando o falante tem certeza.
+A: Emoção = me alegro de que ; Desejo = ojalá ; Dúvida = tal vez, quizás
+R: me alegro de que + subjuntivo = fico feliz que ; siento que + subjuntivo = sinto que ; es una pena que + subjuntivo = é uma pena que ; ojalá (que) + subjuntivo = tomara que ; tal vez, quizás + subjuntivo (dúvida) ; acaso, a lo mejor + indicativo ; a lo mejor viene (indicativo) vs tal vez venga (subjuntivo)
+P: ojalá = o-rra-LÁ ; quizás = ki-THÁS ; tal vez = tal BÊTH ; a lo mejor = a lo me-RRÔR
+X: Me alegro de que vengas a la fiesta. | Ojalá que haga buen tiempo mañana. | Tal vez llegue tarde al banco. | A lo mejor viene con su hermano.
+Y: Fico feliz que você venha à festa. | Tomara que faça bom tempo amanhã. | Talvez eu chegue tarde ao banco. | Talvez ele venha com o irmão.
+L: Ojalá que ___ buen tiempo mañana. [faça] = haga | Ojalá + subjuntivo. | Tomara que faça bom tempo amanhã.
+M: Qual expressão pede indicativo? {A lo mejor*/Ojalá/Tal vez} | A lo mejor + indicativo; tal vez + subjuntivo.
+E: Ojalá que viene mañana. => Ojalá que venga mañana. | Ojalá pede subjuntivo. | Tomara que ele venha amanhã.
+T: Talvez eu chegue tarde. => Tal vez llegue tarde. | Tal vez + subjuntivo.
+F: Escreva cinco desejos ou dúvidas seus começando com ojalá, tal vez, a lo mejor, me alegro de que e siento que.
 
-# 80
-C: Na janela do spa, uma agenda de passatempos está pendurada: leer, ver series, cocinar, pasear, escuchar música, ir al cine e quedar con amigos. Na Espanha, «quedar» significa marcar de se encontrar: «¿Quedamos mañana?». Um relógio ao lado diz a que horas.
-A: Leer e ver series = ler e assistir séries ; Cocinar e pasear = cozinhar e passear ; Quedar con amigos = marcar com amigos
-R: leer = ler ; ver series, ver películas = assistir a séries, filmes ; cocinar = cozinhar ; pasear = passear ; escuchar música = ouvir música ; ir al cine = ir ao cinema ; quedar con amigos = encontrar amigos (marcar) ; ¿quedamos mañana? = nos vemos amanhã? ; me gusta + infinitivo = gosto de
-P: pasear = pa-se-ÁR ; cocinar = ko-thi-NÁR ; películas = pe-LÍ-ku-las ; quedamos = ke-DÁ-mos
-X: Me gusta ver series por la noche. | Los fines de semana quedo con mis amigos. | ¿Quedamos mañana para tomar un café? | Mi hermana cocina muy bien.
-Y: Gosto de assistir a séries à noite. | Nos fins de semana me encontro com meus amigos. | Podemos nos encontrar amanhã para tomar um café? | Minha irmã cozinha muito bem.
-L: Los fines de semana ___ con mis amigos. [encontro] = quedo | Quedar con alguien = marcar e encontrar. | Nos fins de semana encontro meus amigos.
-M: O que significa «quedamos mañana» na Espanha? {Nos encontramos amanhã*/Ficamos amanhã/Moramos amanhã} | Quedar con alguien é marcar um encontro.
-E: Me gusta cocino. => Me gusta cocinar. | Depois de me gusta vem o infinitivo: cocinar. | Eu gosto de cozinhar.
-T: Eu gosto de ouvir música. => Me gusta escuchar música. | Gustar + infinitivo.
-F: Diga em voz alta cinco coisas que você gosta de fazer no tempo livre e uma coisa que nunca faz.
+// Aula 100: Usos del subjuntivo II
+# 106
+C: Na janela do spa, três quadrinhos pedem subjuntivo. No primeiro, uma amiga aconselha: «Te aconsejo que descanses». No segundo, a gerente dá uma ordem: «Quiero que apagues el móvil». No terceiro, alguém duvida: «Dudo que venga hoy». Entre as duas pessoas de cada quadrinho há sempre um QUE.
+A: Amiga = conselho (te aconsejo que) ; Gerente = ordem ou pedido (quiero que, te pido que) ; Dúvida = dudo que, es posible que
+R: conselho = recomendar, aconsejar, sugerir que + subjuntivo ; pedido, ordem, proibição = pedir, mandar, querer, prohibir que + subjuntivo ; dúvida e suposição = dudar que, es posible que, tal vez + subjuntivo ; mesma pessoa = infinitivo (quiero descansar) ; decir que = ordem pede subjuntivo (dice que vengas), informação pede indicativo (dice que vienes)
+P: aconsejo = a-kon-SÊ-rro ; descanses = des-KÁN-ses ; dudo = DÚ-do ; venga = BÊN-ga
+X: Te aconsejo que vayas a mi dentista. | Dudo que venga hoy al trabajo. | El médico me pide que descanse más. | Es posible que llueva esta tarde.
+Y: Aconselho você a ir ao meu dentista. | Duvido que ele venha hoje ao trabalho. | O médico me pede que descanse mais. | É possível que chova esta tarde.
+L: Te aconsejo que ___ más agua. [beba] = bebas | Conselho com tú: aconsejo que + bebas. | Aconselho que você beba mais água.
+M: «Mi jefe dice que ___ pronto» (é uma ordem para você). {Llegues*/Llegas/Llegar} | Quando decir passa uma ordem, vem o subjuntivo.
+E: Dudo que viene hoy. => Dudo que venga hoy. | Dudar que pede subjuntivo. | Duvido que ele venha hoje.
+T: É possível que chova. => Es posible que llueva. | Es posible que + subjuntivo.
+F: Dê três conselhos a um amigo com te aconsejo que e te recomiendo que.
 
-# 81
-C: Na porta da clínica, um painel de esportes aparece na parede: jugar al fútbol, correr, nadar, ir al gimnasio, montar en bici, hacer senderismo, hacer yoga e jugar al pádel. Em espanhol, alguns esportes pedem «jugar a», outros «hacer», e outros um verbo próprio.
-A: Jugar al fútbol e al pádel = esportes com bola ; Hacer yoga e senderismo = hacer + atividade ; Correr, nadar, montar = verbos próprios
-R: jugar al fútbol, al tenis, al pádel = jogar futebol, tênis, pádel (jugar a + el = al) ; hacer yoga, hacer senderismo = fazer yoga, trilha ; correr, nadar = correr, nadar ; montar en bici = andar de bicicleta ; ir al gimnasio = ir à academia ; jugar muda u→ue: juego, juegas, juega
-P: senderismo = sen-de-RÍS-mo ; pádel = PÁ-del ; juego = RRUÊ-go ; gimnasio = rrim-NÁ-sio
-X: Juego al fútbol los domingos. | Mi hermana hace yoga por la mañana. | Vamos a hacer senderismo en la sierra. | Voy al gimnasio tres veces por semana.
-Y: Jogo futebol aos domingos. | Minha irmã faz yoga de manhã. | Vamos fazer trilha na serra. | Vou à academia três vezes por semana.
-L: Juego ___ fútbol los domingos. [ao] = al | Jugar + a + el = al: jugar al fútbol. | Jogo futebol aos domingos.
-M: Como se diz «fazer yoga»? {Hacer yoga*/Jugar yoga/Correr yoga} | Hacer + atividade: hacer yoga.
-E: Juego fútbol los domingos. => Juego al fútbol los domingos. | Jugar leva a: jugar al fútbol. | Jogo futebol aos domingos.
-T: Eu corro de manhã. => Corro por la mañana. | Correr é regular.
-F: Escreva três frases sobre os esportes que você faz e com que frequência.
+// Aula 101: Subordinadas temporales
+# 107
+C: Na porta da clínica, um relógio tem dois mostradores: cuando (quando) e cuando + subjuntivo. Se o evento já aconteceu ou acontece sempre, use indicativo (cuando llego, hablo). Se o evento ainda vai acontecer, use subjuntivo (cuando llegue, hablaré). O mesmo vale para en cuanto, hasta que, tan pronto como, después de que.
+A: Já aconteceu ou é hábito = indicativo ; Ainda vai acontecer = subjuntivo ; Hasta que, en cuanto = mesma regra
+R: conjunções de tempo (cuando, en cuanto, hasta que, tan pronto como, después de que) ; passado ou hábito = indicativo ; futuro = subjuntivo ; antes de que = sempre subjuntivo ; cuando llegue, te llamaré ; cuando llego, te llamo
+P: cuando = KUÁN-do ; en cuanto = en KUÁN-to ; hasta que = ÁS-ta ke ; antes de que = AN-tes de ke
+X: Cuando llegue, te llamaré. | Cuando llego al auditorio, siempre saludo. | Espera aquí hasta que termine la charla. | Antes de que empiece, apaga el móvil.
+Y: Quando eu chegar, ligo para você. | Quando chego ao auditório, sempre cumprimento. | Espere aqui até que a palestra termine. | Antes que comece, desligue o celular.
+L: Cuando ___, te llamaré. [chegar] = llegue | Futuro com cuando pede subjuntivo. | Quando eu chegar, ligo para você.
+M: Qual frase usa corretamente «hasta que» no futuro? {Espera hasta que termine*/Espera hasta que termina/Espera hasta que terminará} | Futuro: subjuntivo.
+E: Cuando llego mañana, te llamo. => Cuando llegue mañana, te llamo. | Futuro: subjuntivo. | Quando eu chegar amanhã, ligo.
+T: Antes que ele comece. => Antes de que empiece. | Antes de que sempre pede subjuntivo.
+F: Escreva três frases com cuando sobre hábito e três sobre futuro.
 
-# 82
-C: Na mesa do médico, um relógio de bolso tem um fecho de dois lados: HABER no fecho (he, has, ha, hemos, habéis, han) e o particípio na corrente (hablado, comido, vivido). Dois lados que se unem formam o pretérito perfeito: he hablado, he comido, he vivido. Na Espanha, é o tempo do que aconteceu hoje, esta semana, este ano.
-A: Fecho do relógio = haber (he, has, ha...) ; Corrente = particípio (-ado, -ido) ; Hoje, esta semana, este ano = tempo do perfeito
-R: haber + particípio = he, has, ha, hemos, habéis, han + hablado, comido, vivido ; -ar = -ado (hablado), -er e -ir = -ido (comido, vivido) ; irregulares = hecho, dicho, visto, puesto, escrito, vuelto, abierto, roto ; usa-se com hoy, esta semana, este año, ya, todavía no, alguna vez ; haber e particípio nunca se separam (he ya comido, não)
-P: he hablado = e a-BLÁ-do ; hemos comido = É-mos ko-MÍ-do ; han hecho = an Ê-tcho ; has visto = as BÍS-to
-X: Hoy he trabajado mucho en la clínica. | Esta semana hemos visto a muchos pacientes. | ¿Has estado alguna vez en Sevilla? | Todavía no he comido nada.
-Y: Hoje trabalhei muito na clínica. | Esta semana vimos muitos pacientes. | Você já esteve alguma vez em Sevilha? | Ainda não comi nada.
-L: Hoy ___ trabajado mucho. [eu] = he | Haber com yo: he. | Hoje trabalhei muito.
-L: Esta semana hemos ___ a muchos pacientes. [visto] = visto | Ver tem particípio irregular: visto. | Esta semana vimos muitos pacientes.
-M: Qual é o particípio de «hacer»? {Hecho*/Hacido/Hecido} | Hacer: hecho. Verbos irregulares: dicho, visto, puesto, escrito, vuelto, abierto, roto.
-E: Hoy he comí mucho. => Hoy he comido mucho. | Depois de he vem o particípio comido, não comí. | Hoje comi muito.
-T: Eu já vi esse filme. => Ya he visto esta película. | Ya + he visto.
-F: Escreva cinco frases sobre o que você já fez hoje, usando he, has, ha, hemos ou han.
+// Aula 102: Estilo indirecto en presente
+# 109
+C: Na maca do consultório, um repórter transforma frases em discurso indireto: «Dijo: Tengo hambre» vira «Dijo que tenía hambre». Em presente, só os pronomes mudam: «Dice que tiene hambre». No passado, os tempos recuam: presente → imperfecto, indefinido → pluscuamperfecto, futuro → condicional.
+A: Dice que + mesmo tempo ; Dijo que + tempo recuado ; Pronomes e lugares mudam
+R: dice que + presente (dice que tiene hambre) ; dijo que + tempo recuado ; presente → imperfecto (tiene → tenía) ; indefinido → pluscuamperfecto (comió → había comido) ; futuro → condicional (comerá → comería) ; imperativo → imperfecto de subjuntivo (come → comiera) ; aquí → allí, hoy → ese día
+P: dijo que = DÍ-rro ke ; tenía = te-NÍ-a ; había comido = a-BÍ-a ko-MÍ-do ; comería = ko-me-RÍ-a
+X: Dice que tiene hambre. | Dijo que tenía hambre. | Me contó que había comido en el auditorio. | Prometió que llamaría después.
+Y: Diz que está com fome. | Disse que estava com fome. | Contou-me que tinha comido no auditório. | Prometeu que ligaria depois.
+L: Dijo que ___ hambre. [tinha] = tenía | Presente → imperfecto. | Disse que estava com fome.
+M: Qual tempo substitui o futuro no discurso indireto passado? {Condicional*/Pretérito/Imperfecto} | Comerá → comería.
+E: Dijo que tiene hambre ayer. => Dijo que tenía hambre ayer. | Verbo de dizer no passado recua o tempo. | Disse que estava com fome ontem.
+T: Prometeu que ligaria. => Prometió que llamaría. | Llamará → llamaría.
+F: Transforme em voz alta cinco frases diretas em discurso indireto no presente e no passado.
 
-# 83
-C: No espelho da academia, dois relógios competem: o PERFECTO COMPUESTO (he comido) marca o dia de hoje e o PRETÉRITO INDEFINIDO (comí) marca o que terminou em um tempo passado fechado, como ontem, la semana pasada, en 2020. Na Espanha, a regra é o tempo: ainda estou dentro do período? Então perfecto.
-A: Relógio de hoje = perfecto (he comido) ; Relógio fechado = indefinido (comí) ; Marcadores diferem = hoy, esta semana · ayer, el año pasado
-R: pretérito perfecto = ação em um período que ainda não acabou (hoy, esta semana, este año, ya) ; indefinido = ação em um período que acabou (ayer, anoche, el año pasado, en 2020) ; hoy he comido pasta ; ayer comí pasta ; na América Latina, o indefinido é mais usado, mesmo com hoy
-P: he comido = e ko-MÍ-do ; comí = ko-MÍ ; anoche = a-NÔ-tche ; el año pasado = el Á-nho pa-SÁ-do
-X: Hoy he visitado a un amigo. | Ayer visité a mi abuela. | Esta mañana no he desayunado todavía. | El año pasado viajé a Argentina.
-Y: Hoje visitei um amigo. | Ontem visitei minha avó. | Esta manhã ainda não tomei café. | No ano passado viajei para a Argentina.
-L: Ayer ___ a mi abuela. [visitei] = visité | Ayer é período fechado: indefinido visité. | Ontem visitei minha avó.
-M: Qual marcador pede o indefinido? {Ayer*/Hoy/Esta semana} | Ayer indica um passado fechado.
-E: Ayer he visitado a mi abuela. => Ayer visité a mi abuela. | Com ayer se usa o indefinido, não o perfecto. | Ontem visitei minha avó.
-T: Hoje eu comi pasta. => Hoy he comido pasta. | Hoy ainda está dentro do dia: perfecto.
-F: Escreva três frases com hoje e três com ontem, cada uma com o tempo certo.
+// Aula 103: Naturalidad: 'Voy a nadar' vs nativo
+# 117
+C: Na mesa do médico, um paciente fala como nativo: troca a frase pesada por uma natural. Em vez de «No sé», diz «Ni idea»; em vez de «Es difícil», «Es complicado»; em vez de «Estoy cansado», «Estoy hecho polvo». O espanhol natural usa expressões curtas, conectores («es que», «o sea», «vamos») e gestos de voz.
+A: Ni idea = não faço ideia ; Es que = é que ; O sea = ou seja
+R: ni idea = nem ideia ; no pasa nada = não tem problema ; es que = é que (justificativa) ; o sea = ou seja ; vamos a ver = vejamos ; qué pasada = que incrível ; estar hecho polvo = estar exausto ; me da igual = tanto faz
+P: ni idea = ni i-DÊ-a ; es que = es KE ; o sea = o SÊ-a ; me da igual = me da i-GUÁL
+X: Ni idea, de verdad. | Es que no tengo tiempo hoy. | O sea, que no vienes. | ¡Qué pasada de sitio!
+Y: Não faço ideia, de verdade. | É que não tenho tempo hoje. | Ou seja, você não vem. | Que lugar incrível!
+L: ___ idea, de verdad. [nenhuma] = Ni | Ni idea = nem ideia. | Não faço ideia, de verdade.
+M: Qual expressão significa «tanto faz»? {Me da igual*/Me da mal/Me da ideal} | Me da igual = tanto faz.
+E: Es que yo no tengo tiempo, o sea, no. => Es que no tengo tiempo, o sea, que no vengo. | Frase corrigida para soar natural. | É que não tenho tempo, ou seja, não venho.
+T: Que incrível! => ¡Qué pasada! | Qué pasada = que incrível.
+F: Responda em voz alta cinco perguntas informais usando ni idea, es que, o sea e me da igual.
 
-# 84
-C: Na janela do spa, dois pintores trabalham em uma paisagem: o pintor do INDEFINIDO desenha o que aconteceu e terminou, em traços fortes (visité, comí, viví); o pintor do IMPERFECTO pinta o cenário e os hábitos, em traços suaves (visitaba, comía, vivía). Um conta a ação; o outro mostra como era o fundo.
-A: Traços fortes = indefinido, ação pontual ; Traços suaves = imperfecto, descrição e hábito ; Dois pintores = ação e cenário
-R: indefinido -ar = -é, -aste, -ó, -amos, -asteis, -aron (hablé) ; indefinido -er e -ir = -í, -iste, -ió, -imos, -isteis, -ieron (comí) ; imperfecto -ar = -aba, -abas, -aba, -ábamos, -abais, -aban ; imperfecto -er e -ir = -ía, -ías, -ía, -íamos, -íais, -ían ; ser (era) e ir (iba) são irregulares no imperfecto
-P: hablé = a-BLÊ ; comió = ko-MIÓ ; hablaba = a-BLÁ-ba ; comía = ko-MÍ-a
-X: Ayer comí con mi familia. | Cuando era niño, vivía en un pueblo. | Mientras comía, sonó el teléfono. | Siempre íbamos a la playa en verano.
-Y: Ontem comi com a minha família. | Quando eu era criança, morava em uma cidade pequena. | Enquanto eu comia, o telefone tocou. | Sempre íamos à praia no verão.
-L: Cuando ___ niño, vivía en un pueblo. [eu era] = era | Ser no imperfecto: era, eras, era... | Quando eu era criança, morava em uma cidade pequena.
-L: Ayer ___ con mi familia. [comi] = comí | Comer no indefinido com yo: comí. | Ontem comi com a minha família.
-M: Qual tempo descreve hábitos do passado? {Imperfecto*/Indefinido/Perfecto} | Hábitos e descrições usam imperfecto.
-E: Ayer comía con mi familia. => Ayer comí con mi familia. | Ayer marca um fato concluído: indefinido. | Ontem comi com a minha família.
-T: Quando eu era criança, eu vivia em Madri. => Cuando era niño, vivía en Madrid. / Cuando era niña, vivía en Madrid. | Imperfecto: era e vivía.
-F: Conte em voz alta uma lembrança de infância (imperfecto) e um dia especial (indefinido).
+// Aula 104: No escuches español lento
+# 118
+C: No espelho da academia, uma bússola indica a estratégia para entender o espanhol falado: ouça o tom, procure as palavras-chave, deduza pelo contexto, repita em voz alta. Não pare no que perdeu; siga a melodia. Quem escuta em blocos, não palavra por palavra, ganha velocidade.
+A: Ouvir o tom = melodia ; Palavras-chave = verbo e substantivo ; Contexto = ajuda a completar
+R: escute a melodia primeiro ; procure palavras-chave (verbo, substantivo, número) ; use o contexto para completar ; repita em voz alta (shadowing) ; use legendas em espanhol, não em português ; reveja o mesmo áudio três vezes ; anote expressões novas
+P: shadowing = SHÁ-do-ing ; palabra clave = pa-LÁ-bra KLÁ-be ; contexto = kon-TEKS-to ; escuchar = es-ku-TCHÁR
+X: Escucha primero la melodía del audio. | Anota las palabras clave que entiendas. | Repite en voz alta lo que oyes. | Usa subtítulos en español, no en portugués.
+Y: Escute primeiro a melodia do áudio. | Anote as palavras-chave que você entender. | Repita em voz alta o que ouve. | Use legendas em espanhol, não em português.
+L: Usa subtítulos en ___, no en portugués. [espanhol] = español | Legendas no idioma que se estuda. | Use legendas em espanhol, não em português.
+M: O que é «shadowing»? {Repetir em voz alta o que se ouve*/Traduzir cada palavra/Ler em silêncio} | Shadowing = repetir logo após ouvir.
+E: Anota las palabras claves que entiendas. => Anota las palabras clave que entiendas. | Palabras clave: clave não varia. | Anote as palavras-chave que entender.
+T: Repita em voz alta. => Repite en voz alta. | Repetir no imperativo: repite.
+F: Escolha um áudio de um minuto em espanhol e faça shadowing três vezes, gravando a última.
 
-# 85
-C: Na porta da clínica, um paciente fala sem parar, contando uma história curta: «Siempre estaba descontento. Un día, de repente, cambió de trabajo». Você não precisa de cada palavra: basta seguir os marcadores de tempo que mostram o que era e o que aconteceu: siempre, un día, de repente, mientras, cuando.
-A: Siempre e mientras = cenário (imperfecto) ; Un día e de repente = fatos (indefinido) ; Cuando = junta os dois
-R: siempre, mientras, cuando era niño = cenário (imperfecto) ; un día, de repente, entonces = fato pontual (indefinido) ; ayer, anoche, el año pasado = fechado (indefinido) ; ouvir a história = siga os marcadores, depois os verbos ; estar descontento = estar insatisfeito
-P: descontento = des-kon-TEN-to ; de repente = de rre-PEN-te ; entonces = en-TON-thes ; mientras = MIEN-tras
-X: Siempre estaba cansado después del trabajo. | Un día, de repente, cambió de trabajo. | Mientras caminaba, vio a un viejo amigo. | Entonces decidió cambiar de vida.
-Y: Ele sempre estava cansado depois do trabalho. | Um dia, de repente, mudou de emprego. | Enquanto caminhava, viu um velho amigo. | Então decidiu mudar de vida.
-L: ___ día, cambió de trabajo. [um] = Un | Un día marca o fato da história. | Um dia, mudou de emprego.
-M: O que indica «de repente»? {Um fato inesperado*/Um hábito/Uma descrição} | De repente anuncia o fato que interrompe.
-E: Mientras caminó, vio a un amigo. => Mientras caminaba, vio a un amigo. | Mientras acompanha o imperfecto: caminaba. | Enquanto caminhava, viu um amigo.
-T: Ele sempre estava cansado. => Siempre estaba cansado. | Imperfecto de estar: estaba.
-F: Ouça um áudio curto em espanhol e anote só as palavras de tempo que você entender (siempre, un día, de repente).
+// Aula 105: Escucha más y habla menos
+# 119
+C: Na janela do spa, você fecha os olhos e só escuta. Passam três falas curtas, e você marca os números, nomes e horários: «A las nueve y media, en la calle Mayor, número veintiocho». Primeiro ouvir muito, depois falar: o segredo é pegar blocos, hora + lugar + número, e deixar as palavras pequenas passarem.
+A: Hora e lugar = a las nueve y media ; Calle e número = calle Mayor, número veintiocho ; Blocos = hora + lugar + número
+R: hora = a las + número (a las nueve y media) ; endereço = calle + nome + número ; números = veintiocho, treinta y cinco, cuarenta ; teléfono = pares de dígitos ; escutar em blocos = hora, lugar, número ; não traduzir palavra por palavra
+P: nueve y media = NUÊ-be i ME-dia ; veintiocho = bein-ti-Ô-tcho ; calle Mayor = KÁ-ye ma-YÔR ; treinta y cinco = TREIN-ta i THÍN-ko
+X: La charla es a las nueve y media. | Vivo en la calle Mayor, número veintiocho. | Mi teléfono es el seiscientos doce, treinta y cuatro. | La reunión es a las cinco y cuarto.
+Y: A palestra é às nove e meia. | Moro na rua Mayor, número vinte e oito. | Meu telefone é seiscentos e doze, trinta e quatro. | A reunião é às cinco e quinze.
+L: La charla es a las nueve y ___. [meia] = media | Y media = e meia. | A palestra é às nove e meia.
+M: Como se diz «cinco e quinze»? {Cinco y cuarto*/Cinco y quince/Cinco y quinto} | Y cuarto = quinze minutos.
+E: La reunión es a las cinco y quince. => La reunión es a las cinco y cuarto. | Cuarto é o natural. | A reunião é às cinco e quinze.
+T: Moro no número vinte e oito. => Vivo en el número veintiocho. | Número + cardinal.
+F: Ouça em espanhol cinco horários e endereços (de qualquer fonte) e anote só hora, lugar e número.
 
-# 86
-C: Na mesa do médico, uma balança pesa os objetos do consultório: el termómetro, la receta, la pastilla. O médico os repete com pronomes curtos: «¿Ves el termómetro? Sí, lo veo». Os pronomes lo, la, los, las ficam antes do verbo, ou grudam no infinitivo: lo voy a tomar, voy a tomarlo.
-A: Lo e la = o e a (objeto direto) ; Los e las = os e as ; Antes do verbo ou grudados no infinitivo
-R: lo, la = o, a (objeto direto singular) ; los, las = os, as (objeto direto plural) ; antes do verbo conjugado = lo veo, la compro ; depois do infinitivo ou gerúndio = quiero verlo, estoy viéndolo ; com a pessoa = leísmo: le veo (a Juan) é aceito na Espanha
-P: lo veo = lo BÊ-o ; la compro = la KÔM-pro ; los tomo = los TÔ-mo ; las traigo = las TRÁI-go
-X: ¿Ves el termómetro? Sí, lo veo. | Compro las pastillas y las tomo hoy. | Quiero verlo mañana, doctor. | La receta la tengo aquí.
-Y: Você vê o termômetro? Sim, eu o vejo. | Compro os comprimidos e os tomo hoje. | Quero vê-lo amanhã, doutor. | A receita, eu a tenho aqui.
-L: Compro las pastillas y ___ tomo hoy. [as] = las | Pastillas é feminino plural: las. | Compro os comprimidos e os tomo hoje.
-M: Como se responde «¿Ves la receta?» com pronome? {Sí, la veo*/Sí, lo veo/Sí, le veo} | Receta é feminino: la.
-E: ¿Compras las pastillas? Sí, lo compro. => ¿Compras las pastillas? Sí, las compro. | Pastillas é feminino plural: las. | Você compra os comprimidos? Sim, eu os compro.
-T: Eu o vejo amanhã. => Lo veo mañana. | Lo = o.
-F: Responda em voz alta cinco perguntas do tipo «¿Ves la mesa?» usando lo, la, los ou las.
+// Aula 106: Internet y nuevas tecnologías
+# 133
+C: Na porta da clínica, um totem moderno faz o check-in. Na tela, um teclado e um ratón; embaixo, um cartaz pede «usuario y contraseña» e o recepcionista avisa: «Descarga la aplicación, pincha en el enlace y sube tus documentos». Na Espanha o computador é «ordenador» e o celular é «móvil».
+A: Usuario y contraseña = usuário e senha ; Pinchar en el enlace = clicar no link ; Subir e descargar = enviar e baixar
+R: el ordenador, el portátil = o computador, o notebook ; el móvil, la tableta = o celular, o tablet ; la contraseña, el usuario = a senha, o usuário ; el navegador, el buscador = o navegador, o buscador ; el enlace, pinchar = o link, clicar ; subir, colgar = enviar, publicar ; descargar, bajar = baixar ; la arroba, el guion bajo = o @, o _
+P: contraseña = kon-tra-SÊ-nha ; enlace = en-LÁ-the ; ordenador = or-de-na-DÔR ; arroba = a-RRÔ-ba
+X: He olvidado la contraseña del correo. | Pincha en el enlace para descargarlo. | Voy a subir las fotos esta noche. | Mi portátil no se conecta al wifi.
+Y: Esqueci a senha do e-mail. | Clique no link para baixá-lo. | Vou enviar as fotos hoje à noite. | Meu notebook não se conecta ao wi-fi.
+L: He olvidado mi ___. [senha] = contraseña | Contraseña = senha. | Esqueci minha senha.
+M: Como se diz «clicar no link» na Espanha? {Pinchar en el enlace*/Clicar en la línea/Tirar del enlace} | Pinchar ou hacer clic en el enlace.
+E: Mi computador es nuevo, vivo en Madrid. => Mi ordenador es nuevo, vivo en Madrid. | Na Espanha se diz ordenador. Computador ou computadora é da América. | Meu computador é novo, moro em Madri.
+T: Vou baixar o arquivo. => Voy a descargar el archivo. / Voy a bajar el archivo. / Voy a bajarme el archivo. | Descargar ou bajar = baixar.
+F: Dite o seu e-mail em espanhol usando arroba, punto, guion e guion bajo.
 
-# 87
-C: No espelho da academia, o personal trainer distribui coisas: «Le doy el agua», «Les doy las toallas». Os pronomes le e les mostram a quem se dá: a ele, a ela, a usted, a eles. Quando o objeto aparece junto, le vira se: «Se lo doy».
-A: Le = a ele, a ela, a usted ; Les = a eles, a ustedes ; Le + lo vira se lo
-R: le = a ele, a ela, a você (formal) ; les = a eles, a elas, a vocês (formal) ; me, te, nos, os = a mim, a ti, a nós, a vós ; le e les ficam antes do verbo conjugado (le doy) ; se lo, se la = le ou les + lo ou la (se lo doy)
-P: le doy = le DÓI ; les envío = les en-BÍ-o ; se lo doy = se lo DÓI ; os digo = os DÍ-go
-X: Le doy el agua al entrenador. | Les enviamos la receta a los pacientes. | A mi hermana le gusta nadar. | Te explico el ejercicio ahora.
-Y: Dou a água ao treinador. | Enviamos a receita aos pacientes. | Minha irmã gosta de nadar. | Explico o exercício a você agora.
-L: ___ doy el agua al entrenador. [a ele] = Le | Le = a ele. | Dou a água ao treinador.
-M: Qual pronome indica «a eles»? {Les*/Le/Los} | Les = a eles, a elas.
-E: Le doy las toallas a los clientes. => Les doy las toallas a los clientes. | Clientes é plural: les. | Dou as toalhas aos clientes.
-T: Eu dou a água a ele. => Le doy el agua. | Le = a ele.
-F: Escreva cinco frases com le ou les e diga a quem cada coisa é dada.
+// Aula 107: Vocabulario diferente España y América I
+# 134
+C: Na maca do consultório, dois pacientes falam a mesma língua e pedem coisas diferentes. O de Madri pede um «zumo» e diz «date prisa»; o da Cidade do México pede um «jugo» e diz «apúrate». Quando o espanhol diz que vai «coger el autobús», o outro cai na risada.
+A: Zumo e jugo = suco ; Darse prisa e apurarse = apressar-se ; Coger el autobús = pegar o ônibus, só na Espanha
+R: zumo (Esp.) = jugo (Am.), suco ; darse prisa (Esp.) = apurarse (Am.) ; tirar, echar (Esp.) = botar (Am.) ; levantarse (Esp.) = pararse (Am.) ; coger (Esp.) = tomar, agarrar (Am.) ; camarero (Esp.) = mesero, mozo (Am.) ; fontanero (Esp.) = plomero (Am.) ; móvil, coche, ordenador (Esp.) = celular, carro ou auto, computadora (Am.)
+P: zumo = THÚ-mo ; prisa = PRÍ-sa ; coger = ko-RRÉR ; camarero = ka-ma-RÊ-ro
+X: ¿Me pone un zumo de naranja, por favor? | Date prisa, llegamos tarde. | Voy a coger el autobús de las ocho. | El camarero trajo una tortilla de patatas.
+Y: Você me vê um suco de laranja, por favor? | Ande logo, estamos atrasados. | Vou pegar o ônibus das oito. | O garçom trouxe uma tortilha de batatas.
+L: En España, el suco se llama ___. [suco] = zumo | Zumo na Espanha, jugo na América. | Na Espanha, o suco se chama zumo.
+M: Um espanhol diz «date prisa». O que ele quer? {Que você se apresse*/Que você o prenda/Que você descanse} | Darse prisa = apressar-se.
+E: En Madrid pedí un jugo al mesero. => En Madrid pedí un zumo al camarero. | Na Espanha: zumo e camarero. | Em Madri pedi um suco ao garçom.
+T: Vou pegar o ônibus. => Voy a coger el autobús. | Na Espanha, coger é normal; na América, prefira tomar.
+F: Escreva cinco palavras da Espanha ao lado das suas versões da América e leia os pares em voz alta.
 
-# 88
-C: Na janela do spa, duas mãos entregam coisas: uma entrega «me lo das» (você me dá isso), a outra responde «te lo doy». Quando duas partículas de pronome aparecem, o pronome do OBJETO INDIRETO vem primeiro (me, te, se), e o do DIRETO depois (lo, la, los, las): «Me lo das». Com le ou les + lo vira «se lo».
-A: Primeiro quem recebe = me, te, se ; Depois a coisa = lo, la, los, las ; Le + lo = se lo
-R: ordem = pronome indireto + pronome direto (me lo das) ; me lo, te lo, se lo = me o, te o, lhe o ; nos lo, os lo, se lo = nos o, vos o, lhes o ; le ou les + lo = se lo (nunca le lo) ; no imperativo e no infinitivo os pronomes se juntam ao verbo (dámelo, dímelo)
-P: me lo das = me lo DAS ; se lo digo = se lo DÍ-go ; dámelo = DÁ-me-lo ; dímelo = DÍ-me-lo
-X: ¿Me das la toalla? Sí, te la doy. | Se lo digo mañana al médico. | Dímelo ahora, por favor. | Nos lo envían por correo electrónico.
-Y: Você me dá a toalha? Sim, eu a dou a você. | Eu o digo amanhã ao médico. | Diga-me isso agora, por favor. | Eles nos enviam isso por e-mail.
-L: Se ___ digo mañana al médico. [o] = lo | Se lo = lhe o. | Digo-lhe isso amanhã ao médico.
-M: Como se diz «dá-me isso»? {Dámelo*/Dálome/Medalo} | No imperativo os pronomes grudam: dámelo.
-E: Le lo digo mañana. => Se lo digo mañana. | Le + lo vira se lo. | Digo-lhe isso amanhã.
-T: Eu te dou isso amanhã. => Te lo doy mañana. | Te lo: te + lo.
-F: Escreva cinco frases com dois pronomes (me lo, te la, se lo, nos las), cada uma sobre algo que você dá.
+// Aula 108: Oraciones condicionales con 'si'
+# 103
+C: Na mesa do médico, duas balanças pesam possibilidades. A da esquerda: «Si tengo tiempo, voy al gimnasio» (condição real, indicativo). A da direita: «Si tuviera tiempo, iría al gimnasio» (hipótese, imperfecto de subjuntivo + condicional). A palavra si sempre chama o verbo certo.
+A: Si + presente = condição real ; Si + imperfecto de subjuntivo = hipótese ; Nunca si + condicional
+R: si + presente de indicativo + presente ou futuro = condição real (si llueve, me quedo) ; si + imperfecto de subjuntivo + condicional = hipótese presente (si tuviera, iría) ; si + pluscuamperfecto de subjuntivo + condicional composto = passado irreal (si hubiera sabido, habría ido) ; nunca si + condicional (erro comum)
+P: tuviera = tu-BIÊ-ra ; iría = i-RÍ-a ; hubiera = u-BIÊ-ra ; habría = a-BRÍ-a
+X: Si tengo tiempo, voy al banco. | Si tuviera tiempo, iría al banco ahora. | Si llueve, me quedo en casa. | Si hubiera sabido, habría venido antes.
+Y: Se eu tiver tempo, vou ao banco. | Se eu tivesse tempo, iria ao banco agora. | Se chover, fico em casa. | Se eu soubesse, teria vindo antes.
+L: Si ___ tiempo, iría al banco. [tivesse] = tuviera | Imperfecto de subjuntivo: tuviera. | Se eu tivesse tempo, iria ao banco.
+M: Qual é correta? {Si tuviera dinero, compraría*/Si tendría dinero, compraría/Si tendría dinero, compro} | Si nunca é seguido de condicional.
+E: Si tendría tiempo, iría al banco. => Si tuviera tiempo, iría al banco. | Depois de si, imperfecto de subjuntivo, não condicional. | Se eu tivesse tempo, iria ao banco.
+T: Se chover, fico em casa. => Si llueve, me quedo en casa. | Condição real: indicativo.
+F: Escreva três condições reais e três hipóteses sobre seu dinheiro ou seu tempo.
 
-# 89
-C: Na mesa do médico, um chaveiro com formas longas descansa depois do substantivo: mío, tuyo, suyo, nuestro, vuestro, suyo. Diferente de mi e tu, que vêm antes, estes vêm depois ou no lugar do substantivo: «un amigo mío», «el libro es mío», «¿es tuyo?». Eles concordam com a coisa possuída.
-A: Mío, tuyo, suyo = depois do substantivo ; Nuestro, vuestro = também no lugar do substantivo ; Concordam com a coisa = mía, mías, tuyos
-R: mío, tuyo, suyo = meu, teu, seu (depois do substantivo ou no lugar dele) ; nuestro, vuestro = nosso, vosso ; concordam com a coisa: mío, mía, míos, mías ; el mío, la tuya, los suyos = o meu, a tua, os dele (com artigo, no lugar do substantivo) ; un amigo mío = um amigo meu
-P: mío = MÍ-o ; tuya = TÚ-ya ; suyos = SÚ-yos ; vuestras = BUÊS-tras
-X: Este abrigo es mío, no tuyo. | Un amigo mío es médico. | ¿Estas pastillas son tuyas? | Nuestra casa es más grande que la vuestra.
-Y: Este casaco é meu, não seu. | Um amigo meu é médico. | Estes comprimidos são seus? | Nossa casa é maior que a de vocês.
-L: Este abrigo es ___, no tuyo. [meu] = mío | Mío concorda com abrigo: masculino singular. | Este casaco é meu, não seu.
-M: Qual frase está correta? {Un amigo mío*/Un mi amigo/Un amigo de mí} | Depois do substantivo se usa mío: un amigo mío.
-E: Este abrigo es mi. => Este abrigo es mío. | Sozinho depois de ser se usa a forma longa: mío. | Este casaco é meu.
-T: Aquele casaco é meu. => Ese abrigo es mío. / Aquel abrigo es mío. | Mío = meu, forma longa.
-F: Escreva cinco frases com formas longas (mío, tuya, suyos, nuestro, vuestras) sobre coisas que estão perto de você.
+// Aula 109: Subjuntivo en lugar, modo y causa
+# 108
+C: No espelho da academia, três botões regulam o subjuntivo: «lugar» (donde), «modo» (como) e «causa» (porque). «Busco un lugar donde pueda trabajar» (lugar indefinido); «hazlo como quieras» (modo livre); «no vine porque estuviera cansado» (causa negada). O subjuntivo aparece quando o lugar, o modo ou a causa é incerto.
+A: Donde + subjuntivo = lugar incerto ; Como + subjuntivo = modo livre ; No porque = causa negada
+R: donde + subjuntivo = lugar desconhecido (busco un sitio donde pueda) ; donde + indicativo = lugar conhecido (vivo donde trabajo) ; como + subjuntivo = modo livre (hazlo como quieras) ; no porque + subjuntivo = causa negada ; aunque + subjuntivo = ainda que
+P: donde = DÔN-de ; como = KÔ-mo ; quieras = KIÊ-ras ; aunque = AUN-ke
+X: Busco un lugar donde pueda trabajar. | Hazlo como quieras. | No vine porque estuviera cansado. | Aunque llueva, iremos al auditorio.
+Y: Procuro um lugar onde eu possa trabalhar. | Faça como quiser. | Não vim porque estivesse cansado. | Ainda que chova, iremos ao auditório.
+L: Busco un lugar donde ___ trabajar. [eu possa] = pueda | Lugar incerto pede subjuntivo. | Procuro um lugar onde eu possa trabalhar.
+M: Qual frase tem lugar conhecido? {Vivo donde trabajo*/Busco donde trabaje/No hay donde trabaje} | Lugar conhecido: indicativo.
+E: Hazlo como quieres. => Hazlo como quieras. | Modo livre: subjuntivo. | Faça como quiser.
+T: Ainda que chova, iremos. => Aunque llueva, iremos. | Aunque + subjuntivo.
+F: Escreva cinco frases com donde, como ou aunque, escolhendo indicativo ou subjuntivo.
 
-# 90
-C: No espelho da academia, uma seta mostra «para» (destino, prazo, finalidade) e outra mostra «por» (causa, meio, troca, trajeto, duração). Quem treina «para» ficar forte; quem sai «por» razão de saúde. Quem paga «por» dez euros; quem chega «para» as nove. O espelho mostra dois caminhos e um só sentido por vez.
-A: Para = destino, prazo, finalidade ; Por = causa, meio, troca, trajeto ; Dois caminhos = para onde, por quê
-R: para = destino (voy para Madrid) ; para = finalidade (estudio para aprender) ; para = prazo (para mañana) ; por = causa (lo hago por ti) ; por = meio (por teléfono) ; por = troca (pago diez euros por la clase) ; por = trajeto (paso por el parque)
-P: para = PÁ-ra ; por = POR ; por qué = por KÊ ; para qué = PÁ-ra KÊ
-X: Estudio español para viajar a Madrid. | Pago veinte euros por la clase de yoga. | Paso por el parque todos los días. | Esta receta es para mañana.
-Y: Estudo espanhol para viajar a Madri. | Pago vinte euros pela aula de yoga. | Passo pelo parque todos os dias. | Esta receita é para amanhã.
-L: Estudio español ___ viajar a Madrid. [para] = para | Para + infinitivo = finalidade. | Estudo espanhol para viajar a Madri.
-M: Qual preposição indica troca de dinheiro? {Por*/Para/A} | Pago diez euros por la clase.
-E: Pago veinte euros para la clase. => Pago veinte euros por la clase. | Troca ou preço usa por. | Pago vinte euros pela aula.
-T: Eu estudo para aprender. => Estudio para aprender. | Para + infinitivo = finalidade.
-F: Escreva três frases com para e três com por sobre sua rotina, mostrando a diferença.
+// Aula 110: Estilo indirecto en pasado
+# 110
+C: Na janela do spa, um gravador reproduz perguntas: «¿Quién viene?» vira «Preguntó quién venía». Para perguntas sim/não, usa-se si: «¿Vienes?» vira «Preguntó si venía». Para pedidos, o imperativo vira subjuntivo: «Ven» vira «Me pidió que viniera».
+A: Perguntas = quién, qué, dónde ; Sim/não = si ; Pedidos = que + subjuntivo
+R: pergunta com palavra interrogativa = preguntó + pergunta sem sinal (preguntó dónde vivía) ; pergunta sim/não = preguntó si + verbo (preguntó si venía) ; pedido = pidió que + subjuntivo (pidió que viniera) ; ordem = ordenó que + subjuntivo ; sem sinais de interrogação no discurso indireto
+P: preguntó = pre-gun-TÓ ; pidió = pi-DIÓ ; viniera = bi-NIÊ-ra ; ordenó = or-de-NÓ
+X: Preguntó dónde vivía. | Preguntó si venía a la rueda de prensa. | Me pidió que viniera temprano. | Nos ordenó que guardáramos silencio.
+Y: Perguntou onde eu morava. | Perguntou se eu vinha à coletiva de imprensa. | Pediu-me que eu viesse cedo. | Ordenou-nos que guardássemos silêncio.
+L: Preguntó ___ venía a la rueda de prensa. [se] = si | Pergunta sim/não usa si. | Perguntou se eu vinha à coletiva.
+M: Como se transforma «Ven aquí»? {Me pidió que viniera*/Me pidió que vienes/Me pidió viene} | Pedido: subjuntivo.
+E: Preguntó dónde vives. => Preguntó dónde vivía. | Discurso indireto no passado: imperfecto. | Perguntou onde eu morava.
+T: Pediu que eu fosse. => Me pidió que fuera. | Fuera = imperfecto de ir.
+F: Pegue três perguntas e três pedidos seus e passe-os ao discurso indireto.

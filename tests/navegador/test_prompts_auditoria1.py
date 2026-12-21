@@ -67,13 +67,13 @@ def sem_previa_com_aviso(p):
 def test_importar_progresso_descarta_a_previa_e_exige_gerar_de_novo(pagina):
     pg, p = abrir_prompts(pagina, estado=COM_ERROS)
     velho = gerar(p)
-    assert '### Aula 2' in velho
+    assert '### Aula 4' in velho
     importar(p, OUTRO)
     assert previa_interna(p) in (None, SEM_LEITURA), 'o descarte explícito acontece logo depois da troca confirmada'
     ir(p, 'prompts', '#pr-form')
     sem_previa_com_aviso(p)
     novo = gerar(p)
-    assert novo != velho and '### Aula 5' in novo and '2 erro(s)' in novo and '### Aula 2' not in novo.split('Estratégia')[0].replace('### Aula 5', '')
+    assert novo != velho and '### Aula 6' in novo and '2 erro(s)' in novo and '### Aula 4' not in novo.split('Estratégia')[0].replace('### Aula 6', '')
 
 
 def test_restaurar_a_copia_anterior_descarta_a_previa(pagina):
@@ -85,7 +85,7 @@ def test_restaurar_a_copia_anterior_descarta_a_previa(pagina):
     assert previa_interna(p) in (None, SEM_LEITURA)
     ir(p, 'prompts', '#pr-form')
     sem_previa_com_aviso(p)
-    assert '### Aula 5' in gerar(p) and gerar(p) != velho
+    assert '### Aula 6' in gerar(p) and gerar(p) != velho
 
 
 def test_apagar_o_progresso_descarta_a_previa(pagina):
@@ -111,7 +111,7 @@ def test_progresso_adotado_de_outra_aba_descarta_a_previa(pagina):
     sem_previa_com_aviso(a)
     assert previa_interna(a) in (None, SEM_LEITURA)
     novo = gerar(a)
-    assert novo != velho and '### Aula 5' in novo
+    assert novo != velho and '### Aula 6' in novo
 
 
 def test_aba_digitando_nao_e_redesenhada_mas_a_previa_velha_sai_da_tela(pagina):

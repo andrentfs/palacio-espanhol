@@ -9,7 +9,7 @@ import json
 
 import pytest
 
-from conftest import falha_gravacao
+from conftest import NUM, falha_gravacao
 from test_revisao import ITENS, TEXTO_V1, V1, MANHA, responder, questao_atual, proxima
 from test_auditoria import aula_pronta_para_concluir, concluir, esperar
 
@@ -48,7 +48,7 @@ def test_B1_alteracao_confirmada_nao_e_perdida_por_aba_atrasada(pagina):
     b.evaluate(CONGELAR_LEITURA)
     concluir(a, pg.base, 3)                 # A confirma a conclusão da aula 3
     esperar(a)
-    b.goto(f'{pg.base}/#aula-4')            # B parte da mesma revisão e tenta gravar a aula 4
+    b.goto(f'{pg.base}/#aula-{NUM[4]}')            # B parte da mesma revisão e tenta gravar a aula 4
     b.wait_for_selector('[data-act=step][data-n="4"]')
     b.click('[data-act=step][data-n="4"]')
     b.click('[data-act=done]')
@@ -171,7 +171,7 @@ def test_B3_sem_indexeddb_avisa_e_nao_usa_persistencia_insegura(pagina):
     texto = p.inner_text('#aviso')
     assert 'não permite salvar' in texto, texto
     antes = pg.chaves()
-    p.goto(pg.base + '/#aula-4')
+    p.goto(pg.base + f'/#aula-{NUM[4]}')
     p.wait_for_selector('[data-act=step]')
     p.reload()
     p.wait_for_selector('[data-act=step]')

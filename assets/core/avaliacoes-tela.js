@@ -6,6 +6,7 @@
   if (typeof module === 'object' && module.exports) module.exports = m;
   else (raiz.Palacio = raiz.Palacio || {})[nome] = m;
 })(typeof globalThis !== 'undefined' ? globalThis : this, 'avaliacoesTela', function (raiz) {
+  const num = id => { const f = globalThis.Palacio && globalThis.Palacio.numAula; return f ? f(id) : id; };   // número exibido da aula
   const dep = n => (typeof module === 'object' && module.exports) ? require(`./${n}.js`) : raiz.Palacio[n];
   const sessao = dep('sessao');
   const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -20,14 +21,14 @@
     limite: { cls: 'erro', txt: 'Limite de avaliações guardadas atingido (quantidade ou tamanho total). Exclua alguma do histórico para importar esta.' },
   };
   const data = iso => { const d = new Date(iso); return isNaN(d) ? '—' : d.toLocaleString('pt-BR', { dateStyle: 'short', timeStyle: 'short' }); };
-  const aulasTxt = (ids, titulos) => arr(ids).map(a => `${a}${titulos && titulos.get(a) ? ` (${titulos.get(a)})` : ''}`).join(', ');
+  const aulasTxt = (ids, titulos) => arr(ids).map(a => `${num(a)}${titulos && titulos.get(a) ? ` (${titulos.get(a)})` : ''}`).join(', ');
   const arr = x => Array.isArray(x) ? x : [];            // nada daqui presume a forma do registro: defesa em profundidade além da validação
   const lista = itens => itens.length ? `<ul class="plist">${itens.map(x => `<li>${x}</li>`).join('')}</ul>` : '';
 
   function exerciciosV2(exercicios) {
     const campo = (nome, valor) => valor ? `<dt>${nome}</dt><dd>${esc(valor)}</dd>` : '';
     return `<h4>Exercícios avaliados pela IA</h4><ol class="av-exercicios">${exercicios.map(e =>
-      `<li><div><strong>Exercício ${esc(e.ordem)} · Aula ${esc(e.aula)}</strong> · ${esc(RESULTADO[e.resultado])}</div>
+      `<li><div><strong>Exercício ${esc(e.ordem)} · Aula ${esc(num(e.aula))}</strong> · ${esc(RESULTADO[e.resultado])}</div>
       <dl>${campo('Atividade', e.tipo)}${campo('Enunciado', e.enunciado)}${campo('Sua resposta', e.resposta)}
       ${campo('Resposta sugerida', e.esperada)}${campo('O que você acertou', e.acertoParcial)}
       ${campo('Explicação', e.explicacao)}${campo('Habilidade', e.habilidade)}${campo('Tipo de erro', e.tipoErro)}
@@ -41,7 +42,7 @@
       const grupos = new Set(raiz.Palacio.aprendizagem.classificarErro(e).map(h => h.grupo));
       return `<small class="av-categoria">${grupos.size ? 'Sugestão · ' + esc([...grupos].join(', ')) : 'Sem classificação'}</small>`;
     }
-    const linhas = d.versao === 2 ? '' : arr(d.exercicios).map(e => `<tr><td>${esc(e.ordem)}</td><td>${esc(e.aula)}</td><td>${esc(RESULTADO[e.resultado] || e.resultado)}${categorias(e)}</td><td>${esc(e.tipo || '—')}</td><td>${esc(e.resposta || '—')}</td><td>${esc(e.evidencia || '—')}</td></tr>`).join('');
+    const linhas = d.versao === 2 ? '' : arr(d.exercicios).map(e => `<tr><td>${esc(e.ordem)}</td><td>${esc(num(e.aula))}</td><td>${esc(RESULTADO[e.resultado] || e.resultado)}${categorias(e)}</td><td>${esc(e.tipo || '—')}</td><td>${esc(e.resposta || '—')}</td><td>${esc(e.evidencia || '—')}</td></tr>`).join('');
     return `<dl class="av-dl">
         <dt>Modalidade</dt><dd>${esc(NOME_MOD[d.modalidade] || d.modalidade)}</dd>
         <dt>Situação declarada</dt><dd>${esc(ESTADO[d.estado] || d.estado)}${d.motivoInterrupcao ? ` — ${esc(d.motivoInterrupcao)}` : ''}</dd>
@@ -53,8 +54,8 @@
       </dl>
       ${arr(d.exercicios).length ? d.versao === 2 ? exerciciosV2(d.exercicios) : `<div class="av-scroll" tabindex="0" role="region" aria-label="Exercícios desta sessão"><table class="av-tab"><caption class="sr-only">Exercícios informados pela IA</caption>
         <thead><tr><th scope="col">Nº</th><th scope="col">Aula</th><th scope="col">Resultado</th><th scope="col">Tipo</th><th scope="col">Resposta</th><th scope="col">Evidência</th></tr></thead><tbody>${linhas}</tbody></table></div>` : '<p class="muted small">Nenhum exercício informado.</p>'}
-      ${arr(d.dificuldades).length ? `<h4>Dificuldades observadas (relato da IA)</h4>${lista(arr(d.dificuldades).map(x => `Aula ${esc(x.aula)}${x.questao ? ` · ${esc(x.questao)}` : ''}: ${esc(x.descricao)}`))}` : ''}
-      ${arr(d.recuperacoes).length ? `<h4>Recuperações observadas (relato da IA)</h4>${lista(arr(d.recuperacoes).map(x => `Aula ${esc(x.aula)}${x.questao ? ` · ${esc(x.questao)}` : ''}: ${esc(x.descricao)}`))}<p class="muted small">Recuperação não é domínio.</p>` : ''}
+      ${arr(d.dificuldades).length ? `<h4>Dificuldades observadas (relato da IA)</h4>${lista(arr(d.dificuldades).map(x => `Aula ${esc(num(x.aula))}${x.questao ? ` · ${esc(x.questao)}` : ''}: ${esc(x.descricao)}`))}` : ''}
+      ${arr(d.recuperacoes).length ? `<h4>Recuperações observadas (relato da IA)</h4>${lista(arr(d.recuperacoes).map(x => `Aula ${esc(num(x.aula))}${x.questao ? ` · ${esc(x.questao)}` : ''}: ${esc(x.descricao)}`))}<p class="muted small">Recuperação não é domínio.</p>` : ''}
       ${d.resumo ? `<h4>Resumo pedagógico (texto da IA)</h4><p class="av-texto">${esc(d.resumo)}</p>` : ''}
       ${arr(d.recomendacoes).length ? `<h4>Recomendações da IA</h4>${lista(arr(d.recomendacoes).map(esc))}<p class="muted small">São sugestões de um texto externo: o app não as trata como fatos observados.</p>` : ''}`;
   }

@@ -1,177 +1,205 @@
-// Ambiente 8 — Auditório, Imprensa e Entrevistas
-// Aulas 106 a 123 (dias 22 a 25). Espanhol da Espanha. Sem pausas no vídeo (Q) por enquanto.
+// Ambiente 8 — Auditório, Imprensa e Entrevistas. Aulas 131 a 148. Espanhol da Espanha.
+// O número depois de # é o id permanente da aula (conteudo/ids-aulas.tsv), não a posição no curso.
 
-# 106
-C: No palco do auditório, um microfone com duas cordas: uma puxa o presente de subjuntivo (hable) e outra o imperfecto (hablara, hablase). O imperfecto de subjuntivo nasce da 3ª pessoa do plural do indefinido: hablaron → hablara; comieron → comiera. Ele aparece depois de «si» irreal e de «quería que».
-A: Hablaron → hablara = raiz ; -ra ou -se = duas formas ; Quería que + imperfecto de subjuntivo
-R: raiz = 3ª plural do indefinido - ron (hablaron → habla-) ; terminações = -ra, -ras, -ra, -ramos, -rais, -ran (ou -se, -ses, -se, -semos, -seis, -sen) ; hablara, comiera, viviera ; irregulares seguem o indefinido (tuvieron → tuviera, fueron → fuera) ; usos = si irreal, quería que, ojalá + passado
-P: hablara = a-BLÁ-ra ; tuviera = tu-BIÊ-ra ; fuera = FUÊ-ra ; quisiera = ki-SIÊ-ra
-X: Quería que hablara con el director. | Si tuviera tiempo, iría al auditorio. | Ojalá fuera más fácil. | Me pidió que viniera temprano.
-Y: Eu queria que ele falasse com o diretor. | Se eu tivesse tempo, iria ao auditório. | Tomara que fosse mais fácil. | Pediu-me que eu viesse cedo.
-L: Quería que ___ con el director. [falasse] = hablara | Hablar no imperfecto de subjuntivo: hablara. | Eu queria que ele falasse com o diretor.
-M: Qual é a base do imperfecto de subjuntivo? {A 3ª pessoa do plural do indefinido*/A 1ª pessoa do presente/O infinitivo} | Hablaron → hablara.
-E: Quería que habla con el director. => Quería que hablara con el director. | Depois de quería que vem o imperfecto de subjuntivo. | Eu queria que ele falasse com o diretor.
-T: Se eu tivesse tempo. => Si tuviera tiempo. | Si tuviera.
-F: Conjugue, em voz alta, os imperfectos de subjuntivo de ser, tener e hablar.
+// Aula 131: 10 estructuras que SIEMPRE llevan subjuntivo
+# 149
+C: Na porta do auditório, um porteiro só abre para quem traz uma destas senhas: para que, antes de que, sin que, a menos que, con tal de que, en caso de que. Quem fala a senha entra direto no salão do subjuntivo. Quem diz «para que puedo» fica do lado de fora; «para que pueda» entra.
+A: Senhas na porta = expressões que sempre pedem subjuntivo ; Para que = finalidade ; Con tal de que, a menos que = condição
+R: para que = para que (te lo explico para que lo entiendas) ; antes de que = antes que (antes de que llegue) ; sin que = sem que ; a menos que, a no ser que = a não ser que ; con tal de que, siempre que = desde que ; en caso de que = caso ; mesma pessoa = infinitivo (para entender, sin decir nada)
+P: para que = PA-ra ke ; antes de que = ÁN-tes de ke ; entiendas = en-TIÊN-das ; llegue = LHÊ-gue
+X: Te lo explico para que lo entiendas. | Llámame en caso de que necesites ayuda. | Salió sin que nadie lo viera. | Vámonos antes de que empiece a llover.
+Y: Eu explico para que você entenda. | Me ligue caso precise de ajuda. | Ele saiu sem que ninguém o visse. | Vamos embora antes que comece a chover.
+L: Te lo repito para que lo ___ bien. [entenda, você] = entiendas | Para que + subjuntivo: entender → entiendas. | Repito para que você entenda bem.
+M: Qual frase está certa? {Llama en caso de que haya problemas*/Llama en caso de que hay problemas/Llama en caso de que habrá problemas} | En caso de que sempre pede subjuntivo.
+E: Te lo repito para que lo entiendes. => Te lo repito para que lo entiendas. | Para que nunca vai com indicativo. | Repito para que você entenda.
+T: Vou, a menos que chova. => Voy, a menos que llueva. / Iré a menos que llueva. / Voy a menos que llueva. / Voy a ir a menos que llueva. | A menos que + subjuntivo.
+F: Escreva quatro frases sobre o seu trabalho com para que, antes de que, sin que e en caso de que.
 
-# 107
-C: No fundo do auditório, um relógio tem dois mostradores: cuando (quando) e cuando + subjuntivo. Se o evento já aconteceu ou acontece sempre, use indicativo (cuando llego, hablo). Se o evento ainda vai acontecer, use subjuntivo (cuando llegue, hablaré). O mesmo vale para en cuanto, hasta que, tan pronto como, después de que.
-A: Já aconteceu ou é hábito = indicativo ; Ainda vai acontecer = subjuntivo ; Hasta que, en cuanto = mesma regra
-R: conjunções de tempo (cuando, en cuanto, hasta que, tan pronto como, después de que) ; passado ou hábito = indicativo ; futuro = subjuntivo ; antes de que = sempre subjuntivo ; cuando llegue, te llamaré ; cuando llego, te llamo
-P: cuando = KUÁN-do ; en cuanto = en KUÁN-to ; hasta que = ÁS-ta ke ; antes de que = AN-tes de ke
-X: Cuando llegue, te llamaré. | Cuando llego al auditorio, siempre saludo. | Espera aquí hasta que termine la charla. | Antes de que empiece, apaga el móvil.
-Y: Quando eu chegar, ligo para você. | Quando chego ao auditório, sempre cumprimento. | Espere aqui até que a palestra termine. | Antes que comece, desligue o celular.
-L: Cuando ___, te llamaré. [chegar] = llegue | Futuro com cuando pede subjuntivo. | Quando eu chegar, ligo para você.
-M: Qual frase usa corretamente «hasta que» no futuro? {Espera hasta que termine*/Espera hasta que termina/Espera hasta que terminará} | Futuro: subjuntivo.
-E: Cuando llego mañana, te llamo. => Cuando llegue mañana, te llamo. | Futuro: subjuntivo. | Quando eu chegar amanhã, ligo.
-T: Antes que ele comece. => Antes de que empiece. | Antes de que sempre pede subjuntivo.
-F: Escreva três frases com cuando sobre hábito e três sobre futuro.
+// Aula 132: Opinando con subjuntivo e imperfecto (C1)
+# 150
+C: Na poltrona da plateia, alguém levanta a mão para opinar. Se diz «creo que», mostra um cartão firme: indicativo. Se diz «no creo que», o cartão balança: subjuntivo. E quando fala do que achava antes, «no pensaba que fuera tan difícil», o cartão vira do avesso e mostra o imperfecto.
+A: Cartão firme = creo que + indicativo ; Cartão que balança = no creo que + subjuntivo ; Cartão do avesso = no pensaba que + imperfecto de subjuntivo
+R: opinião afirmativa = creo que, pienso que, me parece que + indicativo ; opinião negativa = no creo que, no pienso que, no me parece que + subjuntivo ; no passado = no creía que, no pensaba que + imperfecto de subjuntivo ; avaliação = me parece bien que, es lógico que + subjuntivo ; avaliação no passado ou condicional = me pareció raro que viniera, sería mejor que esperáramos
+P: creo = KRÊ-o ; pensaba = pen-SÁ-ba ; parece = pa-RÊ-the ; fuera = FUÊ-ra
+X: Creo que es una buena idea. | No creo que sea una buena idea. | No pensaba que fuera tan difícil. | Me pareció raro que no viniera nadie.
+Y: Acho que é uma boa ideia. | Não acho que seja uma boa ideia. | Eu não pensava que fosse tão difícil. | Achei estranho que ninguém viesse.
+L: No creo que ___ razón. [ele tenha] = tenga | No creo que + subjuntivo. Tener razón = ter razão. | Não acho que ele tenha razão.
+M: «No pensaba que ___ tan caro.» {fuera*/es/sea} | Verbo principal no passado: imperfecto de subjuntivo.
+E: No creo que es verdad. => No creo que sea verdad. | A negação da opinião pede subjuntivo. | Não acho que seja verdade.
+T: Acho que ele tem razão. => Creo que tiene razón. / Creo que él tiene razón. / Pienso que tiene razón. | Opinião afirmativa: indicativo.
+F: Dê sua opinião sobre um tema do trabalho com creo que, no creo que e no pensaba que.
 
-# 108
-C: Na cabine de som, três botões regulam o subjuntivo: «lugar» (donde), «modo» (como) e «causa» (porque). «Busco un lugar donde pueda trabajar» (lugar indefinido); «hazlo como quieras» (modo livre); «no vine porque estuviera cansado» (causa negada). O subjuntivo aparece quando o lugar, o modo ou a causa é incerto.
-A: Donde + subjuntivo = lugar incerto ; Como + subjuntivo = modo livre ; No porque = causa negada
-R: donde + subjuntivo = lugar desconhecido (busco un sitio donde pueda) ; donde + indicativo = lugar conhecido (vivo donde trabajo) ; como + subjuntivo = modo livre (hazlo como quieras) ; no porque + subjuntivo = causa negada ; aunque + subjuntivo = ainda que
-P: donde = DÔN-de ; como = KÔ-mo ; quieras = KIÊ-ras ; aunque = AUN-ke
-X: Busco un lugar donde pueda trabajar. | Hazlo como quieras. | No vine porque estuviera cansado. | Aunque llueva, iremos al auditorio.
-Y: Procuro um lugar onde eu possa trabalhar. | Faça como quiser. | Não vim porque estivesse cansado. | Ainda que chova, iremos ao auditório.
-L: Busco un lugar donde ___ trabajar. [eu possa] = pueda | Lugar incerto pede subjuntivo. | Procuro um lugar onde eu possa trabalhar.
-M: Qual frase tem lugar conhecido? {Vivo donde trabajo*/Busco donde trabaje/No hay donde trabaje} | Lugar conhecido: indicativo.
-E: Hazlo como quieres. => Hazlo como quieras. | Modo livre: subjuntivo. | Faça como quiser.
-T: Ainda que chova, iremos. => Aunque llueva, iremos. | Aunque + subjuntivo.
-F: Escreva cinco frases com donde, como ou aunque, escolhendo indicativo ou subjuntivo.
+// Aula 133: Subjuntivo en subordinadas concesivas
+# 151
+C: No púlpito do palestrante há um guarda-chuva com a palavra AUNQUE. Se ele aponta para a janela molhada, diz «aunque está lloviendo, salgo»: é um fato. Se aponta para a previsão de amanhã, diz «aunque llueva, saldré»: ninguém sabe ainda. Nos dois casos, ele sai.
+A: Janela molhada = aunque + indicativo, fato conhecido ; Previsão de amanhã = aunque + subjuntivo, incerto ; Ele sai mesmo assim = o obstáculo não impede
+R: aunque + indicativo = embora, fato que conheço (aunque estoy resfriado, trabajo) ; aunque + presente de subjuntivo = mesmo que, não sei ou não importa (aunque llueva, saldré) ; aunque + imperfecto de subjuntivo = mesmo que, improvável (aunque fuera rico, trabajaría) ; a pesar de que = apesar de que ; por mucho que + subjuntivo = por mais que
+P: aunque = A-UN-ke ; llueva = LHUÊ-ba ; saldré = sal-DRÊ ; a pesar de = a pe-SÁR de
+X: Aunque estoy resfriado, voy a trabajar. | Mañana saldré aunque llueva. | Aunque fuera rico, seguiría trabajando. | A pesar de que es tarde, no tengo sueño.
+Y: Embora esteja resfriado, vou trabalhar. | Amanhã vou sair mesmo que chova. | Mesmo que eu fosse rico, continuaria trabalhando. | Apesar de ser tarde, não tenho sono.
+L: Mañana saldré aunque ___. [chova] = llueva | Ainda não se sabe: aunque + subjuntivo. | Amanhã vou sair mesmo que chova.
+M: Você vê a chuva agora e sai. O que diz? {Salgo aunque está lloviendo*/Salgo aunque lloviera/Salgo aunque hubiera llovido} | Fato conhecido: aunque + indicativo.
+E: Aunque es rico algún día, trabajaré. => Aunque sea rico algún día, trabajaré. | Futuro incerto: aunque + subjuntivo. | Mesmo que eu seja rico um dia, vou trabalhar.
+T: Embora seja caro, eu gosto. => Aunque es caro, me gusta. / Aunque sea caro, me gusta. | Se o preço é um fato, es; se não importa, sea.
+F: Escreva três frases com aunque: um fato, algo incerto de amanhã e algo improvável.
 
-# 109
-C: Na primeira fila, um repórter transforma frases em discurso indireto: «Dijo: Tengo hambre» vira «Dijo que tenía hambre». Em presente, só os pronomes mudam: «Dice que tiene hambre». No passado, os tempos recuam: presente → imperfecto, indefinido → pluscuamperfecto, futuro → condicional.
-A: Dice que + mesmo tempo ; Dijo que + tempo recuado ; Pronomes e lugares mudam
-R: dice que + presente (dice que tiene hambre) ; dijo que + tempo recuado ; presente → imperfecto (tiene → tenía) ; indefinido → pluscuamperfecto (comió → había comido) ; futuro → condicional (comerá → comería) ; imperativo → imperfecto de subjuntivo (come → comiera) ; aquí → allí, hoy → ese día
-P: dijo que = DÍ-rro ke ; tenía = te-NÍ-a ; había comido = a-BÍ-a ko-MÍ-do ; comería = ko-me-RÍ-a
-X: Dice que tiene hambre. | Dijo que tenía hambre. | Me contó que había comido en el auditorio. | Prometió que llamaría después.
-Y: Diz que está com fome. | Disse que estava com fome. | Contou-me que tinha comido no auditório. | Prometeu que ligaria depois.
-L: Dijo que ___ hambre. [tinha] = tenía | Presente → imperfecto. | Disse que estava com fome.
-M: Qual tempo substitui o futuro no discurso indireto passado? {Condicional*/Pretérito/Imperfecto} | Comerá → comería.
-E: Dijo que tiene hambre ayer. => Dijo que tenía hambre ayer. | Verbo de dizer no passado recua o tempo. | Disse que estava com fome ontem.
-T: Prometeu que ligaria. => Prometió que llamaría. | Llamará → llamaría.
-F: Transforme em voz alta cinco frases diretas em discurso indireto no presente e no passado.
+// Aula 134: Conjunciones polisémicas: de modo que (C1)
+# 152
+C: No telão de notícias, a mesma legenda «de modo que» aparece com duas setas. A seta para trás mostra o resultado: «Llovió mucho, de modo que se suspendió el partido». A seta para a frente mostra o objetivo: «Habla alto, de modo que todos te oigan». Resultado, indicativo; objetivo, subjuntivo.
+A: Seta para trás = resultado, indicativo (así que) ; Seta para a frente = objetivo, subjuntivo (para que) ; Mesma legenda = de modo que, de manera que
+R: de modo que + indicativo = de modo que, por isso (resultado) ; de modo que + subjuntivo = para que (objetivo) ; teste do resultado = troque por así que ; teste do objetivo = troque por para que ; de manera que, de forma que = funcionam igual
+P: de modo que = de MÔ-do ke ; así que = a-SÍ ke ; oigan = ÓI-gan ; manera = ma-NÊ-ra
+X: Llovió mucho, de modo que se suspendió el partido. | Habla alto, de modo que todos te oigan. | No tenía dinero, de modo que volvió andando. | Coloca la pantalla de modo que se vea bien.
+Y: Choveu muito, de modo que o jogo foi suspenso. | Fale alto, de modo que todos ouçam você. | Ele não tinha dinheiro, por isso voltou andando. | Coloque a tela de modo que se veja bem.
+L: Habla despacio, de modo que todos te ___. [entendam] = entiendan | Objetivo: subjuntivo, como em para que. | Fale devagar, de modo que todos entendam você.
+M: Em «Estaba cansado, de modo que se fue», «de modo que» equivale a... {así que*/para que/aunque} | É resultado: indicativo.
+E: Estaba lloviendo, de modo que nos quedemos en casa. => Estaba lloviendo, de modo que nos quedamos en casa. | Resultado real: indicativo. | Estava chovendo, de modo que ficamos em casa.
+T: Ela estava doente, de modo que não veio. => Estaba enferma, de modo que no vino. / Ella estaba enferma, de modo que no vino. / Estaba enferma, así que no vino. | Resultado: indicativo.
+F: Escreva uma frase de resultado e uma de objetivo com de modo que e teste cada uma com así que e para que.
 
-# 110
-C: Na mesa de imprensa, um gravador reproduz perguntas: «¿Quién viene?» vira «Preguntó quién venía». Para perguntas sim/não, usa-se si: «¿Vienes?» vira «Preguntó si venía». Para pedidos, o imperativo vira subjuntivo: «Ven» vira «Me pidió que viniera».
-A: Perguntas = quién, qué, dónde ; Sim/não = si ; Pedidos = que + subjuntivo
-R: pergunta com palavra interrogativa = preguntó + pergunta sem sinal (preguntó dónde vivía) ; pergunta sim/não = preguntó si + verbo (preguntó si venía) ; pedido = pidió que + subjuntivo (pidió que viniera) ; ordem = ordenó que + subjuntivo ; sem sinais de interrogação no discurso indireto
-P: preguntó = pre-gun-TÓ ; pidió = pi-DIÓ ; viniera = bi-NIÊ-ra ; ordenó = or-de-NÓ
-X: Preguntó dónde vivía. | Preguntó si venía a la rueda de prensa. | Me pidió que viniera temprano. | Nos ordenó que guardáramos silencio.
-Y: Perguntou onde eu morava. | Perguntou se eu vinha à coletiva de imprensa. | Pediu-me que eu viesse cedo. | Ordenou-nos que guardássemos silêncio.
-L: Preguntó ___ venía a la rueda de prensa. [se] = si | Pergunta sim/não usa si. | Perguntou se eu vinha à coletiva.
-M: Como se transforma «Ven aquí»? {Me pidió que viniera*/Me pidió que vienes/Me pidió viene} | Pedido: subjuntivo.
-E: Preguntó dónde vives. => Preguntó dónde vivía. | Discurso indireto no passado: imperfecto. | Perguntou onde eu morava.
-T: Pediu que eu fosse. => Me pidió que fuera. | Fuera = imperfecto de ir.
-F: Pegue três perguntas e três pedidos seus e passe-os ao discurso indireto.
+// Aula 135: 14 conectores para hablar mejor (DELE)
+# 153
+C: Na cabine de imprensa, quatorze botões organizam a fala do locutor. «En primer lugar» acende a primeira luz, «además» soma mais uma, «no obstante» muda a cor para o contraste, «ya que» explica a causa e «en resumen» apaga tudo com uma conclusão. Quem aperta na ordem fala sem se perder.
+A: Primeira luz = en primer lugar, en segundo lugar ; Mudança de cor = no obstante, sin embargo ; Apagar as luzes = en resumen, para terminar
+R: ordenar = antes que nada, en primer lugar, en segundo lugar, por último ; somar = además, también, incluso ; contrastar = sin embargo, no obstante, pero ; causa = porque, ya que, debido a ; consequência = por eso, por lo tanto ; concluir = en resumen, en conclusión
+P: en primer lugar = en pri-MÉR lu-GÁR ; no obstante = no obs-TÁN-te ; ya que = YA ke ; por lo tanto = por lo TÁN-to
+X: En primer lugar, quiero dar las gracias. | No salí ya que estaba lloviendo. | Es caro; no obstante, merece la pena. | En resumen, fue un buen año.
+Y: Em primeiro lugar, quero agradecer. | Não saí, já que estava chovendo. | É caro; no entanto, vale a pena. | Em resumo, foi um bom ano.
+L: En ___ lugar, quiero presentarme. [primeiro] = primer | Antes de substantivo masculino, primero vira primer. | Em primeiro lugar, quero me apresentar.
+M: Qual conector introduz a causa? {Ya que*/Por lo tanto/No obstante} | Ya que = já que, porque.
+E: En primero lugar, voy a hablar de mi ciudad. => En primer lugar, voy a hablar de mi ciudad. | Apócope: primer lugar. | Em primeiro lugar, vou falar da minha cidade.
+T: É difícil; no entanto, vale a pena. => Es difícil; sin embargo, merece la pena. / Es difícil; no obstante, merece la pena. / Es difícil; sin embargo, vale la pena. | Vale a pena = merece la pena ou vale la pena.
+F: Descreva uma foto por um minuto usando en primer lugar, además, sin embargo e en resumen.
 
-# 111
-C: Na parede do auditório, três degraus de uma escada mostram o grau do adjetivo: grande, más grande, el más grande. O superlativo relativo compara com um grupo (el más alto de la clase); o absoluto intensifica sem comparar (altísimo, muy alto). Alguns são irregulares: el mejor, el peor, óptimo, pésimo.
-A: El más... de = superlativo relativo ; -ísimo = superlativo absoluto ; Mejor e peor = irregulares
-R: relativo = el, la, los, las + más ou menos + adjetivo + de (el más alto de la clase) ; absoluto = -ísimo (altísimo, riquísimo) ; muy + adjetivo ; irregulares = el mejor, el peor, el mayor, el menor ; óptimo, pésimo, máximo, mínimo
-P: altísimo = al-TÍ-si-mo ; riquísimo = rri-KÍ-si-mo ; el mejor = el me-RRÔR ; pésimo = PÉ-si-mo
-X: Es el edificio más alto de Madrid. | Esta sala es grandísima. | Ese es el mejor restaurante de la ciudad. | La conferencia fue pésima.
-Y: É o prédio mais alto de Madri. | Esta sala é enorme. | Esse é o melhor restaurante da cidade. | A conferência foi péssima.
-L: Es el edificio ___ alto de Madrid. [mais] = más | Superlativo relativo: el más... de. | É o prédio mais alto de Madri.
-M: Como se diz «muito rico» com -ísimo? {Riquísimo*/Riquissimo/Muy riquísimo} | -ísimo já é intensivo; não use muy.
-E: Es el edificio más alto que Madrid. => Es el edificio más alto de Madrid. | Superlativo usa de. | É o prédio mais alto de Madri.
-T: É o melhor restaurante. => Es el mejor restaurante. | El mejor.
-F: Escreva cinco superlativos sobre o lugar onde você mora, usando relativo e absoluto.
+// Aula 136: Selección de conectores del discurso
+# 154
+C: Na porta do auditório, um mestre de cerimônias organiza a fila das ideias. Ele separa «por un lado» e «por otro lado» com uma corda, chama o assunto com «con respecto a», põe holofote com «de hecho» e «es más», e fecha a porta com «para terminar».
+A: Corda no meio = por un lado, por otro lado ; Holofote = de hecho, es más ; Chamar o assunto = con respecto a, en cuanto a
+R: por un lado, por otro lado = por um lado, por outro lado ; con respecto a, en cuanto a = quanto a ; de hecho = de fato, inclusive ; es más = e digo mais ; en cambio, mientras que = já, enquanto que ; es decir, o sea = ou seja ; para terminar, en definitiva = para terminar, em suma
+P: por un lado = por un LÁ-do ; de hecho = de Ê-tcho ; en cambio = en KÁM-bio ; con respecto = kon res-PÊK-to
+X: Por un lado es barato; por otro, está lejos. | El español es muy útil; de hecho, lo hablan millones. | Con respecto al precio, me parece justo. | A mí me gusta el mar; en cambio, a ella le gusta la montaña.
+Y: Por um lado é barato; por outro, fica longe. | O espanhol é muito útil; de fato, milhões o falam. | Quanto ao preço, me parece justo. | Eu gosto do mar; já ela gosta da montanha.
+L: Me gusta mucho; de ___, lo compré ayer. [fato] = hecho | De hecho reforça o que você acabou de dizer. | Gosto muito; tanto que comprei ontem.
+M: Para comparar duas pessoas opostas, uso... {en cambio*/de hecho/es más} | En cambio marca contraste entre dois lados.
+E: Por un lado es barato, por el otro lado está lejos y de hecho es feo pero. => Por un lado es barato; por otro lado, está lejos. / Por un lado es barato, por otro lado está lejos. | O par é por un lado, por otro lado. Pero não fecha frase. | Por um lado é barato; por outro lado, fica longe.
+T: Quanto ao preço, concordo. => Con respecto al precio, estoy de acuerdo. / En cuanto al precio, estoy de acuerdo. | Con respecto a + el = al.
+F: Apresente os prós e os contras de morar na sua cidade usando por un lado, por otro lado e en definitiva.
 
-# 112
-C: Na cabine de tradução, um verbo muda de sentido ao ganhar o pronome se: ir/irse, dormir/dormirse, comer/comerse, morir/morirse, quedar/quedarse. «Voy al auditorio» é só ir; «Me voy» é ir embora. «Duermo» é dormir; «me duermo» é pegar no sono. O se dá a ideia de completude ou de ação interna.
-A: Ir e irse = ir e ir embora ; Dormir e dormirse = dormir e pegar no sono ; Quedar e quedarse = marcar e ficar
-R: ir = ir (voy al auditorio) ; irse = ir embora (me voy) ; dormir = dormir ; dormirse = pegar no sono ; comer = comer ; comerse = comer tudo ; quedar = marcar (quedamos) ; quedarse = ficar (me quedo en casa) ; volver = voltar ; volverse = tornar-se
-P: me voy = me BÓI ; me quedo = me KÊ-do ; me duermo = me DUÊR-mo ; me lo como = me lo KÔ-mo
-X: Me voy a casa porque es tarde. | Me quedo en el auditorio hasta el final. | Me dormí durante la conferencia. | Se comió toda la tarta.
-Y: Vou embora para casa porque é tarde. | Fico no auditório até o final. | Peguei no sono durante a conferência. | Comeu o bolo inteiro.
-L: Me ___ a casa porque es tarde. [vou embora] = voy | Irse: me voy. | Vou embora para casa porque é tarde.
-M: O que significa «me quedo»? {Eu fico*/Eu marco/Eu volto} | Quedarse = ficar.
-E: Voy a casa porque es tarde. => Me voy a casa porque es tarde. | Para ir embora, usa-se irse. | Vou embora para casa.
-T: Ele comeu o bolo todo. => Se comió toda la tarta. | Comerse = comer tudo.
-F: Escreva cinco pares de frases com e sem se (ir/irse, dormir/dormirse etc.), mostrando a diferença.
+// Aula 137: Conectores DELE C1 para 9 funciones
+# 155
+C: Na poltrona da plateia, um candidato do DELE guarda nove cartões no bolso, um por função: somar (igualmente), corrigir (mejor dicho), contrastar (ahora bien), dar exemplo (pongamos por caso), concluir (en definitiva). Ele escolhe só dois ou três de cada, para não travar na hora.
+A: Cartão corrigir = mejor dicho, más bien ; Cartão contrastar = ahora bien, no obstante ; Poucos cartões = dois ou três por função
+R: somar = igualmente, asimismo, más aún ; contrastar = ahora bien, no obstante, a pesar de lo anterior ; corrigir = mejor dicho, más bien ; explicar = es decir, dicho de otro modo ; exemplificar = por ejemplo, pongamos por caso ; consequência = por consiguiente, de ahí que + subjuntivo ; concluir = en definitiva, en resumidas cuentas
+P: ahora bien = a-Ô-ra BIÊN ; mejor dicho = me-RRÓR DÍ-tcho ; asimismo = a-si-MÍS-mo ; en definitiva = en de-fi-ni-TÍ-ba
+X: Llegaré a las seis; mejor dicho, a las siete. | Es un buen plan; ahora bien, es caro. | Me levanto pronto y, asimismo, me acuesto temprano. | En definitiva, dormir bien es esencial.
+Y: Chegarei às seis; ou melhor, às sete. | É um bom plano; agora, é caro. | Levanto cedo e, do mesmo modo, me deito cedo. | Em suma, dormir bem é essencial.
+L: Vivo en Madrid; mejor ___, en las afueras. [ou melhor] = dicho | Mejor dicho = ou melhor, para corrigir o que disse. | Moro em Madri; ou melhor, nos arredores.
+M: «Es útil; ___, no es fácil.» {ahora bien*/asimismo/es decir} | Ahora bien apresenta uma objeção.
+E: Mejor decido, llego a las siete. => Mejor dicho, llego a las siete. | A expressão é mejor dicho, com o particípio de decir. | Ou melhor, chego às sete.
+T: Em suma, foi um sucesso. => En definitiva, fue un éxito. / En resumidas cuentas, fue un éxito. / En resumen, fue un éxito. | Éxito = sucesso.
+F: Escolha dois conectores para cada função e fale por dois minutos sobre a sua rotina.
 
-# 113
-C: Na sala dos bastidores, uma lousa lista os verbos de mudança: ponerse (mudança temporária de humor), volverse (mudança brusca), hacerse (resultado do esforço), quedarse (permanência), convertirse en (transformação total), llegar a ser (processo longo). Cada um é um caminho diferente para dizer «tornar-se».
-A: Ponerse = humor, estado ; Hacerse e llegar a ser = esforço e processo ; Convertirse en = transformar-se
-R: ponerse + adjetivo = mudança temporária (me pongo nervioso) ; volverse + adjetivo = mudança brusca (se volvió loco) ; hacerse + substantivo = resultado de esforço (se hizo médico) ; quedarse + adjetivo = permanecer (me quedé solo) ; convertirse en = transformar-se (se convirtió en ingeniero) ; llegar a ser = chegar a ser
-P: ponerse = po-NÉR-se ; volverse = bol-BÉR-se ; hacerse = a-THÉR-se ; convertirse = kon-ber-TÍR-se
-X: Me pongo nervioso antes de hablar. | Se hizo médico después de muchos años. | Se quedó solo en el auditorio. | Se convirtió en un gran periodista.
-Y: Fico nervoso antes de falar. | Tornou-se médico depois de muitos anos. | Ficou sozinho no auditório. | Tornou-se um grande jornalista.
-L: Me ___ nervioso antes de hablar. [fico] = pongo | Ponerse = mudança temporária. | Fico nervoso antes de falar.
-M: Qual verbo indica esforço? {Hacerse*/Ponerse/Quedarse} | Hacerse = tornar-se por esforço.
-E: Me hago nervioso antes de hablar. => Me pongo nervioso antes de hablar. | Nervosismo é temporário: ponerse. | Fico nervoso antes de falar.
-T: Ele se tornou médico. => Se hizo médico. | Hacerse + profissão.
-F: Escreva cinco frases com ponerse, hacerse, volverse, quedarse e convertirse en.
+// Aula 138: Conectores avanzados (indicativo/subjuntivo)
+# 156
+C: No púlpito do palestrante, cada conector tem uma luz: verde para o indicativo, azul para o subjuntivo. «Dado que» e «por lo tanto» acendem verde; «de ahí que» e «siempre y cuando» acendem azul. O palestrante diz: «Mañana trabajo, de ahí que no pueda ir», e a luz azul pisca no «pueda».
+A: Luz azul = de ahí que, siempre y cuando + subjuntivo ; Luz verde = dado que, por lo tanto + indicativo ; Trabajo, de ahí que no pueda = consequência com subjuntivo
+R: de ahí que + subjuntivo = daí que, por isso (de ahí que no pueda ir) ; siempre y cuando + subjuntivo = desde que (siempre y cuando pagues) ; dado que, puesto que + indicativo = dado que, uma vez que ; por lo tanto, por eso + indicativo = portanto, por isso ; a no ser que + subjuntivo = a não ser que
+P: de ahí que = de a-Í ke ; siempre y cuando = SIÊM-pre i KUÁN-do ; dado que = DÁ-do ke ; puesto que = PUÊS-to ke
+X: Mañana trabajo, de ahí que no pueda ir. | Iré siempre y cuando me invites. | Dado que es tarde, nos vamos. | No tenía coche, por lo tanto fui en metro.
+Y: Amanhã trabalho, por isso não posso ir. | Irei desde que você me convide. | Dado que é tarde, vamos embora. | Eu não tinha carro, portanto fui de metrô.
+L: Iré siempre y cuando me ___. [você convide] = invites | Siempre y cuando + subjuntivo: invitar → invites. | Irei desde que você me convide.
+M: Qual conector pede subjuntivo? {De ahí que*/Dado que/Por lo tanto} | De ahí que sempre leva subjuntivo.
+E: Está enfermo, de ahí que no viene. => Está enfermo, de ahí que no venga. | De ahí que + subjuntivo. | Ele está doente, por isso não vem.
+T: Dado que você não quer, vou sozinho. => Dado que no quieres, voy solo. / Puesto que no quieres, voy solo. / Dado que no quieres, voy sola. / Dado que no quieres, iré solo. | Dado que + indicativo.
+F: Escreva duas condições com siempre y cuando e duas consequências com de ahí que.
 
-# 114
-C: No auditório, uma plateia de palavras usa o som de b e v. Uma lousa lista homófonos: «vaya» (do verbo ir) e «valla» (cerca), «tubo» (tubo) e «tuvo» (teve), «hojear» (folhear) e «ojear» (olhar), «bello» (belo) e «vello» (pelo). O som é o mesmo; só o contexto e a escrita decidem.
-A: Vaya e valla = verbo e cerca ; Tubo e tuvo = objeto e verbo ; Bello e vello = adjetivo e substantivo
-R: vaya (verbo ir) e valla (cerca) ; tubo (objeto) e tuvo (de tener) ; bello (belo) e vello (pelo) ; botar (jogar fora) e votar (votar) ; baca (bagageiro) e vaca (vaca) ; sabia (sábia) e savia (seiva)
-P: vaya = BÁ-ya ; valla = BÁ-ya ; tubo = TU-bo ; tuvo = TU-bo
-X: Quiero que vayas al auditorio. | La valla rodea el escenario. | Tuvo un problema con el micrófono. | El tubo del escenario está roto.
-Y: Quero que você vá ao auditório. | A cerca rodeia o palco. | Teve um problema com o microfone. | O tubo do palco está quebrado.
-L: Quiero que ___ al auditorio. [vás] = vayas | Vayas é do verbo ir. | Quero que você vá ao auditório.
-M: Qual palavra significa «cerca»? {Valla*/Vaya/Baya} | Valla = cerca.
-E: La vaya rodea el escenario. => La valla rodea el escenario. | Cerca é valla. | A cerca rodeia o palco.
-T: Ele teve um problema. => Tuvo un problema. | Tuvo é do verbo tener.
-F: Escreva uma frase para cada par de homófonos da aula (vaya/valla, tubo/tuvo, bello/vello).
+// Aula 139: 9 conectores discursivos formales (C1)
+# 157
+C: No telão de notícias, o jornal só usa roupa formal. «A raíz de la tormenta, se produjeron inundaciones», diz a primeira manchete. A segunda veste terno: «En virtud del contrato...». A terceira fecha com gravata: «Sea como fuere, el proyecto sigue». Na conversa de bar, ninguém fala assim.
+A: Primeira manchete = a raíz de, causa ; Terno = en virtud de, com base legal ; Gravata = sea como fuere, seja como for
+R: a raíz de = em razão de, a partir de ; por ende = por conseguinte ; en virtud de = em virtude de (leis, contratos) ; sea como fuere = seja como for ; en aras de = em prol de ; no obstante = não obstante ; en lo que respecta a = no que diz respeito a ; registro = formal e escrito; na fala, use por, por eso, de todos modos
+P: a raíz de = a rra-ÍTH de ; por ende = por ÊN-de ; en virtud de = en bir-TÚD de ; sea como fuere = SÊ-a KÔ-mo FUÊ-re
+X: A raíz de la tormenta, hubo inundaciones. | En virtud del contrato, tiene derecho a una indemnización. | Sea como fuere, seguiremos adelante. | No firmó; por ende, no hay acuerdo.
+Y: Em razão da tempestade, houve inundações. | Em virtude do contrato, tem direito a uma indenização. | Seja como for, seguiremos em frente. | Ele não assinou; por conseguinte, não há acordo.
+L: A ___ de la crisis, cerraron la fábrica. [em razão da, por causa da] = raíz | A raíz de = em razão de, como consequência de. | Em razão da crise, fecharam a fábrica.
+M: Num contrato, qual é o mais adequado? {En virtud de*/Total que/O sea} | En virtud de é formal e usado com leis e contratos.
+E: Sea como fuera el proyecto, por ende de la crisis paró. => A raíz de la crisis, el proyecto paró. / A raíz de la crisis, el proyecto se paró. | Para a causa se usa a raíz de; por ende introduz consequência. | Em razão da crise, o projeto parou.
+T: Seja como for, vamos continuar. => Sea como fuere, vamos a continuar. / Sea como fuere, vamos a seguir. / Sea como fuere, continuaremos. / Sea como fuere, seguiremos. | Expressão fixa: sea como fuere.
+F: Escreva um e-mail formal de quatro linhas com a raíz de, en virtud de e no obstante.
 
-# 115
-C: No quarto de hotel do auditório, um mapa da cidade mostra o vocabulário avançado: la glorieta (rotatória), el atasco (engarrafamento), la rotonda, el carril bus, la acera (calçada), el paso de peatones (faixa de pedestres), el aparcamiento (estacionamento), la boca de metro (entrada do metrô). Cada palavra é uma placa com seta.
-A: Atasco e glorieta = engarrafamento e rotatória ; Acera e paso de peatones = calçada e faixa ; Aparcamiento = estacionamento
-R: el atasco = o engarrafamento ; la glorieta = a rotatória ; la acera = a calçada ; el paso de peatones = a faixa de pedestres ; el aparcamiento = o estacionamento ; aparcar = estacionar ; el carril bus = a faixa de ônibus ; la boca de metro = a entrada do metrô
-P: atasco = a-TÁS-ko ; glorieta = glo-RIÊ-ta ; acera = a-THÊ-ra ; aparcar = a-par-KÁR
-X: Hay un atasco enorme en la glorieta. | No puedo aparcar cerca del auditorio. | Cruza por el paso de peatones. | La boca de metro está en la acera de enfrente.
-Y: Há um engarrafamento enorme na rotatória. | Não posso estacionar perto do auditório. | Atravesse pela faixa de pedestres. | A entrada do metrô fica na calçada em frente.
-L: Hay un ___ enorme en la glorieta. [engarrafamento] = atasco | Atasco = engarrafamento. | Há um engarrafamento enorme na rotatória.
-M: Como se diz «estacionar» na Espanha? {Aparcar*/Estacionar/Parquear} | Aparcar é o mais usado na Espanha.
-E: No puedo estacionar cerca. => No puedo aparcar cerca. | Na Espanha, aparcar. | Não posso estacionar perto.
-T: Atravesse na faixa. => Cruza por el paso de peatones. | Cruzar por.
-F: Descreva em voz alta o trajeto da sua casa até o trabalho, citando acera, atasco, aparcar e glorieta.
+// Aula 140: Marcadores discursivos (Nivel C1)
+# 158
+C: Na cabine de imprensa, dois amigos conversam e cada palavra solta tem uma função. «Por cierto» abre uma janela para outro assunto, «mejor dicho» apaga e reescreve, «de todos modos» dá de ombros e «al fin y al cabo» fecha a conversa com um tapinha na mesa.
+A: Janela aberta = por cierto, muda de assunto ; Dar de ombros = de todos modos, tira a importância ; Tapinha na mesa = al fin y al cabo, conclui
+R: comentar = pues, dicho esto, así las cosas ; mudar de assunto = por cierto, a propósito ; corrigir = mejor dicho, o sea ; tirar importância = de todos modos, en cualquier caso ; concluir = total, en fin, al fin y al cabo ; somar com força = por si fuera poco, encima
+P: por cierto = por THIÊR-to ; de todos modos = de TÔ-dos MÔ-dos ; al fin y al cabo = al FÍN i al KÁ-bo ; en fin = en FÍN
+X: Por cierto, ¿cómo se llama tu gato? | No pasa nada; de todos modos, era viejo. | Al fin y al cabo, estamos de rebajas. | Llegó tarde y, encima, sin dinero.
+Y: A propósito, como se chama o seu gato? | Não tem problema; de qualquer modo, era velho. | Afinal de contas, estamos em liquidação. | Chegou tarde e, ainda por cima, sem dinheiro.
+L: Por ___, ¿has llamado a Ana? [a propósito] = cierto | Por cierto = a propósito, aliás. Não significa «por certo». | A propósito, você ligou para a Ana?
+M: O que faz «de todos modos»? {Tira a importância do que veio antes*/Dá um exemplo/Pede desculpa} | De todos modos = de qualquer forma.
+E: Por cierto que sí, es verdad. => Por supuesto que sí, es verdad. | Com certeza = por supuesto. Por cierto muda de assunto. | Claro que sim, é verdade.
+T: De qualquer forma, obrigado. => De todos modos, gracias. / De todas maneras, gracias. / De todas formas, gracias. / En cualquier caso, gracias. | Todas essas formas valem.
+F: Conte uma compra recente usando por cierto, de todos modos e al fin y al cabo.
 
-# 116
-C: No microfone do palco, a voz fala como nativa: troca a frase pesada por uma natural. Em vez de «No sé», diz «Ni idea»; em vez de «Es difícil», «Es complicado»; em vez de «Estoy cansado», «Estoy hecho polvo». O espanhol natural usa expressões curtas, conectores («es que», «o sea», «vamos») e gestos de voz.
-A: Ni idea = não faço ideia ; Es que = é que ; O sea = ou seja
-R: ni idea = nem ideia ; no pasa nada = não tem problema ; es que = é que (justificativa) ; o sea = ou seja ; vamos a ver = vejamos ; qué pasada = que incrível ; estar hecho polvo = estar exausto ; me da igual = tanto faz
-P: ni idea = ni i-DÊ-a ; es que = es KE ; o sea = o SÊ-a ; me da igual = me da i-GUÁL
-X: Ni idea, de verdad. | Es que no tengo tiempo hoy. | O sea, que no vienes. | ¡Qué pasada de auditorio!
-Y: Não faço ideia, de verdade. | É que não tenho tempo hoje. | Ou seja, você não vem. | Que auditório incrível!
-L: ___ idea, de verdad. [nenhuma] = Ni | Ni idea = nem ideia. | Não faço ideia, de verdade.
-M: Qual expressão significa «tanto faz»? {Me da igual*/Me da mal/Me da ideal} | Me da igual = tanto faz.
-E: Es que yo no tengo tiempo, o sea, no. => Es que no tengo tiempo, o sea, que no vengo. | Frase corrigida para soar natural. | É que não tenho tempo, ou seja, não venho.
-T: Que incrível! => ¡Qué pasada! | Qué pasada = que incrível.
-F: Responda em voz alta cinco perguntas informais usando ni idea, es que, o sea e me da igual.
+// Aula 141: 11 conectores avanzados (C1–C2)
+# 159
+C: Na porta do auditório, onze chaves douradas abrem o salão do C1. «A pesar de ello» e «con todo» abrem a porta do contraste; «dicho esto» abre uma fresta para discordar com educação; «de lo contrario» avisa o que acontece se ninguém abrir. O examinador sorri quando ouve o tilintar.
+A: Porta do contraste = a pesar de ello, con todo ; Fresta educada = dicho esto ; Aviso = de lo contrario
+R: a pesar de ello, con todo = apesar disso, ainda assim ; dicho esto = dito isso (suaviza uma discordância) ; de lo contrario = caso contrário ; en este sentido = nesse sentido ; cabe destacar que = vale destacar que ; a su vez = por sua vez ; en última instancia = em última instância
+P: a pesar de ello = a pe-SÁR de Ê-lho ; con todo = kon TÔ-do ; dicho esto = DÍ-tcho ÊS-to ; a su vez = a su BÊTH
+X: Hubo problemas; a pesar de ello, el proyecto sigue. | Hemos ahorrado mucho; dicho esto, queda trabajo. | Date prisa; de lo contrario, perderemos el tren. | Cabe destacar que todos participaron.
+Y: Houve problemas; apesar disso, o projeto continua. | Economizamos muito; dito isso, ainda há trabalho. | Ande logo; caso contrário, perderemos o trem. | Vale destacar que todos participaram.
+L: Estudia más; de lo ___, suspenderás. [caso contrário] = contrario | De lo contrario = caso contrário. | Estude mais; caso contrário, você vai reprovar.
+M: Qual conector serve para discordar com suavidade? {Dicho esto*/De lo contrario/A su vez} | Dicho esto reconhece o que foi dito e apresenta uma ressalva.
+E: A pesar de él, el proyecto sigue. => A pesar de ello, el proyecto sigue. / A pesar de eso, el proyecto sigue. | Para retomar uma ideia inteira se usa ello ou eso. | Apesar disso, o projeto continua.
+T: Dito isso, concordo com você. => Dicho esto, estoy de acuerdo contigo. | De acuerdo contigo = de acordo com você.
+F: Defenda uma opinião em cinco frases com cabe destacar que, a pesar de ello e dicho esto.
 
-# 117
-C: No fone de ouvido do repórter, um treino de escuta rápido: três falas curtas passam e o aluno marca os números, nomes e horários. «A las nueve y media, en la calle Mayor, número veintiocho.» O segredo é aprender a ouvir blocos: hora + lugar + número, e deixar as palavras pequenas passarem.
-A: Hora e lugar = a las nueve y media ; Calle e número = calle Mayor, número veintiocho ; Blocos = hora + lugar + número
-R: hora = a las + número (a las nueve y media) ; endereço = calle + nome + número ; números = veintiocho, treinta y cinco, cuarenta ; teléfono = pares de dígitos ; escutar em blocos = hora, lugar, número ; não traduzir palavra por palavra
-P: nueve y media = NUÊ-be i ME-dia ; veintiocho = bein-ti-Ô-tcho ; calle Mayor = KÁ-ye ma-YÔR ; treinta y cinco = TREIN-ta i THÍN-ko
-X: La charla es a las nueve y media. | Vivo en la calle Mayor, número veintiocho. | Mi teléfono es el seiscientos doce, treinta y cuatro. | La reunión es a las cinco y cuarto.
-Y: A palestra é às nove e meia. | Moro na rua Mayor, número vinte e oito. | Meu telefone é seiscentos e doze, trinta e quatro. | A reunião é às cinco e quinze.
-L: La charla es a las nueve y ___. [meia] = media | Y media = e meia. | A palestra é às nove e meia.
-M: Como se diz «cinco e quinze»? {Cinco y cuarto*/Cinco y quince/Cinco y quinto} | Y cuarto = quinze minutos.
-E: La reunión es a las cinco y quince. => La reunión es a las cinco y cuarto. | Cuarto é o natural. | A reunião é às cinco e quinze.
-T: Moro no número vinte e oito. => Vivo en el número veintiocho. | Número + cardinal.
-F: Ouça em espanhol cinco horários e endereços (de qualquer fonte) e anote só hora, lugar e número.
+// Aula 142: 10 perífrasis verbales B2–C1
+# 160
+C: Na poltrona da plateia, uma peça passa em dez cenas de dois verbos. O herói «termina por aceptar», o público «rompe a aplaudir», um vizinho «no deja de hablar», a atriz «vuelve a salir» e, no fim, o diretor «acaba de llegar». O primeiro verbo dá o ritmo; o segundo, o sentido.
+A: Rompe a aplaudir = começa de repente ; Termina por aceptar = no final, aceita ; Acaba de llegar = chegou agora mesmo
+R: terminar por, acabar por + infinitivo = acabar fazendo ; acabar de + infinitivo = acabar de ; romper a + infinitivo = começar de repente (llorar, reír, aplaudir) ; dejar de + infinitivo = parar de ; volver a + infinitivo = voltar a ; quedar por + infinitivo = faltar fazer ; llevar + gerúndio = estar há... fazendo ; ir + gerúndio = ir fazendo aos poucos
+P: romper a = rrom-PÉR a ; terminó por = ter-mi-NÓ por ; dejar de = de-RRÁR de ; quedan por = KÊ-dan por
+X: El público rompió a aplaudir. | Terminó por aceptar el trabajo. | Todavía quedan cosas por discutir. | Acabo de llegar a casa.
+Y: O público começou a aplaudir de repente. | Ele acabou aceitando o emprego. | Ainda há coisas por discutir. | Acabo de chegar em casa.
+L: El niño ___ a llorar. [começou de repente] = rompió | Romper a llorar = começar a chorar de repente. | O menino desatou a chorar.
+M: «Dejé de fumar» significa... {Parei de fumar*/Deixei alguém fumar/Comecei a fumar} | Dejar de + infinitivo = parar de.
+E: Acabó aceptar el trabajo. => Acabó por aceptar el trabajo. / Acabó aceptando el trabajo. / Terminó por aceptar el trabajo. | Falta o por, ou o gerúndio. | Ele acabou aceitando o emprego.
+T: Acabei de comer. => Acabo de comer. | Em espanhol se usa o presente: acabo de + infinitivo.
+F: Conte uma mudança da sua vida com terminar por, dejar de, volver a e llevar + gerúndio.
 
-# 118
-C: Na mesa do entrevistador, uma bússola indica a estratégia para entender o espanhol falado: ouça o tom, procure as palavras-chave, deduza pelo contexto, repita em voz alta. Não pare no que perdeu; siga a melodia. Quem escuta em blocos, não palavra por palavra, ganha velocidade.
-A: Ouvir o tom = melodia ; Palavras-chave = verbo e substantivo ; Contexto = ajuda a completar
-R: escute a melodia primeiro ; procure palavras-chave (verbo, substantivo, número) ; use o contexto para completar ; repita em voz alta (shadowing) ; use legendas em espanhol, não em português ; reveja o mesmo áudio três vezes ; anote expressões novas
-P: shadowing = SHÁ-do-ing ; palabra clave = pa-LÁ-bra KLÁ-be ; contexto = kon-TEKS-to ; escuchar = es-ku-TCHÁR
-X: Escucha primero la melodía del audio. | Anota las palabras clave que entiendas. | Repite en voz alta lo que oyes. | Usa subtítulos en español, no en portugués.
-Y: Escute primeiro a melodia do áudio. | Anote as palavras-chave que você entender. | Repita em voz alta o que ouve. | Use legendas em espanhol, não em português.
-L: Usa subtítulos en ___, no en portugués. [espanhol] = español | Legendas no idioma que se estuda. | Use legendas em espanhol, não em português.
-M: O que é «shadowing»? {Repetir em voz alta o que se ouve*/Traduzir cada palavra/Ler em silêncio} | Shadowing = repetir logo após ouvir.
-E: Anota las palabras claves que entiendas. => Anota las palabras clave que entiendas. | Palabras clave: clave não varia. | Anote as palavras-chave que entender.
-T: Repita em voz alta. => Repite en voz alta. | Repetir no imperativo: repite.
-F: Escolha um áudio de um minuto em espanhol e faça shadowing três vezes, gravando a última.
+// Aula 143: 11 perífrasis verbales avanzadas (DELE C1)
+# 161
+C: No púlpito do palestrante, um relógio de onze ponteiros mede as ações por dentro. Um está «a punto de» bater, outro «lleva» horas girando, outro «está por» parar e o último já «dejó de» funcionar. O palestrante enxuga a testa: «Estoy a punto de tirar la toalla».
+A: Ponteiro quase batendo = estar a punto de ; Ponteiro girando há horas = llevar + gerúndio ; Toalha na mão = tirar la toalla, desistir
+R: estar a punto de + infinitivo = estar prestes a ; estar por + infinitivo = estar pensando em, com vontade de ; llevar + gerúndio = estar há... fazendo (llevo dos años estudiando) ; llevar sin + infinitivo = estar há... sem (llevo un mes sin fumar) ; venir + gerúndio = vir fazendo ; darse por + particípio = dar-se por ; echar a + infinitivo = sair fazendo (echó a correr)
+P: a punto de = a PÚN-to de ; llevo = LHÊ-bo ; toalla = to-Á-lha ; echó a = e-TCHÓ a
+X: La película está a punto de empezar. | Llevo dos años estudiando español. | Marta lleva un mes sin fumar. | El perro echó a correr.
+Y: O filme está prestes a começar. | Estudo espanhol há dois anos. | Marta está há um mês sem fumar. | O cachorro saiu correndo.
+L: Llevo tres años ___ español. [estudando] = estudiando | Llevar + tempo + gerúndio: ação que continua. | Estudo espanhol há três anos.
+M: Como dizer «estou há um mês sem fumar»? {Llevo un mes sin fumar*/Llevo un mes no fumando/Estoy un mes sin fumando} | A negativa de llevar + gerúndio é llevar sin + infinitivo.
+E: Estoy al punto de salir. => Estoy a punto de salir. | A expressão é a punto de, sem artigo. | Estou prestes a sair.
+T: O trem está prestes a sair. => El tren está a punto de salir. | A punto de + infinitivo.
+F: Diga há quanto tempo você faz (ou não faz) três coisas, usando llevar + gerúndio e llevar sin.
 
-# 119
-C: Na sala da entrevista de trabalho, um crachá mostra as perguntas clássicas: «Háblame de ti», «¿Por qué quieres este puesto?», «¿Cuáles son tus puntos fuertes?», «¿Dónde te ves en cinco años?». Para cada pergunta, um modelo curto: quem sou, o que sei fazer, o que busco.
+// Aula 144: Perífrasis verbales: tipos y uso
+# 162
+C: No telão de notícias, uma tabela divide os verbos em três times. O do infinitivo olha para o começo ou para a obrigação (voy a llamar, tengo que ir); o do gerúndio está em campo (sigo trabajando); o do particípio já marcou o gol (llevo escritas tres páginas). O capitão é sempre o verbo auxiliar.
+A: Time do infinitivo = futuro, começo, obrigação ; Time do gerúndio = ação em andamento ; Time do particípio = ação terminada
+R: estrutura = auxiliar conjugado + (de, a, que) + infinitivo, gerúndio ou particípio ; infinitivo = ir a, tener que, deber, empezar a, volver a ; gerúndio = estar, seguir, llevar, ir + gerúndio ; particípio = tener, llevar, dejar + particípio (tengo resuelto) ; deber = obrigação · deber de = suposição (debe de estar en casa) ; teste = o primeiro verbo perde o sentido próprio: voy a llamar não é ir a lugar nenhum
+P: perífrasis = pe-RÍ-fra-sis ; sigo = SÍ-go ; tengo que = TÊN-go ke ; resuelto = rre-SUÊL-to
+X: Tengo que terminar el informe hoy. | Sigo trabajando en la misma empresa. | Llevo escritas tres páginas. | Debe de estar en casa, hay luz.
+Y: Tenho que terminar o relatório hoje. | Continuo trabalhando na mesma empresa. | Já escrevi três páginas. | Ele deve estar em casa, há luz.
+L: Sigo ___ en la misma empresa. [trabalhando] = trabajando | Seguir + gerúndio = continuar fazendo. | Continuo trabalhando na mesma empresa.
+M: Qual é uma perífrasis verbal? {Voy a llamar a Ana*/Voy a casa de Ana/Quiero a Ana} | Em voy a llamar, ir não indica movimento: indica futuro.
+E: Sigo a trabajar aquí. => Sigo trabajando aquí. | Seguir pede gerúndio, não a + infinitivo. | Continuo trabalhando aqui.
+T: Você tem que descansar. => Tienes que descansar. / Usted tiene que descansar. / Tú tienes que descansar. | Tener que + infinitivo.
+F: Escreva uma frase com cada time: infinitivo, gerúndio e particípio, sobre o seu dia de hoje.
+
+// Aula 145: Cómo preparar una entrevista de trabajo
+# 120
+C: Na cabine de imprensa, um crachá mostra as perguntas clássicas da entrevista de trabalho: «Háblame de ti», «¿Por qué quieres este puesto?», «¿Cuáles son tus puntos fuertes?», «¿Dónde te ves en cinco años?». Para cada pergunta, um modelo curto: quem sou, o que sei fazer, o que busco.
 A: Háblame de ti = quem sou ; Puntos fuertes = o que sei ; En cinco años = o que busco
 R: háblame de ti = fale-me de você ; ¿por qué quieres este puesto? = por que você quer este cargo? ; mis puntos fuertes son... = meus pontos fortes são... ; trabajo bien en equipo = trabalho bem em equipe ; tengo experiencia en... = tenho experiência em... ; me gustaría crecer en la empresa = gostaria de crescer na empresa
 P: puesto = PUÊS-to ; puntos fuertes = PUN-tos FUÊR-tes ; experiencia = eks-pe-RIÊN-thia ; empresa = em-PRÊ-sa
@@ -183,8 +211,9 @@ E: Mis puntos fuerte son la organización. => Mis puntos fuertes son la organiza
 T: Trabalho bem em equipe. => Trabajo bien en equipo. | En equipo = em equipe.
 F: Escreva e grave uma apresentação de um minuto: quem você é, o que sabe fazer e o que procura.
 
-# 120
-C: No palco, um professor mostra como falar como nativo: ritmo, ligação entre palavras e entonação. Em «¿Qué tal estás?», as palavras se unem numa melodia só. O espanhol tem ritmo silábico: cada sílaba dura quase o mesmo tempo, sem esmagar as vogais. Falar como nativo é falar em frases, não em palavras soltas.
+// Aula 146: ¿Quieres hablar español como un nativo?
+# 121
+C: Na porta do auditório, um professor mostra como falar como nativo: ritmo, ligação entre palavras e entonação. Em «¿Qué tal estás?», as palavras se unem numa melodia só. O espanhol tem ritmo silábico: cada sílaba dura quase o mesmo tempo, sem esmagar as vogais. Falar como nativo é falar em frases, não em palavras soltas.
 A: Ritmo silábico = cada sílaba igual ; Ligação = palavras se unem ; Entonação = a melodia da frase
 R: espanhol é silábico (cada sílaba tem duração parecida) ; vogais sempre claras, sem reduzir ; liga a vogal final com a inicial (la escuela → laescuela) ; entonação sobe nas perguntas e desce nas afirmações ; r simples e rr forte são fonemas diferentes (pero, perro) ; j soa forte e gutural ; z e c soam «th» na Espanha
 P: pero = PÊ-ro ; perro = PÊ-rro ; jamón = rra-MÓN ; zapato = tha-PÁ-to
@@ -196,8 +225,9 @@ E: Pronuncia bien la ere fuerte de perro. => Pronuncia bien la erre fuerte de pe
 T: A entonação sobe. => La entonación sube. | Subir em 3ª pessoa.
 F: Grave-se lendo um parágrafo em voz alta e compare com um áudio de nativo, marcando ritmo e ligações.
 
-# 121
-C: No fim do corredor do auditório, uma lista de dez conselhos acende luzes: ouça todos os dias, fale desde o primeiro dia, aprenda frases e não palavras soltas, erre sem medo, revise o que aprendeu, use legendas, converse com nativos, escreva um diário, estude pouco e todo dia, comemore o progresso. Cada conselho é uma lâmpada.
+// Aula 147: 10 consejos para mejorar tu español
+# 122
+C: Na poltrona da plateia, uma lista de dez conselhos acende luzes: ouça todos os dias, fale desde o primeiro dia, aprenda frases e não palavras soltas, erre sem medo, revise o que aprendeu, use legendas, converse com nativos, escreva um diário, estude pouco e todo dia, comemore o progresso. Cada conselho é uma lâmpada.
 A: Ouvir e falar = prática diária ; Frases, não palavras = aprender em blocos ; Errar sem medo = progresso
 R: escuchar cada día = ouvir todo dia ; hablar desde el primer día = falar desde o primeiro dia ; aprender frases enteras = aprender frases inteiras ; no tener miedo a equivocarse = não ter medo de errar ; repasar lo aprendido = revisar o aprendido ; hablar con nativos = falar com nativos ; escribir un diario = escrever um diário ; estudiar poco pero todos los días = estudar pouco, todo dia
 P: equivocarse = e-ki-bo-KÁR-se ; repasar = rre-pa-SÁR ; nativo = na-TÍ-bo ; diario = DIÁ-rio
@@ -209,8 +239,9 @@ E: Estudia poco pero cada días. => Estudia poco pero todos los días. | Todos l
 T: Escute todos os dias. => Escucha todos los días. | Escuchar no imperativo: escucha.
 F: Escolha três dos dez conselhos e escreva como você vai aplicá-los na sua rotina.
 
-# 122
-C: Na sala final, uma balança se equilibra: de um lado, tudo que você já sabe (tempos verbais, vocabulário, pronúncia); do outro, o que ainda falta. A autoavaliação B2 pede seis perguntas: entendo conversas longas? Falo sem pensar demais? Leio textos jornalísticos? Escrevo cartas formais? Uso subjuntivo? Entendo o espanhol da Espanha?
+// Aula 148: Autoavaliação: ¿Tienes NIVEL B2?
+# 123
+C: No púlpito do palestrante, uma balança se equilibra: de um lado, tudo que você já sabe depois de 148 aulas e oito ambientes; do outro, o que ainda falta. A autoavaliação B2 pede seis perguntas: entendo conversas longas? Falo sem pensar demais? Leio textos jornalísticos? Escrevo cartas formais? Uso subjuntivo? Entendo o espanhol da Espanha?
 A: Entender = áudio e leitura ; Falar = fluência e erros ; Escrever = formal e informal
 R: B2 = usuário independente ; entiendo conversaciones largas = entendo conversas longas ; hablo con fluidez = falo com fluência ; leo textos periodísticos = leio textos jornalísticos ; escribo cartas formales = escrevo cartas formais ; uso el subjuntivo = uso o subjuntivo ; identifico diferencias entre España y América = identifico diferenças
 P: autoevaluación = au-to-e-ba-lua-THIÓN ; fluidez = flui-DÊTH ; periodístico = pe-rio-DÍS-ti-ko ; formal = for-MÁL
@@ -221,16 +252,3 @@ M: O que significa B2? {Usuário independente*/Iniciante/Proficiente} | B2 = usu
 E: Hablo con fluencia, aunque comete errores. => Hablo con fluidez, aunque cometo errores. | Fluidez e yo cometo. | Falo com fluência, embora cometa erros.
 T: Leio textos jornalísticos. => Leo textos periodísticos. | Periodístico = jornalístico.
 F: Responda por escrito às seis perguntas de autoavaliação e marque onde precisa reforçar.
-
-# 123
-C: No último palco, um espelho gigante mostra o caminho percorrido: vinte e cinco dias, 123 aulas, oito ambientes. A cada ambiente, uma porta aberta: casa, comércio, escritório, restaurante, aeroporto, clínica, banco e auditório. O espelho não termina: mostra a próxima estrada, a do espanhol que continua depois do curso.
-A: Casa a auditório = oito ambientes ; 123 aulas = base completa ; Próxima estrada = prática contínua
-R: has terminado el curso = você terminou o curso ; sigue practicando = continue praticando ; habla con nativos = fale com nativos ; lee noticias en español = leia notícias em espanhol ; ve series en español = assista a séries em espanhol ; vuelve a repasar = volte a revisar ; ¡enhorabuena! = parabéns!
-P: enhorabuena = en-o-ra-BUÊ-na ; sigue = SÍ-ge ; practicando = prak-ti-KÁN-do ; terminado = ter-mi-NÁ-do
-X: Has terminado el curso, ¡enhorabuena! | Sigue practicando todos los días. | Lee noticias en español cada mañana. | Vuelve a repasar las lecciones difíciles.
-Y: Você terminou o curso, parabéns! | Continue praticando todos os dias. | Leia notícias em espanhol toda manhã. | Volte a revisar as lições difíceis.
-L: Has ___ el curso, ¡enhorabuena! [terminado] = terminado | Haber + particípio. | Você terminou o curso, parabéns!
-M: Como se diz «parabéns»? {Enhorabuena*/Felicidades por/Bien venido} | Enhorabuena = parabéns.
-E: Has terminar el curso, ¡enhorabuena! => Has terminado el curso, ¡enhorabuena! | Haber + particípio. | Você terminou o curso, parabéns!
-T: Continue praticando. => Sigue practicando. | Seguir + gerúndio.
-F: Escreva uma carta curta a si mesmo, em espanhol, contando o que aprendeu e o que quer fazer a seguir.
