@@ -218,6 +218,9 @@ def main(argv=None):
             falta = [x[3] for x in leg if x[3] not in pt]
             if falta: print(f"aviso: vídeo {vid_id} (aulas {[a['id'] for a in grupo]}): {len(falta)} frases sem tradução (ex.: {falta[0][:50]})")
             for x in leg: x.append(pt.get(x[3], ""))
+        # "\\h" é espaço rígido do formato de legenda; só limpa depois de casar a tradução pelo texto original
+        for x in leg: x[3] = " ".join(x[3].replace("\\h", " ").replace("\ufeff", "").split())
+        leg = [x for x in leg if x[3]]
         arquivos.append((ROOT / "data" / "legendas" / f"{vid_id}.json", json.dumps(leg, ensure_ascii=False, separators=(",", ":"))))
         for a in grupo:
             a["video"]["legenda"] = True
