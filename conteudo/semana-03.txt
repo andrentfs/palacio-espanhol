@@ -14,6 +14,9 @@ M: Qual frase diz que a ação ainda continua? {Trabajo aquí desde hace un año
 E: Trabajo aquí desde un año. => Trabajo aquí desde hace un año. / Hace un año que trabajo aquí. | Com quantidade de tempo é desde hace, não só desde. | Trabalho aqui há um ano.
 T: Eu cheguei há dois dias. => Llegué hace dos días. | Ação terminada: indefinido + hace + tempo.
 F: Diga há quanto tempo você estuda espanhol, trabalha e mora onde mora, usando desde hace e hace... que.
+Q: 3:00.31 > 3:04.54 | Com uma data: Vivo en España … 2010. {desde*/desde hace/hace} | Desde + ponto no tempo.
+Q: 3:56.64 > 4:16.60 | Ação que já acabou: Fuimos al lago … dos meses. {hace*/desde hace/desde} | Se não continua no presente, só hace.
+Q: 5:48.72 > 5:57.27 | Depois de desde hace, o verbo vai sempre em… {presente*/pasado/futuro} | «Detrás de desde hace siempre va presente».
 
 // Aula 42: 10 conectores básicos en español (A1–A2)
 # 126
@@ -28,6 +31,9 @@ M: Qual conector mostra a consequência? {Por eso*/Porque/Pero} | Por eso = por 
 E: No salgo por que está lloviendo. => No salgo porque está lloviendo. | Na resposta, porque é uma palavra só. | Não saio porque está chovendo.
 T: Além disso, eu falo inglês. => Además, hablo inglés. / Además, yo hablo inglés. | Además leva acento no último a.
 F: Conte o seu dia em quatro frases ligadas por para empezar, después, pero e para terminar.
+Q: 1:39.38 > 1:42.28 | Qual é o primeiro conector, para abrir o assunto? {para empezar*/por ejemplo/sin embargo} | «El primero es para empezar».
+Q: 3:31.80 > 3:35.68 | Qual é o conector mais básico para contrastar duas ideias? {pero*/así que/es decir} | «Me gusta el café, pero no puedo tomarlo».
+Q: 4:47.72 > 5:01.07 | Para explicar a consequência, qual conector? {así que*/porque/es decir} | «Tengo que trabajar, así que no he salido».
 
 // Aula 43: +10 expresiones con el verbo IR
 # 37
@@ -46,6 +52,9 @@ E: Voy trabajar mañana. => Voy a trabajar mañana. | Sem o a, a frase fica inco
 T: Vou embora para casa. => Me voy a casa. | Me voy = estou indo embora. Ir a casa não leva artigo.
 T: Nós vamos comer juntos. => Vamos a comer juntos. | Vamos a + infinitivo.
 F: Escolha quatro expressões da aula e escreva uma frase com cada uma, em voz alta.
+Q: 0:37.46 > 0:48.06 | O que significa «ir al grano»? {Hablar directo, sin rodeos*/Ir al campo/Comer despacio} | «Abordar un tema directamente, sin rodeos».
+Q: 2:12.67 > 2:22.04 | O que quer dizer «va sobre ruedas»? {Va muy bien*/Va muy lento/Va por carretera} | «Algo va muy bien, según lo previsto».
+Q: 4:49.49 > 4:58.81 | Quem «va pisando huevos» anda… {muy lento*/muy rápido/sin zapatos} | «Se mueve de manera muy lenta o muy torpe».
 
 // Aula 44: La rutina diaria
 # 51
@@ -60,6 +69,9 @@ M: Na Espanha, qual é a refeição que se faz às 14h? {Comer, o almoço*/Cenar
 E: Cenamos a las dos de la tarde. => Comemos a las dos de la tarde. | Cenar é jantar; ao meio-dia se come. | Almoçamos às duas da tarde.
 T: Eu me levanto às sete. => Me levanto a las siete. | Levantarse é reflexivo.
 F: Diga em voz alta a sua rotina de um dia comum, da hora em que acorda até a hora em que dorme.
+Q: 3:46.77 > 3:55.35 | Ouça a rotina dela. A que horas acorda? {A las 7:30*/A las 6:30/A las 8:30} | «Todos los días me despierto a las 7:30».
+Q: 4:24.75 > 4:33.90 | Como ela vai ao trabalho? {En coche*/En metro/A pie} | «Voy al trabajo en coche».
+Q: 5:31.14 > 5:39.69 | A que horas ela se deita? {A las 23:30*/A las 22:30/A las 00:30} | «A las 23:30 me acuesto y me duermo pronto».
 
 // Aula 45: Partes de la casa
 # 52
@@ -74,6 +86,9 @@ M: O que é «el piso» na Espanha? {O apartamento*/O chão/O andar de baixo} | 
 E: Vivo en un apartamento de tres habitaciones. => Vivo en un piso de tres habitaciones. | Na Espanha, a palavra comum é piso. | Moro em um apartamento de três quartos.
 T: A cozinha fica ao lado do corredor. => La cocina está al lado del pasillo. | Al lado de + el = al lado del.
 F: Descreva sua casa em voz alta, cômodo por cômodo, usando piso, salón, cocina, dormitorio e baño.
+Q: 0:24.49 > 0:31.84 | Qual é o cômodo principal da casa? {el salón*/la cocina/el pasillo} | «La habitación principal es el salón» = sala.
+Q: 1:54.90 > 1:57.80 | Para ir de um cômodo a outro, usamos… {el pasillo*/el techo/el balcón} | El pasillo = corredor.
+Q: 3:50.31 > 3:59.46 | Na Espanha, un piso é… {un apartamento grande*/el suelo/una casa con jardín} | Piso = apartamento. O chão é el suelo.
 
 // Aula 46: Muebles y otros objetos de la casa
 # 53
@@ -88,6 +103,9 @@ M: Qual é a palavra para «armário»? {Armario*/Armadura/Arma} | Armario = arm
 E: El mesa está en el salón. => La mesa está en el salón. | Mesa é feminino: la mesa. | A mesa está na sala.
 T: A cama é muito grande. => La cama es muy grande. | Cama é feminino.
 F: Aponte para cinco móveis da sua casa e diga o nome de cada um com o artigo.
+Q: 0:56.31 > 0:59.14 | Como se chama a estante de livros? {la estantería*/la mesilla/el sillón} | La estantería = estante.
+Q: 1:54.79 > 1:58.48 | Como se chama o criado-mudo? {la mesilla de noche*/la alfombra/el cuadro} | La mesilla de noche, ao lado da cama.
+Q: 2:30.77 > 2:33.24 | Como se chama a pia do banheiro? {el lavabo*/el retrete/la bañera} | El lavabo = pia. El retrete = vaso sanitário.
 
 // Aula 47: Vocabulario de la casa (escuta Espanha)
 # 54
@@ -102,6 +120,9 @@ M: O que significa «alquilar»? {Alugar*/Comprar/Vender} | Alquilar = alugar.
 E: Queremos alquila un piso amplio. => Queremos alquilar un piso amplio. | Depois de queremos, o verbo vai no infinitivo. | Queremos alugar um apartamento espaçoso.
 T: A cozinha está equipada. => La cocina está equipada. | Estar + adjetivo: o estado da cozinha.
 F: Procure um anúncio de piso em espanhol e liste cinco palavras da casa que você entendeu sem traduzir.
+Q: 0:39.59 > 0:43.27 | Ele gosta muito da casa, mas falta uma coisa. Qual? {El ascensor*/La cocina/La ducha} | «No hay ascensor»: ele sobe pela escada.
+Q: 5:17.38 > 5:20.49 | Quantos andares tem o apartamento dele? {Dos*/Uno/Tres} | «El piso donde vivo tiene dos plantas».
+Q: 10:38.34 > 10:50.27 | Quem é, afinal, o rapaz que não limpa nada? {Su hijo*/Un amigo/Un estudiante} | «Papá, yo no me quiero ir… tú eres mi padre».
 
 // Aula 48: Los electrodomésticos
 # 55
@@ -116,6 +137,9 @@ M: Como se diz «máquina de lavar roupa»? {Lavadora*/Lavavajillas/Lavandería}
 E: Pon la ropa en el lavavajillas. => Pon la ropa en la lavadora. | A roupa vai na lavadora. O lavavajillas lava louça. | Ponha a roupa na máquina de lavar.
 T: O forno esquenta rápido. => El horno se calienta rápido. | Calentarse muda e→ie: se calienta.
 F: Nomeie em voz alta cinco eletrodomésticos da sua casa e diga para que cada um serve.
+Q: 1:39.49 > 1:43.50 | Como se chama a geladeira na Espanha? {la nevera o el frigorífico*/la campana/el horno} | La nevera ou el frigorífico.
+Q: 3:15.31 > 3:19.66 | Como se chama a máquina de lavar louça? {el lavavajillas*/la lavadora/la batidora} | El lavavajillas = lava-louças. La lavadora = lava-roupa.
+Q: 5:14.19 > 5:17.64 | Para iluminar a casa, usamos… {las bombillas*/los enchufes/las pilas} | La bombilla = lâmpada.
 
 // Aula 49: Las tareas domésticas
 # 56
@@ -130,6 +154,9 @@ M: Como se diz «arrumar a cama»? {Hacer la cama*/Preparar la cama/Armar la cam
 E: Hago el cama por la mañana. => Hago la cama por la mañana. | Cama é feminino: la cama. | Eu arrumo a cama de manhã.
 T: Quem leva o lixo para fora? => ¿Quién saca la basura? | Sacar la basura = levar o lixo para fora.
 F: Escreva uma lista de cinco tarefas de casa que você faz, cada uma com um dia da semana.
+Q: 1:42.27 > 1:46.02 | Com que se varre o chão? {con una escoba*/con una fregona/con un trapo} | Barrer con una escoba. A fregona é para passar com água.
+Q: 3:43.11 > 3:48.98 | Depois de lavar a roupa, é preciso… {tenderla*/barrerla/fregarla} | «Hay que tender la ropa para que se seque».
+Q: 4:56.63 > 5:01.62 | O que é preciso fazer depois de comer? {fregar los platos*/barrer los platos/planchar los platos} | Lavar o fregar los platos.
 
 // Aula 50: La familia
 # 57
@@ -144,6 +171,9 @@ M: Como se diz «os pais» (pai e mãe) em espanhol? {Los padres*/Los padrinos/L
 E: Mi marido es hermana de mi madre. => Mi tía es hermana de mi madre. | A irmã da mãe é a tia (tía). | Minha tia é irmã da minha mãe.
 T: Eu tenho duas irmãs. => Tengo dos hermanas. | Hermanas está no plural e concorda com dos.
 F: Apresente em voz alta sua família em seis frases, cada uma com um parente diferente.
+Q: 0:39.41 > 0:45.58 | Quantos irmãos tem a María? {Dos*/Uno/Tres} | «Tengo dos hermanos»: Isabel e Juan.
+Q: 2:08.33 > 2:20.26 | Como são os filhos do tio Alberto? {Gemelos*/Adoptados/Mayores que ella} | «Tienen dos hijos gemelos».
+Q: 3:41.29 > 3:43.58 | A mãe do marido é a… {suegra*/cuñada/nuera} | La suegra = sogra. La nuera = nora.
 
 // Aula 51: Vocabulario descripción física
 # 58
@@ -158,6 +188,9 @@ M: Como se diz «cabelo cacheado»? {Pelo rizado*/Pelo liso/Pelo corto} | Rizado
 E: Mi hermana tiene ojos azul. => Mi hermana tiene ojos azules. | Ojos é plural: azules. | Minha irmã tem olhos azuis.
 T: Meu pai usa óculos. => Mi padre lleva gafas. | Gafas é plural e llevar significa usar.
 F: Descreva uma pessoa que você conhece em quatro frases, de forma que alguém a reconheça.
+Q: 3:54.89 > 4:00.92 | Cabelo loiro: tener el pelo… {rubio*/amarillo/dorado} | «Rubio y castaño, no amarillo y marrón».
+Q: 4:40.68 > 4:48.54 | O homem que não tem cabelo é… {calvo*/liso/rizado} | Calvo = careca.
+Q: 5:51.23 > 5:55.58 | Grávida: com qual verbo? {estar embarazada*/ser embarazada/tener embarazada} | É um estado: estar embarazada.
 
 // Aula 52: La ropa
 # 59
@@ -172,6 +205,9 @@ M: Como se diz «jeans» na Espanha? {Vaqueros*/Pantalones de jeans/Tejanos de j
 E: Llevo un camisa blanca. => Llevo una camisa blanca. | Camisa é feminino: una camisa. | Visto uma camisa branca.
 T: Eu gosto destes tênis. => Me gustan estas zapatillas. | Gustar concorda com o plural: gustan.
 F: Descreva em voz alta o que você está vestindo agora, peça por peça.
+Q: 1:34.85 > 1:37.08 | Que calça ele quer? {Vaqueros*/Cortos/Normales} | Vaqueros = jeans.
+Q: 3:21.31 > 3:24.74 | O que ele acha da roupa social? {Es demasiado elegante*/Es muy barata/Es muy cómoda} | «¡Es demasiado elegante para mí!».
+Q: 4:59.85 > 5:09.00 | No fim, o que ele vai provar? {Camiseta, vaqueros y bañador*/Camisa y traje/Abrigo y calcetines} | «La camiseta blanca, los vaqueros y el bañador».
 
 // Aula 53: Clima y tiempo atmosférico
 # 60
@@ -186,6 +222,9 @@ M: Como se diz «está chovendo» de forma habitual? {Llueve*/Hace lluvia/Está 
 E: Hoy es mucho calor. => Hoy hace mucho calor. | Para o clima se usa hacer, não ser: hace calor. | Hoje faz muito calor.
 T: Está frio hoje. => Hoy hace frío. | Hacer + frío = está frio.
 F: Descreva o tempo de hoje e o que você veste, em três frases.
+Q: 0:35.05 > 0:39.40 | «El cielo está despejado», es decir… {hace sol*/llueve/hay niebla} | Despejado = sem nuvens.
+Q: 1:57.51 > 2:04.26 | Quando faz muito frio, o que cai do céu? {nieva*/hace calor/sale el sol} | Nevar: nieva, com ie.
+Q: 2:38.82 > 2:43.02 | Hiela quer dizer que a temperatura… {baja a 0 grados*/sube mucho/no cambia} | Helar: gear, congelar.
 
 // Aula 54: Objetos de clase
 # 67
@@ -200,6 +239,9 @@ M: Como se chama a «borracha» em espanhol? {La goma*/El goma/La goma de goma} 
 E: La profesor escribe en la pizarra. => La profesora escribe en la pizarra. | Professora é feminino: la profesora. | A professora escreve na lousa.
 T: Preciso de um caderno. => Necesito un cuaderno. | Cuaderno é masculino.
 F: Faça uma lista, em espanhol, do que está na sua mochila ou bolsa agora.
+Q: 1:24.49 > 1:28.84 | Como se chama a borracha de apagar? {una goma de borrar*/un sacapuntas/un rotulador} | Goma de borrar. O sacapuntas é o apontador.
+Q: 2:20.69 > 2:28.31 | Onde o Manuel guarda tudo? {En su mochila*/En la papelera/En un armario} | «Lo mete todo en su mochila».
+Q: 4:28.17 > 4:36.12 | Na sala de aula, onde se joga o lixo? {En la papelera*/En la pizarra/En el estuche} | La papelera = lixeira.
 
 // Aula 55: En el colegio
 # 68
@@ -214,6 +256,9 @@ M: O que significa «suspender» na Espanha? {Reprovar em uma prova*/Suspender u
 E: Estudio una carrera en el colegio. => Estudio una carrera en la universidad. | Carrera é o curso superior, na universidad. | Estudo um curso na universidade.
 T: Passei na prova. => Aprobé el examen. | Aprobé = eu passei.
 F: Conte em voz alta sua trajetória de estudos: colegio, instituto e universidad, ou o equivalente que você viveu.
+Q: 4:39.47 > 4:45.62 | Como se chamam as tarefas para fazer em casa? {los deberes*/las notas/el horario} | Los deberes = dever de casa.
+Q: 5:19.17 > 5:20.52 | Na Espanha, os resultados das provas são… {las notas*/las becas/las tareas} | Las notas = as notas, o boletim.
+Q: 5:39.73 > 5:45.16 | Aprobar é passar na prova. E suspender? {No conseguir el mínimo*/Parar la clase/Repetir la pregunta} | Suspender = ser reprovado.
 
 // Aula 56: Objetos de oficina
 # 69
@@ -228,6 +273,9 @@ M: Como se diz «mouse» na Espanha? {Ratón*/Mouse/Ratero} | Ratón é o animal
 E: Mi computadora no funciona. => Mi ordenador no funciona. | Na Espanha se diz ordenador, não computadora. | Meu computador não funciona.
 T: Preciso de um teclado novo. => Necesito un teclado nuevo. | Teclado é masculino.
 F: Descreva sua mesa de trabalho em voz alta, com cinco objetos e onde cada um está.
+Q: 0:59.63 > 1:02.44 | Como se chama o mouse na Espanha? {el ratón*/el mouse/la pantalla} | El ratón, traduzido mesmo.
+Q: 3:16.37 > 3:19.52 | Como se chama a pasta para guardar papéis? {una carpeta*/una pasta/una caja} | La carpeta = pasta. Pasta em espanhol é massa ou dinheiro.
+Q: 4:09.77 > 4:18.10 | A carta vai dentro de um envelope. Como se diz? {un sobre*/un cajón/un maletín} | El sobre = envelope.
 
 // Aula 57: Profesiones y oficios I
 # 70
@@ -242,6 +290,9 @@ M: Como se pergunta a profissão de alguém? {¿A qué te dedicas?*/¿Qué eres 
 E: Mi madre es profesor. => Mi madre es profesora. | Mulher: profesora. | Minha mãe é professora.
 T: Meu pai é advogado. => Mi padre es abogado. | Profissão com ser, sem artigo: es abogado.
 F: Diga em voz alta a profissão de cinco pessoas que você conhece, no masculino ou no feminino.
+Q: 0:59.97 > 1:06.12 | Quem trabalha nas lojas? {los dependientes*/los camareros/los obreros} | El dependiente = vendedor de loja.
+Q: 2:24.31 > 2:26.04 | Quem vende pão? {los panaderos*/los paneros/los panistas} | Pan → panadero, panadería.
+Q: 5:20.55 > 5:26.68 | Quem corta o cabelo? {los peluqueros*/los carteros/los mecánicos} | El peluquero = cabeleireiro.
 
 // Aula 58: Profesiones y oficios II
 # 71
@@ -256,6 +307,9 @@ M: Qual profissão é a mesma forma no masculino e no feminino? {Periodista*/Arq
 E: Mi madre es la dentisto. => Mi madre es dentista. | Dentista não muda. Sem artigo na profissão. | Minha mãe é dentista.
 T: Eu quero ser programador. => Quiero ser programador. | Quiero ser + profissão, sem artigo.
 F: Escreva cinco frases: duas sobre sua profissão (ou a que você quer ter) e três sobre pessoas próximas.
+Q: 2:48.79 > 2:55.14 | Se há fogo, quem apaga? {los bomberos*/los policías/los jueces} | El bombero e la bombera.
+Q: 3:16.95 > 3:33.16 | Como se chama o advogado? {el abogado*/el advogado/el juez} | El abogado, la abogada: sem d.
+Q: 5:04.47 > 5:09.42 | Qual é o feminino de el actor? {la actriz*/la actora/la actor} | Terminação diferente: actor, actriz.
 
 // Aula 59: Top 10 nombres falsos amigos
 # 127
@@ -272,6 +326,9 @@ E: Trabajo en un escritorio en el centro. => Trabajo en una oficina en el centro
 T: Coloque a carta no envelope. => Pon la carta en el sobre. | Sobre = envelope.
 T: Há muita fila. => Hay mucha cola. | Hacer cola = fazer fila.
 F: Escreva cinco frases com vaso, oficina, apellido, cola e rato no sentido certo.
+Q: 6:32.00 > 6:41.15 | Un colegio é onde estudam… {los niños*/los universitarios/solo los adultos} | Colegio = escola. A faculdade é facultad ou universidad.
+Q: 7:15.01 > 7:23.86 | Una librería é onde… {se venden libros*/se prestan libros gratis/se escriben libros} | Librería = livraria. Para pegar emprestado: biblioteca.
+Q: 9:02.23 > 9:09.16 | Atenção com os números: un billón tem quantos zeros? {12*/9/6} | Un billón = um trilhão no Brasil. Nosso bilhão é mil millones.
 
 // Aula 60: La ciudad: partes y espacios
 # 72
@@ -286,3 +343,6 @@ M: Como se diz «semáforo» em espanhol? {Semáforo*/Señal/Faro} | Semáforo =
 E: Voy a la prefectura. => Voy al ayuntamiento. | Na Espanha, prefeitura = ayuntamiento. | Vou à prefeitura.
 T: A estação fica perto da praça. => La estación está cerca de la plaza. | Cerca de + la = cerca de la.
 F: Descreva em voz alta o caminho da sua casa até o mercado, usando as palavras da cidade.
+Q: 3:12.65 > 3:15.80 | Onde estudam os adolescentes na Espanha? {en el instituto*/en el colegio/en la universidad} | El instituto = ensino médio.
+Q: 3:37.75 > 3:40.90 | Onde se leem e se pegam livros de graça? {en la biblioteca*/en la librería/en el museo} | Biblioteca empresta; librería vende.
+Q: 4:46.25 > 4:49.40 | O estacionamento, na Espanha, é… {el aparcamiento*/la parada/el puerto} | El aparcamiento; o verbo é aparcar.

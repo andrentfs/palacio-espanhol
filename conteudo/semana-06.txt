@@ -14,6 +14,9 @@ M: Qual é o condicional de «tener»? {Tendría*/Teneria/Tenería} | Tener é i
 E: Yo haceria eso mañana. => Yo haría eso mañana. | Hacer é irregular: haría. | Eu faria isso amanhã.
 T: Eu gostaria de abrir uma conta. => Me gustaría abrir una cuenta. | Me gustaría = eu gostaria.
 F: Escreva cinco frases de cortesia com condicional, como se fosse falar com um funcionário do banco.
+Q: 1:43.94 > 1:49.83 | Com educação: ¿… ponerme un café, por favor? {Podrías*/Pudiste/Has podido} | O condicional deixa o pedido mais cortês.
+Q: 4:10.39 > 4:14.74 | Um conselho: … hacer más deporte. {Deberías*/Debiste/Habrás debido} | Deberías + infinitivo = você deveria.
+Q: 5:08.19 > 5:13.23 | Futuro visto do passado: Paco me dijo que me … ayer. {llamaría*/llamará/llama} | Me dijo que me llamaría = disse que me ligaria.
 
 // Aula 97: Oraciones condicionales reales
 # 102
@@ -28,6 +31,9 @@ M: Qual frase está certa? {Si llueve, no salgo*/Si lloverá, no salgo/Si llover
 E: Si lloverá, me quedo en casa. => Si llueve, me quedo en casa. | Si + presente, mesmo falando do futuro. | Se chover, fico em casa.
 T: Se chover, fico em casa. => Si llueve, me quedo en casa. / Si llueve me quedo en casa. | Condição real: indicativo.
 F: Escreva três planos para amanhã que dependem de uma condição, usando si + presente.
+Q: 2:36.89 > 2:41.40 | Condição real: Si coméis muchos dulces, … {engordaréis*/engordaríais/engordarais} | Si + presente, futuro.
+Q: 2:59.63 > 3:05.90 | Depois de «si», o que não se pode usar? {el futuro*/el presente/el pasado} | Nem futuro nem condicional: si quieres, e não si querrás.
+Q: 5:34.65 > 5:42.35 | Uma suposição sobre agora: Si no contesta, … en una reunión. {estará*/estaba/estuvo} | O futuro também serve para supor.
 
 // Aula 98: INDICATIVO vs SUBJUNTIVO
 # 104
@@ -44,6 +50,9 @@ E: Quiero que vienes conmigo. => Quiero que vengas conmigo. | Querer que pede su
 E: Espero que comes bien. => Espero que comas bien. | -er usa a no subjuntivo. | Espero que você coma bem.
 T: Duvido que ele venha. => Dudo que venga. | Dudar que + subjuntivo.
 F: Escreva cinco frases com indicativo (certeza) e cinco com subjuntivo (desejo ou dúvida).
+Q: 1:03.99 > 1:13.14 | Com dúvida: Dudo que … de día. {sea*/es/será} | Dudar que pede subjuntivo.
+Q: 2:01.89 > 2:05.60 | Com sentimento: Me gusta que … {corras*/corres/correrás} | «Me gusta que corras»: subjuntivo.
+Q: 5:14.51 > 5:19.02 | Um desejo: Ojalá no … mucho trabajo. {tenga*/tengo/tendré} | Ojalá vai sempre com subjuntivo.
 
 // Aula 99: Usos del subjuntivo I
 # 105
@@ -58,6 +67,9 @@ M: Qual expressão pede indicativo? {A lo mejor*/Ojalá/Tal vez} | A lo mejor + 
 E: Ojalá que viene mañana. => Ojalá que venga mañana. | Ojalá pede subjuntivo. | Tomara que ele venha amanhã.
 T: Talvez eu chegue tarde. => Tal vez llegue tarde. | Tal vez + subjuntivo.
 F: Escreva cinco desejos ou dúvidas seus começando com ojalá, tal vez, a lo mejor, me alegro de que e siento que.
+Q: 0:38.11 > 0:42.50 | Um desejo: ¡Ojalá que no … mañana! {llueva*/llueve/lloverá} | Ojalá + subjuntivo.
+Q: 3:00.21 > 3:17.28 | Eu quero, eu passeio: o sujeito é o mesmo. Como fica? {Quiero pasear al perro*/Quiero que pasee al perro/Quiero que paseo al perro} | Mesmo sujeito: infinitivo, sem que.
+Q: 5:09.13 > 5:14.44 | Uma certeza: Es evidente que Juan … contento. {está*/esté/estuviera} | O que confirma uma realidade vai com indicativo.
 
 // Aula 100: Usos del subjuntivo II
 # 106
@@ -72,6 +84,9 @@ M: «Mi jefe dice que ___ pronto» (é uma ordem para você). {Llegues*/Llegas/L
 E: Dudo que viene hoy. => Dudo que venga hoy. | Dudar que pede subjuntivo. | Duvido que ele venha hoje.
 T: É possível que chova. => Es posible que llueva. | Es posible que + subjuntivo.
 F: Dê três conselhos a um amigo com te aconsejo que e te recomiendo que.
+Q: 1:27.45 > 1:32.44 | Um conselho: Te aconsejo que … a mi dentista. {vayas*/vas/irás} | Aconsejar que + subjuntivo.
+Q: 3:16.59 > 3:24.34 | Agora é um pedido: Ana me ha dicho que … yo la cena. {haga*/hago/haré} | Informação: hace. Pedido: haga.
+Q: 5:57.51 > 6:02.28 | Esta foge à regra: A lo mejor … luego al museo. {vamos*/vayamos/fuéramos} | A lo mejor vai sempre com indicativo.
 
 // Aula 101: Subordinadas temporales
 # 107
@@ -86,6 +101,9 @@ M: Qual frase usa corretamente «hasta que» no futuro? {Espera hasta que termin
 E: Cuando llego mañana, te llamo. => Cuando llegue mañana, te llamo. | Futuro: subjuntivo. | Quando eu chegar amanhã, ligo.
 T: Antes que ele comece. => Antes de que empiece. | Antes de que sempre pede subjuntivo.
 F: Escreva três frases com cuando sobre hábito e três sobre futuro.
+Q: 4:24.23 > 4:29.18 | Falando do futuro: Cuando … vacaciones, visitaré Egipto. {tenga*/tendré/tengo} | «Detrás de cuando no se pone nunca un futuro».
+Q: 6:25.48 > 6:31.39 | O sujeito é o mesmo: Antes de …, leo un libro. {dormir*/que duerma/durmiendo} | Mesmo sujeito: antes de + infinitivo.
+Q: 7:19.06 > 7:27.18 | Sujeitos diferentes: Antes de que me …, mi madre me lee un libro. {duerma*/duermo/dormir} | Antes de que + subjuntivo, sempre.
 
 // Aula 102: Estilo indirecto en presente
 # 109
@@ -100,6 +118,9 @@ M: Qual tempo substitui o futuro no discurso indireto passado? {Condicional*/Pre
 E: Dijo que tiene hambre ayer. => Dijo que tenía hambre ayer. | Verbo de dizer no passado recua o tempo. | Disse que estava com fome ontem.
 T: Prometeu que ligaria. => Prometió que llamaría. | Llamará → llamaría.
 F: Transforme em voz alta cinco frases diretas em discurso indireto no presente e no passado.
+Q: 3:03.09 > 3:08.29 | «Corremos todos los días.» Contando para outro: Dicen que… {corren*/corremos/corréis} | Nosotros passa a ellos.
+Q: 3:50.26 > 3:55.62 | «No me gusta el otoño.» Elena dice que… {no le gusta*/no me gusta/no se gusta} | O pronome também muda: me passa a le.
+Q: 10:35.40 > 10:41.05 | «Compra huevos.» Mi madre me pide que… {compre huevos*/compro huevos/compra huevos} | O imperativo passa a subjuntivo.
 
 // Aula 103: Naturalidad: 'Voy a nadar' vs nativo
 # 117
@@ -114,6 +135,9 @@ M: Qual expressão significa «tanto faz»? {Me da igual*/Me da mal/Me da ideal}
 E: Es que yo no tengo tiempo, o sea, no. => Es que no tengo tiempo, o sea, que no vengo. | Frase corrigida para soar natural. | É que não tenho tempo, ou seja, não venho.
 T: Que incrível! => ¡Qué pasada! | Qué pasada = que incrível.
 F: Responda em voz alta cinco perguntas informais usando ni idea, es que, o sea e me da igual.
+Q: 0:57.15 > 1:03.60 | Antes da praia, falta passar uma coisa importante. O quê? {la crema*/el perfume/el champú} | La crema para el sol = protetor solar.
+Q: 8:52.12 > 8:56.53 | Ele põe os pés na água. Como ela está? {Muy bien, nada fría*/Muy fría/Muy sucia} | «No está fría para nada».
+Q: 14:59.50 > 15:02.39 | Afinal, em que país ele está? {En Italia*/En España/En Portugal} | «Estoy en Italia y aquí no hacen café con leche».
 
 // Aula 104: No escuches español lento
 # 118
@@ -128,6 +152,9 @@ M: O que é «shadowing»? {Repetir em voz alta o que se ouve*/Traduzir cada pal
 E: Anota las palabras claves que entiendas. => Anota las palabras clave que entiendas. | Palabras clave: clave não varia. | Anote as palavras-chave que entender.
 T: Repita em voz alta. => Repite en voz alta. | Repetir no imperativo: repite.
 F: Escolha um áudio de um minuto em espanhol e faça shadowing três vezes, gravando a última.
+Q: 0:30.59 > 0:44.24 | Para o professor, o rapaz fala… {a velocidad normal*/demasiado rápido/demasiado lento} | «El chico habla como se habla normalmente».
+Q: 5:52.15 > 5:57.47 | O que é «el finde»? {el fin de semana*/el final del día/el fin del mes} | Forma coloquial de fin de semana.
+Q: 12:12.75 > 12:21.59 | O que quer dizer «cutre»? {muy malo*/muy caro/muy rico} | «Cutre significa algo muy malo».
 
 // Aula 105: Escucha más y habla menos
 # 119
@@ -142,6 +169,9 @@ M: Como se diz «cinco e quinze»? {Cinco y cuarto*/Cinco y quince/Cinco y quint
 E: La reunión es a las cinco y quince. => La reunión es a las cinco y cuarto. | Cuarto é o natural. | A reunião é às cinco e quinze.
 T: Moro no número vinte e oito. => Vivo en el número veintiocho. | Número + cardinal.
 F: Ouça em espanhol cinco horários e endereços (de qualquer fonte) e anote só hora, lugar e número.
+Q: 1:39.19 > 1:47.99 | Por que os estudantes repetem esse erro? {No escuchan*/No estudian gramática/No tienen profesor} | «No escuchan»: não prestam atenção no que os nativos dizem.
+Q: 7:44.11 > 7:52.67 | Num bar, como um nativo pede um café? {¿Me pones un café?*/Me gustaría un café/Deseo un café} | Me gustaría é correto, mas não soa natural ali.
+Q: 10:37.87 > 10:43.27 | Para errar menos, em que se concentrar? {en escuchar*/en hablar más/en traducir} | «Que te centres en escuchar», e também em ler.
 
 // Aula 106: Internet y nuevas tecnologías
 # 133
@@ -156,6 +186,9 @@ M: Como se diz «clicar no link» na Espanha? {Pinchar en el enlace*/Clicar en l
 E: Mi computador es nuevo, vivo en Madrid. => Mi ordenador es nuevo, vivo en Madrid. | Na Espanha se diz ordenador. Computador ou computadora é da América. | Meu computador é novo, moro em Madri.
 T: Vou baixar o arquivo. => Voy a descargar el archivo. / Voy a bajar el archivo. / Voy a bajarme el archivo. | Descargar ou bajar = baixar.
 F: Dite o seu e-mail em espanhol usando arroba, punto, guion e guion bajo.
+Q: 0:49.27 > 1:01.36 | Se tudo vem junto num computador que se carrega, como se diz na Espanha? {portátil*/pantalla/torre} | «Ordenador portátil, llamado coloquialmente portátil».
+Q: 3:56.23 > 4:02.38 | Para navegar pela internet, você usa um… {navegador*/buscador/enlace} | «Para navegar por internet usas un navegador». O buscador serve para procurar.
+Q: 4:58.15 > 5:16.62 | Como se lê o @ num endereço de e-mail? {arroba*/guion bajo/punto} | @ = arroba, igual ao português. O _ é guion bajo.
 
 // Aula 107: Vocabulario diferente España y América I
 # 134
@@ -170,6 +203,9 @@ M: Um espanhol diz «date prisa». O que ele quer? {Que você se apresse*/Que vo
 E: En Madrid pedí un jugo al mesero. => En Madrid pedí un zumo al camarero. | Na Espanha: zumo e camarero. | Em Madri pedi um suco ao garçom.
 T: Vou pegar o ônibus. => Voy a coger el autobús. | Na Espanha, coger é normal; na América, prefira tomar.
 F: Escreva cinco palavras da Espanha ao lado das suas versões da América e leia os pares em voz alta.
+Q: 1:45.03 > 1:58.09 | Jogar algo longe: na Espanha é tirar ou echar. E na América? {botar*/coger/pararse} | «En la mayor parte de América es botar».
+Q: 3:29.02 > 3:36.08 | Como se chama o suco na Espanha? {zumo*/jugo/batido} | «En España se llama zumo y en América jugo».
+Q: 4:55.16 > 5:03.76 | Na Espanha, dirigir é conducir. E na América Latina? {manejar*/tirar/montar} | «En Latinoamérica es manejar».
 
 // Aula 108: Oraciones condicionales con 'si'
 # 103
@@ -184,6 +220,9 @@ M: Qual é correta? {Si tuviera dinero, compraría*/Si tendría dinero, comprar�
 E: Si tendría tiempo, iría al banco. => Si tuviera tiempo, iría al banco. | Depois de si, imperfecto de subjuntivo, não condicional. | Se eu tivesse tempo, iria ao banco.
 T: Se chover, fico em casa. => Si llueve, me quedo en casa. | Condição real: indicativo.
 F: Escreva três condições reais e três hipóteses sobre seu dinheiro ou seu tempo.
+Q: 2:44.19 > 2:49.81 | Pouco provável: Si no …, iría a correr. {lloviera*/llueve/llovería} | Si + imperfecto de subjuntivo, condicional.
+Q: 3:59.01 > 4:05.95 | Já passou, é impossível: Si … estudiado más, habrías aprobado. {hubieras*/habrías/has} | Si + pluscuamperfecto de subjuntivo.
+Q: 4:22.97 > 4:29.51 | Si María no se hubiera casado con Juan, ahora … mi mujer. {sería*/será/fuera} | A consequência é no presente: condicional simple.
 
 // Aula 109: Subjuntivo en lugar, modo y causa
 # 108
@@ -198,6 +237,9 @@ M: Qual frase tem lugar conhecido? {Vivo donde trabajo*/Busco donde trabaje/No h
 E: Hazlo como quieres. => Hazlo como quieras. | Modo livre: subjuntivo. | Faça como quiser.
 T: Ainda que chova, iremos. => Aunque llueva, iremos. | Aunque + subjuntivo.
 F: Escreva cinco frases com donde, como ou aunque, escolhendo indicativo ou subjuntivo.
+Q: 2:34.57 > 2:43.36 | Ainda não sabemos o lugar: Iremos a cenar donde tú… {digas*/dices/dirás} | Lugar desconhecido: subjuntivo.
+Q: 3:52.47 > 4:05.62 | Você ainda não tem as instruções: Haz el examen como … las instrucciones. {indiquen*/indican/indicaron} | Modo desconhecido: subjuntivo.
+Q: 5:29.61 > 5:36.74 | Negando a causa: No estudio español porque me …, sino por obligación. {guste*/gusta/gustó} | No… porque + subjuntivo.
 
 // Aula 110: Estilo indirecto en pasado
 # 110
@@ -212,3 +254,6 @@ M: Como se transforma «Ven aquí»? {Me pidió que viniera*/Me pidió que viene
 E: Preguntó dónde vives. => Preguntó dónde vivía. | Discurso indireto no passado: imperfecto. | Perguntou onde eu morava.
 T: Pediu que eu fosse. => Me pidió que fuera. | Fuera = imperfecto de ir.
 F: Pegue três perguntas e três pedidos seus e passe-os ao discurso indireto.
+Q: 2:44.12 > 2:53.27 | «Hoy tengo mucho trabajo.» Um mês depois: Laura dijo que ese día… {tenía mucho trabajo*/tiene mucho trabajo/tendrá mucho trabajo} | O presente passa a imperfecto, e hoy a ese día.
+Q: 5:54.55 > 6:02.50 | «Hoy he comido paella.» Paula dijo que ayer… {había comido paella*/ha comido paella/comería paella} | O perfecto passa a pluscuamperfecto.
+Q: 8:59.71 > 9:07.66 | «Escuchad con atención.» La profesora dijo que… {escucháramos*/escuchamos/escucharíamos} | O imperativo passa a imperfecto de subjuntivo.

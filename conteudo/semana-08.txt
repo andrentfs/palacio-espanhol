@@ -14,6 +14,9 @@ M: Qual frase está certa? {Llama en caso de que haya problemas*/Llama en caso d
 E: Te lo repito para que lo entiendes. => Te lo repito para que lo entiendas. | Para que nunca vai com indicativo. | Repito para que você entenda.
 T: Vou, a menos que chova. => Voy, a menos que llueva. / Iré a menos que llueva. / Voy a menos que llueva. / Voy a ir a menos que llueva. | A menos que + subjuntivo.
 F: Escreva quatro frases sobre o seu trabalho com para que, antes de que, sin que e en caso de que.
+Q: 1:39.55 > 1:45.87 | Qual será a primeira estrutura que sempre pede subjuntivo? {para que*/porque/ya que} | «Para que más subjuntivo»: indica finalidade.
+Q: 3:13.67 > 3:16.39 | Se o sujeito das duas partes é o mesmo, o espanhol prefere… {el infinitivo*/el indicativo/el gerundio} | «Estudio español para poder trabajar en España».
+Q: 7:48.33 > 7:52.45 | «Iremos a la playa si no llueve.» E com a menos que? {a menos que llueva*/a menos que llueve/a menos que lloverá} | A menos que + subjuntivo.
 
 // Aula 132: Opinando con subjuntivo e imperfecto (C1)
 # 150
@@ -42,6 +45,9 @@ M: Você vê a chuva agora e sai. O que diz? {Salgo aunque está lloviendo*/Salg
 E: Aunque es rico algún día, trabajaré. => Aunque sea rico algún día, trabajaré. | Futuro incerto: aunque + subjuntivo. | Mesmo que eu seja rico um dia, vou trabalhar.
 T: Embora seja caro, eu gosto. => Aunque es caro, me gusta. / Aunque sea caro, me gusta. | Se o preço é um fato, es; se não importa, sea.
 F: Escreva três frases com aunque: um fato, algo incerto de amanhã e algo improvável.
+Q: 1:47.92 > 1:53.49 | Com aunque, se falo de algo que já conheço, uso… {el indicativo*/el subjuntivo/el infinitivo} | «Aunque estaba lloviendo»: eu sei que chovia.
+Q: 2:36.63 > 2:42.53 | Complete: Mañana saldré a la calle, aunque… {llueva*/llueve/llovía} | Ainda não sei se vai chover: subjuntivo.
+Q: 7:28.82 > 7:38.44 | «Aunque esté resfriada, hoy voy a trabajar.» O que o subjuntivo acrescenta? {Que el resfriado no me impide trabajar*/Que no sé si estoy resfriada/Que no voy a trabajar} | É uma nuance: o fato não importa, não impede.
 
 // Aula 134: Conjunciones polisémicas: de modo que (C1)
 # 152
@@ -56,6 +62,8 @@ M: Em «Estaba cansado, de modo que se fue», «de modo que» equivale a... {as�
 E: Estaba lloviendo, de modo que nos quedemos en casa. => Estaba lloviendo, de modo que nos quedamos en casa. | Resultado real: indicativo. | Estava chovendo, de modo que ficamos em casa.
 T: Ela estava doente, de modo que não veio. => Estaba enferma, de modo que no vino. / Ella estaba enferma, de modo que no vino. / Estaba enferma, así que no vino. | Resultado: indicativo.
 F: Escreva uma frase de resultado e uma de objetivo com de modo que e teste cada uma com así que e para que.
+Q: 0:22.71 > 0:26.51 | Com valor de consequência, de modo que vai com… {el indicativo*/el subjuntivo/el infinitivo} | «Siempre el modo indicativo»: equivale a así que.
+Q: 0:40.91 > 0:44.55 | Com valor de finalidade, de modo que vai com… {el subjuntivo*/el indicativo/el gerundio} | «Necesita el modo subjuntivo y equivale a para».
 
 // Aula 135: 14 conectores para hablar mejor (DELE)
 # 153
@@ -70,6 +78,9 @@ M: Qual conector introduz a causa? {Ya que*/Por lo tanto/No obstante} | Ya que =
 E: En primero lugar, voy a hablar de mi ciudad. => En primer lugar, voy a hablar de mi ciudad. | Apócope: primer lugar. | Em primeiro lugar, vou falar da minha cidade.
 T: É difícil; no entanto, vale a pena. => Es difícil; sin embargo, merece la pena. / Es difícil; no obstante, merece la pena. / Es difícil; sin embargo, vale la pena. | Vale a pena = merece la pena ou vale la pena.
 F: Descreva uma foto por um minuto usando en primer lugar, además, sin embargo e en resumen.
+Q: 2:43.82 > 2:49.82 | Para apresentar o último ponto, qual conector? {por último*/en primer lugar/a continuación} | «Por último» ou «en último lugar».
+Q: 4:12.44 > 4:19.01 | Quais são dois conectores de contraste mais avançados que pero? {no obstante y en cambio*/también y además/porque y por eso} | «Hoy quiero descansar mucho; no obstante, la semana que viene tengo una reunión».
+Q: 5:09.18 > 5:15.17 | Uma alternativa mais avançada a porque? {ya que*/aunque/sin embargo} | «Ya que» também expressa a causa.
 
 // Aula 136: Selección de conectores del discurso
 # 154
@@ -84,6 +95,9 @@ M: Para comparar duas pessoas opostas, uso... {en cambio*/de hecho/es más} | En
 E: Por un lado es barato, por el otro lado está lejos y de hecho es feo pero. => Por un lado es barato; por otro lado, está lejos. / Por un lado es barato, por otro lado está lejos. | O par é por un lado, por otro lado. Pero não fecha frase. | Por um lado é barato; por outro lado, fica longe.
 T: Quanto ao preço, concordo. => Con respecto al precio, estoy de acuerdo. / En cuanto al precio, estoy de acuerdo. | Con respecto a + el = al.
 F: Apresente os prós e os contras de morar na sua cidade usando por un lado, por otro lado e en definitiva.
+Q: 2:38.29 > 2:46.34 | Quais conectores servem para acrescentar informação? {además, asimismo, igualmente*/no obstante, aunque/en resumen, en conclusión} | «Para añadir información te propongo: además, asimismo, igualmente».
+Q: 4:10.40 > 4:17.76 | Quais conectores unem duas ideias opostas? {no obstante, sin embargo, aunque*/es más, de hecho/además, asimismo} | Todos marcam contraste.
+Q: 5:03.16 > 5:14.42 | Quais conectores fecham a apresentação? {en conclusión, en resumen*/por un lado, por otro lado/es más, de hecho} | Também serve resumiendo.
 
 // Aula 137: Conectores DELE C1 para 9 funciones
 # 155
@@ -98,6 +112,9 @@ M: «Es útil; ___, no es fácil.» {ahora bien*/asimismo/es decir} | Ahora bien
 E: Mejor decido, llego a las siete. => Mejor dicho, llego a las siete. | A expressão é mejor dicho, com o particípio de decir. | Ou melhor, chego às sete.
 T: Em suma, foi um sucesso. => En definitiva, fue un éxito. / En resumidas cuentas, fue un éxito. / En resumen, fue un éxito. | Éxito = sucesso.
 F: Escolha dois conectores para cada função e fale por dois minutos sobre a sua rotina.
+Q: 2:27.28 > 2:31.66 | Como introduzir uma explicação com outras palavras? {En otras palabras*/Ahora bien/Dado que} | «En otras palabras» ou «dicho de otro modo».
+Q: 4:30.87 > 4:40.10 | Qual conector apresenta um argumento contrário? {Ahora bien*/Más aún/Por consiguiente} | Ahora bien, no obstante, a pesar de lo anterior: equivalem a pero.
+Q: 5:11.70 > 5:22.52 | Você disse a hora errada e quer corrigir. O que usa? {Mejor dicho*/Es más/De ahí que} | «A las 7 de la mañana, mejor dicho… a las 6».
 
 // Aula 138: Conectores avanzados (indicativo/subjuntivo)
 # 156
@@ -112,6 +129,9 @@ M: Qual conector pede subjuntivo? {De ahí que*/Dado que/Por lo tanto} | De ahí
 E: Está enfermo, de ahí que no viene. => Está enfermo, de ahí que no venga. | De ahí que + subjuntivo. | Ele está doente, por isso não vem.
 T: Dado que você não quer, vou sozinho. => Dado que no quieres, voy solo. / Puesto que no quieres, voy solo. / Dado que no quieres, voy sola. / Dado que no quieres, iré solo. | Dado que + indicativo.
 F: Escreva duas condições com siempre y cuando e duas consequências com de ahí que.
+Q: 1:12.09 > 1:21.74 | De ahí que costuma ir com… {el subjuntivo*/el infinitivo/el futuro} | «De ahí que no pueda ir a tu fiesta».
+Q: 4:02.81 > 4:10.63 | Para pôr a culpa em algo ou alguém, qual conector? {por culpa de*/gracias a/siempre que} | «Por culpa de las grandes pérdidas».
+Q: 6:13.51 > 6:19.32 | Qual conector expressa uma exceção? {a menos que*/debido a/por consiguiente} | «A menos que contrates a dos diseñadores»: com subjuntivo.
 
 // Aula 139: 9 conectores discursivos formales (C1)
 # 157
@@ -126,6 +146,9 @@ M: Num contrato, qual é o mais adequado? {En virtud de*/Total que/O sea} | En v
 E: Sea como fuera el proyecto, por ende de la crisis paró. => A raíz de la crisis, el proyecto paró. / A raíz de la crisis, el proyecto se paró. | Para a causa se usa a raíz de; por ende introduz consequência. | Em razão da crise, o projeto parou.
 T: Seja como for, vamos continuar. => Sea como fuere, vamos a continuar. / Sea como fuere, vamos a seguir. / Sea como fuere, continuaremos. / Sea como fuere, seguiremos. | Expressão fixa: sea como fuere.
 F: Escreva um e-mail formal de quatro linhas com a raíz de, en virtud de e no obstante.
+Q: 1:41.64 > 1:49.60 | A raíz de é parecido com… {debido a*/a pesar de/además} | «Es similar a debido a»: indica a causa.
+Q: 3:08.22 > 3:21.30 | O que significa «en aras de»? {para, con el fin de*/sin embargo/por ejemplo} | «En aras de la seguridad pública» = para a segurança pública.
+Q: 6:23.07 > 6:28.18 | O que significa «sea como fuere»? {de cualquier manera*/por lo tanto/en primer lugar} | «Es similar a de cualquier manera o en todo caso».
 
 // Aula 140: Marcadores discursivos (Nivel C1)
 # 158
@@ -140,6 +163,9 @@ M: O que faz «de todos modos»? {Tira a importância do que veio antes*/Dá um 
 E: Por cierto que sí, es verdad. => Por supuesto que sí, es verdad. | Com certeza = por supuesto. Por cierto muda de assunto. | Claro que sim, é verdade.
 T: De qualquer forma, obrigado. => De todos modos, gracias. / De todas maneras, gracias. / De todas formas, gracias. / En cualquier caso, gracias. | Todas essas formas valem.
 F: Conte uma compra recente usando por cierto, de todos modos e al fin y al cabo.
+Q: 1:49.79 > 1:56.75 | Para que serve por cierto? {Para hacer un comentario al margen*/Para dar una certeza/Para terminar} | Por cierto = a propósito. Muda um pouco de assunto.
+Q: 3:21.96 > 3:30.67 | Aunque, sin embargo e en cambio servem para… {marcar una oposición*/añadir información/dar ejemplos} | «Sirven para marcar una oposición o contraste».
+Q: 5:17.69 > 5:25.83 | Para que servem total, en fin e al fin y al cabo? {Introducen una conclusión*/Introducen un ejemplo/Llaman la atención} | «Introducen una conclusión o sirven de cierre».
 
 // Aula 141: 11 conectores avanzados (C1–C2)
 # 159
@@ -154,6 +180,9 @@ M: Qual conector serve para discordar com suavidade? {Dicho esto*/De lo contrari
 E: A pesar de él, el proyecto sigue. => A pesar de ello, el proyecto sigue. / A pesar de eso, el proyecto sigue. | Para retomar uma ideia inteira se usa ello ou eso. | Apesar disso, o projeto continua.
 T: Dito isso, concordo com você. => Dicho esto, estoy de acuerdo contigo. | De acuerdo contigo = de acordo com você.
 F: Defenda uma opinião em cinco frases com cabe destacar que, a pesar de ello e dicho esto.
+Q: 2:28.51 > 2:34.71 | A pesar de ello pode ser trocado por… {sin embargo*/por lo tanto/es decir} | «Sin embargo es su equivalente», um pouco menos formal.
+Q: 8:15.59 > 8:21.95 | Para que en definitiva é perfeito? {Para concluir un argumento*/Para poner un ejemplo/Para cambiar de tema} | «Este es perfecto para concluir un argumento».
+Q: 9:21.43 > 9:24.51 | Complete: Han aumentado los casos, de ahí… {que las medidas sean más estrictas*/que las medidas son más estrictas/que las medidas serán más estrictas} | De ahí que sempre com subjuntivo.
 
 // Aula 142: 10 perífrasis verbales B2–C1
 # 160
@@ -168,6 +197,9 @@ M: «Dejé de fumar» significa... {Parei de fumar*/Deixei alguém fumar/Comecei
 E: Acabó aceptar el trabajo. => Acabó por aceptar el trabajo. / Acabó aceptando el trabajo. / Terminó por aceptar el trabajo. | Falta o por, ou o gerúndio. | Ele acabou aceitando o emprego.
 T: Acabei de comer. => Acabo de comer. | Em espanhol se usa o presente: acabo de + infinitivo.
 F: Conte uma mudança da sua vida com terminar por, dejar de, volver a e llevar + gerúndio.
+Q: 2:38.36 > 2:44.79 | «Terminó por aceptar el trabajo» significa que… {al final lo aceptó*/lo rechazó/lo dejó} | «Al final lo aceptó», depois de um processo de dúvida.
+Q: 5:05.83 > 5:13.91 | «Viene a costar 10.000 €» quer dizer que custa… {más o menos 10.000*/exactamente 10.000/menos cada año} | Venir a + infinitivo faz uma estimativa.
+Q: 7:59.87 > 8:09.78 | Romper a é para ações que acontecem de forma… {repentina*/lenta/repetida} | «El niño rompió a llorar».
 
 // Aula 143: 11 perífrasis verbales avanzadas (DELE C1)
 # 161
@@ -182,6 +214,9 @@ M: Como dizer «estou há um mês sem fumar»? {Llevo un mes sin fumar*/Llevo un
 E: Estoy al punto de salir. => Estoy a punto de salir. | A expressão é a punto de, sem artigo. | Estou prestes a sair.
 T: O trem está prestes a sair. => El tren está a punto de salir. | A punto de + infinitivo.
 F: Diga há quanto tempo você faz (ou não faz) três coisas, usando llevar + gerúndio e llevar sin.
+Q: 2:05.96 > 2:09.81 | O que significa «tirar la toalla»? {Abandonar*/Descansar/Limpiar} | Igual ao português: jogar a toalha, desistir.
+Q: 2:42.29 > 2:46.22 | «Estaba a punto de salir cuando mi tía me llamó.» Ela saiu? {No, se quedó en casa*/Sí, salió/Salió con su tía} | No passado, estar a punto de diz que a ação não aconteceu.
+Q: 6:33.86 > 6:41.29 | «Lleva sin practicar su español tres años» significa que… {hace tres años dejó de practicar*/practica desde hace tres años/practicará en tres años} | Llevar sin + infinitivo: deixou de fazer e continua sem fazer.
 
 // Aula 144: Perífrasis verbales: tipos y uso
 # 162
@@ -196,6 +231,9 @@ M: Qual é uma perífrasis verbal? {Voy a llamar a Ana*/Voy a casa de Ana/Quiero
 E: Sigo a trabajar aquí. => Sigo trabajando aquí. | Seguir pede gerúndio, não a + infinitivo. | Continuo trabalhando aqui.
 T: Você tem que descansar. => Tienes que descansar. / Usted tiene que descansar. / Tú tienes que descansar. | Tener que + infinitivo.
 F: Escreva uma frase com cada time: infinitivo, gerúndio e particípio, sobre o seu dia de hoje.
+Q: 0:17.78 > 0:25.44 | Uma perífrasis verbal é a união de… {dos verbos*/un verbo y un adjetivo/dos nombres} | «La unión de dos verbos, pero que actúa con una unidad de significado».
+Q: 5:37.91 > 5:45.78 | Se o verbo principal está em gerúndio, a ação está… {en curso*/terminada/a punto de empezar} | «Estoy contando»: ação em andamento.
+Q: 7:52.34 > 8:05.68 | Em «Juan viene cantando», o que acontece com os verbos? {Cada uno mantiene su significado*/El primero pierde su significado/Forman un solo verbo} | Ele vem para cá e, além disso, canta: não é perífrasis.
 
 // Aula 145: Cómo preparar una entrevista de trabajo
 # 120
@@ -210,6 +248,9 @@ M: Como se diz «ponto forte»? {Punto fuerte*/Punto fuerza/Pontos fuertes} | Pu
 E: Mis puntos fuerte son la organización. => Mis puntos fuertes son la organización. | Puntos fuertes no plural. | Meus pontos fortes são a organização.
 T: Trabalho bem em equipe. => Trabajo bien en equipo. | En equipo = em equipe.
 F: Escreva e grave uma apresentação de um minuto: quem você é, o que sabe fazer e o que procura.
+Q: 4:38.67 > 4:41.27 | Entrevista online: quantos minutos antes se conectar? {15*/5/30} | «Conéctate 15 minutos antes».
+Q: 9:35.59 > 9:41.98 | Se você não sabe uma resposta, o melhor é… {ser sincero*/inventar algo/cambiar de tema} | «El entrevistador valorará mucho tu honestidad».
+Q: 11:21.26 > 11:33.59 | A entrevista acabou. O que enviar depois? {un correo de gracias*/un regalo/otro currículum} | Um e-mail agradecendo o tempo que dedicaram a você.
 
 // Aula 146: ¿Quieres hablar español como un nativo?
 # 121
@@ -224,6 +265,9 @@ M: Qual tem erre forte? {Perro*/Pero/Caro} | Perro tem rr forte; pero tem r simp
 E: Pronuncia bien la ere fuerte de perro. => Pronuncia bien la erre fuerte de perro. | Nome da letra: erre. | Pronuncie bem o erre forte de perro.
 T: A entonação sobe. => La entonación sube. | Subir em 3ª pessoa.
 F: Grave-se lendo um parágrafo em voz alta e compare com um áudio de nativo, marcando ritmo e ligações.
+Q: 2:47.13 > 2:52.17 | De onde é a professora? {Del centro de España*/Del sur de España/De Galicia} | «Yo soy del centro de España».
+Q: 3:14.38 > 3:26.01 | Existe um espanhol melhor que o outro? {No, todos son válidos*/Sí, el de Madrid/Sí, el de Sevilla} | «Por supuesto que no».
+Q: 3:50.44 > 3:54.61 | Com sotaque e tudo, o que importa? {que te entiendan*/que no se note tu acento/que hables rápido} | «Lo importante es que te entiendan».
 
 // Aula 147: 10 consejos para mejorar tu español
 # 122
@@ -238,6 +282,9 @@ M: Qual é o melhor ritmo de estudo? {Pouco, todos os dias*/Muito, uma vez por s
 E: Estudia poco pero cada días. => Estudia poco pero todos los días. | Todos los días. | Estude pouco, mas todos os dias.
 T: Escute todos os dias. => Escucha todos los días. | Escuchar no imperativo: escucha.
 F: Escolha três dos dez conselhos e escreva como você vai aplicá-los na sua rotina.
+Q: 0:23.93 > 0:33.08 | Qual é o primeiro conselho? {fijar un objetivo*/comprar un libro/viajar a España} | «Fija un objetivo concreto y medible».
+Q: 4:45.48 > 4:56.67 | «Equivócate sin…» Sem o quê? {miedo*/ayuda/profesor} | Equivocarse = errar. «Es parte del proceso».
+Q: 5:45.34 > 5:57.78 | Se precisar de legenda, em que língua? {en español*/en portugués/en inglés} | Na sua língua, «vas a leer y no vas a escuchar».
 
 // Aula 148: Autoavaliação: ¿Tienes NIVEL B2?
 # 123
@@ -252,3 +299,6 @@ M: O que significa B2? {Usuário independente*/Iniciante/Proficiente} | B2 = usu
 E: Hablo con fluencia, aunque comete errores. => Hablo con fluidez, aunque cometo errores. | Fluidez e yo cometo. | Falo com fluência, embora cometa erros.
 T: Leio textos jornalísticos. => Leo textos periodísticos. | Periodístico = jornalístico.
 F: Responda por escrito às seis perguntas de autoavaliação e marque onde precisa reforçar.
+Q: 1:02.21 > 1:04.99 | Quando o Pepe liga para o irmão? {cuando quiere algo prestado*/en su cumpleaños/todos los domingos} | Pedir prestado = pedir emprestado.
+Q: 11:48.01 > 11:55.99 | Para que o Pepe quer mil euros? {para papel higiénico*/para medicinas/para viajar} | «Me he quedado sin papel higiénico».
+Q: 16:12.91 > 16:20.18 | Com quinhentos euros no bolso, aonde ele leva a Peppa? {a un restaurante*/al cine/a la playa} | «Conozco un restaurante buenísimo».

@@ -14,6 +14,9 @@ M: «Mañana empiezan mis vacaciones», disse Ana na segunda. Na sexta você con
 E: Marta me dijo está enferma. => Marta me dijo que estaba enferma. / Marta me dijo que está enferma. | O que é obrigatório em espanhol. | Marta me disse que estava doente.
 T: Ele diz que mora aqui. => Dice que vive aquí. / Él dice que vive aquí. | Dice que + mesmo tempo verbal.
 F: Conte três coisas que alguém lhe disse hoje, começando com me dijo que.
+Q: 2:33.16 > 2:43.55 | «Eres la mujer de mi vida.» Como ela conta isso depois? {Me dijo que era la mujer de su vida*/Me dijo que es la mujer de mi vida/Me dijo eres la mujer de su vida} | O presente vira passado (era) e mi vira su.
+Q: 3:41.00 > 3:47.55 | Para recontar uma pergunta de sim ou não, o «que» é trocado por… {si*/cuando/porque} | «Me han preguntado si…»: pergunta indireta leva si.
+Q: 8:52.39 > 9:02.95 | «Aquí me siento muy cómodo.» Você já não está no lugar. O aquí vira… {allí*/aquí/hoy} | «Emilio dijo que allí se sentía muy cómodo».
 
 // Aula 112: Clase de español: Estilo indirecto
 # 136
@@ -28,6 +31,9 @@ M: «El avión salió.» → Dijo que el avión ___. {había salido*/salía/sald
 E: Dijo que viajará ayer. => Dijo que había viajado ayer. / Dijo que viajó ayer. | Para um fato anterior: había viajado. | Disse que tinha viajado ontem.
 T: Ela disse que não poderia vir. => Dijo que no podría venir. / Ella dijo que no podría venir. | O condicional não muda.
 F: Pegue cinco frases de uma conversa sua e passe todas para o estilo indirecto com dijo que.
+Q: 4:48.15 > 4:55.15 | Contando no passado, o presente (necesito) vira… {pretérito imperfecto*/futuro/pretérito indefinido} | Necesito → me dijo que necesitaba.
+Q: 5:56.71 > 6:08.47 | «He comido una paella.» Como fica depois de me dijo que…? {había comido*/ha comido/comería} | «Me dijo que había comido una paella»: perfecto vira pluscuamperfecto.
+Q: 8:00.47 > 8:16.83 | Se a mensagem está no futuro (viajaré), o que muda? {Cambia a condicional: viajaría*/No cambia: viajaré/Cambia a pasado: viajó} | «Me dijo que viajaría a Francia».
 
 // Aula 113: Escucha + estilo indirecto: Reciclaje
 # 137
@@ -42,6 +48,9 @@ M: Na Espanha, onde se joga uma garrafa de plástico? {En el contenedor amarillo
 E: Le pregunté que hacía con el cartón. => Le pregunté qué hacía con el cartón. | A pergunta indireta mantém o acento: qué. | Perguntei a ele o que fazia com o papelão.
 T: Ela me disse que reciclava tudo. => Me dijo que reciclaba todo. / Ella me dijo que reciclaba todo. / Me dijo que lo reciclaba todo. | Dijo que + imperfecto.
 F: Conte uma conversa sobre lixo e reciclagem com três frases de dijo que e uma de preguntó si.
+Q: 1:23.70 > 1:28.63 | Por que as folhas do caderno eram escuras? {El papel era reciclado*/El papel era viejo/El papel estaba sucio} | «La señora me respondió que… el papel era reciclado».
+Q: 2:35.86 > 2:41.14 | Quando ele era criança, o que as lojas não tinham? {Bolsas de plástico*/Cestos/Bolígrafos} | «En las tiendas no tenían bolsas de plástico».
+Q: 8:47.12 > 8:53.64 | Para ele, quem deveria ser o responsável pelo lixo? {Quien la produce, el fabricante*/Los ciudadanos/Los supermercados} | «Debería recaer en quien la produce, en quien la fabrica».
 
 // Aula 114: Superlativos irregulares y especiales
 # 111
@@ -56,6 +65,9 @@ M: Como se diz «muito rico» com -ísimo? {Riquísimo*/Riquissimo/Muy riquísim
 E: Es el edificio más alto que Madrid. => Es el edificio más alto de Madrid. | Superlativo usa de. | É o prédio mais alto de Madri.
 T: É o melhor restaurante. => Es el mejor restaurante. | El mejor.
 F: Escreva cinco superlativos sobre o lugar onde você mora, usando relativo e absoluto.
+Q: 2:10.67 > 2:15.62 | Qual é o superlativo mais usado de bueno? {buenísimo*/bonérrimo/buenérrimo} | O culto é bonísimo; o popular, buenísimo.
+Q: 4:11.61 > 4:16.56 | Com R na última sílaba: qual é o culto de pobre? {paupérrimo*/pobresísimo/pobrérrimo} | Paupérrimo na forma culta; pobrísimo na popular.
+Q: 6:20.57 > 6:26.72 | Qual é o superlativo culto de malo? {pésimo*/óptimo/ínfimo} | Malísimo ou pésimo.
 
 // Aula 115: Verbos que cambian con pronombre
 # 112
@@ -70,6 +82,9 @@ M: O que significa «me quedo»? {Eu fico*/Eu marco/Eu volto} | Quedarse = ficar
 E: Voy a casa porque es tarde. => Me voy a casa porque es tarde. | Para ir embora, usa-se irse. | Vou embora para casa.
 T: Ele comeu o bolo todo. => Se comió toda la tarta. | Comerse = comer tudo.
 F: Escreva cinco pares de frases com e sem se (ir/irse, dormir/dormirse etc.), mostrando a diferença.
+Q: 1:13.33 > 1:21.88 | Acordar é chegar a um acordo. E acordarse de? {recordar*/despertar/dormir} | Acordarse de = lembrar-se. Acordar do sono é despertarse.
+Q: 2:18.19 > 2:26.14 | Dejar una cosa é emprestar. E dejarse una cosa? {olvidar*/regalar/comprar} | «Se dejó el maletín en el bar»: esqueceu.
+Q: 7:48.71 > 8:04.12 | Quedar com alguém é marcar encontro. E quedarse? {permanecer en un lugar*/marcharse/tener un nombre} | Prefiero que nos quedemos en casa = ficar em casa.
 
 // Aula 116: Verbos de cambio
 # 113
@@ -84,6 +99,9 @@ M: Qual verbo indica esforço? {Hacerse*/Ponerse/Quedarse} | Hacerse = tornar-se
 E: Me hago nervioso antes de hablar. => Me pongo nervioso antes de hablar. | Nervosismo é temporário: ponerse. | Fico nervoso antes de falar.
 T: Ele se tornou médico. => Se hizo médico. | Hacerse + profissão.
 F: Escreva cinco frases com ponerse, hacerse, volverse, quedarse e convertirse en.
+Q: 1:53.57 > 2:02.72 | Ponerse nervioso: que tipo de mudança é? {rápida y temporal*/lenta y permanente/de profesión} | «Un cambio rápido y temporal».
+Q: 2:56.63 > 3:14.54 | Ficar careca, cego ou surdo: qual verbo? {quedarse*/ponerse/hacerse} | Quedarse calvo: costuma indicar uma perda.
+Q: 5:14.41 > 5:30.36 | Para mudança de religião, qual verbo se usa? {convertirse a*/ponerse/quedarse} | Convertirse a + artigo: convertirse al budismo.
 
 // Aula 117: Palabras homófonas con B y V
 # 114
@@ -98,6 +116,9 @@ M: Qual palavra significa «cerca»? {Valla*/Vaya/Baya} | Valla = cerca.
 E: La vaya rodea el escenario. => La valla rodea el escenario. | Cerca é valla. | A cerca rodeia o palco.
 T: Ele teve um problema. => Tuvo un problema. | Tuvo é do verbo tener.
 F: Escreva uma frase para cada par de homófonos da aula (vaya/valla, tubo/tuvo, bello/vello).
+Q: 3:10.35 > 3:13.08 | Do verbo venir: ¿… del trabajo? {Vienes*/Bienes/Vines} | Vienes, com V. Bienes são as posses.
+Q: 5:06.23 > 5:12.14 | Grabar, com B, é gravar som ou imagem. E gravar, com V? {poner un impuesto*/cantar una canción/hacer un dibujo} | Cuidado: o nosso gravar é grabar, com B.
+Q: 7:53.33 > 7:56.96 | Do verbo tener: Mi padre … una moto de joven. {tuvo*/tubo/tuvió} | Tuvo, com V. Tubo é o objeto.
 
 // Aula 118: Elementos y objetos de la ciudad
 # 115
@@ -112,6 +133,9 @@ M: Como se diz «estacionar» na Espanha? {Aparcar*/Estacionar/Parquear} | Aparc
 E: No puedo estacionar cerca. => No puedo aparcar cerca. | Na Espanha, aparcar. | Não posso estacionar perto.
 T: Atravesse na faixa. => Cruza por el paso de peatones. | Cruzar por.
 F: Descreva em voz alta o trajeto da sua casa até o trabalho, citando acera, atasco, aparcar e glorieta.
+Q: 1:33.21 > 1:38.16 | Onde andam os pedestres na rua? {por la acera*/por la calzada/por la rotonda} | Cuidado: la acera é a calçada; la calzada é a pista dos carros.
+Q: 3:40.93 > 3:44.08 | Como se chama o poste de luz? {la farola*/el buzón/el cajero} | La farola. El buzón é a caixa de correio.
+Q: 5:31.71 > 5:34.86 | No parquinho: os balanços são… {los columpios*/los toboganes/los bancos} | El columpio = balanço. El tobogán = escorregador.
 
 // Aula 119: Vocabulario conducción (España)
 # 116
@@ -126,6 +150,9 @@ M: O que é «el maletero»? {O porta-malas*/O carregador de malas/O volante} | 
 E: Yo conduco despacio. => Yo conduzco despacio. / Conduzco despacio. | Yo com conducir: conduzco, com zc. | Eu dirijo devagar.
 T: Eu não posso estacionar aqui. => No puedo aparcar aquí. / Yo no puedo aparcar aquí. | Na Espanha, estacionar = aparcar.
 F: Explique em voz alta, em cinco passos, como sair com o carro, usando ponerse el cinturón, arrancar e girar.
+Q: 0:51.37 > 0:56.78 | O que fazer primeiro ao entrar no carro? {ponerte el cinturón*/girar la llave/tocar el claxon} | El cinturón de seguridad é obrigatório.
+Q: 3:33.25 > 3:38.36 | O que acontece se você não respeitar as regras de trânsito? {te ponen una multa*/te dan un seguro/te cambian una rueda} | Poner una multa = multar.
+Q: 4:46.23 > 4:52.84 | Ficou sem combustível. Aonde você vai? {a una gasolinera*/a un taller/a un peaje} | La gasolinera = posto de gasolina.
 
 // Aula 120: Las verduras y las hortalizas (España)
 # 138
@@ -140,6 +167,9 @@ M: O que é «calabacín»? {Abobrinha*/Abóbora/Cabaça} | Calabacín = abobrin
 E: El ensalada lleva ajo. => La ensalada lleva ajo. | Ensalada é feminino: la ensalada. | A salada leva alho.
 T: Eu quero duas cebolas. => Quiero dos cebollas. / Yo quiero dos cebollas. | Cebolla com ll.
 F: Escreva a lista de compras de uma salada e de uma sopa com oito verduras.
+Q: 2:12.35 > 2:15.50 | Como se chama a abobrinha na Espanha? {el calabacín*/la calabaza/la berenjena} | Calabacín = abobrinha. Calabaza = abóbora.
+Q: 3:57.27 > 4:00.42 | Vem aí uma raiz laranja. Como se chama a cenoura? {la zanahoria*/la remolacha/el rábano} | La zanahoria. O h não se pronuncia.
+Q: 5:07.79 > 5:11.54 | Como se chama a vagem na Espanha? {las judías verdes*/los guisantes/las setas} | Las judías verdes = vagem. Los guisantes = ervilhas.
 
 // Aula 121: Adjetivos que cambian con ser y estar I
 # 139
@@ -154,6 +184,9 @@ M: O que quer dizer «la sopa está rica»? {A sopa está gostosa*/A sopa é car
 E: Hoy no trabajo, soy malo. => Hoy no trabajo, estoy malo. / Hoy no trabajo, estoy mala. | Doente = estar malo. Ser malo é ser mau. | Hoje não trabalho, estou doente.
 T: Ela é muito esperta. => Es muy lista. / Ella es muy lista. | Esperto = ser listo.
 F: Escreva pares de frases com ser e estar para listo, rico e malo.
+Q: 1:10.87 > 1:17.28 | Além de «atraente», uma pessoa que está buena também pode estar… {sana, recuperada*/cansada/enfadada} | «Estar bueno también significa estar sano».
+Q: 2:58.78 > 3:01.42 | Pessoas ricas têm dinheiro. E uma comida que está rica? {Tiene muy buen sabor*/Cuesta mucho/Tiene mucha sal} | «Los alimentos pueden estar ricos, es decir, tener muy buen sabor».
+Q: 3:55.70 > 4:00.78 | Ser listo é ser inteligente. E estar listo? {Estar preparado*/Estar enfermo/Estar aburrido} | «Preparado para algo, tanto personas como cosas».
 
 // Aula 122: Adjetivos que cambian con ser y estar II
 # 140
@@ -168,6 +201,9 @@ M: «El paciente está grave» significa que ele... {está muito doente*/é uma 
 E: Soy aburrido, no hay nada que hacer. => Estoy aburrido, no hay nada que hacer. / Estoy aburrida, no hay nada que hacer. | Entediado = estar aburrido. Ser aburrido = ser chato. | Estou entediado, não há nada para fazer.
 T: Meu irmão é muito calado. => Mi hermano es muy callado. | Jeito da pessoa: ser callado.
 F: Explique, com um exemplo cada, a diferença entre ser e estar com abierto, aburrido e callado.
+Q: 1:47.19 > 1:51.80 | Falando de humor, quem está negro está… {muy enfadado*/muy contento/muy cansado} | «Estar negro es estar muy enfadado o harto».
+Q: 2:48.47 > 2:53.98 | Uma pessoa que está verde… {es inexperta en algo*/está enferma/está celosa} | Está verde = ainda não tem experiência, como a fruta que não amadureceu.
+Q: 5:08.60 > 5:11.78 | Na Espanha, quem está parado… {no tiene trabajo*/no puede andar/está de vacaciones} | «Estar parado es no tener trabajo».
 
 // Aula 123: Expresiones meteorológicas coloquiales
 # 141
@@ -182,6 +218,9 @@ M: «Hace un día de perros» quer dizer que... {o tempo está péssimo*/é dia 
 E: Está un frío que pela. => Hace un frío que pela. | O tempo em espanhol usa hacer: hace frío. | Está um frio de rachar.
 T: Está chovendo muito forte. => Está lloviendo a cántaros. / Está lloviendo a mares. / Llueve a cántaros. / Está lloviendo mucho. | Llover a cántaros é a versão natural.
 F: Conte como está o tempo hoje usando uma expressão da aula, mesmo exagerando.
+Q: 0:42.84 > 0:46.67 | Então, «llueve a cántaros» quer dizer que… {llueve muchísimo*/llueve un poco/va a llover mañana} | «Significa que llueve muchísimo».
+Q: 1:08.71 > 1:13.82 | O que quer dizer «hace un día de perros»? {Hace muy mal tiempo*/Hace mucho calor/Es fiesta} | «Quiere decir que hace muy mal tiempo».
+Q: 2:47.73 > 2:53.92 | Quando se diz «hace un sol de justicia»? {Cuando hace muchísimo calor*/Cuando hace frío/Cuando está nublado} | «Cuando el sol brilla con fuerza y hace muchísimo calor».
 
 // Aula 124: Cómo diferenciar los tipos de subjuntivo
 # 142
@@ -196,6 +235,9 @@ M: Quero falar de amanhã. Qual uso? {Espero que venga*/Espero que haya venido/E
 E: Quería que vienes. => Quería que vinieras. | Verbo principal no passado pede imperfecto de subjuntivo. | Eu queria que você viesse.
 T: Tomara que ele venha. => Ojalá venga. / Ojalá que venga. | Ojalá + presente: ainda é possível.
 F: Escreva a mesma ideia (um exame, uma viagem) nos quatro tempos do subjuntivo.
+Q: 5:16.18 > 5:28.23 | Vaya, haya ido ou fuera: qual das três frases é a correta? {Todas*/Solo la primera/Solo la última} | «Todas estas frases son correctas»: sem contexto, só muda o que se expressa.
+Q: 9:53.25 > 10:08.48 | A prova já foi feita hoje. «Espero que te salga bien el examen» serve? {No tendría sentido*/Sí, es lo mejor/Sí, es más formal} | O presente de subjuntivo olha para o futuro, e a prova já passou.
+Q: 15:42.77 > 15:46.87 | «Quizás hayamos cometido un error» ou «quizás cometiéramos un error»? {Las dos son correctas*/Solo la primera/Solo la segunda} | Com hayamos cometido, a consequência ainda chega até o presente.
 
 // Aula 125: Pretérito perfecto de subjuntivo
 # 143
@@ -210,6 +252,9 @@ M: Qual completa «No creo que ___ la película»? {hayan visto*/han visto/hayan
 E: Qué pena que han cancelado el concierto. => Qué pena que hayan cancelado el concierto. | Emoção (qué pena que) pede subjuntivo. | Que pena que cancelaram o show.
 T: Espero que ela tenha chegado bem. => Espero que haya llegado bien. / Espero que ella haya llegado bien. | Haya + particípio.
 F: Reaja a três notícias da semana com me alegro de que ou qué pena que + haya.
+Q: 3:13.63 > 3:24.03 | «Este año he leído muchos libros.» Por que esse tempo tem ligação com o presente? {Este año no ha finalizado*/Los libros son nuevos/Es una orden} | «Porque este año no ha finalizado».
+Q: 5:03.54 > 5:15.23 | De «has venido» para «hayas venido»: o que muda? {Solo el verbo haber*/Solo el participio/Los dos verbos} | «Cambiar el modo del verbo haber». O particípio fica igual.
+Q: 6:38.07 > 6:41.79 | «Dudo que hayas terminado.» Por que subjuntivo? {Porque expresa duda*/Porque es futuro/Porque es una orden} | «Porque estamos expresando duda».
 
 // Aula 126: Cuándo y cómo usar imperfecto de subjuntivo
 # 144
@@ -224,6 +269,9 @@ M: Qual é a base do imperfecto de subjuntivo? {A 3ª pessoa do plural do indefi
 E: Quería que habla con el director. => Quería que hablara con el director. / Quería que hablase con el director. | Depois de quería que vem o imperfecto de subjuntivo. | Eu queria que ele falasse com o diretor.
 T: Quem dera eu tivesse mais tempo. => Ojalá tuviera más tiempo. / Ojalá tuviese más tiempo. | Ojalá + imperfecto: desejo difícil agora.
 F: Conjugue em voz alta tener, ser e hablar no imperfecto de subjuntivo e faça uma frase com cada um.
+Q: 0:51.54 > 1:00.79 | Por que o imperfecto de subjuntivo é fácil de reconhecer? {Tiene dos terminaciones*/No tiene irregulares/Se escribe con acento} | Duas terminações: trabajara ou trabajase.
+Q: 2:44.05 > 2:53.77 | «Ojalá ganara la lotería»: isso é… {difícil, pero no imposible*/seguro/imposible} | «No imposible, pero difícil».
+Q: 4:32.06 > 4:41.62 | Qual construção com esse tempo é a mais fácil de lembrar? {como si*/para que/aunque} | «Como si fuera rico»: como si pede sempre esse subjuntivo ou o pluscuamperfecto.
 
 // Aula 127: Pretérito imperfecto de subjuntivo: usos
 # 145
@@ -238,6 +286,9 @@ M: Complete: «Sería genial que ___ a la fiesta». {vinieras*/vienes/vendrás} 
 E: Me gustaría que vienes mañana. => Me gustaría que vinieras mañana. / Me gustaría que vinieses mañana. | Mesmo falando de amanhã, me gustaría que pede vinieras. | Eu gostaria que você viesse amanhã.
 T: Ela me pediu que eu ligasse. => Me pidió que llamara. / Me pidió que la llamara. / Ella me pidió que llamara. | Pidió no passado + llamara.
 F: Faça três pedidos educados com me gustaría que e quisiera.
+Q: 1:32.30 > 1:37.46 | Para falar do presente ou do futuro, em que tempo vai o verbo principal? {En condicional simple*/En pasado/En futuro} | «Me gustaría que vinieras conmigo».
+Q: 4:50.45 > 5:01.50 | «Ojalá vayamos a Bali», com o presente: esse desejo é… {probable*/imposible/del pasado} | «Ese deseo es probable, puede ocurrir». Com pudiéramos, fica menos provável.
+Q: 7:30.28 > 7:40.97 | «No es cierto que llegara tarde.» E na afirmativa? {Es cierto que llegué tarde*/Es cierto que llegara tarde/Es cierto que llegue tarde} | A certeza afirmativa pede indicativo.
 
 // Aula 128: 5 usos del pluscuamperfecto de subjuntivo
 # 146
@@ -252,6 +303,9 @@ M: «Ojalá hubiera venido» significa que a pessoa... {não veio*/talvez venha/
 E: Ojalá habría estudiado más. => Ojalá hubiera estudiado más. / Ojalá hubiese estudiado más. | Ojalá nunca vai com condicional. | Quem dera eu tivesse estudado mais.
 T: Como se nada tivesse acontecido. => Como si no hubiera pasado nada. / Como si no hubiese pasado nada. / Como si nada hubiera pasado. | Como si + hubiera + particípio.
 F: Escreva três desejos sobre coisas do passado que não aconteceram, com ojalá hubiera.
+Q: 1:04.31 > 1:11.76 | «Yo hubiera preparado la comida, pero…» A comida foi feita? {No, la acción no ocurrió*/Sí, la preparó/No se sabe} | «Esta es una acción que no ocurrió».
+Q: 6:28.01 > 6:35.08 | Complete: Si hubieras estudiado, … {habrías aprobado el examen*/apruebas el examen/habías aprobado el examen} | Si + hubieras estudiado, habrías aprobado.
+Q: 8:07.10 > 8:19.61 | «Si me dedicara a la música, sería muy feliz.» Essa hipótese é… {difícil, pero posible*/imposible/un hecho real} | «Es difícil, pero puede ocurrir, no es imposible».
 
 // Aula 129: Pluscuamperfecto de subjuntivo: hipótesis
 # 147
@@ -266,6 +320,9 @@ M: Qual frase é uma hipótese impossível sobre o passado? {Si hubiera ido, te 
 E: Si habría sabido, habría ido. => Si hubiera sabido, habría ido. / Si lo hubiera sabido, habría ido. | Depois do si nunca vai condicional. | Se eu tivesse sabido, teria ido.
 T: Se você tivesse me ligado, eu teria vindo. => Si me hubieras llamado, habría venido. / Si me hubieras llamado, yo habría venido. | Hubieras llamado + habría venido.
 F: Conte uma decisão da sua vida e diga o que teria acontecido se você tivesse feito o contrário.
+Q: 2:30.84 > 2:37.31 | Se ela não tivesse trabalhado como empregada, não teria… {conocido al padre de su hija*/aprendido inglés/viajado a Londres} | «No habría conocido al que fue el padre de mi hija».
+Q: 4:41.59 > 4:52.83 | Voltando da aula de inglês, que ideia ela teve? {Dar clases de español*/Vivir en Inglaterra/Abrir una tienda} | «No de inglés, pero sí de español».
+Q: 7:41.83 > 7:53.27 | Se o resultado imaginado é no presente, usa-se o… {condicional simple*/condicional compuesto/futuro} | «Si yo hubiera creído más en mí misma, ahora viviría en otro lugar».
 
 // Aula 130: Si hubiera / Si no hubiera (tipo 3)
 # 148
@@ -280,3 +337,6 @@ M: «Si no me hubiera ido, hoy ___ en otra ciudad.» {viviría*/habría vivido/v
 E: Si sería rico, viajaría mucho. => Si fuera rico, viajaría mucho. / Si fuese rico, viajaría mucho. | Si + fuera, nunca si + sería. | Se eu fosse rico, viajaria muito.
 T: Se eu pudesse, moraria na Espanha. => Si pudiera, viviría en España. / Si pudiese, viviría en España. | Si pudiera + condicional.
 F: Diga com o que você trabalharia se não tivesse a sua profissão e por quê.
+Q: 2:20.19 > 2:25.08 | O que o Vicente estudava aos 18 anos? {Administración de empresas*/Lenguas extranjeras/Educación primaria} | «Estudiaba administración y dirección de empresas».
+Q: 3:51.44 > 3:58.40 | Se tivesse terminado esse curso, onde ele trabalharia hoje? {En finanzas o en un banco*/En una escuela/En un hotel} | «Trabajaría en el sector de las finanzas o trabajaría en un banco».
+Q: 8:51.17 > 8:56.21 | Em «habría hecho un máster», a consequência está… {en el pasado*/en el presente/en el futuro} | «La consecuencia se está expresando en el pasado». Com viviría, seria agora.

@@ -14,6 +14,9 @@ M: Qual é a forma de «nosotros» com o verbo comer? {Comemos*/Comamos/Comimos}
 E: Yo hablas español. => Yo hablo español. | Yo termina sempre em -o. Hablas é a forma de tú. | Eu falo espanhol.
 T: Nós vivemos em Madri. => Vivimos en Madrid. / Nosotros vivimos en Madrid. | Vivir com nosotros = vivimos.
 F: Conjugue em voz alta os verbos hablar, comer e vivir nas seis pessoas.
+Q: 1:10.65 > 1:19.34 | Em quantas conjugações se organizam os verbos em espanhol? {Tres*/Dos/Cuatro} | -ar, -er e -ir.
+Q: 6:07.87 > 6:13.42 | Tirando o -ar, qual é a raiz de trabajar? {trabaj-*/trab-/trabaja-} | «La raíz de trabajar es trabaj-».
+Q: 8:26.04 > 8:43.94 | Nos tempos compostos, qual é o verbo auxiliar? {haber*/ser/tener} | «Se forman siempre con el verbo haber».
 
 // Aula 22: Presente verbos regulares
 # 32
@@ -28,6 +31,9 @@ M: Qual é a forma de «ellos» com o verbo trabajar? {Trabajan*/Trabajamos/Trab
 E: Nosotros escribemos correos. => Nosotros escribimos correos. | Escribir é -ir: nosotros termina em -imos, não -emos. | Escrevemos e-mails.
 T: Eu escrevo e-mails todos os dias. => Escribo correos todos los días. / Yo escribo correos todos los días. | Escribir (-ir) com yo = escribo.
 F: Escreva cinco frases sobre sua rotina de trabalho, usando verbos regulares no presente.
+Q: 5:56.83 > 6:02.98 | Nas três conjugações, o yo termina em… {-o*/-a/-e} | Hablo, como, vivo.
+Q: 7:36.45 > 7:45.60 | Como se escreve o yo de proteger? {yo protejo*/yo protego/yo protegio} | O g vira j antes de o, para manter o som.
+Q: 10:29.86 > 10:36.01 | Complete: Nosotros … (correr) todos los días. {corremos*/corréis/corren} | Nosotros: corremos.
 
 // Aula 23: Presente de indicativo regulares (España)
 # 33
@@ -42,6 +48,9 @@ M: Qual é a forma de «vosotros» com o verbo comer? {Coméis*/Comen/Comemos} |
 E: Vosotros hablan español. => Vosotros habláis español. | Com vosotros o verbo termina em -áis. Hablan é de ellos ou ustedes. | Vocês falam espanhol.
 T: Vocês falam espanhol? => ¿Habláis español? / ¿Vosotros habláis español? | Vosotros habláis. O pronome pode ser omitido.
 F: Pergunte a três amigos imaginários o que eles comem, onde moram e onde trabalham, usando vosotros.
+Q: 4:10.64 > 4:25.66 | Cantar com vosotros: como fica? {cantáis*/cantan/cantéis} | Vosotros cantáis, com acento no a.
+Q: 6:10.13 > 6:22.54 | O presente também serve para falar de… {hábitos*/deseos/órdenes} | Acciones habituales: «algo que siempre sucede».
+Q: 10:30.02 > 10:45.85 | Ao conjugar lavarse, onde vai o pronome? {Delante: me lavo*/Detrás: lavo me/No se usa} | «El pronombre pasa a estar delante del verbo».
 
 // Aula 24: Hablar español con ser, estar y tener
 # 34
@@ -60,6 +69,9 @@ E: Tiene muchos coches en la calle. => Hay muchos coches en la calle. | Para exi
 T: Eu tenho que trabalhar. => Tengo que trabajar. | Tener que + infinitivo.
 T: Tem café na máquina? => ¿Hay café en la máquina? | Hay é existência. Não varia no plural.
 F: Diga em voz alta cinco frases com tener: três sensações, uma posse e uma obrigação.
+Q: 3:25.86 > 3:33.81 | Com uma pessoa desconhecida, qual pronome ela usa? {usted*/tú/vosotros} | «Utilizo usted», o tom formal.
+Q: 4:42.34 > 4:50.83 | Com usted e ustedes, o verbo vai na… {tercera persona*/segunda persona/primera persona} | Usted está, ustedes están.
+Q: 8:49.38 > 9:04.66 | «Estoy muy contenta.» Por que estar? {Es un estado emocional*/Es su profesión/Es su nacionalidad} | «Es mi estado emocional, ahora».
 
 // Aula 25: Presente verbos irregulares (mapa general)
 # 40
@@ -78,6 +90,9 @@ E: Yo quero hablar contigo. => Yo quiero hablar contigo. | Querer muda e→ie: q
 T: Eu peço um café. => Pido un café. | Pedir muda e→i: pido.
 T: Eu posso vir amanhã. => Puedo venir mañana. | Puedo + infinitivo = posso + verbo.
 F: Anote 10 verbos irregulares e escreva ao lado a forma do yo de cada um.
+Q: 2:26.64 > 2:35.79 | Como fica o yo de conocer? {conozco*/conoco/conozo} | Entra um z antes de -co: conozco, traduzco.
+Q: 6:09.62 > 6:17.98 | A vogal muda em todas as pessoas, exceto em… {nosotros y vosotros*/yo y tú/él y ellos} | Nessas duas, a raiz não é tônica: pedimos, pedís.
+Q: 8:54.19 > 9:00.94 | Poder muda de vogal. Como fica o yo? {puedo*/podo/poedo} | O vira UE: puedo, puedes, puede.
 
 // Aula 26: Presentes irregulares I: cambios en YO
 # 41
@@ -92,6 +107,9 @@ M: Qual é a forma de «yo» com o verbo saber? {Sé*/Sabo/Sapo} | Saber é irre
 E: Yo conoco al jefe. => Yo conozco al jefe. | Na forma do yo: conozco. | Eu conheço o chefe.
 T: Eu trago café. => Traigo café. | Traer em yo: traigo.
 F: Escreva as formas do yo de: hacer, poner, salir, traer, ver, dar, saber, conocer.
+Q: 2:59.62 > 3:08.77 | Yo conozco. E traducir? {yo traduzco*/yo traduco/yo traduzo} | Mesmo padrão: -zco.
+Q: 4:40.15 > 4:49.30 | Yo hago. E poner? {yo pongo*/yo pono/yo puno} | Entra um g: pongo, salgo, valgo.
+Q: 7:08.00 > 7:13.55 | Como fica o yo de saber? {yo sé*/yo sabo/yo sepo} | Irregular: yo sé, com acento.
 
 // Aula 27: Presentes irregulares II: cambios vocales
 # 42
@@ -106,6 +124,9 @@ M: Qual é a forma de «ellos» com o verbo poder? {Pueden*/Podan/Podeen} | Pode
 E: Nosotros empiezamos a las nueve. => Nosotros empezamos a las nueve. | Em nosotros a raiz não muda: empezamos, não empiezamos. | Começamos às nove.
 T: Eles dormem pouco. => Duermen poco. / Ellos duermen poco. | Dormir muda o→ue: duermen.
 F: Escreva as seis formas dos verbos pensar, poder e pedir, marcando as que mudam a vogal.
+Q: 3:08.05 > 3:13.00 | Servir muda como pedir. El camarero … el té. {sirve*/serve/sierve} | E vira I: sirve, pide.
+Q: 5:20.22 > 5:25.17 | Despertarse muda como querer. Mario se … pronto. {despierta*/desperta/despirta} | E vira IE: despierta.
+Q: 7:30.09 > 7:33.24 | Como fica o yo de jugar? {yo juego*/yo jugo/yo jogo} | U vira UE: juego. Só jugar faz isso.
 
 // Aula 28: Presentes irregulares III: verbos especiales
 # 43
@@ -124,6 +145,9 @@ E: Voy de metro a la oficina. => Voy en metro a la oficina. | O meio de transpor
 T: Eu não ouço você. => No te oigo. | No + te + oigo.
 T: Nós vamos a pé. => Vamos a pie. | A pie = a pé.
 F: Conjugue em voz alta os cinco verbos da aula nas seis pessoas.
+Q: 4:19.55 > 4:22.70 | Haber: yo he, tú has. E nosotros? {hemos*/habemos/hamos} | Nosotros hemos.
+Q: 5:49.48 > 5:52.63 | Como fica o yo de oír? {oigo*/oyo/oío} | Yo oigo, tú oyes.
+Q: 6:45.69 > 7:30.51 | Como fica o yo de oler (cheirar)? {huelo*/olo/hulo} | O vira UE e ganha h: huelo, hueles, huele.
 
 // Aula 29: Verbo GUSTAR
 # 44
@@ -138,6 +162,9 @@ M: Qual frase está correta? {Me gustan los lunes*/Me gusta los lunes/Yo gusto l
 E: Me gusta los cafés. => Me gustan los cafés. | O que agrada é plural: gustan. | Eu gosto dos cafés.
 T: Você gosta de trabalhar? => ¿Te gusta trabajar? | Gustar + infinitivo: gusta no singular.
 F: Escreva seis frases com me gusta ou me gustan, três com infinitivo e três com substantivo.
+Q: 3:21.73 > 3:30.71 | Com um verbo no infinitivo: Nos … bailar. {gusta*/gustan/gustamos} | Infinitivo pede singular: nos gusta bailar.
+Q: 3:36.55 > 3:45.70 | Com um nome no plural: Me … las peras. {gustan*/gusta/gusto} | As peras são o sujeito: me gustan.
+Q: 5:18.07 > 5:21.18 | Encantar funciona como gustar. Como se diz «adoro voar»? {Me encanta volar*/Yo encanto volar/Me encantan volar} | Me encanta + infinitivo.
 
 // Aula 30: Verbos reflexivos
 # 45
@@ -152,6 +179,9 @@ M: Qual é a forma de «yo» com acostarse? {Me acuesto*/Me acosto/Me acuesta} |
 E: Yo levanto a las siete. => Yo me levanto a las siete. | Levantarse é reflexivo: precisa do me. | Eu me levanto às sete.
 T: Nós nos deitamos às onze. => Nos acostamos a las once. | Nosotros mantém a raiz: nos acostamos.
 F: Descreva sua rotina do dia, do acordar ao deitar, em 6 frases com verbos reflexivos.
+Q: 2:26.43 > 2:41.24 | Se a ação é feita em outra pessoa, o verbo… {no lleva pronombre*/lleva se/lleva me} | «Levanta a la chica», sem se.
+Q: 4:46.90 > 5:04.06 | Em tempo composto, onde vai o pronome? {Me he levantado*/He me levantado/He levantadome} | Sempre antes de haber, nunca no meio.
+Q: 6:09.65 > 6:18.80 | Acostad + os: como fica? {acostaos*/acostados/acostadvos} | O d final desaparece: acostaos.
 
 // Aula 31: Los demostrativos ESTE, ESE y AQUEL
 # 46
@@ -166,6 +196,9 @@ M: Qual demonstrativo indica algo longe de quem fala e de quem escuta? {Aquel*/E
 E: Esta libro es muy bueno. => Este libro es muy bueno. | Libro é masculino: este libro. Esta é feminino. | Este livro é muito bom.
 T: Aquela mesa é nossa. => Aquella mesa es nuestra. / Esa mesa es nuestra. | Aquella = longe. Mesa é feminino.
 F: Olhe ao redor, aponte para três coisas a distâncias diferentes e diga em voz alta: este, ese, aquel.
+Q: 0:48.47 > 0:54.62 | Perto de quem fala: este. Um pouco mais longe? {ese*/aquel/esto} | «Un poco más lejos del hablante: ese».
+Q: 5:48.19 > 5:51.94 | Você não sabe o nome da coisa. Como pergunta? {¿Qué es esto?*/¿Qué es este?/¿Qué es esta?} | O neutro esto serve para o que não tem nome conhecido.
+Q: 7:16.73 > 7:27.40 | Aquí é perto, ahí um pouco mais longe. E allí? {Lejos del hablante*/Cerca del hablante/Detrás del hablante} | «Allí está mi coche»: longe.
 
 // Aula 32: Formas de los posesivos átonos
 # 47
@@ -180,6 +213,9 @@ M: Qual é o possessivo de «vocês» na Espanha? {Vuestro*/Su/Tuyo} | Vuestro �
 E: Nuestro casa es grande. => Nuestra casa es grande. | O possessivo concorda com o que é possuído: casa é feminino, então nuestra. | Nossa casa é grande.
 T: Os amigos de vocês chegam tarde. => Vuestros amigos llegan tarde. | Vuestros concorda com amigos (masculino plural).
 F: Escreva seis frases curtas com cada possessivo: mi, tu, su, nuestro, vuestro e su (deles).
+Q: 5:33.89 > 5:37.64 | Complete: Son … botas (de Luis). {sus*/su/tus} | Dele, no plural: sus botas.
+Q: 5:48.21 > 5:51.96 | Complete: Son … gafas (de mí). {mis*/mi/mías} | Minhas, no plural: mis gafas.
+Q: 6:17.23 > 6:22.78 | Complete: Son … hamburguesas (de vosotros). {vuestras*/vuestros/sus} | De vocês, feminino plural: vuestras.
 
 // Aula 33: Usos de los posesivos átonos
 # 48
@@ -194,6 +230,9 @@ M: Como se diz «a minha casa»? {Mi casa*/La mi casa/Mi la casa} | Sem artigo a
 E: La mi hermana vive en Madrid. => Mi hermana vive en Madrid. | Em espanhol não se usa artigo antes do possessivo. | Minha irmã mora em Madri.
 T: O carro dela. => El coche de ella. / Su coche. | De ella esclarece quem é a dona.
 F: Escreva cinco frases com possessivos e use «de él» ou «de ella» quando o su pode ficar ambíguo.
+Q: 3:31.90 > 3:46.92 | «Mi foto» quer dizer que… {puede tener varios sentidos*/solo que la foto es mía/solo que yo salgo en ella} | Pode ser minha, feita por mim ou uma em que apareço.
+Q: 5:15.27 > 5:22.62 | Com partes do corpo não vai possessivo. Então: {Me duele la cabeza*/Me duele mi cabeza/Duele mi cabeza} | O pronome me já mostra de quem é.
+Q: 6:41.07 > 6:58.12 | Dá para dizer «el su teléfono», como «o seu telefone»? {No, sin artículo*/Sí, siempre/Sí, con personas} | «No pueden ir con artículos o demostrativos»: su teléfono.
 
 // Aula 34: MUY, MUCHO y POCO
 # 49
@@ -208,6 +247,9 @@ M: Qual frase está correta? {Hay mucha gente*/Hay muy gente/Hay muchos gente} |
 E: Es mucho bueno. => Es muy bueno. | Antes de adjetivo se usa muy, não mucho. | É muito bom.
 T: Eu como pouco pão. => Como poco pan. | Poco + substantivo masculino: poco pan.
 F: Escreva três frases com muy, três com mucho e três com poco sobre a sua semana.
+Q: 0:28.87 > 0:36.02 | Es muy grande ou es mucho grande? {Es muy grande*/Es mucho grande/Las dos} | Antes de adjetivo vai muy.
+Q: 1:39.75 > 1:46.16 | Hay muy personas ou hay muchas personas? {Hay muchas personas*/Hay muy personas/Las dos} | Antes de nome vai mucho, mucha, muchos, muchas.
+Q: 2:59.83 > 3:22.78 | Há uma exceção. Antes de mejor, usa-se… {mucho mejor*/muy mejor/muchos mejor} | Com mejor, peor, mayor, menor, más, menos: mucho.
 
 // Aula 35: Negaciones (no, tampoco, nunca, nada…)
 # 50
@@ -222,6 +264,9 @@ M: Como se diz «ninguém vem»? {Nadie viene*/No viene alguien/Ningún viene} |
 E: No como algo. => No como nada. | Em frase negativa se usa nada, não algo. | Não como nada.
 T: Eu também não bebo café. => Yo tampoco bebo café. / Tampoco bebo café. | Tampoco = também não.
 F: Escreva cinco frases negativas usando nada, nadie, nunca, ningún e tampoco.
+Q: 1:49.50 > 1:54.45 | «Não como carne nem peixe.» Como ela diz? {No como carne ni pescado*/No como carne no pescado/Como carne ni pescado} | No antes do verbo e ni antes do segundo elemento.
+Q: 4:36.98 > 4:49.63 | «No sé cocinar.» Você também não sabe. O que responde? {Yo tampoco*/Yo también no/Yo también} | Para concordar com uma negativa: tampoco.
+Q: 7:19.64 > 7:52.61 | Quando nunca vai depois do verbo… {hay que poner no: no bebo nunca*/se quita el no: bebo nunca/se cambia a jamás} | É a dupla negação, normal em espanhol.
 
 // Aula 36: ¿Bueno o buen? ¿Grande o gran? (apócope)
 # 61
@@ -236,6 +281,9 @@ M: Qual é a forma correta? {Un buen vuelo*/Un bueno vuelo/Un buena vuelo} | Bue
 E: Es el primero vuelo del día. => Es el primer vuelo del día. | Primero vira primer antes de substantivo masculino. | É o primeiro voo do dia.
 T: Foi um mau dia. => Fue un mal día. | Malo vira mal antes de masculino singular.
 F: Escreva cinco frases com buen, mal, gran, primer e algún, todas sobre uma viagem.
+Q: 1:50.45 > 1:55.40 | Es un profesor bueno. E antes do nome? {Es un buen profesor*/Es un bueno profesor/Es un bien profesor} | Bueno perde o -o antes de masculino singular.
+Q: 3:13.23 > 3:22.38 | Vivo en el piso tercero. E antes do nome? {el tercer piso*/el tercero piso/el terce piso} | Tercero e primero também encurtam: tercer, primer.
+Q: 5:29.22 > 5:38.37 | Una casa grande tem muito tamanho. E una gran casa? {Es de alta calidad*/Es muy cara/Es muy vieja} | Gran antes do nome fala de qualidade.
 
 // Aula 37: Oraciones comparativas
 # 62
@@ -250,6 +298,9 @@ M: Como se diz «melhor» em espanhol? {Mejor*/Más bueno/Más mejor} | Mejor é
 E: Este hotel es más mejor que el otro. => Este hotel es mejor que el otro. | Mejor já é comparativo. Não leva más. | Este hotel é melhor que o outro.
 T: Meu voo é mais longo que o seu. => Mi vuelo es más largo que el tuyo. | Más largo que... Tuyo = seu (de você).
 F: Compare, em voz alta, dois lugares que você conhece usando más, menos, tan y mejor.
+Q: 2:35.15 > 2:50.77 | Comparando a qualidade, «más bueno» vira… {mejor*/más bien/más mejor} | «Se dice mejor, no más bueno».
+Q: 5:04.82 > 5:25.56 | Igualdade: Ana es tan deportista … María. {como*/que/de} | Tan… como, e não que.
+Q: 5:52.91 > 5:56.28 | Com nomes: Tengo … libros como tú. {tantos*/tan/tanto} | Tanto concorda com o nome: tantos libros.
 
 // Aula 38: Preposiciones de lugar (ubicación)
 # 63
@@ -264,6 +315,9 @@ M: Como se diz «ao lado de»? {Al lado de*/A lado de/Al lado} | Al lado de + su
 E: El control está al lado la puerta. => El control está al lado de la puerta. | Falta o de: al lado de la puerta. | O controle fica ao lado da porta.
 T: Há uma cafeteria perto do portão. => Hay una cafetería cerca del embarque. | Cerca de + el = cerca del.
 F: Descreva o lugar onde você está, usando seis preposições de lugar.
+Q: 1:58.07 > 2:10.38 | No meio de duas coisas: qual preposição? {entre*/sobre/cerca de} | «Entre la cafetería y la casa rosa».
+Q: 2:49.09 > 2:58.24 | A bola está embaixo da mesa: El balón está… {debajo de la mesa*/encima de la mesa/detrás de la mesa} | Debajo de = embaixo de.
+Q: 3:34.45 > 3:45.16 | O menino está atrás do piano: El niño está… {detrás del piano*/delante del piano/enfrente del piano} | Detrás de = na parte de trás.
 
 // Aula 39: Preposiciones de tiempo
 # 64
@@ -282,6 +336,9 @@ E: Es las tres. => Son las tres. | Para qualquer hora acima de uma se usa son la
 T: Eu viajo em junho. => Viajo en junio. | En + mês.
 T: São oito e quinze. => Son las ocho y cuarto. | y cuarto = e quinze.
 F: Diga em voz alta seu horário de trabalho ou estudo, de segunda a sexta, usando a, de... a, desde e hasta.
+Q: 0:59.65 > 1:06.96 | Na Espanha, como se diz «de manhã»? {por la mañana*/a la mañana/en la mañana} | «Por la mañana voy a clase».
+Q: 1:53.88 > 2:11.62 | Com dias da semana, qual preposição? {Ninguna: el lunes*/En: en el lunes/A: a lunes} | «Las clases empiezan el lunes».
+Q: 3:16.38 > 3:30.66 | Com quantidade de tempo: Vivo en España … cuatro años. {desde hace*/desde/hasta} | Desde 2010, mas desde hace cuatro años.
 
 // Aula 40: Otros usos de las preposiciones
 # 65
@@ -296,3 +353,6 @@ M: Qual frase usa o «a pessoal» corretamente? {Veo a mi madre*/Veo mi madre/Ve
 E: Veo mi hermano en la puerta. => Veo a mi hermano en la puerta. | Falta o a pessoal antes de pessoa. | Vejo meu irmão na porta.
 T: Eu vou a Madri com minha irmã. => Voy a Madrid con mi hermana. | Con = com; a = direção.
 F: Escreva cinco frases, cada uma com uma das cinco preposições da aula.
+Q: 0:41.59 > 0:45.18 | «Vi o seu filho.» Repare na preposição com pessoas. {He visto a tu hijo*/He visto tu hijo/He visto de tu hijo} | Objeto direto de pessoa leva a.
+Q: 1:11.75 > 1:20.90 | Material: La camiseta es … algodón. {de*/en/con} | De indica a matéria.
+Q: 3:07.51 > 3:26.56 | Por dá a causa. E a finalidade? {para*/por/de} | «Uso el coche para ir a trabajar».

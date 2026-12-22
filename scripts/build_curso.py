@@ -132,7 +132,7 @@ def _build_ex(k, body, explica, where):
 def secs(v, where):
     m = re.match(r"^(\d+):(\d{2}(?:\.\d+)?)$", v.strip())
     if not m: fail(f"{where} tempo inválido: {v}")
-    return round(int(m.group(1)) * 60 + float(m.group(2)), 1)
+    return round(int(m.group(1)) * 60 + float(m.group(2)), 2)
 
 def build_parada(v, where):
     parts = [p.strip() for p in v.split("|")]

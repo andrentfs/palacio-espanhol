@@ -32,7 +32,7 @@ Copiar o código do Palácio do Inglês (`main` no commit `aad032e`, PRs 1 a 7) 
 
 1. **Testes.** `tests/unit`: 197 de 209 passam; os 12 que falham esperam dados do inglês (progresso v1, catálogo de durações, exemplos de documento, matriz de combinações). `tests/navegador` e `tests/fixtures` ainda apontam para IDs e aulas do inglês e não foram rodados no repositório novo. O diretório `tests/conteudo` não existe.
 2. **Motor de correção.** `assets/core/correcao.js` (ADR 0028) é específico do inglês, nas aulas 1 a 6. Precisa de reescrita para espanhol (ser/estar/haber, concordância, ordem). Os textos de prompts em `prompts.js`, `avaliacoes.js`, `classificar.js`, `plano.js` e `sessao.js` também têm trechos que mencionam o inglês.
-3. **Paradas no vídeo (`Q:`).** Não criadas, porque os tempos não puderam ser conferidos sem acesso ao YouTube. Só as aulas 1 a 5 têm resumo de transcrição.
+3. **Paradas no vídeo (`Q:`).** Feitas em 147 das 148 aulas, com os tempos tirados da legenda. Falta a aula 132, que ainda não tem legenda. Os tempos não foram conferidos com o vídeo tocando.
 4. **Revisão do conteúdo.** As aulas foram escritas de uma vez e não passaram por revisão pedagógica ou linguística. Há frases que podem soar estranhas ou imprecisas, especialmente nas correções (`E:`) e traduções. Revisar por nativo ou por segunda leitura.
 5. **Documentação e metadados.** O `README.md` ainda descreve o app em inglês; falta `assets/palacio-do-espanhol.jpg` (a `og:image` de `index.html` aponta para ele); os ADRs 0001 a 0028 citam o inglês em exemplos; o workflow `.github/workflows/testes.yml` herdou textos do inglês.
 6. **GitHub Pages.** Ativar Pages no repositório novo e conferir que o app abre na URL pública.

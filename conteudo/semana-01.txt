@@ -193,6 +193,9 @@ M: Que pronome se usa com um desconhecido, de maneira formal? {Usted*/Tú/Vosotr
 E: Tú habla español. => Tú hablas español. / Usted habla español. | Tú pede -as (hablas). Usted pede -a (habla). | Tu falas espanhol.
 T: Vocês falam espanhol? (amigos, na Espanha) => ¿Vosotros habláis español? / ¿Habláis español? | Vosotros habláis. O pronome pode ser omitido: ¿habláis español?
 F: Fale em voz alta uma frase para um amigo (tú) e outra para um desconhecido (usted).
+Q: 3:48.24 > 3:54.99 | Num grupo com homens e mulheres, qual pronome se usa? {ellos*/ellas/ellos y ellas} | «Se usa la forma masculina plural».
+Q: 4:57.57 > 5:14.44 | Na maior parte da Espanha, com amigos usa-se… {tú y vosotros*/usted y ustedes/solo ustedes} | «Tú y vosotros en relaciones de confianza».
+Q: 6:00.50 > 6:06.65 | O verbo já mostra quem é o sujeito. Então é melhor dizer… {Estudias mucho*/Tú estudias mucho/Mucho tú estudias} | O pronome só aparece para dar ênfase ou contraste.
 
 // Aula 12: Usos de SER y ESTAR (nivel básico)
 # 17
@@ -207,6 +210,9 @@ M: Qual frase quer dizer «ele está doente»? {Está malo*/Es malo/Tiene malo} 
 E: Estoy español. => Soy español. | Nacionalidade é uma característica permanente: ser. | Eu sou espanhol.
 T: Meu vizinho é muito simpático. => Mi vecino es muy simpático. | Característica da pessoa: ser.
 F: Escreva duas frases com o mesmo adjetivo, uma com ser e outra com estar, e explique a diferença.
+Q: 1:43.89 > 1:52.34 | Estado de ânimo: como ela vai dizer? {Está contenta*/Es contenta/Tiene contenta} | O estado de ânimo vai com estar.
+Q: 2:00.09 > 2:02.90 | Na Espanha, como ela diz que é solteira? {Estoy soltera*/Tengo soltera/Hago soltera} | Na Espanha se diz estoy soltera; na América, soy soltera.
+Q: 5:22.65 > 5:38.84 | Para dizer onde acontece um show, qual verbo? {ser*/estar/haber} | «El concierto es en el Teatro Real»: eventos vão com ser.
 
 // Aula 13: Ser, estar, tener y llevar para describir personas
 # 15
@@ -223,6 +229,9 @@ E: Mi hermano es en casa. => Mi hermano está en casa. | Para dizer onde alguém
 T: Ela tem os olhos verdes. => Tiene los ojos verdes. / Ella tiene los ojos verdes. | Partes do corpo: tener + artigo.
 T: Nós somos amigos. => Somos amigos. / Nosotros somos amigos. | Somos = nós somos. O pronome é opcional.
 F: Descreva uma pessoa da sua família com os quatro verbos: ser, estar, tener e llevar.
+Q: 4:32.95 > 4:42.10 | Na América Latina se diz es soltero. E na Espanha? {Está soltero*/Tiene soltero/Lleva soltero} | «En España se utiliza el verbo estar».
+Q: 5:16.13 > 5:23.76 | Para dizer a idade, qual verbo? {tener*/ser/estar} | «Tiene 20 años».
+Q: 5:54.62 > 6:13.52 | O verbo llevar é usado para descrever… {la ropa y los accesorios*/la edad/la profesión} | «Lleva un pantalón y una camisa».
 
 // Aula 14: Artículos determinados e indeterminados
 # 18
@@ -237,6 +246,9 @@ M: Qual artigo vai com «mesa»? {La*/El/Los} | Mesa é feminino e singular: la 
 E: Quiero un leche. => Quiero una leche. / Quiero la leche. | Leche é feminino em espanhol (la leche), ao contrário do português (o leite). | Quero um leite.
 T: Eu quero os tomates. => Quiero los tomates. | Los = os (masculino plural). Tomates termina em -s.
 F: Diga em voz alta cinco coisas que você tem em casa, cada uma com el, la, un ou una.
+Q: 3:38.66 > 3:46.56 | Agua é feminino e começa com A tônico. Qual artigo? {el agua*/la agua/lo agua} | O artigo muda para el, mas a palavra continua feminina: el agua fría.
+Q: 4:27.10 > 4:29.10 | A + el = al. E de + el? {del*/de el/dal} | «De más el es del».
+Q: 6:53.73 > 6:57.08 | Com profissão não se usa artigo. Como ela vai dizer? {Mi padre es arquitecto*/Mi padre es un arquitecto/Mi padre es el arquitecto} | Mi padre es arquitecto, sem artigo.
 
 // Aula 15: El género: masculino y femenino
 # 19
@@ -251,6 +263,9 @@ M: Qual é o gênero de «puente» em espanhol? {Masculino*/Feminino/Neutro} | E
 E: La color es rojo. => El color es rojo. | Color é masculino em espanhol: el color. | A cor é vermelha.
 T: O sangue é vermelho. => La sangre es roja. | Sangre é feminino em espanhol, e o adjetivo concorda: roja.
 F: Pegue cinco palavras que mudam de gênero (leche, sangre, puente, color, sal) e diga cada uma com o artigo certo.
+Q: 1:29.89 > 1:47.72 | Día termina em -a. Qual é o artigo? {el día*/la día/lo día} | É uma exceção: el día, el sofá, el mapa.
+Q: 2:12.93 > 2:15.76 | Mano termina em -o. Qual é o artigo? {la mano*/el mano/lo mano} | Outra exceção, como em português: la mano.
+Q: 6:35.72 > 6:48.72 | Complete: Nuestro coche y nuestra casa son… {nuevos*/nuevas/nueva} | Masculino e feminino juntos: plural masculino.
 
 // Aula 16: Los plurales en español
 # 20
@@ -265,6 +280,9 @@ M: Qual é o plural de «lápiz»? {lápices*/lápizes/lápiz}  | Palavras em z 
 E: Me gustan las canciónes. => Me gustan las canciones. | Canción perde o acento no plural: canciones. | Eu gosto das canções.
 T: Os jovens viajam. => Los jóvenes viajan. | Joven ganha acento no plural: jóvenes.
 F: Escreva o plural de: casa, libro, ciudad, papel, lápiz, canción, joven, examen.
+Q: 2:41.93 > 2:44.48 | Árbol termina em consoante. Qual é o plural? {árboles*/árbols/árbolos} | Consoante + es.
+Q: 3:37.31 > 3:39.86 | Qual é o plural de lápiz? {lápices*/lápizes/lápizs} | O z vira c antes de es.
+Q: 5:05.95 > 5:09.10 | Qual é o plural de el paraguas? {los paraguas*/los paraguases/los paragua} | É invariável: só o artigo muda.
 
 // Aula 17: Los números en español del 1 al 50.000
 # 21
@@ -283,6 +301,9 @@ E: Tengo cien veinte euros. => Tengo ciento veinte euros. | Com mais números de
 T: Eu tenho quarenta euros. => Tengo cuarenta euros. | Cuarenta termina em -enta. Euros sem artigo.
 T: Eu pago mil euros de aluguel. => Pago mil euros de alquiler. / Yo pago mil euros de alquiler. | Mil não leva «un» na frente e não varia.
 F: Diga em voz alta seu número de telefone, dígito por dígito, em espanhol.
+Q: 1:57.79 > 2:01.88 | Como se diz 31? {treinta y uno*/treintiuno/treinta uno} | A partir de 30, dezena + y + número, separado.
+Q: 2:47.96 > 2:54.71 | Preste atenção nas centenas. Como se diz 500? {quinientos*/cincocientos/cinquientos} | 500 é irregular: quinientos.
+Q: 3:29.10 > 3:35.25 | Doscientos niños. E com niñas? {doscientas niñas*/doscientos niñas/dos cientos niñas} | As centenas mudam no feminino: doscientas.
 
 // Aula 18: Las fechas, días y meses
 # 23
@@ -299,6 +320,9 @@ E: Hoy es Lunes. => Hoy es lunes. | Os dias da semana não levam maiúscula em e
 E: La reunión es en el martes. => La reunión es el martes. | Antes do dia vai só o artigo, sem en. | A reunião é na terça.
 T: Na quinta vamos ao cinema. => El jueves vamos al cine. | El jueves = nesta quinta, uma vez só.
 F: Diga a data de hoje, a do seu aniversário e o que você faz em cada dia da semana.
+Q: 0:25.17 > 0:29.52 | Do menor para o maior: qual é a ordem da data? {día, mes y año*/mes, día y año/año, mes y día} | Igual ao português.
+Q: 1:28.73 > 1:33.48 | «Eles se casaram em 5 de junho.» Como fica? {Se casaron el 5 de junio*/Se casaron en 5 de junio/Se casaron en el 5 de junio} | Antes da data vai el, sem preposição.
+Q: 2:42.50 > 2:56.12 | Dias e meses se escrevem com… {minúscula*/mayúscula/mayúscula solo los días} | «Se escriben en minúsculas»: viernes, abril.
 
 // Aula 19: Cómo se usan los interrogativos
 # 29
@@ -317,6 +341,9 @@ E: ¿Que hora es? => ¿Qué hora es? | Em perguntas, qué leva acento. | Que hor
 T: Quando você chega? => ¿Cuándo llegas? | Cuándo leva acento e a pergunta abre com ¿.
 T: Que horas são? => ¿Qué hora es? | Hora é singular e feminino em espanhol: ¿qué hora es?
 F: Escreva uma pergunta com cada palavra: qué, cuál, quién, cómo, dónde, cuándo, cuánto, por qué.
+Q: 1:21.13 > 1:26.08 | Para perguntar por uma pessoa: «Quem ligou?» {¿Quién ha llamado?*/¿Qué ha llamado?/¿Cuál ha llamado?} | Quién é para pessoas.
+Q: 3:36.79 > 3:41.14 | Cuál não vai antes de um nome. Como se pergunta, então? {¿Qué libro estás leyendo?*/¿Cuál libro estás leyendo?/¿Quién libro estás leyendo?} | Antes de nome, qué: ¿qué libro?
+Q: 6:09.08 > 6:23.22 | A pergunta é por qué, separado e com acento. E a resposta? {porque, junto y sin tilde*/por que, separado/porqué, con tilde} | «La respuesta es porque, junto y sin tilde».
 
 // Aula 20: Preguntas básicas en español (escuta)
 # 30
@@ -334,3 +361,6 @@ E: ¿Cuántos años eres? => ¿Cuántos años tienes? | A idade se pergunta com 
 T: Onde você mora? => ¿Dónde vives? | Dónde leva acento. Vives = você mora.
 T: Quanto custa isto? => ¿Cuánto cuesta esto? | Cuánto leva acento por ser interrogativo. ¿ abre a pergunta.
 F: Faça as cinco perguntas a você mesmo, em voz alta, e responda a cada uma com uma frase completa.
+Q: 0:39.96 > 0:42.82 | Juan oferece um copo de vinho. Encarna aceita? {No, no le apetece*/Sí, un vaso/Sí, dos vasos} | «No me apetece vino ahora». Apetecer = ter vontade.
+Q: 1:53.61 > 1:56.72 | Qual é a fruta favorita dela? {Las fresas*/La naranja/El plátano} | «Mi fruta favorita son las fresas».
+Q: 5:41.75 > 5:49.13 | Encarna é de Valladolid. Onde ela mora agora? {En Lisboa*/En Valladolid/En Londres} | «Actualmente vivo en Lisboa, en Portugal».

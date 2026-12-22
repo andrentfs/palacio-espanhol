@@ -47,6 +47,9 @@ a005-x3	5	ordem	5:2	1	h2:7db171f71e4a	quiero comer con mi hermano	ativo
 a005-x4	5	erro	5:3	1	h2:3d1224867ffb	quiero un pero	ativo
 a005-x5	5	traduzir	5:4	1	h2:1591bd6d7c98	eu quero comer com meu irmão	ativo
 a005-x6	5	ditado	5:5	1	h2:dcbb9a8ec00d	pero y perro son palabras distintas	ativo
+a006-p1	6	pausa	P:6:0	1	h2:242d6a83576f	muitos falantes pronunciam ll e y igual isso se chama	ativo
+a006-p2	6	pausa	P:6:1	1	h2:f409481fed59	leer não tem ll nem y como se escreve o gerúndio	ativo
+a006-p3	6	pausa	P:6:2	1	h2:995d59241ff1	ley termina em y e o plural	ativo
 a006-x1	6	lacuna	6:0	1	h2:494c9e62179f	hoy ___ mucho en la calle	ativo
 a006-x2	6	escolha	6:1	1	h2:93d49be473ed	como soa o ll na maior parte da espanha	ativo
 a006-x3	6	ordem	6:2	1	h2:d2ec894b0639	hoy llueve en la playa	ativo
@@ -114,12 +117,18 @@ a013-x8	13	escolha		1	h2:a9fa4734668c	como se diz eu tenho 35 anos	ativo
 a013-x9	13	erro		1	h2:52ef8ff8a400	yo soy treinta años	ativo
 a013-x10	13	traduzir		1	h2:409f98e32a70	eu moro em goiânia	ativo
 a013-x11	13	traduzir		1	h2:c1cc4e36da68	eu sou brasileira	ativo
+a014-p1	14	pausa	P:14:0	1	h2:c85b92de6311	num grupo com homens e mulheres qual pronome se usa	ativo
+a014-p2	14	pausa	P:14:1	1	h2:042ba52d4de8	na maior parte da espanha com amigos usa se	ativo
+a014-p3	14	pausa	P:14:2	1	h2:d8d0045b751a	o verbo já mostra quem é o sujeito então é melhor dizer	ativo
 a014-x1	14	lacuna	14:0	1	h2:5b6640b08239	___ sois mis amigos	ativo
 a014-x2	14	escolha	14:1	1	h2:d73e6f7ea5cd	que pronome se usa com um desconhecido de maneira formal	ativo
 a014-x3	14	ordem	14:2	1	h2:a1d8056f1de4	vosotros sois mis amigos	ativo
 a014-x4	14	erro	14:3	1	h2:ea4fc5644b73	tú habla español	ativo
 a014-x5	14	traduzir	14:4	1	h2:34f8077cd8fe	vocês falam espanhol amigos na espanha	ativo
 a014-x6	14	ditado	14:5	1	h2:3d7c85bebe07	ellos viven en madrid	ativo
+a015-p1	15	pausa	P:15:0	1	h2:0a29ee929ad3	na américa latina se diz es soltero e na espanha	ativo
+a015-p2	15	pausa	P:15:1	1	h2:2f304b318669	para dizer a idade qual verbo	ativo
+a015-p3	15	pausa	P:15:2	1	h2:76a1e3d51ba3	o verbo llevar é usado para descrever	ativo
 a015-x1	15	lacuna	15:0	1	h2:627c3d61c455	mi madre ___ profesora	ativo
 a015-x2	15	escolha	15:1	1	h2:3e0029758a12	qual frase está correta	ativo
 a015-x3	15	ordem	15:2	1	h2:d22ed1306bfa	mi hermano es muy alto	ativo
@@ -130,36 +139,54 @@ a015-x7	15	traduzir	15:6	1	h2:4bd6eb527c60	ela é médica	removida
 a015-x8	15	traduzir		1	h2:4cb6d66db419	ela tem os olhos verdes	ativo
 a015-x9	15	ditado		1	h2:990f95cdf587	mi jefe está casado y tiene dos hijos	ativo
 a015-x10	15	lacuna		1	h2:17f5a5386aef	laura ___ gafas de sol	ativo
+a016-p1	16	pausa	P:16:0	1	h2:cd7efb5b3551	está muy enfadado contigo por que estar	ativo
+a016-p2	16	pausa	P:16:1	1	h2:0918067f0aae	com bien e mal los ejercicios bien	ativo
+a016-p3	16	pausa	P:16:2	1	h2:57fa43c47c0b	para perguntar o preço total	ativo
 a016-x1	16	lacuna	16:0	1	h2:039d1975a68c	el pan ___ en la mesa	ativo
 a016-x2	16	escolha	16:1	1	h2:42a68b5d0c40	qual verbo se usa para dizer onde você está	ativo
 a016-x3	16	ordem	16:2	1	h2:dcbc96a032c4	el pan está en la mesa	ativo
 a016-x4	16	erro	16:3	1	h2:f20590bfae34	yo soy en la panadería	ativo
 a016-x5	16	traduzir	16:4	1	h2:a37fe4a71b86	nós estamos muito contentes	ativo
 a016-x6	16	ditado	16:5	1	h2:02a39c24fa59	dónde estáis vosotros ahora	ativo
+a017-p1	17	pausa	P:17:0	1	h2:c2806508588b	estado de ânimo como ela vai dizer	ativo
+a017-p2	17	pausa	P:17:1	1	h2:f0abf244e531	na espanha como ela diz que é solteira	ativo
+a017-p3	17	pausa	P:17:2	1	h2:780a9857693e	para dizer onde acontece um show qual verbo	ativo
 a017-x1	17	lacuna	17:0	1	h2:dadd98d8674d	la comida ya ___ lista	ativo
 a017-x2	17	escolha	17:1	1	h2:b4182d329b42	qual frase quer dizer ele está doente	ativo
 a017-x3	17	ordem	17:2	1	h2:6112910d27b9	hoy estoy un poco cansado	ativo
 a017-x4	17	erro	17:3	1	h2:39824d78d1d6	estoy español	ativo
 a017-x5	17	traduzir	17:4	1	h2:929bc576f643	meu vizinho é muito simpático	ativo
 a017-x6	17	ditado	17:5	1	h2:049fd5c9ab81	es listo pero está aburrido	ativo
+a018-p1	18	pausa	P:18:0	1	h2:31fa63924379	agua é feminino e começa com a tônico qual artigo	ativo
+a018-p2	18	pausa	P:18:1	1	h2:dbcaf1d7481e	a el al e de el	ativo
+a018-p3	18	pausa	P:18:2	1	h2:8db6be2a0e4a	com profissão não se usa artigo como ela vai dizer	ativo
 a018-x1	18	lacuna	18:0	1	h2:c0e275e2802b	quiero ___ pan por favor	ativo
 a018-x2	18	escolha	18:1	1	h2:6dd97f99df2a	qual artigo vai com mesa	ativo
 a018-x3	18	ordem	18:2	1	h2:29f45c1db268	compro unos tomates en el mercado	ativo
 a018-x4	18	erro	18:3	1	h2:69528d83b068	quiero un leche	ativo
 a018-x5	18	traduzir	18:4	1	h2:7dd7c8e7820f	eu quero os tomates	ativo
 a018-x6	18	ditado	18:5	1	h2:1aabc7910e36	tengo una cita en la farmacia	ativo
+a019-p1	19	pausa	P:19:0	1	h2:63c2de84844e	día termina em a qual é o artigo	ativo
+a019-p2	19	pausa	P:19:1	1	h2:2400b6596bd0	mano termina em o qual é o artigo	ativo
+a019-p3	19	pausa	P:19:2	1	h2:f5bca3a55b57	complete nuestro coche y nuestra casa son	ativo
 a019-x1	19	lacuna	19:0	1	h2:71c030b6fc90	___ leche está en la nevera	ativo
 a019-x2	19	escolha	19:1	1	h2:9ec7c25f0314	qual é o gênero de puente em espanhol	ativo
 a019-x3	19	ordem	19:2	1	h2:fd6d34185bd9	me gusta mucho la leche	ativo
 a019-x4	19	erro	19:3	1	h2:72d5a0994e5a	la color es rojo	ativo
 a019-x5	19	traduzir	19:4	1	h2:a68501e678b4	o sangue é vermelho	ativo
 a019-x6	19	ditado	19:5	1	h2:9390cad2fb7a	el viaje fue largo y cansado	ativo
+a020-p1	20	pausa	P:20:0	1	h2:008a0bd14048	árbol termina em consoante qual é o plural	ativo
+a020-p2	20	pausa	P:20:1	1	h2:5dbec8111047	qual é o plural de lápiz	ativo
+a020-p3	20	pausa	P:20:2	1	h2:39d94d4f696e	qual é o plural de el paraguas	ativo
 a020-x1	20	lacuna	20:0	1	h2:8936919afaee	hay muchas ___ bonitas en españa	ativo
 a020-x2	20	escolha	20:1	1	h2:65dab3409862	qual é o plural de lápiz	ativo
 a020-x3	20	ordem	20:2	1	h2:bc042487c712	los lápices están en la mesa	ativo
 a020-x4	20	erro	20:3	1	h2:0881f1a1120a	me gustan las canciónes	ativo
 a020-x5	20	traduzir	20:4	1	h2:588701068a2f	os jovens viajam	ativo
 a020-x6	20	ditado	20:5	1	h2:224bd6a2082f	los jóvenes viajan mucho	ativo
+a021-p1	21	pausa	P:21:0	1	h2:2569e8eaccd7	como se diz 31	ativo
+a021-p2	21	pausa	P:21:1	1	h2:c352fe4eb65e	preste atenção nas centenas como se diz 500	ativo
+a021-p3	21	pausa	P:21:2	1	h2:21be565fd531	doscientos niños e com niñas	ativo
 a021-x1	21	lacuna	21:0	1	h2:d1455949f93e	mi hermana tiene ___ años	ativo
 a021-x2	21	escolha	21:1	1	h2:6f390bb0b831	como se escreve 22	ativo
 a021-x3	21	ordem	21:2	1	h2:700ba12f4214	tengo veintiún años y mi hermana treinta y cinco	ativo
@@ -176,6 +203,9 @@ a022-x3	22	ordem	22:2	1	h2:16445d7a5efb	mi coche tiene más de quinientos mil ki
 a022-x4	22	erro	22:3	1	h2:1ebfe738415d	tengo cien veinte euros	ativo
 a022-x5	22	traduzir	22:4	1	h2:c71f90b3691e	eu pago mil euros de aluguel	ativo
 a022-x6	22	ditado	22:5	1	h2:a8dc00a677d3	trescientos invitados vinieron a la boda	ativo
+a023-p1	23	pausa	P:23:0	1	h2:d3c793588ca4	do menor para o maior qual é a ordem da data	ativo
+a023-p2	23	pausa	P:23:1	1	h2:9c6c24f18c2f	eles se casaram em 5 de junho como fica	ativo
+a023-p3	23	pausa	P:23:2	1	h2:0d515381aab2	dias e meses se escrevem com	ativo
 a023-x1	23	lacuna	23:0	1	h2:3072ee4c13b4	___ sábados voy al mercado	ativo
 a023-x2	23	escolha	23:1	1	h2:d309bfde6190	como se escreve segunda feira em espanhol	ativo
 a023-x3	23	ordem	23:2	1	h2:072255cb016a	los sábados voy al mercado con mi madre	ativo
@@ -216,6 +246,9 @@ a028-x3	28	ordem	28:2	1	h2:a0450eedfea4	pon la carta en el sobre	ativo
 a028-x4	28	erro	28:3	1	h2:7a3b8f254492	mi hermana está constipada de seis meses	ativo
 a028-x5	28	traduzir	28:4	1	h2:3cdd870c5769	minha irmã está grávida	ativo
 a028-x6	28	ditado	28:5	1	h2:cf59da4395d8	mi hermana está embarazada	ativo
+a029-p1	29	pausa	P:29:0	1	h2:055e40a7935f	para perguntar por uma pessoa quem ligou	ativo
+a029-p2	29	pausa	P:29:1	1	h2:1a5902de2b25	cuál não vai antes de um nome como se pergunta então	ativo
+a029-p3	29	pausa	P:29:2	1	h2:f623d0360772	a pergunta é por qué separado e com acento e a resposta	ativo
 a029-x1	29	lacuna	29:0	1	h2:8c194f8d7f80	___ está la farmacia	ativo
 a029-x2	29	escolha	29:1	1	h2:ac7be206bdc9	qual palavra pergunta o motivo	ativo
 a029-x3	29	ordem	29:2	1	h2:ce06c2305bbc	dónde está la farmacia	ativo
@@ -226,6 +259,9 @@ a029-x7	29	lacuna		1	h2:01999a5b82ac	___ está el baño más cercano	ativo
 a029-x8	29	escolha		1	h2:30309b1bed86	como se pergunta quanto custa	ativo
 a029-x9	29	erro		1	h2:2d7deec850d2	que hora es	ativo
 a029-x10	29	traduzir		1	h2:668af27dfd81	que horas são	ativo
+a030-p1	30	pausa	P:30:0	1	h2:d5291f0d991e	juan oferece um copo de vinho encarna aceita	ativo
+a030-p2	30	pausa	P:30:1	1	h2:0cb4b1364e68	qual é a fruta favorita dela	ativo
+a030-p3	30	pausa	P:30:2	1	h2:c060534cdc3c	encarna é de valladolid onde ela mora agora	ativo
 a030-x1	30	lacuna	30:0	1	h2:8988e732e3ee	de ___ eres	ativo
 a030-x2	30	escolha	30:1	1	h2:3537cd86ba99	como se pergunta a idade de alguém	ativo
 a030-x3	30	ordem	30:2	1	h2:5a399b2f40e0	cuántos años tienes tú	ativo
@@ -235,24 +271,36 @@ a030-x6	30	ditado	30:5	1	h2:4b1c0cd44220	dónde vives ahora	ativo
 a030-x7	30	lacuna		1	h2:de88b2c286e8	___ despacio por favor	ativo
 a030-x8	30	escolha		1	h2:7f2119d57040	como se pede a conta	ativo
 a030-x9	30	traduzir		1	h2:d58b180c94fa	quanto custa isto	ativo
+a031-p1	31	pausa	P:31:0	1	h2:dc7f4ecf1e65	em quantas conjugações se organizam os verbos em espanhol	ativo
+a031-p2	31	pausa	P:31:1	1	h2:de30584ab656	tirando o ar qual é a raiz de trabajar	ativo
+a031-p3	31	pausa	P:31:2	1	h2:d0217c9d1cb5	nos tempos compostos qual é o verbo auxiliar	ativo
 a031-x1	31	lacuna	31:0	1	h2:71c8320a1bfc	yo ___ español en la oficina	ativo
 a031-x2	31	escolha	31:1	1	h2:4634e85f93aa	qual é a forma de nosotros com o verbo comer	ativo
 a031-x3	31	ordem	31:2	1	h2:6c3b161ad8bd	mi jefe come con nosotros	ativo
 a031-x4	31	erro	31:3	1	h2:c7dd8d25fb97	yo hablas español	ativo
 a031-x5	31	traduzir	31:4	1	h2:271d598e5136	nós vivemos em madri	ativo
 a031-x6	31	ditado	31:5	1	h2:2006877e6b1b	ellas hablan con los clientes	ativo
+a032-p1	32	pausa	P:32:0	1	h2:55e46eb74a0f	nas três conjugações o yo termina em	ativo
+a032-p2	32	pausa	P:32:1	1	h2:b1c5e1431bab	como se escreve o yo de proteger	ativo
+a032-p3	32	pausa	P:32:2	1	h2:3c8121a15a73	complete nosotros correr todos los días	ativo
 a032-x1	32	lacuna	32:0	1	h2:e67753e7291a	tú ___ agua en las reuniones	ativo
 a032-x2	32	escolha	32:1	1	h2:6037331e4400	qual é a forma de ellos com o verbo trabajar	ativo
 a032-x3	32	ordem	32:2	1	h2:a764bf722341	tú bebes agua en las reuniones	ativo
 a032-x4	32	erro	32:3	1	h2:7fad95c74fad	nosotros escribemos correos	ativo
 a032-x5	32	traduzir	32:4	1	h2:125fb4c0eea7	eu escrevo e mails todos os dias	ativo
 a032-x6	32	ditado	32:5	1	h2:5d53d61f80e6	vosotros trabajáis mucho esta semana	ativo
+a033-p1	33	pausa	P:33:0	1	h2:b9efb9d85114	cantar com vosotros como fica	ativo
+a033-p2	33	pausa	P:33:1	1	h2:2325958720fe	o presente também serve para falar de	ativo
+a033-p3	33	pausa	P:33:2	1	h2:a347eda35661	ao conjugar lavarse onde vai o pronome	ativo
 a033-x1	33	lacuna	33:0	1	h2:fcf1498cbad5	dónde ___ vosotros ahora	ativo
 a033-x2	33	escolha	33:1	1	h2:f3181220ccf0	qual é a forma de vosotros com o verbo comer	ativo
 a033-x3	33	ordem	33:2	1	h2:41366fd8ae31	dónde vivís ahora chicos	ativo
 a033-x4	33	erro	33:3	1	h2:4fbaa5a40a6f	vosotros hablan español	ativo
 a033-x5	33	traduzir	33:4	1	h2:5e49b1f8da8a	vocês falam espanhol	ativo
 a033-x6	33	ditado	33:5	1	h2:450330988efe	habláis español con vuestros clientes	ativo
+a034-p1	34	pausa	P:34:0	1	h2:f64ce3b05012	com uma pessoa desconhecida qual pronome ela usa	ativo
+a034-p2	34	pausa	P:34:1	1	h2:9efa19a3895b	com usted e ustedes o verbo vai na	ativo
+a034-p3	34	pausa	P:34:2	1	h2:8aa4a0fa0a81	estoy muy contenta por que estar	ativo
 a034-x1	34	lacuna	34:0	1	h2:3540ed8935ab	___ que entregar el informe hoy	ativo
 a034-x2	34	escolha	34:1	1	h2:232a51120853	como se diz eu estou com fome	ativo
 a034-x3	34	ordem	34:2	1	h2:8b30c4b1af20	mi jefa tiene dos hijos	ativo
@@ -275,6 +323,9 @@ a036-x3	36	ordem	36:2	1	h2:cdf9dabaae00	mi jefe va a barcelona mañana	ativo
 a036-x4	36	erro	36:3	1	h2:c7780657d852	voy de metro a la oficina	ativo
 a036-x5	36	traduzir	36:4	1	h2:6616388e7f88	nós vamos a pé	ativo
 a036-x6	36	ditado	36:5	1	h2:a81f0c25bf3f	vais a pie o en autobús	ativo
+a037-p1	37	pausa	P:37:0	1	h2:6c49b94671f6	o que significa ir al grano	ativo
+a037-p2	37	pausa	P:37:1	1	h2:3e41e42c37bd	o que quer dizer va sobre ruedas	ativo
+a037-p3	37	pausa	P:37:2	1	h2:4859bad229b7	quem va pisando huevos anda	ativo
 a037-x1	37	lacuna	37:0	1	h2:8938105cc9f5	vamos al ___ que no hay tiempo	ativo
 a037-x2	37	escolha	37:1	1	h2:a9b98dccf8e1	o que significa ir tirando	ativo
 a037-x3	37	ordem	37:2	1	h2:fc08c936cfcd	vamos al grano que no tenemos tiempo	ativo
@@ -297,6 +348,9 @@ a039-x3	39	ordem	39:2	1	h2:41a6621583a1	puedes venir a la reunión	ativo
 a039-x4	39	erro	39:3	1	h2:4759e608077a	yo quero hablar contigo	ativo
 a039-x5	39	traduzir	39:4	1	h2:faf46e291583	eu posso vir amanhã	ativo
 a039-x6	39	ditado	39:5	1	h2:d08c71c0842f	debemos terminar el proyecto hoy	ativo
+a040-p1	40	pausa	P:40:0	1	h2:75fb5f61a8db	como fica o yo de conocer	ativo
+a040-p2	40	pausa	P:40:1	1	h2:8ea6b7c0b6fb	a vogal muda em todas as pessoas exceto em	ativo
+a040-p3	40	pausa	P:40:2	1	h2:a22f45305168	poder muda de vogal como fica o yo	ativo
 a040-x1	40	lacuna	40:0	1	h2:08a46b42ee92	yo ___ siete horas cada noche	ativo
 a040-x2	40	escolha	40:1	1	h2:e637078c1050	qual é a forma de yo com pensar	ativo
 a040-x3	40	ordem	40:2	1	h2:954ce983a77e	duermo siete horas cada noche	ativo
@@ -307,18 +361,27 @@ a040-x7	40	lacuna		1	h2:15866332a489	___ venir a la reunión	ativo
 a040-x8	40	escolha		1	h2:bbf5d9c787ac	qual é a forma de yo com o verbo hacer	ativo
 a040-x9	40	erro		1	h2:4759e608077a	yo quero hablar contigo	ativo
 a040-x10	40	traduzir		1	h2:faf46e291583	eu posso vir amanhã	ativo
+a041-p1	41	pausa	P:41:0	1	h2:83a0eb3124fc	yo conozco e traducir	ativo
+a041-p2	41	pausa	P:41:1	1	h2:e5269772d902	yo hago e poner	ativo
+a041-p3	41	pausa	P:41:2	1	h2:c074964d2d3c	como fica o yo de saber	ativo
 a041-x1	41	lacuna	41:0	1	h2:3d1453b40f5d	yo ___ de la oficina a las seis	ativo
 a041-x2	41	escolha	41:1	1	h2:fc2391309faf	qual é a forma de yo com o verbo saber	ativo
 a041-x3	41	ordem	41:2	1	h2:de6812141ae7	salgo de la oficina a las seis	ativo
 a041-x4	41	erro	41:3	1	h2:2e5567263b5c	yo conoco al jefe	ativo
 a041-x5	41	traduzir	41:4	1	h2:dd66819410d5	eu trago café	ativo
 a041-x6	41	ditado	41:5	1	h2:8541b357d8d6	traigo café para toda la reunión	ativo
+a042-p1	42	pausa	P:42:0	1	h2:39e8d70d6436	servir muda como pedir el camarero el té	ativo
+a042-p2	42	pausa	P:42:1	1	h2:1b6dcb73026f	despertarse muda como querer mario se pronto	ativo
+a042-p3	42	pausa	P:42:2	1	h2:763ef513ea51	como fica o yo de jugar	ativo
 a042-x1	42	lacuna	42:0	1	h2:fb97992196da	yo ___ a trabajar a las ocho	ativo
 a042-x2	42	escolha	42:1	1	h2:a64420d3d7cb	qual é a forma de ellos com o verbo poder	ativo
 a042-x3	42	ordem	42:2	1	h2:e8dd198b4551	no entiendo esta pregunta	ativo
 a042-x4	42	erro	42:3	2	h2:4df99f691b19	nosotros empiezamos a las nueve	ativo
 a042-x5	42	traduzir	42:4	1	h2:317ae04cd5a6	eles dormem pouco	ativo
 a042-x6	42	ditado	42:5	1	h2:7c0027f7b3ae	sirvo café a los clientes	ativo
+a043-p1	43	pausa	P:43:0	1	h2:8b88002118c8	haber yo he tú has e nosotros	ativo
+a043-p2	43	pausa	P:43:1	1	h2:d3eac12fd0df	como fica o yo de oír	ativo
+a043-p3	43	pausa	P:43:2	1	h2:9b7d42953452	como fica o yo de oler cheirar	ativo
 a043-x1	43	lacuna	43:0	1	h2:4a556b33c056	yo siempre ___ la verdad	ativo
 a043-x2	43	escolha	43:1	1	h2:d6bb3529ba77	qual é a forma de tú com decir	ativo
 a043-x3	43	ordem	43:2	1	h2:c4c78624732f	siempre digo la verdad	ativo
@@ -329,126 +392,189 @@ a043-x7	43	lacuna		1	h2:cb6b17ebf3a7	mi jefe ___ a barcelona mañana	ativo
 a043-x8	43	escolha		1	h2:8b8219948d26	como se diz eu vou de ônibus	ativo
 a043-x9	43	erro		1	h2:c7780657d852	voy de metro a la oficina	ativo
 a043-x10	43	traduzir		1	h2:6616388e7f88	nós vamos a pé	ativo
+a044-p1	44	pausa	P:44:0	1	h2:def185db445a	com um verbo no infinitivo nos bailar	ativo
+a044-p2	44	pausa	P:44:1	1	h2:0277b7ca8dab	com um nome no plural me las peras	ativo
+a044-p3	44	pausa	P:44:2	1	h2:04830dc7490d	encantar funciona como gustar como se diz adoro voar	ativo
 a044-x1	44	lacuna	44:0	1	h2:dfe01ca7a9bc	me ___ las reuniones cortas	ativo
 a044-x2	44	escolha	44:1	1	h2:e7d61e4b434e	qual frase está correta	ativo
 a044-x3	44	ordem	44:2	1	h2:2dbf8b348de2	me gustan los lunes por la mañana	ativo
 a044-x4	44	erro	44:3	1	h2:6d0b6d7ccbf4	me gusta los cafés	ativo
 a044-x5	44	traduzir	44:4	1	h2:5b4c135839c9	você gosta de trabalhar	ativo
 a044-x6	44	ditado	44:5	1	h2:6365ebb2a7e0	no nos gusta llegar tarde	ativo
+a045-p1	45	pausa	P:45:0	1	h2:599bccb97365	se a ação é feita em outra pessoa o verbo	ativo
+a045-p2	45	pausa	P:45:1	1	h2:23817fcf93f1	em tempo composto onde vai o pronome	ativo
+a045-p3	45	pausa	P:45:2	1	h2:7fd36200915e	acostad os como fica	ativo
 a045-x1	45	lacuna	45:0	1	h2:b51e85669b25	yo me ___ a las siete	ativo
 a045-x2	45	escolha	45:1	1	h2:c7e244b9393c	qual é a forma de yo com acostarse	ativo
 a045-x3	45	ordem	45:2	1	h2:fe8f25f8d5b9	mi jefe se ducha antes de trabajar	ativo
 a045-x4	45	erro	45:3	1	h2:81d24a802e3f	yo levanto a las siete	ativo
 a045-x5	45	traduzir	45:4	1	h2:d9af0525b49f	nós nos deitamos às onze	ativo
 a045-x6	45	ditado	45:5	1	h2:65acae93a9cd	a qué hora os vestís vosotros	ativo
+a046-p1	46	pausa	P:46:0	1	h2:dd8dde591fdb	perto de quem fala este um pouco mais longe	ativo
+a046-p2	46	pausa	P:46:1	1	h2:38e8e0cb8ebd	você não sabe o nome da coisa como pergunta	ativo
+a046-p3	46	pausa	P:46:2	1	h2:c4203829c7b7	aquí é perto ahí um pouco mais longe e allí	ativo
 a046-x1	46	lacuna	46:0	1	h2:08c226a7b9cb	___ café está muy caliente	ativo
 a046-x2	46	escolha	46:1	1	h2:bb14d2255d4e	qual demonstrativo indica algo longe de quem fala e de quem escuta	ativo
 a046-x3	46	ordem	46:2	1	h2:cf5f8f355df1	esa mesa de la esquina es nuestra	ativo
 a046-x4	46	erro	46:3	1	h2:c23dd1e20784	esta libro es muy bueno	ativo
 a046-x5	46	traduzir	46:4	1	h2:6554a19f720a	aquela mesa é nossa	ativo
 a046-x6	46	ditado	46:5	1	h2:c5af93317234	qué es eso por favor	ativo
+a047-p1	47	pausa	P:47:0	1	h2:871b4be4fa64	complete son botas de luis	ativo
+a047-p2	47	pausa	P:47:1	1	h2:a5d944ce5533	complete son gafas de mí	ativo
+a047-p3	47	pausa	P:47:2	1	h2:27b656903f05	complete son hamburguesas de vosotros	ativo
 a047-x1	47	lacuna	47:0	1	h2:4ad49c157cc4	___ casa está cerca del parque	ativo
 a047-x2	47	escolha	47:1	1	h2:314246d2ee5e	qual é o possessivo de vocês na espanha	ativo
 a047-x3	47	ordem	47:2	1	h2:f4f9d5c14ae2	tu hermano trabaja en el bar	ativo
 a047-x4	47	erro	47:3	1	h2:f4952f85ed01	nuestro casa es grande	ativo
 a047-x5	47	traduzir	47:4	1	h2:7e3e5bb4fa7d	os amigos de vocês chegam tarde	ativo
 a047-x6	47	ditado	47:5	1	h2:2b8becbda8d7	vuestros amigos llegan tarde	ativo
+a048-p1	48	pausa	P:48:0	1	h2:aa09de42e6dd	mi foto quer dizer que	ativo
+a048-p2	48	pausa	P:48:1	1	h2:3b85f94dcf0f	com partes do corpo não vai possessivo então	ativo
+a048-p3	48	pausa	P:48:2	1	h2:ca618b4ad904	dá para dizer el su teléfono como o seu telefone	ativo
 a048-x1	48	lacuna	48:0	1	h2:01df3f6ae476	el coche ___ ella es rojo	ativo
 a048-x2	48	escolha	48:1	1	h2:13940e917323	como se diz a minha casa	ativo
 a048-x3	48	ordem	48:2	1	h2:413b9e944064	su coche está aparcado en la calle	ativo
 a048-x4	48	erro	48:3	1	h2:3bfdc658358b	la mi hermana vive en madrid	ativo
 a048-x5	48	traduzir	48:4	1	h2:4a3bf206e733	o carro dela	ativo
 a048-x6	48	ditado	48:5	1	h2:d29574743e69	nuestros padres viven en sevilla	ativo
+a049-p1	49	pausa	P:49:0	1	h2:48d929043c4d	es muy grande ou es mucho grande	ativo
+a049-p2	49	pausa	P:49:1	1	h2:1e0dac196157	hay muy personas ou hay muchas personas	ativo
+a049-p3	49	pausa	P:49:2	1	h2:a20f30ca927b	há uma exceção antes de mejor usa se	ativo
 a049-x1	49	lacuna	49:0	1	h2:7711a7c3e7b5	este restaurante es ___ bueno	ativo
 a049-x2	49	escolha	49:1	1	h2:24db6bb2914a	qual frase está correta	ativo
 a049-x3	49	ordem	49:2	1	h2:50076120eb20	hay mucha gente en la terraza	ativo
 a049-x4	49	erro	49:3	1	h2:a681287685e2	es mucho bueno	ativo
 a049-x5	49	traduzir	49:4	1	h2:40fe7815901b	eu como pouco pão	ativo
 a049-x6	49	ditado	49:5	1	h2:fe965dde6833	trabajo mucho pero duermo poco	ativo
+a050-p1	50	pausa	P:50:0	1	h2:e1ede10a8b7a	não como carne nem peixe como ela diz	ativo
+a050-p2	50	pausa	P:50:1	1	h2:a959dc179ed2	no sé cocinar você também não sabe o que responde	ativo
+a050-p3	50	pausa	P:50:2	1	h2:bf0899477c8e	quando nunca vai depois do verbo	ativo
 a050-x1	50	lacuna	50:0	1	h2:2ec8045275dd	no veo ___ en la mesa	ativo
 a050-x2	50	escolha	50:1	1	h2:ac2f6b02daeb	como se diz ninguém vem	ativo
 a050-x3	50	ordem	50:2	1	h2:8cbded8faa9c	nadie viene a cenar hoy	ativo
 a050-x4	50	erro	50:3	1	h2:e9eadf52f402	no como algo	ativo
 a050-x5	50	traduzir	50:4	1	h2:959787ce7b8a	eu também não bebo café	ativo
 a050-x6	50	ditado	50:5	1	h2:a963fece5992	yo tampoco bebo café	ativo
+a051-p1	51	pausa	P:51:0	1	h2:73e328c91075	ouça a rotina dela a que horas acorda	ativo
+a051-p2	51	pausa	P:51:1	1	h2:f6fe530049f0	como ela vai ao trabalho	ativo
+a051-p3	51	pausa	P:51:2	1	h2:03b571e97c66	a que horas ela se deita	ativo
 a051-x1	51	lacuna	51:0	1	h2:4d83952aa9bf	yo ___ café con tostadas todos los días	ativo
 a051-x2	51	escolha	51:1	1	h2:4f7c4d863cd1	na espanha qual é a refeição que se faz às 14h	ativo
 a051-x3	51	ordem	51:2	1	h2:7636c4036970	desayuno café con tostadas todos los días	ativo
 a051-x4	51	erro	51:3	1	h2:34da44891b29	cenamos a las dos de la tarde	ativo
 a051-x5	51	traduzir	51:4	1	h2:ea0e3af2cf7c	eu me levanto às sete	ativo
 a051-x6	51	ditado	51:5	1	h2:2f84127bb96c	cenamos tarde a las diez de la noche	ativo
+a052-p1	52	pausa	P:52:0	1	h2:7be166d0d76f	qual é o cômodo principal da casa	ativo
+a052-p2	52	pausa	P:52:1	1	h2:8b5eb0b07167	para ir de um cômodo a outro usamos	ativo
+a052-p3	52	pausa	P:52:2	1	h2:ccf751f77546	na espanha un piso é	ativo
 a052-x1	52	lacuna	52:0	1	h2:2efff9d5b6d9	vivo en un ___ de tres habitaciones	ativo
 a052-x2	52	escolha	52:1	1	h2:3e991042c783	o que é el piso na espanha	ativo
 a052-x3	52	ordem	52:2	1	h2:3344538937d1	el salón tiene una ventana grande	ativo
 a052-x4	52	erro	52:3	2	h2:de03cdbe822d	vivo en un apartamento de tres habitaciones	ativo
 a052-x5	52	traduzir	52:4	1	h2:d2236d8bb1b7	a cozinha fica ao lado do corredor	ativo
 a052-x6	52	ditado	52:5	1	h2:0c27770692a0	desayunamos en la terraza	ativo
+a053-p1	53	pausa	P:53:0	1	h2:8c527ca233d0	como se chama a estante de livros	ativo
+a053-p2	53	pausa	P:53:1	1	h2:3b441fa3723a	como se chama o criado mudo	ativo
+a053-p3	53	pausa	P:53:2	1	h2:86cd5e6d0137	como se chama a pia do banheiro	ativo
 a053-x1	53	lacuna	53:0	1	h2:ca75800078c8	necesito una ___ para la terraza	ativo
 a053-x2	53	escolha	53:1	1	h2:ee43ae8912a5	qual é a palavra para armário	ativo
 a053-x3	53	ordem	53:2	1	h2:9f6d43784e89	hay una lámpara encima de la cama	ativo
 a053-x4	53	erro	53:3	1	h2:1671b3ecc081	el mesa está en el salón	ativo
 a053-x5	53	traduzir	53:4	1	h2:2d8c3159f10b	a cama é muito grande	ativo
 a053-x6	53	ditado	53:5	1	h2:f93d3afcb76b	necesito una silla para la terraza	ativo
+a054-p1	54	pausa	P:54:0	1	h2:3c1c7a9f0ba2	ele gosta muito da casa mas falta uma coisa qual	ativo
+a054-p2	54	pausa	P:54:1	1	h2:62165597f40b	quantos andares tem o apartamento dele	ativo
+a054-p3	54	pausa	P:54:2	1	h2:45c9b60fb794	quem é afinal o rapaz que não limpa nada	ativo
 a054-x1	54	lacuna	54:0	1	h2:cc9d9637e2f4	el salón es ___ y tiene mucha luz	ativo
 a054-x2	54	escolha	54:1	1	h2:44ba1255b07c	o que significa alquilar	ativo
 a054-x3	54	ordem	54:2	1	h2:13429361f0c0	la cocina está completamente equipada	ativo
 a054-x4	54	erro	54:3	2	h2:d0649a0f0db3	queremos alquila un piso amplio	ativo
 a054-x5	54	traduzir	54:4	1	h2:84c9eacb78eb	a cozinha está equipada	ativo
 a054-x6	54	ditado	54:5	1	h2:7347fac1fe52	queremos alquilar un piso en el centro	ativo
+a055-p1	55	pausa	P:55:0	1	h2:f80973114508	como se chama a geladeira na espanha	ativo
+a055-p2	55	pausa	P:55:1	1	h2:c7f2e7d3d50f	como se chama a máquina de lavar louça	ativo
+a055-p3	55	pausa	P:55:2	1	h2:c4d5f2a203c5	para iluminar a casa usamos	ativo
 a055-x1	55	lacuna	55:0	1	h2:6fdafb1cc232	la ___ está llena de comida	ativo
 a055-x2	55	escolha	55:1	1	h2:67e9bd71aa27	como se diz máquina de lavar roupa	ativo
 a055-x3	55	ordem	55:2	1	h2:90421f6ea976	pon la ropa en la lavadora	ativo
 a055-x4	55	erro	55:3	1	h2:52abb6478aac	pon la ropa en el lavavajillas	ativo
 a055-x5	55	traduzir	55:4	1	h2:ad3c002b07a1	o forno esquenta rápido	ativo
 a055-x6	55	ditado	55:5	1	h2:72a3f0a74104	necesito una aspiradora nueva	ativo
+a056-p1	56	pausa	P:56:0	1	h2:79d51ea00fa8	com que se varre o chão	ativo
+a056-p2	56	pausa	P:56:1	1	h2:bb69b6f20f65	depois de lavar a roupa é preciso	ativo
+a056-p3	56	pausa	P:56:2	1	h2:e20f7286872c	o que é preciso fazer depois de comer	ativo
 a056-x1	56	lacuna	56:0	1	h2:fb2797336bcc	mi hermano ___ los platos después de cenar	ativo
 a056-x2	56	escolha	56:1	1	h2:217927988230	como se diz arrumar a cama	ativo
 a056-x3	56	ordem	56:2	1	h2:8b4a336912ba	mi hermano friega los platos después de cenar	ativo
 a056-x4	56	erro	56:3	1	h2:97ca9feac836	hago el cama por la mañana	ativo
 a056-x5	56	traduzir	56:4	1	h2:93e64f6a0a69	quem leva o lixo para fora	ativo
 a056-x6	56	ditado	56:5	1	h2:d35d75dea496	quién saca la basura hoy	ativo
+a057-p1	57	pausa	P:57:0	1	h2:0576f09302f1	quantos irmãos tem a maría	ativo
+a057-p2	57	pausa	P:57:1	1	h2:0ef64dad42f1	como são os filhos do tio alberto	ativo
+a057-p3	57	pausa	P:57:2	1	h2:0efade8512ce	a mãe do marido é a	ativo
 a057-x1	57	lacuna	57:0	1	h2:11431c9bdfa4	mis ___ viven en un pueblo pequeño	ativo
 a057-x2	57	escolha	57:1	1	h2:24466461f334	como se diz os pais pai e mãe em espanhol	ativo
 a057-x3	57	ordem	57:2	1	h2:de6388a57b00	tengo dos hermanas y un hermano	ativo
 a057-x4	57	erro	57:3	1	h2:1a8cf3f8f825	mi marido es hermana de mi madre	ativo
 a057-x5	57	traduzir	57:4	1	h2:82b9c1595593	eu tenho duas irmãs	ativo
 a057-x6	57	ditado	57:5	1	h2:217e0adbd682	mi cuñado es muy simpático	ativo
+a058-p1	58	pausa	P:58:0	1	h2:f6edacee059d	cabelo loiro tener el pelo	ativo
+a058-p2	58	pausa	P:58:1	1	h2:4be15854a54f	o homem que não tem cabelo é	ativo
+a058-p3	58	pausa	P:58:2	1	h2:8d95a3865ef5	grávida com qual verbo	ativo
 a058-x1	58	lacuna	58:0	1	h2:45a079862c6b	mi hermana es alta y ___	ativo
 a058-x2	58	escolha	58:1	1	h2:8bfcbd56bf44	como se diz cabelo cacheado	ativo
 a058-x3	58	ordem	58:2	1	h2:76e34cea891f	tiene el pelo largo y rizado	ativo
 a058-x4	58	erro	58:3	1	h2:9fb9ac4480d3	mi hermana tiene ojos azul	ativo
 a058-x5	58	traduzir	58:4	1	h2:34cfc2004989	meu pai usa óculos	ativo
 a058-x6	58	ditado	58:5	1	h2:9cd8f6bceaf1	los ojos de mi abuelo son azules	ativo
+a059-p1	59	pausa	P:59:0	1	h2:52a826bc23ca	que calça ele quer	ativo
+a059-p2	59	pausa	P:59:1	1	h2:bba3ebf3c10f	o que ele acha da roupa social	ativo
+a059-p3	59	pausa	P:59:2	1	h2:4f7dce4b72ed	no fim o que ele vai provar	ativo
 a059-x1	59	lacuna	59:0	1	h2:975620f3edde	hace frío ponte el ___	ativo
 a059-x2	59	escolha	59:1	1	h2:5631c761f0bd	como se diz jeans na espanha	ativo
 a059-x3	59	ordem	59:2	1	h2:7fbf584c7a9c	hace frío ponte el abrigo	ativo
 a059-x4	59	erro	59:3	1	h2:15b13f2bdd5a	llevo un camisa blanca	ativo
 a059-x5	59	traduzir	59:4	1	h2:4f98d75c495e	eu gosto destes tênis	ativo
 a059-x6	59	ditado	59:5	1	h2:7edbd07c9d49	necesito un jersey de lana	ativo
+a060-p1	60	pausa	P:60:0	1	h2:a58432bb25e9	el cielo está despejado es decir	ativo
+a060-p2	60	pausa	P:60:1	1	h2:e93e46b3d528	quando faz muito frio o que cai do céu	ativo
+a060-p3	60	pausa	P:60:2	1	h2:32d867d3afbe	hiela quer dizer que a temperatura	ativo
 a060-x1	60	lacuna	60:0	1	h2:2fd50c8d1f18	hoy ___ mucho calor en sevilla	ativo
 a060-x2	60	escolha	60:1	1	h2:a195dc889093	como se diz está chovendo de forma habitual	ativo
 a060-x3	60	ordem	60:2	1	h2:71617e6da411	en madrid llueve poco en verano	ativo
 a060-x4	60	erro	60:3	1	h2:3556ea138119	hoy es mucho calor	ativo
 a060-x5	60	traduzir	60:4	1	h2:c01c1d5e4a38	está frio hoje	ativo
 a060-x6	60	ditado	60:5	1	h2:3cc8d8572832	qué tiempo hace en tu ciudad	ativo
+a061-p1	61	pausa	P:61:0	1	h2:853e914b185b	es un profesor bueno e antes do nome	ativo
+a061-p2	61	pausa	P:61:1	1	h2:c458634cd9d9	vivo en el piso tercero e antes do nome	ativo
+a061-p3	61	pausa	P:61:2	1	h2:96b687672b31	una casa grande tem muito tamanho e una gran casa	ativo
 a061-x1	61	lacuna	61:0	1	h2:fc1274ebc766	que tengas un ___ viaje	ativo
 a061-x2	61	escolha	61:1	1	h2:fef6e35a3dd6	qual é a forma correta	ativo
 a061-x3	61	ordem	61:2	1	h2:fcfcf6610767	fue un mal día en el aeropuerto	ativo
 a061-x4	61	erro	61:3	1	h2:2f0183bb3f39	es el primero vuelo del día	ativo
 a061-x5	61	traduzir	61:4	1	h2:7c9a11700748	foi um mau dia	ativo
 a061-x6	61	ditado	61:5	1	h2:5465c066c96f	madrid es una gran ciudad	ativo
+a062-p1	62	pausa	P:62:0	1	h2:6f1db39d256a	comparando a qualidade más bueno vira	ativo
+a062-p2	62	pausa	P:62:1	1	h2:1a1289d1e5e3	igualdade ana es tan deportista maría	ativo
+a062-p3	62	pausa	P:62:2	1	h2:a3e5dfb1733b	com nomes tengo libros como tú	ativo
 a062-x1	62	lacuna	62:0	1	h2:fbaa6a9002aa	este vuelo es ___ barato que el otro	ativo
 a062-x2	62	escolha	62:1	1	h2:e08c5a7d0f49	como se diz melhor em espanhol	ativo
 a062-x3	62	ordem	62:2	1	h2:c183abdc2487	mi maleta es menos grande que la tuya	ativo
 a062-x4	62	erro	62:3	1	h2:07e316243720	este hotel es más mejor que el otro	ativo
 a062-x5	62	traduzir	62:4	1	h2:6b48963cc0e5	meu voo é mais longo que o seu	ativo
 a062-x6	62	ditado	62:5	1	h2:43e8a6826e38	este asiento es mejor que aquel	ativo
+a063-p1	63	pausa	P:63:0	1	h2:3217a6ad6f98	no meio de duas coisas qual preposição	ativo
+a063-p2	63	pausa	P:63:1	1	h2:e1bb93e45943	a bola está embaixo da mesa el balón está	ativo
+a063-p3	63	pausa	P:63:2	1	h2:4c2da26bda5b	o menino está atrás do piano el niño está	ativo
 a063-x1	63	lacuna	63:0	1	h2:ae9498d79f5e	mi maleta está ___ de la mesa	ativo
 a063-x2	63	escolha	63:1	1	h2:b9e8d72fdc40	como se diz ao lado de	ativo
 a063-x3	63	ordem	63:2	1	h2:af816660c7cf	el control de seguridad está al lado de la puerta	ativo
 a063-x4	63	erro	63:3	1	h2:be220b416c19	el control está al lado la puerta	ativo
 a063-x5	63	traduzir	63:4	1	h2:d6dafca5c586	há uma cafeteria perto do portão	ativo
 a063-x6	63	ditado	63:5	1	h2:e7e2deea1d25	hay una cafetería cerca del embarque	ativo
+a064-p1	64	pausa	P:64:0	1	h2:5463ef4188f6	na espanha como se diz de manhã	ativo
+a064-p2	64	pausa	P:64:1	1	h2:08c392d025ae	com dias da semana qual preposição	ativo
+a064-p3	64	pausa	P:64:2	1	h2:aba0041b9575	com quantidade de tempo vivo en españa cuatro años	ativo
 a064-x1	64	lacuna	64:0	1	h2:13b7834ff7e9	el vuelo sale ___ las ocho	ativo
 a064-x2	64	escolha	64:1	1	h2:eb2ff503aacf	como se diz em maio	ativo
 a064-x3	64	ordem	64:2	1	h2:4504490ca72d	viajo a españa en mayo	ativo
@@ -459,6 +585,9 @@ a064-x7	64	lacuna		1	h2:668feef20b70	___ las cinco y media	ativo
 a064-x8	64	escolha		1	h2:42416bbd4235	como se diz é uma hora	ativo
 a064-x9	64	erro		1	h2:f0ad4cf5bb6c	es las tres	ativo
 a064-x10	64	traduzir		1	h2:532deceeaa58	são oito e quinze	ativo
+a065-p1	65	pausa	P:65:0	1	h2:77f1753b2531	vi o seu filho repare na preposição com pessoas	ativo
+a065-p2	65	pausa	P:65:1	1	h2:7c8bed475f9b	material la camiseta es algodón	ativo
+a065-p3	65	pausa	P:65:2	1	h2:5dcfb7c627cb	por dá a causa e a finalidade	ativo
 a065-x1	65	lacuna	65:0	1	h2:54ba86a18710	quiero un café ___ azúcar	ativo
 a065-x2	65	escolha	65:1	1	h2:0ed2a7c3b4c7	qual frase usa o a pessoal corretamente	ativo
 a065-x3	65	ordem	65:2	1	h2:c17591762962	quiero un café sin azúcar	ativo
@@ -472,96 +601,144 @@ a066-x4	66	erro	66:3	1	h2:b67fd08e95ac	como te llamas	removida
 a066-x5	66	traduzir	66:4	1	h2:668af27dfd81	que horas são	ativo
 a066-x6	66	ditado	66:5	1	h2:cdc4b7427add	a qué hora sale el vuelo a madrid	ativo
 a066-x7	66	erro		1	h2:2d7deec850d2	que hora es	ativo
+a067-p1	67	pausa	P:67:0	1	h2:91abe2e3bcb8	como se chama a borracha de apagar	ativo
+a067-p2	67	pausa	P:67:1	1	h2:61a5f9479085	onde o manuel guarda tudo	ativo
+a067-p3	67	pausa	P:67:2	1	h2:706529ad8862	na sala de aula onde se joga o lixo	ativo
 a067-x1	67	lacuna	67:0	1	h2:5722e0ddbe8c	escribo con un ___ azul	ativo
 a067-x2	67	escolha	67:1	1	h2:b31f341ecdaa	como se chama a borracha em espanhol	ativo
 a067-x3	67	ordem	67:2	1	h2:c94fa3e22129	la profesora escribe en la pizarra	ativo
 a067-x4	67	erro	67:3	1	h2:ac906415b982	la profesor escribe en la pizarra	ativo
 a067-x5	67	traduzir	67:4	1	h2:e7aad4f8efa2	preciso de um caderno	ativo
 a067-x6	67	ditado	67:5	1	h2:78622105e92f	necesito una goma para borrar esto	ativo
+a068-p1	68	pausa	P:68:0	1	h2:a89b582ea42f	como se chamam as tarefas para fazer em casa	ativo
+a068-p2	68	pausa	P:68:1	1	h2:8ef426dc1d3d	na espanha os resultados das provas são	ativo
+a068-p3	68	pausa	P:68:2	1	h2:ec5e8e5b5f3e	aprobar é passar na prova e suspender	ativo
 a068-x1	68	lacuna	68:0	1	h2:45ce1ba8e5ea	mañana tengo un ___ de matemáticas	ativo
 a068-x2	68	escolha	68:1	1	h2:68b595b9c497	o que significa suspender na espanha	ativo
 a068-x3	68	ordem	68:2	1	h2:eaa87f2bbc7f	mañana tengo un examen de matemáticas	ativo
 a068-x4	68	erro	68:3	1	h2:b6b0e0a2223d	estudio una carrera en el colegio	ativo
 a068-x5	68	traduzir	68:4	1	h2:caa5d30ae33a	passei na prova	ativo
 a068-x6	68	ditado	68:5	2	h2:d036df362921	mi hermano suspendió el examen de historia	ativo
+a069-p1	69	pausa	P:69:0	1	h2:ef566de2fb63	como se chama o mouse na espanha	ativo
+a069-p2	69	pausa	P:69:1	1	h2:3281ad86b890	como se chama a pasta para guardar papéis	ativo
+a069-p3	69	pausa	P:69:2	1	h2:510efa0a982c	a carta vai dentro de um envelope como se diz	ativo
 a069-x1	69	lacuna	69:0	1	h2:7d0e87d4e2b1	mi ___ tiene la pantalla rota	ativo
 a069-x2	69	escolha	69:1	1	h2:6ff40ccd3388	como se diz mouse na espanha	ativo
 a069-x3	69	ordem	69:2	1	h2:d333bbb485e1	necesito un ratón nuevo para el trabajo	ativo
 a069-x4	69	erro	69:3	1	h2:8977a0c6665e	mi computadora no funciona	ativo
 a069-x5	69	traduzir	69:4	1	h2:cb73d978ae23	preciso de um teclado novo	ativo
 a069-x6	69	ditado	69:5	1	h2:9290629f7d8c	guardo los documentos en una carpeta	ativo
+a070-p1	70	pausa	P:70:0	1	h2:f21a5309f8ce	quem trabalha nas lojas	ativo
+a070-p2	70	pausa	P:70:1	1	h2:b72a9046a121	quem vende pão	ativo
+a070-p3	70	pausa	P:70:2	1	h2:7426e430c6b8	quem corta o cabelo	ativo
 a070-x1	70	lacuna	70:0	1	h2:0ccf792bf813	mi hermana es ___ en un hospital	ativo
 a070-x2	70	escolha	70:1	1	h2:a560f5662a19	como se pergunta a profissão de alguém	ativo
 a070-x3	70	ordem	70:2	1	h2:a4e317964a53	mi padre es abogado desde hace veinte años	ativo
 a070-x4	70	erro	70:3	1	h2:c22068769b0f	mi madre es profesor	ativo
 a070-x5	70	traduzir	70:4	1	h2:956ad24487e2	meu pai é advogado	ativo
 a070-x6	70	ditado	70:5	1	h2:1bc1f86868e2	a qué te dedicas tú	ativo
+a071-p1	71	pausa	P:71:0	1	h2:d6ea127a6836	se há fogo quem apaga	ativo
+a071-p2	71	pausa	P:71:1	1	h2:3e96964d642e	como se chama o advogado	ativo
+a071-p3	71	pausa	P:71:2	1	h2:a3a15ac74dab	qual é o feminino de el actor	ativo
 a071-x1	71	lacuna	71:0	1	h2:10924091a22a	mi tío es ___ en sevilla	ativo
 a071-x2	71	escolha	71:1	1	h2:26e47edd2bf1	qual profissão é a mesma forma no masculino e no feminino	ativo
 a071-x3	71	ordem	71:2	1	h2:571b551ba136	la dentista trabaja por las tardes	ativo
 a071-x4	71	erro	71:3	1	h2:7a4caec327d0	mi madre es la dentisto	ativo
 a071-x5	71	traduzir	71:4	1	h2:3bc4e193b955	eu quero ser programador	ativo
 a071-x6	71	ditado	71:5	1	h2:c789dce104a8	mi vecina es periodista de televisión	ativo
+a072-p1	72	pausa	P:72:0	1	h2:1936d7d62ffa	onde estudam os adolescentes na espanha	ativo
+a072-p2	72	pausa	P:72:1	1	h2:7be6cc2664c1	onde se leem e se pegam livros de graça	ativo
+a072-p3	72	pausa	P:72:2	1	h2:4da8942eeeec	o estacionamento na espanha é	ativo
 a072-x1	72	lacuna	72:0	1	h2:614826fd79cd	el ___ está en la plaza mayor	ativo
 a072-x2	72	escolha	72:1	1	h2:04d7053c16de	como se diz semáforo em espanhol	ativo
 a072-x3	72	ordem	72:2	1	h2:e403b9d2735a	gira a la derecha en el semáforo	ativo
 a072-x4	72	erro	72:3	1	h2:73ff52e00bb6	voy a la prefectura	ativo
 a072-x5	72	traduzir	72:4	1	h2:c0d116fd352d	a estação fica perto da praça	ativo
 a072-x6	72	ditado	72:5	1	h2:db36fc993cf4	vivo en una calle muy tranquila	ativo
+a073-p1	73	pausa	P:73:0	1	h2:3f89624316cf	como se chama a loja de sapatos	ativo
+a073-p2	73	pausa	P:73:1	1	h2:5806cec999ba	o que vende una droguería na espanha	ativo
+a073-p3	73	pausa	P:73:2	1	h2:f431ccd0e794	onde se compra tabaco na espanha	ativo
 a073-x1	73	lacuna	73:0	1	h2:b06f4696ccd7	compro el pan en la ___	ativo
 a073-x2	73	escolha	73:1	1	h2:3127261f2cd4	onde se compra carne	ativo
 a073-x3	73	ordem	73:2	1	h2:8eb0f4865171	la farmacia cierra a las nueve	ativo
 a073-x4	73	erro	73:3	1	h2:b7b7108eaf66	compro el pan en la carnicería	ativo
 a073-x5	73	traduzir	73:4	1	h2:a83f3c270f31	a farmácia fecha às nove	ativo
 a073-x6	73	ditado	73:5	1	h2:a539fe8cb460	mi hermana trabaja en una peluquería	ativo
+a074-p1	74	pausa	P:74:0	1	h2:8e589ab60e14	ao chegar ao supermercado o que é bom pegar	ativo
+a074-p2	74	pausa	P:74:1	1	h2:4ce600a39946	como se compram os ovos	ativo
+a074-p3	74	pausa	P:74:2	1	h2:76b4c3f24f9f	pagar com notas e moedas é pagar	ativo
 a074-x1	74	lacuna	74:0	1	h2:20bf992bfe65	paga con ___ o en efectivo	ativo
 a074-x2	74	escolha	74:1	1	h2:59d3989c9432	como se diz em dinheiro ao pagar	ativo
 a074-x3	74	ordem	74:2	1	h2:963c72583ed4	paga con tarjeta o en efectivo	ativo
 a074-x4	74	erro	74:3	1	h2:059d73a28b07	pago en tarjeta	ativo
 a074-x5	74	traduzir	74:4	1	h2:010a1f96444c	preciso de uma sacola	ativo
 a074-x6	74	ditado	74:5	1	h2:d611d10218e7	necesito una bolsa más grande	ativo
+a075-p1	75	pausa	P:75:0	1	h2:337307a78eec	comer ali mesmo é para tomar aquí e para viagem	ativo
+a075-p2	75	pausa	P:75:1	1	h2:7dd17b9f31fe	de segunda a sexta no almoço os restaurantes têm	ativo
+a075-p3	75	pausa	P:75:2	1	h2:a59ee281d421	a gorjeta na espanha	ativo
 a075-x1	75	lacuna	75:0	1	h2:ac2ee3dd107a	nos trae la ___ por favor	ativo
 a075-x2	75	escolha	75:1	1	h2:51ad5e00ed91	o que é el menú del día na espanha	ativo
 a075-x3	75	ordem	75:2	1	h2:dcc7f49b16ef	de primero tomo una sopa de verduras	ativo
 a075-x4	75	erro	75:3	1	h2:172f520ff945	de postre tomo una sopa	ativo
 a075-x5	75	traduzir	75:4	1	h2:718003a03241	a conta por favor	ativo
 a075-x6	75	ditado	75:5	1	h2:c9e5e7c2f0f7	la cuenta por favor y la propina va aparte	ativo
+a076-p1	76	pausa	P:76:0	1	h2:c34d06c1c7a8	o bonde também anda em trilhos como se chama	ativo
+a076-p2	76	pausa	P:76:1	1	h2:dc2afc9ee743	diz se en coche en tren quais são as duas exceções	ativo
+a076-p3	76	pausa	P:76:2	1	h2:0dba2b270b13	o ônibus para no caminho em	ativo
 a076-x1	76	lacuna	76:0	1	h2:7715294ab9a8	necesito un ___ de tren para sevilla	ativo
 a076-x2	76	escolha	76:1	1	h2:c8e9c1fe6cb5	qual é a preposição usada com transporte	ativo
 a076-x3	76	ordem	76:2	1	h2:bfc9373efa83	el autobús para en la plaza	ativo
 a076-x4	76	erro	76:3	1	h2:a5537a5939e9	voy de metro al trabajo	ativo
 a076-x5	76	traduzir	76:4	1	h2:76335a4dbe82	o ônibus para na praça	ativo
 a076-x6	76	ditado	76:5	1	h2:70eb5f2356fe	cojo el tranvía todos los días	ativo
+a077-p1	77	pausa	P:77:0	1	h2:0eeb5bd4a988	se o voo não é direto você precisa	ativo
+a077-p2	77	pausa	P:77:1	1	h2:521ad012394f	o que é facturar el equipaje	ativo
+a077-p3	77	pausa	P:77:2	1	h2:4706b11be1e8	com permissão da torre o avião pode	ativo
 a077-x1	77	lacuna	77:0	1	h2:0d9e8a09a302	tengo que ___ dos maletas	ativo
 a077-x2	77	escolha	77:1	1	h2:31b9ce276637	o que significa aterrizar	ativo
 a077-x3	77	ordem	77:2	1	h2:504aae32615e	tengo que facturar dos maletas	ativo
 a077-x4	77	erro	77:3	1	h2:84a4f64f6073	el avión despega a las diez de la noche en madrid	ativo
 a077-x5	77	traduzir	77:4	1	h2:4394884dac7c	o voo está com atraso	ativo
 a077-x6	77	ditado	77:5	1	h2:e0802839b78f	el avión aterriza a las diez de la noche	ativo
+a078-p1	78	pausa	P:78:0	1	h2:9eb25e2b94d3	o que inclui a media pensión	ativo
+a078-p2	78	pausa	P:78:1	1	h2:f2158bd1268b	quem leva sua bagagem ao quarto se chama	ativo
+a078-p3	78	pausa	P:78:2	1	h2:265b8d9d3c7a	para ficar tranquilo que aviso você pendura na porta	ativo
 a078-x1	78	lacuna	78:0	1	h2:3e104f6c527c	quiero reservar una habitación ___	ativo
 a078-x2	78	escolha	78:1	1	h2:bc95f83fec65	como se diz fazer o check out	ativo
 a078-x3	78	ordem	78:2	1	h2:391d93b1f97c	el desayuno está incluido en el precio	ativo
 a078-x4	78	erro	78:3	1	h2:2ab272ad7973	el desayuno está incluso	ativo
 a078-x5	78	traduzir	78:4	1	h2:196748095537	o cartão do quarto não funciona	ativo
 a078-x6	78	ditado	78:5	1	h2:6376436f1b60	debemos dejar la habitación antes de las doce	ativo
+a079-p1	79	pausa	P:79:0	1	h2:5114572b10d9	quem precisa de atendimento mais rápido vai a	ativo
+a079-p2	79	pausa	P:79:1	1	h2:a4daeb88c400	de noite ou no domingo você procura uma farmácia	ativo
+a079-p3	79	pausa	P:79:2	1	h2:3e42db5b657d	como se chama o curativo adesivo	ativo
 a079-x1	79	lacuna	79:0	1	h2:ff1d757f1a49	me ___ la cabeza hoy	ativo
 a079-x2	79	escolha	79:1	1	h2:16f0252c7c02	como se diz dói me os pés	ativo
 a079-x3	79	ordem	79:2	1	h2:39cf26e9bbc8	tengo fiebre y tos desde ayer	ativo
 a079-x4	79	erro	79:3	1	h2:971bfc016d55	me duele los pies	ativo
 a079-x5	79	traduzir	79:4	1	h2:6de9cb46646d	estou com febre	ativo
 a079-x6	79	ditado	79:5	1	h2:7d625adc9381	voy al centro de salud para pedir cita	ativo
+a080-p1	80	pausa	P:80:0	1	h2:2789706557b4	como se diz jornal	ativo
+a080-p2	80	pausa	P:80:1	1	h2:c73e300faf10	como se diz xadrez	ativo
+a080-p3	80	pausa	P:80:2	1	h2:a99fbd622500	com instrumento musical qual verbo	ativo
 a080-x1	80	lacuna	80:0	2	h2:37febd5adb29	los fines de semana ___ con mis amigos	ativo
 a080-x2	80	escolha	80:1	1	h2:13dd041cd923	o que significa quedamos mañana na espanha	ativo
 a080-x3	80	ordem	80:2	1	h2:61a57fed7fc1	los fines de semana quedo con mis amigos	ativo
 a080-x4	80	erro	80:3	1	h2:198c1b7be09b	me gusta cocino	ativo
 a080-x5	80	traduzir	80:4	1	h2:8432e63ae98d	eu gosto de ouvir música	ativo
 a080-x6	80	ditado	80:5	1	h2:1d951312aade	mi hermana cocina muy bien	ativo
+a081-p1	81	pausa	P:81:0	1	h2:51bbd3b26b05	sair para fazer compras por lazer é	ativo
+a081-p2	81	pausa	P:81:1	1	h2:7e713a361929	encontrar se com os amigos é	ativo
+a081-p3	81	pausa	P:81:2	1	h2:5cd8c5dd182a	fazer trilha na montanha é	ativo
 a081-x1	81	lacuna	81:0	1	h2:76397e3c3790	juego ___ fútbol los domingos	ativo
 a081-x2	81	escolha	81:1	1	h2:595845820c37	como se diz fazer yoga	ativo
 a081-x3	81	ordem	81:2	1	h2:7ba09cc6616d	mi hermana hace yoga por la mañana	ativo
 a081-x4	81	erro	81:3	1	h2:3358de337a2c	juego fútbol los domingos	ativo
 a081-x5	81	traduzir	81:4	1	h2:16bd7abbeaf5	eu corro de manhã	ativo
 a081-x6	81	ditado	81:5	1	h2:c83869095f07	voy al gimnasio tres veces por semana	ativo
+a082-p1	82	pausa	P:82:0	1	h2:9db2c47bd1da	escribir escrito e o particípio de hacer	ativo
+a082-p2	82	pausa	P:82:1	1	h2:050d5ac5d8a1	complete mi jefe no está salir a tomar un café	ativo
+a082-p3	82	pausa	P:82:2	1	h2:f8f1c83eb618	complete dónde poner tú mi bolso	ativo
 a082-x1	82	lacuna	82:0	1	h2:c0bfd638f146	hoy ___ trabajado mucho	ativo
 a082-x2	82	escolha	82:1	1	h2:a460c7f80f12	qual é o particípio de hacer	ativo
 a082-x3	82	ordem	82:2	1	h2:18c6b6520eee	esta semana hemos visto a muchos pacientes	ativo
@@ -569,12 +746,18 @@ a082-x4	82	erro	82:3	1	h2:5664c98b634e	hoy he comí mucho	ativo
 a082-x5	82	traduzir	82:4	1	h2:da7b77bbc12f	eu já vi esse filme	ativo
 a082-x6	82	ditado	82:5	1	h2:be6c62876ea0	todavía no he comido nada	ativo
 a082-x7	82	lacuna	82:6	1	h2:5d7326317450	esta semana hemos ___ a muchos pacientes	ativo
+a083-p1	83	pausa	P:83:0	1	h2:b07d45a9d4b8	hoje ainda não acabou como ela diz comi um hambúrguer	ativo
+a083-p2	83	pausa	P:83:1	1	h2:cfdd076648f1	ontem já acabou ayer un plato de pasta	ativo
+a083-p3	83	pausa	P:83:2	1	h2:db0868d568c2	complete anoche me tarde	ativo
 a083-x1	83	lacuna	83:0	1	h2:16875e5f45a0	ayer ___ a mi abuela	ativo
 a083-x2	83	escolha	83:1	1	h2:18a7929a42a1	qual marcador pede o indefinido	ativo
 a083-x3	83	ordem	83:2	1	h2:0e020b115ded	ayer visité a mi abuela	ativo
 a083-x4	83	erro	83:3	1	h2:528acc737baf	ayer he visitado a mi abuela	ativo
 a083-x5	83	traduzir	83:4	1	h2:d3ea411117db	hoje eu comi pasta	ativo
 a083-x6	83	ditado	83:5	1	h2:01f22d5b8a0a	el año pasado viajé a argentina	ativo
+a084-p1	84	pausa	P:84:0	1	h2:ba2ed1cb59a8	hábito no passado de niño todos los días	ativo
+a084-p2	84	pausa	P:84:1	1	h2:8bcb6cc9c530	complete mis padres se en 1975	ativo
+a084-p3	84	pausa	P:84:2	1	h2:7aeb33a61508	complete cuando pequeño en bici	ativo
 a084-x1	84	lacuna	84:0	1	h2:6a1968c0628e	cuando ___ niño vivía en un pueblo	ativo
 a084-x2	84	escolha	84:1	1	h2:0643b7e49d9c	qual tempo descreve hábitos do passado	ativo
 a084-x3	84	ordem	84:2	1	h2:56142b8443d4	cuando era niño vivía en un pueblo	ativo
@@ -582,108 +765,162 @@ a084-x4	84	erro	84:3	1	h2:e993ac35d32a	ayer comía con mi familia	ativo
 a084-x5	84	traduzir	84:4	1	h2:faefc7bad2d6	quando eu era criança eu vivia em madri	ativo
 a084-x6	84	ditado	84:5	1	h2:7fd1ea2d8012	siempre íbamos a la playa en verano	ativo
 a084-x7	84	lacuna	84:6	1	h2:49a246efec63	ayer ___ con mi familia	ativo
+a085-p1	85	pausa	P:85:0	1	h2:31572f9ff687	na itália faz sol ele está contente agora	ativo
+a085-p2	85	pausa	P:85:1	1	h2:294456f8a8d8	ele prova o café italiano o que prefere agora	ativo
+a085-p3	85	pausa	P:85:2	1	h2:fc31912efdbc	ay ay ay o que está incomodando ele	ativo
 a085-x1	85	lacuna	85:0	1	h2:540a7a5e01ee	___ día cambió de trabajo	ativo
 a085-x2	85	escolha	85:1	1	h2:7e9950ff5fcf	o que indica de repente	ativo
 a085-x3	85	ordem	85:2	1	h2:be01401aa36e	un día de repente cambió de trabajo	ativo
 a085-x4	85	erro	85:3	1	h2:2f805ee22c3b	mientras caminó vio a un amigo	ativo
 a085-x5	85	traduzir	85:4	1	h2:75263dcf7bfb	ele sempre estava cansado	ativo
 a085-x6	85	ditado	85:5	1	h2:0a0abe408aaf	entonces decidió cambiar de vida	ativo
+a086-p1	86	pausa	P:86:0	1	h2:15f76944e60e	leo un libro sem repetir o livro	ativo
+a086-p2	86	pausa	P:86:1	1	h2:4190662a107c	quando o objeto vem antes a su novia quiere mucho	ativo
+a086-p3	86	pausa	P:86:2	1	h2:8cc50cf59e55	compra manzanas e com pronome	ativo
 a086-x1	86	lacuna	86:0	1	h2:aa320cf6eb14	compro las pastillas y ___ tomo hoy	ativo
 a086-x2	86	escolha	86:1	1	h2:c7834935acaa	como se responde ves la receta com pronome	ativo
 a086-x3	86	ordem	86:2	1	h2:374335e2898e	compro las pastillas y las tomo hoy	ativo
 a086-x4	86	erro	86:3	1	h2:ee12055a81c7	compras las pastillas sí lo compro	ativo
 a086-x5	86	traduzir	86:4	1	h2:048caeeabf58	eu o vejo amanhã	ativo
 a086-x6	86	ditado	86:5	1	h2:e1c2f3a94e03	la receta la tengo aquí	ativo
+a087-p1	87	pausa	P:87:0	1	h2:404ec64be214	habla a su jefa com pronome	ativo
+a087-p2	87	pausa	P:87:1	1	h2:c76b84586886	llamo a mis sobrinas aqui é objeto direto	ativo
+a087-p3	87	pausa	P:87:2	1	h2:265c88b7382f	puedes enviar el paquete a juan com pronome	ativo
 a087-x1	87	lacuna	87:0	1	h2:e89a891cf3ce	___ doy el agua al entrenador	ativo
 a087-x2	87	escolha	87:1	1	h2:7ab34b044d75	qual pronome indica a eles	ativo
 a087-x3	87	ordem	87:2	1	h2:50c63fa92cf2	les enviamos la receta a los pacientes	ativo
 a087-x4	87	erro	87:3	1	h2:f4fe11125147	le doy las toallas a los clientes	ativo
 a087-x5	87	traduzir	87:4	1	h2:142ab5811bd1	eu dou a água a ele	ativo
 a087-x6	87	ditado	87:5	1	h2:456cb1ed4512	te explico el ejercicio ahora	ativo
+a088-p1	88	pausa	P:88:0	1	h2:2c14fe3f41c1	escribo un poema para ti com os dois pronomes	ativo
+a088-p2	88	pausa	P:88:1	1	h2:c18d158f0b03	le los compro não se diz então	ativo
+a088-p3	88	pausa	P:88:2	1	h2:9837048aad8e	puedes enviar el paquete a juan	ativo
 a088-x1	88	lacuna	88:0	1	h2:6a074a915d75	se ___ digo mañana al médico	ativo
 a088-x2	88	escolha	88:1	1	h2:7832319bc11e	como se diz dá me isso	ativo
 a088-x3	88	ordem	88:2	1	h2:83f244567c20	se lo digo mañana al médico	ativo
 a088-x4	88	erro	88:3	1	h2:f54a7c3a79ed	le lo digo mañana	ativo
 a088-x5	88	traduzir	88:4	1	h2:a4a86d38a41d	eu te dou isso amanhã	ativo
 a088-x6	88	ditado	88:5	1	h2:dff980d6d0f8	nos lo envían por correo electrónico	ativo
+a089-p1	89	pausa	P:89:0	1	h2:eaf0209a582a	quantas formas têm os possessivos tônicos uma por pessoa	ativo
+a089-p2	89	pausa	P:89:1	1	h2:2f21d235ea70	conoces a rosa es una compañera	ativo
+a089-p3	89	pausa	P:89:2	1	h2:28a78bcc704c	meu negócio é o basquete como se diz	ativo
 a089-x1	89	lacuna	89:0	1	h2:44f4d8034944	este abrigo es ___ no tuyo	ativo
 a089-x2	89	escolha	89:1	1	h2:4ced20584bb0	qual frase está correta	ativo
 a089-x3	89	ordem	89:2	1	h2:e87909727577	un amigo mío es médico	ativo
 a089-x4	89	erro	89:3	1	h2:d395a1cd03c2	este abrigo es mi	ativo
 a089-x5	89	traduzir	89:4	1	h2:83aa13e9c10c	aquele casaco é meu	ativo
 a089-x6	89	ditado	89:5	1	h2:a4457032b6e7	nuestra casa es más grande que la vuestra	ativo
+a090-p1	90	pausa	P:90:0	1	h2:63f2ae750c74	finalidade he comprado hamburguesas cenar	ativo
+a090-p2	90	pausa	P:90:1	1	h2:495d550bd134	prazo tienes que hacer los deberes mañana	ativo
+a090-p3	90	pausa	P:90:2	1	h2:13d536cbbeb4	meio hablé con él teléfono	ativo
 a090-x1	90	lacuna	90:0	1	h2:d6078493d639	estudio español ___ viajar a madrid	ativo
 a090-x2	90	escolha	90:1	1	h2:a24e41cbf506	qual preposição indica troca de dinheiro	ativo
 a090-x3	90	ordem	90:2	1	h2:34ae18916a15	pago veinte euros por la clase de yoga	ativo
 a090-x4	90	erro	90:3	1	h2:d043a1afdd58	pago veinte euros para la clase	ativo
 a090-x5	90	traduzir	90:4	1	h2:7bca30845ec7	eu estudo para aprender	ativo
 a090-x6	90	ditado	90:5	1	h2:1bdc11e166cd	esta receta es para mañana	ativo
+a091-p1	91	pausa	P:91:0	1	h2:0af5680ac63f	depois de soler vem sempre um verbo em	ativo
+a091-p2	91	pausa	P:91:1	1	h2:aa2c7c2726fd	como fica soler com yo e nosotros	ativo
+a091-p3	91	pausa	P:91:2	1	h2:1a464ad7d45c	no passado cuando era niña ir a la playa	ativo
 a091-x1	91	lacuna	91:0	1	h2:d1deeb557631	___ tomar un café a las ocho	ativo
 a091-x2	91	escolha	91:1	1	h2:6647bde7fc26	qual é a forma de nosotros de soler	ativo
 a091-x3	91	ordem	91:2	1	h2:19400f548b72	los domingos solemos comer en casa de mi abuela	ativo
 a091-x4	91	erro	91:3	1	h2:1d571726017f	yo solo ir al banco los lunes	ativo
 a091-x5	91	traduzir	91:4	1	h2:a26c43fb31a8	você costuma comer em casa	ativo
 a091-x6	91	ditado	91:5	1	h2:af0b7d081bae	sueles ir al banco por la mañana	ativo
+a092-p1	92	pausa	P:92:0	1	h2:cb9dc389374b	cuándo vuelves a clase aqui volver é	ativo
+a092-p2	92	pausa	P:92:1	1	h2:0e883fcb5c2e	o que significa volver a infinitivo	ativo
+a092-p3	92	pausa	P:92:2	1	h2:d976d92b2f2d	era agradável mas agora	ativo
 a092-x1	92	lacuna	92:0	1	h2:db5826c2845a	mañana ___ a llamar al banco	ativo
 a092-x2	92	escolha	92:1	1	h2:85b7e3f51aa2	como se diz voltar a tentar	ativo
 a092-x3	92	ordem	92:2	1	h2:39b72cf2691c	mañana vuelvo a llamar al banco	ativo
 a092-x4	92	erro	92:3	1	h2:f67f2fdc9cd8	vuelvo llamar mañana	ativo
 a092-x5	92	traduzir	92:4	1	h2:cf46684b20b7	eles voltam às seis	ativo
 a092-x6	92	ditado	92:5	1	h2:330d77235540	tengo que devolver este libro a la biblioteca	ativo
+a093-p1	93	pausa	P:93:0	1	h2:52c053630fdf	se quedó en casa quer dizer que	ativo
+a093-p2	93	pausa	P:93:1	1	h2:5ddc9faac4c2	quedó con maría sem se quer dizer que	ativo
+a093-p3	93	pausa	P:93:2	1	h2:91a8e8b6a7de	compro unos regalos para ana com pronomes	ativo
 a093-x1	93	lacuna	93:0	1	h2:0081b4dc0b2c	mi hermano ___ levanta temprano	ativo
 a093-x2	93	escolha	93:1	1	h2:8c343de4248f	qual é o se de se me cayó el móvil	ativo
 a093-x3	93	ordem	93:2	1	h2:def6bae575f8	los novios se abrazan en la puerta	ativo
 a093-x4	93	erro	93:3	1	h2:b91d9f682402	los novios abrazan en la puerta	ativo
 a093-x5	93	traduzir	93:4	1	h2:014e1bc5f484	aqui se vive bem	ativo
 a093-x6	93	ditado	93:5	1	h2:8c62d669d021	se venden pisos en el centro	ativo
+a094-p1	94	pausa	P:94:0	1	h2:ed0a0033bc17	nas impessoais o verbo vai sempre no	ativo
+a094-p2	94	pausa	P:94:1	1	h2:8b60bb6f28d6	complete se dos pisos en este edificio	ativo
+a094-p3	94	pausa	P:94:2	1	h2:ec23c26709b1	complete se de esos temas en todas partes	ativo
 a094-x1	94	lacuna	94:0	1	h2:e5d6cdf69782	se ___ dos pisos en el centro	ativo
 a094-x2	94	escolha	94:1	1	h2:0cf9981e9e20	qual frase está correta	ativo
 a094-x3	94	ordem	94:2	1	h2:048f3589abfd	se vende un piso en la plaza mayor	ativo
 a094-x4	94	erro	94:3	1	h2:4755ab6996e1	se vende dos pisos en el centro	ativo
 a094-x5	94	traduzir	94:4	1	h2:198715cf8ebb	fala se espanhol aqui	ativo
 a094-x6	94	ditado	94:5	1	h2:89f788281a39	se busca camarero para el fin de semana	ativo
+a095-p1	95	pausa	P:95:0	1	h2:b4328239449e	nas palavras agudas o acento está na	ativo
+a095-p2	95	pausa	P:95:1	1	h2:59f1ebda7a73	as esdrújulas levam acento gráfico	ativo
+a095-p3	95	pausa	P:95:2	1	h2:b9436eab19dc	os monossílabos normalmente	ativo
 a095-x1	95	lacuna	95:0	1	h2:3d052b66418b	el ___ está en la plaza	ativo
 a095-x2	95	escolha	95:1	1	h2:c32cefda7fb3	qual palavra é esdrújula	ativo
 a095-x3	95	ordem	95:2	1	h2:14330053143d	el árbol está en la plaza	ativo
 a095-x4	95	erro	95:3	1	h2:49175e16b96d	la cancion es muy bonita	ativo
 a095-x5	95	traduzir	95:4	1	h2:55621d37e1a0	o telefone está aqui	ativo
 a095-x6	95	ditado	95:5	1	h2:a13a41f3b346	tú tienes tu tarjeta en el bolso	ativo
+a096-p1	96	pausa	P:96:0	1	h2:7574d73c739e	como os espanhóis chamam o carro	ativo
+a096-p2	96	pausa	P:96:1	1	h2:e2d0685d6350	como se chama o celular na espanha	ativo
+a096-p3	96	pausa	P:96:2	1	h2:23a68ab2011b	para dizer está bem qual é a palavra mágica na espanha	ativo
 a096-x1	96	lacuna	96:0	1	h2:847c56ea5f9b	___ habláis muy rápido	ativo
 a096-x2	96	escolha	96:1	1	h2:e8a0f0ae1b27	qual palavra é típica da espanha	ativo
 a096-x3	96	ordem	96:2	1	h2:d4d9f7da3158	en españa decimos coche y ordenador	ativo
 a096-x4	96	erro	96:3	1	h2:6e34548472a1	ustedes habláis muy rápido	ativo
 a096-x5	96	traduzir	96:4	1	h2:cacbad385b43	obrigado pela ajuda de vocês	ativo
 a096-x6	96	ditado	96:5	1	h2:637e98156baa	nosotros no usamos vosotros en américa	ativo
+a097-p1	97	pausa	P:97:0	1	h2:c20ec0e083c1	na espanha tío também é	ativo
+a097-p2	97	pausa	P:97:1	1	h2:98339bcd4869	para o marcelo da bolívia qual é o plural de tú	ativo
+a097-p3	97	pausa	P:97:2	1	h2:5a05f58db828	a palavra patata é a mistura de quais duas	ativo
 a097-x1	97	lacuna	97:0	1	h2:2a0f9a0f5fe7	esta película es muy ___	ativo
 a097-x2	97	escolha	97:1	1	h2:e1e52220f87b	o que significa vale ao responder	ativo
 a097-x3	97	ordem	97:2	1	h2:de577e6b9878	ese tío es muy simpático	ativo
 a097-x4	97	erro	97:3	1	h2:68166bcb754b	esa película es muy guaya	ativo
 a097-x5	97	traduzir	97:4	1	h2:7b8940088cfb	vou pegar o ônibus	ativo
 a097-x6	97	ditado	97:5	1	h2:33327e13ca73	esta película es muy guay	ativo
+a098-p1	98	pausa	P:98:0	1	h2:d0a2ebd054e5	o que aconteceu com o javi	ativo
+a098-p2	98	pausa	P:98:1	1	h2:dd94ec11c101	dá para pagar com o celular	ativo
+a098-p3	98	pausa	P:98:2	1	h2:ccb754e11710	qual é a solução da lucía	ativo
 a098-x1	98	lacuna	98:0	2	h2:eaace2e0caaa	___ apetece un café	ativo
 a098-x2	98	escolha	98:1	1	h2:d2f24a5e1600	como se diz estou com vontade	ativo
 a098-x3	98	ordem	98:2	1	h2:85eb468d7590	bueno a ver te apetece un café	ativo
 a098-x4	98	erro	98:3	1	h2:a83a38ac3e9e	tú apetece un café	ativo
 a098-x5	98	traduzir	98:4	1	h2:e5c4ae78a04c	estou com vontade de um café	ativo
 a098-x6	98	ditado	98:5	1	h2:5697e88dc412	pues me apetece mucho la verdad	ativo
+a099-p1	99	pausa	P:99:0	1	h2:c5fe55f369db	em espanhol como se pronunciam b e v	ativo
+a099-p2	99	pausa	P:99:1	1	h2:8c3280e948b5	por que os romanos achavam os hispanos felizes	ativo
+a099-p3	99	pausa	P:99:2	1	h2:31e220e48a5c	quando se fecha a boca para dizer b ou v	ativo
 a099-x1	99	lacuna	99:0	1	h2:adf41eaba782	voy a viajar a ___ en barco	ativo
 a099-x2	99	escolha	99:1	1	h2:2546ccc992ed	como se pronuncia a letra v em espanhol	ativo
 a099-x3	99	ordem	99:2	1	h2:31fda0eba008	tuve que beber mucha agua	ativo
 a099-x4	99	erro	99:3	1	h2:f0ecb4e57cd8	estube en barcelona el verano pasado	ativo
 a099-x5	99	traduzir	99:4	1	h2:6c162eed15f9	moro em um bairro bonito	ativo
 a099-x6	99	ditado	99:5	1	h2:3d3a45d47a36	vivo en un barrio muy bonito	ativo
+a100-p1	100	pausa	P:100:0	1	h2:3408fc3ea4e3	como a maioria faz o caminho de santiago	ativo
+a100-p2	100	pausa	P:100:1	1	h2:2a88433ee97b	de que cor são as setas que marcam o caminho	ativo
+a100-p3	100	pausa	P:100:2	1	h2:5837037cde94	onde dorme a maioria dos peregrinos	ativo
 a100-x1	100	lacuna	100:0	1	h2:547dbc0931e6	dormimos en un ___ muy sencillo	ativo
 a100-x2	100	escolha	100:1	1	h2:53e607512f60	o que significa buen camino	ativo
 a100-x3	100	ordem	100:2	1	h2:00984ab858e2	dormimos en un albergue muy sencillo	ativo
 a100-x4	100	erro	100:3	1	h2:83eb42ef2dbc	muchos peregrino caminan hacia santiago	ativo
 a100-x5	100	traduzir	100:4	1	h2:a78d391d15fc	cada etapa tem vinte quilômetros	ativo
 a100-x6	100	ditado	100:5	1	h2:275f412d31e9	cada etapa tiene unos veinte kilómetros	ativo
+a101-p1	101	pausa	P:101:0	1	h2:d7759a8068ea	com educação ponerme un café por favor	ativo
+a101-p2	101	pausa	P:101:1	1	h2:33056b9e3e4e	um conselho hacer más deporte	ativo
+a101-p3	101	pausa	P:101:2	1	h2:2270aa35aa39	futuro visto do passado paco me dijo que me ayer	ativo
 a101-x1	101	lacuna	101:0	1	h2:235a2b34a148	___ ayudarme con esta cuenta	ativo
 a101-x2	101	escolha	101:1	1	h2:d2351e22f1f9	qual é o condicional de tener	ativo
 a101-x3	101	ordem	101:2	1	h2:734ccf56333e	podría ayudarme con esta cuenta	ativo
 a101-x4	101	erro	101:3	1	h2:024a75976722	yo haceria eso mañana	ativo
 a101-x5	101	traduzir	101:4	1	h2:75cbfa704dbb	eu gostaria de abrir uma conta	ativo
 a101-x6	101	ditado	101:5	1	h2:66198e6a3096	me gustaría abrir una cuenta nueva	ativo
+a102-p1	102	pausa	P:102:0	1	h2:bfb25c575e93	condição real si coméis muchos dulces	ativo
+a102-p2	102	pausa	P:102:1	1	h2:d963ab562496	depois de si o que não se pode usar	ativo
+a102-p3	102	pausa	P:102:2	1	h2:3579bb57b6a8	uma suposição sobre agora si no contesta en una reunión	ativo
 a102-x1	102	lacuna	102:0	2	h2:6bd0dc9cb5a1	si ___ tiempo te llamo	ativo
 a102-x2	102	escolha	102:1	1	h2:16a6aa19adbf	qual é correta	removida
 a102-x3	102	ordem	102:2	1	h2:865a18497610	si tuviera tiempo iría al banco ahora	removida
@@ -694,6 +931,9 @@ a102-x7	102	escolha		1	h2:514ea4d19e1e	qual frase está certa	ativo
 a102-x8	102	ordem		1	h2:33353f6fe6e3	si llueve me quedo en casa	ativo
 a102-x9	102	erro		1	h2:14baf6167465	si lloverá me quedo en casa	ativo
 a102-x10	102	ditado		1	h2:5bfa6ec3c6ba	si comes bien te sentirás mejor	ativo
+a103-p1	103	pausa	P:103:0	1	h2:009038457211	pouco provável si no iría a correr	ativo
+a103-p2	103	pausa	P:103:1	1	h2:4cce330d16a8	já passou é impossível si estudiado más habrías aprobado	ativo
+a103-p3	103	pausa	P:103:2	1	h2:ffc3b8486114	si maría no se hubiera casado con juan ahora mi mujer	ativo
 a103-x1	103	lacuna	103:0	1	h2:e91d9897dd32	quiero que ___ conmigo al banco	removida
 a103-x2	103	escolha	103:1	1	h2:ef61171f98ce	qual frase pede subjuntivo	removida
 a103-x3	103	ordem	103:2	1	h2:e230255896a3	quiero que vengas conmigo al banco	removida
@@ -706,6 +946,9 @@ a103-x9	103	ordem		1	h2:865a18497610	si tuviera tiempo iría al banco ahora	ativ
 a103-x10	103	erro		1	h2:0760a9f85365	si tendría tiempo iría al banco	ativo
 a103-x11	103	traduzir		1	h2:f27eee3e9a1c	se chover fico em casa	ativo
 a103-x12	103	ditado		1	h2:4cce3cf3d727	si hubiera sabido habría venido antes	ativo
+a104-p1	104	pausa	P:104:0	1	h2:c293806658aa	com dúvida dudo que de día	ativo
+a104-p2	104	pausa	P:104:1	1	h2:47aaeb71abe4	com sentimento me gusta que	ativo
+a104-p3	104	pausa	P:104:2	1	h2:404719b8c51c	um desejo ojalá no mucho trabajo	ativo
 a104-x1	104	lacuna	104:0	1	h2:c33430cea985	quiero que ___ más despacio	ativo
 a104-x2	104	escolha	104:1	1	h2:c4bb5ffd0599	qual é o presente de subjuntivo de ir	removida
 a104-x3	104	ordem	104:2	1	h2:b5ebb14a761f	espero que comas bien hoy	removida
@@ -718,12 +961,18 @@ a104-x9	104	ordem		1	h2:e230255896a3	quiero que vengas conmigo al banco	ativo
 a104-x10	104	erro		1	h2:3bc84d9282b6	quiero que vienes conmigo	ativo
 a104-x11	104	traduzir		1	h2:7b1f033b3770	duvido que ele venha	ativo
 a104-x12	104	ditado		1	h2:6aa8ff7db939	creo que es verdad	ativo
+a105-p1	105	pausa	P:105:0	1	h2:ee2b9c8a6f44	um desejo ojalá que no mañana	ativo
+a105-p2	105	pausa	P:105:1	1	h2:516d1de02af7	eu quero eu passeio o sujeito é o mesmo como fica	ativo
+a105-p3	105	pausa	P:105:2	1	h2:598974ddded1	uma certeza es evidente que juan contento	ativo
 a105-x1	105	lacuna	105:0	1	h2:88495cfed148	ojalá que ___ buen tiempo mañana	ativo
 a105-x2	105	escolha	105:1	1	h2:eab6c2504f0c	qual expressão pede indicativo	ativo
 a105-x3	105	ordem	105:2	1	h2:7bff4e65196e	ojalá que haga buen tiempo mañana	ativo
 a105-x4	105	erro	105:3	1	h2:f96e6c9d77b1	ojalá que viene mañana	ativo
 a105-x5	105	traduzir	105:4	1	h2:fc0817fb40fd	talvez eu chegue tarde	ativo
 a105-x6	105	ditado	105:5	1	h2:b98a79439b81	a lo mejor viene con su hermano	ativo
+a106-p1	106	pausa	P:106:0	1	h2:68b6f5d2daa9	um conselho te aconsejo que a mi dentista	ativo
+a106-p2	106	pausa	P:106:1	1	h2:23d539a9c9a6	agora é um pedido ana me ha dicho que yo la cena	ativo
+a106-p3	106	pausa	P:106:2	1	h2:c2df6a433825	esta foge à regra a lo mejor luego al museo	ativo
 a106-x1	106	lacuna	106:0	1	h2:586a2972297e	quería que ___ con el director	removida
 a106-x2	106	escolha	106:1	1	h2:f4d92b5bedcb	qual é a base do imperfecto de subjuntivo	removida
 a106-x3	106	ordem	106:2	1	h2:13cebbc0e291	si tuviera tiempo iría al auditorio	removida
@@ -736,60 +985,90 @@ a106-x9	106	ordem		1	h2:a30135285c69	dudo que venga hoy al trabajo	ativo
 a106-x10	106	erro		1	h2:4f32c1a0bdab	dudo que viene hoy	ativo
 a106-x11	106	traduzir		1	h2:2d06bec5d88b	é possível que chova	ativo
 a106-x12	106	ditado		1	h2:02fc781e998d	es posible que llueva esta tarde	ativo
+a107-p1	107	pausa	P:107:0	1	h2:480af25af350	falando do futuro cuando vacaciones visitaré egipto	ativo
+a107-p2	107	pausa	P:107:1	1	h2:1a767c1be7df	o sujeito é o mesmo antes de leo un libro	ativo
+a107-p3	107	pausa	P:107:2	1	h2:fd2f8f6e0f0d	sujeitos diferentes antes de que me mi madre me lee un libro	ativo
 a107-x1	107	lacuna	107:0	1	h2:56ed567c8fb5	cuando ___ te llamaré	ativo
 a107-x2	107	escolha	107:1	1	h2:6a599db01593	qual frase usa corretamente hasta que no futuro	ativo
 a107-x3	107	ordem	107:2	1	h2:0608981ea13e	cuando llego al auditorio siempre saludo	ativo
 a107-x4	107	erro	107:3	1	h2:8c08202cabde	cuando llego mañana te llamo	ativo
 a107-x5	107	traduzir	107:4	2	h2:ad5fb0833e6c	antes que ele comece	ativo
 a107-x6	107	ditado	107:5	1	h2:44bc758c30c1	antes de que empiece apaga el móvil	ativo
+a108-p1	108	pausa	P:108:0	1	h2:2a9c02df6f82	ainda não sabemos o lugar iremos a cenar donde tú	ativo
+a108-p2	108	pausa	P:108:1	1	h2:7de0647c81f9	você ainda não tem as instruções haz el examen como las instrucciones	ativo
+a108-p3	108	pausa	P:108:2	1	h2:ebd9cef77f6f	negando a causa no estudio español porque me sino por obligación	ativo
 a108-x1	108	lacuna	108:0	1	h2:ad33a809f074	busco un lugar donde ___ trabajar	ativo
 a108-x2	108	escolha	108:1	1	h2:c5f52547172d	qual frase tem lugar conhecido	ativo
 a108-x3	108	ordem	108:2	1	h2:f5c4d42c1e01	hazlo como quieras	ativo
 a108-x4	108	erro	108:3	1	h2:2c5f17753637	hazlo como quieres	ativo
 a108-x5	108	traduzir	108:4	1	h2:54606f1fd9b2	ainda que chova iremos	ativo
 a108-x6	108	ditado	108:5	1	h2:e1d5bb35cf60	aunque llueva iremos al auditorio	ativo
+a109-p1	109	pausa	P:109:0	1	h2:427f55d6e76c	corremos todos los días contando para outro dicen que	ativo
+a109-p2	109	pausa	P:109:1	1	h2:fd0a71cc95b4	no me gusta el otoño elena dice que	ativo
+a109-p3	109	pausa	P:109:2	1	h2:6add6f63b0ae	compra huevos mi madre me pide que	ativo
 a109-x1	109	lacuna	109:0	1	h2:7e49e398c078	dijo que ___ hambre	ativo
 a109-x2	109	escolha	109:1	1	h2:bf4a253a456b	qual tempo substitui o futuro no discurso indireto passado	ativo
 a109-x3	109	ordem	109:2	1	h2:e2e95ee950ed	dijo que tenía hambre	ativo
 a109-x4	109	erro	109:3	1	h2:f1f01445c56b	dijo que tiene hambre ayer	ativo
 a109-x5	109	traduzir	109:4	1	h2:0e71989cdaa6	prometeu que ligaria	ativo
 a109-x6	109	ditado	109:5	1	h2:13ff6d557b95	prometió que llamaría después	ativo
+a110-p1	110	pausa	P:110:0	1	h2:9f3d243934e8	hoy tengo mucho trabajo um mês depois laura dijo que ese día	ativo
+a110-p2	110	pausa	P:110:1	1	h2:31d987412820	hoy he comido paella paula dijo que ayer	ativo
+a110-p3	110	pausa	P:110:2	1	h2:2fa3b36998fd	escuchad con atención la profesora dijo que	ativo
 a110-x1	110	lacuna	110:0	1	h2:ec70bb68a113	preguntó ___ venía a la rueda de prensa	ativo
 a110-x2	110	escolha	110:1	1	h2:67a876459dd3	como se transforma ven aquí	ativo
 a110-x3	110	ordem	110:2	1	h2:f6a2fd4edf5b	preguntó si venía a la rueda de prensa	ativo
 a110-x4	110	erro	110:3	1	h2:0385c8949af2	preguntó dónde vives	ativo
 a110-x5	110	traduzir	110:4	1	h2:0066a517a625	pediu que eu fosse	ativo
 a110-x6	110	ditado	110:5	1	h2:6092b717f3c9	nos ordenó que guardáramos silencio	ativo
+a111-p1	111	pausa	P:111:0	1	h2:686c7de078ab	qual é o superlativo mais usado de bueno	ativo
+a111-p2	111	pausa	P:111:1	1	h2:734b75943ba5	com r na última sílaba qual é o culto de pobre	ativo
+a111-p3	111	pausa	P:111:2	1	h2:e9e659a0dabc	qual é o superlativo culto de malo	ativo
 a111-x1	111	lacuna	111:0	1	h2:44ffa3c92dcb	es el edificio ___ alto de madrid	ativo
 a111-x2	111	escolha	111:1	1	h2:07b6311ac7de	como se diz muito rico com ísimo	ativo
 a111-x3	111	ordem	111:2	1	h2:bfe4dfb6c789	esta sala es grandísima	ativo
 a111-x4	111	erro	111:3	1	h2:7f1adba44622	es el edificio más alto que madrid	ativo
 a111-x5	111	traduzir	111:4	1	h2:f60fef5373e2	é o melhor restaurante	ativo
 a111-x6	111	ditado	111:5	1	h2:e321a00eaf19	la conferencia fue pésima	ativo
+a112-p1	112	pausa	P:112:0	1	h2:e8c765d0e7a1	acordar é chegar a um acordo e acordarse de	ativo
+a112-p2	112	pausa	P:112:1	1	h2:cc14e5c28618	dejar una cosa é emprestar e dejarse una cosa	ativo
+a112-p3	112	pausa	P:112:2	1	h2:7c20b4193563	quedar com alguém é marcar encontro e quedarse	ativo
 a112-x1	112	lacuna	112:0	1	h2:a6612331686c	me ___ a casa porque es tarde	ativo
 a112-x2	112	escolha	112:1	1	h2:459f5d74a4c1	o que significa me quedo	ativo
 a112-x3	112	ordem	112:2	1	h2:fef4e7e43180	me quedo en el auditorio hasta el final	ativo
 a112-x4	112	erro	112:3	1	h2:81a36166e0f1	voy a casa porque es tarde	ativo
 a112-x5	112	traduzir	112:4	1	h2:0462105048cd	ele comeu o bolo todo	ativo
 a112-x6	112	ditado	112:5	1	h2:ef9c1a0670cf	se comió toda la tarta	ativo
+a113-p1	113	pausa	P:113:0	1	h2:a1968adaeffe	ponerse nervioso que tipo de mudança é	ativo
+a113-p2	113	pausa	P:113:1	1	h2:0389b79721f9	ficar careca cego ou surdo qual verbo	ativo
+a113-p3	113	pausa	P:113:2	1	h2:508445e84424	para mudança de religião qual verbo se usa	ativo
 a113-x1	113	lacuna	113:0	1	h2:0c3065e3a950	me ___ nervioso antes de hablar	ativo
 a113-x2	113	escolha	113:1	1	h2:fc0cb95f51db	qual verbo indica esforço	ativo
 a113-x3	113	ordem	113:2	1	h2:4170147c1140	se hizo médico después de muchos años	ativo
 a113-x4	113	erro	113:3	1	h2:497f04f88cc0	me hago nervioso antes de hablar	ativo
 a113-x5	113	traduzir	113:4	1	h2:99c236734bcc	ele se tornou médico	ativo
 a113-x6	113	ditado	113:5	1	h2:1aaadef6380e	se convirtió en un gran periodista	ativo
+a114-p1	114	pausa	P:114:0	1	h2:addb49d3c430	do verbo venir del trabajo	ativo
+a114-p2	114	pausa	P:114:1	1	h2:72900e72db40	grabar com b é gravar som ou imagem e gravar com v	ativo
+a114-p3	114	pausa	P:114:2	1	h2:421a83be120a	do verbo tener mi padre una moto de joven	ativo
 a114-x1	114	lacuna	114:0	1	h2:ac53366f8d2f	quiero que ___ al auditorio	ativo
 a114-x2	114	escolha	114:1	1	h2:8e2cb807a17e	qual palavra significa cerca	ativo
 a114-x3	114	ordem	114:2	1	h2:12e4c8e01658	la valla rodea el escenario	ativo
 a114-x4	114	erro	114:3	1	h2:7b96233b4744	la vaya rodea el escenario	ativo
 a114-x5	114	traduzir	114:4	1	h2:d734f0f1d72d	ele teve um problema	ativo
 a114-x6	114	ditado	114:5	1	h2:86103db1f483	el tubo del escenario está roto	ativo
+a115-p1	115	pausa	P:115:0	1	h2:22f11c4e0608	onde andam os pedestres na rua	ativo
+a115-p2	115	pausa	P:115:1	1	h2:ba8dcc6ade8f	como se chama o poste de luz	ativo
+a115-p3	115	pausa	P:115:2	1	h2:691be6d149a1	no parquinho os balanços são	ativo
 a115-x1	115	lacuna	115:0	1	h2:ea42d8c54072	hay un ___ enorme en la glorieta	ativo
 a115-x2	115	escolha	115:1	1	h2:2893262609ce	como se diz estacionar na espanha	ativo
 a115-x3	115	ordem	115:2	1	h2:95f643f628d0	no puedo aparcar cerca del auditorio	ativo
 a115-x4	115	erro	115:3	1	h2:d713b5abcba4	no puedo estacionar cerca	ativo
 a115-x5	115	traduzir	115:4	1	h2:4a804d596636	atravesse na faixa	ativo
 a115-x6	115	ditado	115:5	1	h2:8e3e881e30cb	la boca de metro está en la acera de enfrente	ativo
+a116-p1	116	pausa	P:116:0	1	h2:961d4fd2da2d	o que fazer primeiro ao entrar no carro	ativo
+a116-p2	116	pausa	P:116:1	1	h2:310c3fb19067	o que acontece se você não respeitar as regras de trânsito	ativo
+a116-p3	116	pausa	P:116:2	1	h2:5ba3185ef54e	ficou sem combustível aonde você vai	ativo
 a116-x1	116	lacuna	116:0	1	h2:baab5caf482a	___ idea de verdad	removida
 a116-x2	116	escolha	116:1	1	h2:6b73280da8ff	qual expressão significa tanto faz	removida
 a116-x3	116	ordem	116:2	1	h2:44a39cb451bc	es que no tengo tiempo hoy	removida
@@ -802,6 +1081,9 @@ a116-x9	116	ordem		1	h2:54bc9599be86	no conduzco por la noche	ativo
 a116-x10	116	erro		1	h2:fab5c6488ce6	yo conduco despacio	ativo
 a116-x11	116	traduzir		1	h2:71687e5855bc	eu não posso estacionar aqui	ativo
 a116-x12	116	ditado		1	h2:fc71dd7a7420	me han puesto una multa por aparcar mal	ativo
+a117-p1	117	pausa	P:117:0	1	h2:6fb62c94a4f8	antes da praia falta passar uma coisa importante o quê	ativo
+a117-p2	117	pausa	P:117:1	1	h2:70fc56a24e5a	ele põe os pés na água como ela está	ativo
+a117-p3	117	pausa	P:117:2	1	h2:58f3545f3d22	afinal em que país ele está	ativo
 a117-x1	117	lacuna	117:0	1	h2:363a7f8c96a7	la charla es a las nueve y ___	removida
 a117-x2	117	escolha	117:1	1	h2:ba8dace24817	como se diz cinco e quinze	removida
 a117-x3	117	ordem	117:2	1	h2:6022d27d9f30	vivo en la calle mayor número veintiocho	removida
@@ -814,12 +1096,18 @@ a117-x9	117	ordem		1	h2:44a39cb451bc	es que no tengo tiempo hoy	ativo
 a117-x10	117	erro		1	h2:3d8398f8ecce	es que yo no tengo tiempo o sea no	ativo
 a117-x11	117	traduzir		1	h2:306867864823	que incrível	ativo
 a117-x12	117	ditado		1	h2:0ae50ac61c3e	qué pasada de sitio	ativo
+a118-p1	118	pausa	P:118:0	1	h2:ddca98bc9197	para o professor o rapaz fala	ativo
+a118-p2	118	pausa	P:118:1	1	h2:4f599b58608f	o que é el finde	ativo
+a118-p3	118	pausa	P:118:2	1	h2:251ec8e355c6	o que quer dizer cutre	ativo
 a118-x1	118	lacuna	118:0	1	h2:96de80370f47	usa subtítulos en ___ no en portugués	ativo
 a118-x2	118	escolha	118:1	1	h2:003c0ecbb577	o que é shadowing	ativo
 a118-x3	118	ordem	118:2	1	h2:5a1f52774c05	anota las palabras clave que entiendas	ativo
 a118-x4	118	erro	118:3	1	h2:34bf185b2270	anota las palabras claves que entiendas	ativo
 a118-x5	118	traduzir	118:4	1	h2:e59897a08541	repita em voz alta	ativo
 a118-x6	118	ditado	118:5	1	h2:ad9d362b88c1	usa subtítulos en español no en portugués	ativo
+a119-p1	119	pausa	P:119:0	1	h2:47526096eb13	por que os estudantes repetem esse erro	ativo
+a119-p2	119	pausa	P:119:1	1	h2:4345684f3df0	num bar como um nativo pede um café	ativo
+a119-p3	119	pausa	P:119:2	1	h2:4d7adb78344f	para errar menos em que se concentrar	ativo
 a119-x1	119	lacuna	119:0	1	h2:64ba6c10865d	tengo diez años de ___	removida
 a119-x2	119	escolha	119:1	1	h2:e8741a231611	como se diz ponto forte	removida
 a119-x3	119	ordem	119:2	1	h2:b7d50e13f3be	mis puntos fuertes son la organización y el trabajo en equipo	removida
@@ -832,6 +1120,9 @@ a119-x9	119	ordem		1	h2:6022d27d9f30	vivo en la calle mayor número veintiocho	a
 a119-x10	119	erro		1	h2:21b8ff8cf863	la reunión es a las cinco y quince	ativo
 a119-x11	119	traduzir		1	h2:0a4a5a14451a	moro no número vinte e oito	ativo
 a119-x12	119	ditado		1	h2:50cb2c507c7f	la reunión es a las cinco y cuarto	ativo
+a120-p1	120	pausa	P:120:0	1	h2:7e31104b7d28	entrevista online quantos minutos antes se conectar	ativo
+a120-p2	120	pausa	P:120:1	1	h2:39ff1ba37604	se você não sabe uma resposta o melhor é	ativo
+a120-p3	120	pausa	P:120:2	1	h2:98d78d382aee	a entrevista acabou o que enviar depois	ativo
 a120-x1	120	lacuna	120:0	1	h2:3c3fad8710c7	la entonación ___ en las preguntas	removida
 a120-x2	120	escolha	120:1	1	h2:a4ddc0c76e83	qual tem erre forte	removida
 a120-x3	120	ordem	120:2	1	h2:d9c37568851a	une las palabras en la frase	removida
@@ -844,6 +1135,9 @@ a120-x9	120	ordem		1	h2:b7d50e13f3be	mis puntos fuertes son la organización y e
 a120-x10	120	erro		1	h2:45ee9077e6f1	mis puntos fuerte son la organización	ativo
 a120-x11	120	traduzir		1	h2:77b19946582f	trabalho bem em equipe	ativo
 a120-x12	120	ditado		1	h2:99fafd0f3bf4	me gustaría crecer dentro de la empresa	ativo
+a121-p1	121	pausa	P:121:0	1	h2:d729eba987fd	de onde é a professora	ativo
+a121-p2	121	pausa	P:121:1	1	h2:c14a196b80dc	existe um espanhol melhor que o outro	ativo
+a121-p3	121	pausa	P:121:2	1	h2:d20314becfaa	com sotaque e tudo o que importa	ativo
 a121-x1	121	lacuna	121:0	1	h2:cc06224bcf7c	no tengas miedo a ___	removida
 a121-x2	121	escolha	121:1	1	h2:5816dacb8467	qual é o melhor ritmo de estudo	removida
 a121-x3	121	ordem	121:2	1	h2:9193ef91922f	no tengas miedo a equivocarte	removida
@@ -856,6 +1150,9 @@ a121-x9	121	ordem		1	h2:d9c37568851a	une las palabras en la frase	ativo
 a121-x10	121	erro		1	h2:486190d4b065	pronuncia bien la ere fuerte de perro	ativo
 a121-x11	121	traduzir		1	h2:9b50a53c6f9c	a entonação sobe	ativo
 a121-x12	121	ditado		1	h2:eeab2cd11771	pronuncia bien la erre fuerte de perro	ativo
+a122-p1	122	pausa	P:122:0	1	h2:807026c7fc4e	qual é o primeiro conselho	ativo
+a122-p2	122	pausa	P:122:1	1	h2:b94eef82d683	equivócate sin sem o quê	ativo
+a122-p3	122	pausa	P:122:2	1	h2:2b39e68facfc	se precisar de legenda em que língua	ativo
 a122-x1	122	lacuna	122:0	1	h2:5c2f85b4330c	hablo con ___ aunque cometo errores	removida
 a122-x2	122	escolha	122:1	1	h2:3e7e2a64aec0	o que significa b2	removida
 a122-x3	122	ordem	122:2	1	h2:9ea6a171e0de	hablo con fluidez aunque cometo errores	removida
@@ -868,6 +1165,9 @@ a122-x9	122	ordem		1	h2:9193ef91922f	no tengas miedo a equivocarte	ativo
 a122-x10	122	erro		1	h2:533b613fef86	estudia poco pero cada días	ativo
 a122-x11	122	traduzir		1	h2:904224800db2	escute todos os dias	ativo
 a122-x12	122	ditado		1	h2:7349e26596c3	escribe un diario en español	ativo
+a123-p1	123	pausa	P:123:0	1	h2:2cd48845c8bc	quando o pepe liga para o irmão	ativo
+a123-p2	123	pausa	P:123:1	1	h2:0fa04f54d36b	para que o pepe quer mil euros	ativo
+a123-p3	123	pausa	P:123:2	1	h2:c168abab85f2	com quinhentos euros no bolso aonde ele leva a peppa	ativo
 a123-x1	123	lacuna	123:0	1	h2:2c7d7c32ddc4	has ___ el curso enhorabuena	removida
 a123-x2	123	escolha	123:1	1	h2:d67c0ed17e65	como se diz parabéns	removida
 a123-x3	123	ordem	123:2	1	h2:5d4da3ac45c4	sigue practicando todos los días	removida
@@ -889,18 +1189,27 @@ a124-x3	124	ordem	124:2	1	h2:ef97e5d65096	el gato come poco por la noche	ativo
 a124-x4	124	erro	124:3	1	h2:51d16ef8a4b6	el gatu come poco	ativo
 a124-x5	124	traduzir	124:4	1	h2:68fe8d529ce4	o gato está na mesa	ativo
 a124-x6	124	ditado	124:5	1	h2:44362e851665	uno dos tres cuatro y cinco	ativo
+a125-p1	125	pausa	P:125:0	1	h2:a6fa63f90a16	com uma data vivo en españa 2010	ativo
+a125-p2	125	pausa	P:125:1	1	h2:9326159e4018	ação que já acabou fuimos al lago dos meses	ativo
+a125-p3	125	pausa	P:125:2	1	h2:546491f184ff	depois de desde hace o verbo vai sempre em	ativo
 a125-x1	125	lacuna	125:0	1	h2:b72d5b500363	vivo en madrid desde ___ tres años	ativo
 a125-x2	125	escolha	125:1	1	h2:d2ffc80d2570	qual frase diz que a ação ainda continua	ativo
 a125-x3	125	ordem	125:2	1	h2:c5480a3871b8	nos conocimos hace cuatro años	ativo
 a125-x4	125	erro	125:3	1	h2:767a3ddf6a9c	trabajo aquí desde un año	ativo
 a125-x5	125	traduzir	125:4	1	h2:5cae32cec529	eu cheguei há dois dias	ativo
 a125-x6	125	ditado	125:5	1	h2:c99809ffd6a3	hace tres meses que estudio español	ativo
+a126-p1	126	pausa	P:126:0	1	h2:b1446433ea19	qual é o primeiro conector para abrir o assunto	ativo
+a126-p2	126	pausa	P:126:1	1	h2:d2b440ea22b7	qual é o conector mais básico para contrastar duas ideias	ativo
+a126-p3	126	pausa	P:126:2	1	h2:c07a7022ddd5	para explicar a consequência qual conector	ativo
 a126-x1	126	lacuna	126:0	1	h2:571b172b4ea8	me gusta el café ___ me pone nervioso	ativo
 a126-x2	126	escolha	126:1	1	h2:8d318ad26ee2	qual conector mostra a consequência	ativo
 a126-x3	126	ordem	126:2	1	h2:ef57d57e1160	me gusta el café pero no puedo tomarlo	ativo
 a126-x4	126	erro	126:3	1	h2:97d6f58366bd	no salgo por que está lloviendo	ativo
 a126-x5	126	traduzir	126:4	1	h2:4735a599618a	além disso eu falo inglês	ativo
 a126-x6	126	ditado	126:5	1	h2:8e82289199e4	trabajo mucho y además estudio español	ativo
+a127-p1	127	pausa	P:127:0	1	h2:a39b2928cf6c	un colegio é onde estudam	ativo
+a127-p2	127	pausa	P:127:1	1	h2:203178f02435	una librería é onde	ativo
+a127-p3	127	pausa	P:127:2	1	h2:33735c380e70	atenção com os números un billón tem quantos zeros	ativo
 a127-x1	127	lacuna	127:0	1	h2:642f539185f2	me das un ___ de agua	ativo
 a127-x2	127	escolha	127:1	1	h2:6b2233704ae6	o que é apellido	ativo
 a127-x3	127	ordem	127:2	1	h2:e51748a6c6f8	trabajo en una oficina del centro	ativo
@@ -909,18 +1218,27 @@ a127-x5	127	traduzir	127:4	1	h2:3f2d74d20998	coloque a carta no envelope	ativo
 a127-x6	127	ditado	127:5	1	h2:c4dee3fecf81	hay mucha cola en el supermercado	ativo
 a127-x7	127	lacuna	127:6	1	h2:226d5fa5a773	espera un ___ por favor	ativo
 a127-x8	127	traduzir	127:7	1	h2:a939edd39c01	há muita fila	ativo
+a128-p1	128	pausa	P:128:0	1	h2:6e79f16aaffb	as palavras em ción sión e zón são	ativo
+a128-p2	128	pausa	P:128:1	1	h2:cda233cbe629	as palavras em aje são atenção não é como no português	ativo
+a128-p3	128	pausa	P:128:2	1	h2:2c98c765bf3a	os números e as cores são masculinos e as letras	ativo
 a128-x1	128	lacuna	128:0	1	h2:7eb16b316066	___ viaje fue muy largo	ativo
 a128-x2	128	escolha	128:1	1	h2:3fefeddcd668	qual palavra é feminina em espanhol	ativo
 a128-x3	128	ordem	128:2	1	h2:bbde42db5f63	la costumbre de cenar tarde es española	ativo
 a128-x4	128	erro	128:3	1	h2:c9d404595468	me gusta la color verde	ativo
 a128-x5	128	traduzir	128:4	1	h2:0545359481c9	a mensagem é curta	ativo
 a128-x6	128	ditado	128:5	1	h2:53113c8389b2	me duele el corazón	ativo
+a129-p1	129	pausa	P:129:0	1	h2:f9e45b077179	como se forma o feminino de profesor	ativo
+a129-p2	129	pausa	P:129:1	1	h2:caf0a7d07254	el rey e o feminino	ativo
+a129-p3	129	pausa	P:129:2	1	h2:c5bb78daa809	el dentista e o feminino	ativo
 a129-x1	129	lacuna	129:0	1	h2:f6ff70f1754f	ana es ___ dentista muy buena	ativo
 a129-x2	129	escolha	129:1	1	h2:e59e8ed5b01e	qual é o feminino de profesor	ativo
 a129-x3	129	ordem	129:2	1	h2:114221c25abf	mi hermana es una cantante famosa	ativo
 a129-x4	129	erro	129:3	1	h2:8376ae8d6d9f	carlos es un buen persona	ativo
 a129-x5	129	traduzir	129:4	1	h2:a4886cf7c1a4	a mulher é cantora	ativo
 a129-x6	129	ditado	129:5	1	h2:c6bd564d0ee2	ese hombre es una buena persona	ativo
+a130-p1	130	pausa	P:130:0	1	h2:6f63830de0a6	asistir em espanhol no sentido mais comum é	ativo
+a130-p2	130	pausa	P:130:1	1	h2:af798825db6e	o que significa borrar	ativo
+a130-p3	130	pausa	P:130:2	1	h2:dd4a546165da	o que significa recordar	ativo
 a130-x1	130	lacuna	130:0	1	h2:9a20fed1c9e2	necesito ___ este mensaje	ativo
 a130-x2	130	escolha	130:1	1	h2:5bda0df3cebe	o que significa quitar la mesa	ativo
 a130-x3	130	ordem	130:2	1	h2:1f0a8be039a6	tengo que borrar fotos del móvil	ativo
@@ -929,6 +1247,9 @@ a130-x5	130	traduzir	130:4	1	h2:56cae4707f01	ele não me incomoda	ativo
 a130-x6	130	ditado	130:5	1	h2:08a916ca07c3	quítate los zapatos por favor	ativo
 a130-x7	130	lacuna	130:6	1	h2:1236a089e818	voy a ___ la basura	ativo
 a130-x8	130	escolha	130:7	1	h2:d21a89dbc5db	o que significa tirar la basura	ativo
+a131-p1	131	pausa	P:131:0	1	h2:4013746ce71c	uma mulher embarazada	ativo
+a131-p2	131	pausa	P:131:1	1	h2:ab539117855c	se você está constipado na espanha tem	ativo
+a131-p3	131	pausa	P:131:2	1	h2:9242b83226ef	largo parece português mas significa	ativo
 a131-x1	131	lacuna	131:0	1	h2:48aaca1d712b	la paella está ___	ativo
 a131-x2	131	escolha	131:1	1	h2:65db6c859092	o que significa estar constipado na espanha	ativo
 a131-x3	131	ordem	131:2	1	h2:04cbda0a571a	mi hermana está embarazada de seis meses	ativo
@@ -936,108 +1257,162 @@ a131-x4	131	erro	131:3	1	h2:cda7a1de324d	me siento embarazado por el error	ativo
 a131-x5	131	traduzir	131:4	1	h2:5ea2dbcb687a	até logo	ativo
 a131-x6	131	ditado	131:5	1	h2:e9a4ba710c7b	el pasillo es largo y muy ancho	ativo
 a131-x7	131	erro	131:6	1	h2:13d79f9e99a0	es una persona exquisita no habla con nadie	ativo
+a132-p1	132	pausa	P:132:0	1	h2:8951571a1065	várias ilhas próximas formam um	ativo
+a132-p2	132	pausa	P:132:1	1	h2:3d70e3d5ed72	terra cercada de mar por todos os lados menos um como se chama	ativo
+a132-p3	132	pausa	P:132:2	1	h2:392a27da7655	várias montanhas juntas e unidas formam uma	ativo
 a132-x1	132	lacuna	132:0	1	h2:148d8199b823	mallorca es una ___	ativo
 a132-x2	132	escolha	132:1	1	h2:c4f7b0c6e641	como se chama o ponto mais alto da montanha	ativo
 a132-x3	132	ordem	132:2	1	h2:18406ef5a219	subimos hasta la cima de la montaña	ativo
 a132-x4	132	erro	132:3	1	h2:d79e7e08b0d9	la playa es rodeada de montañas	ativo
 a132-x5	132	traduzir	132:4	1	h2:ee0bdd474cf9	o rio nasce na montanha	ativo
 a132-x6	132	ditado	132:5	1	h2:c4243c36844c	hay un volcán en tenerife	ativo
+a133-p1	133	pausa	P:133:0	1	h2:e81e19915383	se tudo vem junto num computador que se carrega como se diz na espanha	ativo
+a133-p2	133	pausa	P:133:1	1	h2:7f9d0ad3b2a9	para navegar pela internet você usa um	ativo
+a133-p3	133	pausa	P:133:2	1	h2:a4abd7456baf	como se lê o num endereço de e mail	ativo
 a133-x1	133	lacuna	133:0	1	h2:204c7557a30a	he olvidado mi ___	ativo
 a133-x2	133	escolha	133:1	1	h2:615b6130de97	como se diz clicar no link na espanha	ativo
 a133-x3	133	ordem	133:2	1	h2:ce2e1b2a6fde	pincha en el enlace para descargarlo	ativo
 a133-x4	133	erro	133:3	1	h2:abb1d22e129a	mi computador es nuevo vivo en madrid	ativo
 a133-x5	133	traduzir	133:4	1	h2:b25df54c2245	vou baixar o arquivo	ativo
 a133-x6	133	ditado	133:5	1	h2:1cfa735744bd	mi portátil no se conecta al wifi	ativo
+a134-p1	134	pausa	P:134:0	1	h2:8edf8a27dd5a	jogar algo longe na espanha é tirar ou echar e na américa	ativo
+a134-p2	134	pausa	P:134:1	1	h2:0f39b69bd196	como se chama o suco na espanha	ativo
+a134-p3	134	pausa	P:134:2	1	h2:f1bb997b23e2	na espanha dirigir é conducir e na américa latina	ativo
 a134-x1	134	lacuna	134:0	1	h2:739f0c9fd07b	en españa el suco se llama ___	ativo
 a134-x2	134	escolha	134:1	1	h2:fdef347c8b2c	um espanhol diz date prisa o que ele quer	ativo
 a134-x3	134	ordem	134:2	1	h2:c5406f2fa286	date prisa llegamos tarde	ativo
 a134-x4	134	erro	134:3	1	h2:b8ad74622b38	en madrid pedí un jugo al mesero	ativo
 a134-x5	134	traduzir	134:4	1	h2:7b8940088cfb	vou pegar o ônibus	ativo
 a134-x6	134	ditado	134:5	1	h2:db55c25cca31	el camarero trajo una tortilla de patatas	ativo
+a135-p1	135	pausa	P:135:0	1	h2:dd91cefe951d	eres la mujer de mi vida como ela conta isso depois	ativo
+a135-p2	135	pausa	P:135:1	1	h2:97ecbde953c8	para recontar uma pergunta de sim ou não o que é trocado por	ativo
+a135-p3	135	pausa	P:135:2	1	h2:994f087f81be	aquí me siento muy cómodo você já não está no lugar o aquí vira	ativo
 a135-x1	135	lacuna	135:0	1	h2:b969ba574398	estoy cansado dijo que ___ cansado	ativo
 a135-x2	135	escolha	135:1	1	h2:8a7f12d385bf	mañana empiezan mis vacaciones disse ana na segunda na sexta você conta ana dijo que ___ empezaban sus vacaciones	ativo
 a135-x3	135	ordem	135:2	1	h2:dbfba9e97298	me dijo que estaba cansado	ativo
 a135-x4	135	erro	135:3	1	h2:88d434e92289	marta me dijo está enferma	ativo
 a135-x5	135	traduzir	135:4	1	h2:c54295f89174	ele diz que mora aqui	ativo
 a135-x6	135	ditado	135:5	1	h2:fde717aac8f2	dice que vive cerca del banco	ativo
+a136-p1	136	pausa	P:136:0	1	h2:a256a9872a76	contando no passado o presente necesito vira	ativo
+a136-p2	136	pausa	P:136:1	1	h2:4015b5073e60	he comido una paella como fica depois de me dijo que	ativo
+a136-p3	136	pausa	P:136:2	1	h2:851403a1e054	se a mensagem está no futuro viajaré o que muda	ativo
 a136-x1	136	lacuna	136:0	1	h2:91d8155b2d91	viajaré a francia dijo que ___ a francia	ativo
 a136-x2	136	escolha	136:1	1	h2:cff94a7e0b0f	el avión salió dijo que el avión ___	ativo
 a136-x3	136	ordem	136:2	1	h2:b62544d21cd1	me dijeron que el avión ya había salido	ativo
 a136-x4	136	erro	136:3	1	h2:9ad04f4e3bf6	dijo que viajará ayer	ativo
 a136-x5	136	traduzir	136:4	1	h2:c511557337df	ela disse que não poderia vir	ativo
 a136-x6	136	ditado	136:5	1	h2:1ae056892257	ella dijo que iba a salir temprano	ativo
+a137-p1	137	pausa	P:137:0	1	h2:8587c58ab67f	por que as folhas do caderno eram escuras	ativo
+a137-p2	137	pausa	P:137:1	1	h2:918ed2fbb7fe	quando ele era criança o que as lojas não tinham	ativo
+a137-p3	137	pausa	P:137:2	1	h2:c1047d27dd10	para ele quem deveria ser o responsável pelo lixo	ativo
 a137-x1	137	lacuna	137:0	1	h2:e75c7ac87c65	me preguntó ___ reciclaba en casa	ativo
 a137-x2	137	escolha	137:1	1	h2:602687696b49	na espanha onde se joga uma garrafa de plástico	ativo
 a137-x3	137	ordem	137:2	1	h2:e83171696da5	le pregunté qué hacía con el cartón	ativo
 a137-x4	137	erro	137:3	1	h2:f25a731d1a5f	le pregunté que hacía con el cartón	ativo
 a137-x5	137	traduzir	137:4	1	h2:6e4adfd3f7a8	ela me disse que reciclava tudo	ativo
 a137-x6	137	ditado	137:5	1	h2:ff4607474e0a	cada caja viene envuelta en plástico	ativo
+a138-p1	138	pausa	P:138:0	1	h2:6b0c6e253982	como se chama a abobrinha na espanha	ativo
+a138-p2	138	pausa	P:138:1	1	h2:4698c76f05d0	vem aí uma raiz laranja como se chama a cenoura	ativo
+a138-p3	138	pausa	P:138:2	1	h2:4487b1702b63	como se chama a vagem na espanha	ativo
 a138-x1	138	lacuna	138:0	1	h2:cbdbac3bd2ad	compra un kilo de ___	ativo
 a138-x2	138	escolha	138:1	1	h2:015d9a0933b6	o que é calabacín	ativo
 a138-x3	138	ordem	138:2	1	h2:0ccd901afbc9	la ensalada lleva pepino y cebolla	ativo
 a138-x4	138	erro	138:3	1	h2:1d2993ec3cbb	el ensalada lleva ajo	ativo
 a138-x5	138	traduzir	138:4	1	h2:ce254ddc169a	eu quero duas cebolas	ativo
 a138-x6	138	ditado	138:5	1	h2:59db9779fd61	no me gusta la coliflor	ativo
+a139-p1	139	pausa	P:139:0	1	h2:93f89009bd0a	além de atraente uma pessoa que está buena também pode estar	ativo
+a139-p2	139	pausa	P:139:1	1	h2:38ec97759c7f	pessoas ricas têm dinheiro e uma comida que está rica	ativo
+a139-p3	139	pausa	P:139:2	1	h2:32fbd8fa5d33	ser listo é ser inteligente e estar listo	ativo
 a139-x1	139	lacuna	139:0	1	h2:d719edc70d9d	ya ___ listos para salir	ativo
 a139-x2	139	escolha	139:1	1	h2:1ace420e96fa	o que quer dizer la sopa está rica	ativo
 a139-x3	139	ordem	139:2	1	h2:07cd5dd28944	este pastel está muy rico	ativo
 a139-x4	139	erro	139:3	1	h2:117409bc3016	hoy no trabajo soy malo	ativo
 a139-x5	139	traduzir	139:4	1	h2:7a9069c0ed43	ela é muito esperta	ativo
 a139-x6	139	ditado	139:5	1	h2:0ae10886c9c8	no vino al trabajo porque está malo	ativo
+a140-p1	140	pausa	P:140:0	1	h2:a228582b424a	falando de humor quem está negro está	ativo
+a140-p2	140	pausa	P:140:1	1	h2:d6562bb43e1d	uma pessoa que está verde	ativo
+a140-p3	140	pausa	P:140:2	1	h2:6b3af854dd1c	na espanha quem está parado	ativo
 a140-x1	140	lacuna	140:0	1	h2:a0bdbd77de0b	el banco ya ___ cerrado	ativo
 a140-x2	140	escolha	140:1	1	h2:f19c2500f809	el paciente está grave significa que ele	ativo
 a140-x3	140	ordem	140:2	1	h2:b23c7c101e79	mi jefe está negro con el retraso	ativo
 a140-x4	140	erro	140:3	1	h2:d5edecc9a182	soy aburrido no hay nada que hacer	ativo
 a140-x5	140	traduzir	140:4	1	h2:484cf2def915	meu irmão é muito calado	ativo
 a140-x6	140	ditado	140:5	1	h2:965a996bdc2d	todavía estoy verde en este trabajo	ativo
+a141-p1	141	pausa	P:141:0	1	h2:cc579727f003	então llueve a cántaros quer dizer que	ativo
+a141-p2	141	pausa	P:141:1	1	h2:ea9f67bd3add	o que quer dizer hace un día de perros	ativo
+a141-p3	141	pausa	P:141:2	1	h2:c4ad7264e51d	quando se diz hace un sol de justicia	ativo
 a141-x1	141	lacuna	141:0	1	h2:4ec303c2f76f	hoy llueve a ___	ativo
 a141-x2	141	escolha	141:1	1	h2:f69cea76323e	hace un día de perros quer dizer que	ativo
 a141-x3	141	ordem	141:2	1	h2:e235fe466752	hace un frío que pela	ativo
 a141-x4	141	erro	141:3	1	h2:479a842075b6	está un frío que pela	ativo
 a141-x5	141	traduzir	141:4	1	h2:eb969d4c1186	está chovendo muito forte	ativo
 a141-x6	141	ditado	141:5	1	h2:7ec455c5aa08	vaya día de perros	ativo
+a142-p1	142	pausa	P:142:0	1	h2:1e9192fd0391	vaya haya ido ou fuera qual das três frases é a correta	ativo
+a142-p2	142	pausa	P:142:1	1	h2:47bb11357959	a prova já foi feita hoje espero que te salga bien el examen serve	ativo
+a142-p3	142	pausa	P:142:2	1	h2:6b4fce0244d2	quizás hayamos cometido un error ou quizás cometiéramos un error	ativo
 a142-x1	142	lacuna	142:0	1	h2:968e9567d39c	espero que ya ___ llegado a casa	ativo
 a142-x2	142	escolha	142:1	1	h2:a758c56ed3e6	quero falar de amanhã qual uso	ativo
 a142-x3	142	ordem	142:2	1	h2:8cd781bae358	quiero que vengas mañana	ativo
 a142-x4	142	erro	142:3	1	h2:e06ebf0c7fee	quería que vienes	ativo
 a142-x5	142	traduzir	142:4	1	h2:35e01ba7cb08	tomara que ele venha	ativo
 a142-x6	142	ditado	142:5	1	h2:0f3207981fe7	ojalá hubiera estudiado más	ativo
+a143-p1	143	pausa	P:143:0	1	h2:8b8ceb30106a	este año he leído muchos libros por que esse tempo tem ligação com o presente	ativo
+a143-p2	143	pausa	P:143:1	1	h2:80b7b93477ed	de has venido para hayas venido o que muda	ativo
+a143-p3	143	pausa	P:143:2	1	h2:0bf18cbb22d1	dudo que hayas terminado por que subjuntivo	ativo
 a143-x1	143	lacuna	143:0	1	h2:5023a2c14e99	me alegro de que ___ venido	ativo
 a143-x2	143	escolha	143:1	1	h2:c223829d66b7	qual completa no creo que ___ la película	ativo
 a143-x3	143	ordem	143:2	1	h2:8472a113573d	qué pena que lo hayan cancelado	ativo
 a143-x4	143	erro	143:3	1	h2:c270806d7644	qué pena que han cancelado el concierto	ativo
 a143-x5	143	traduzir	143:4	1	h2:e6dcfdf7cf2e	espero que ela tenha chegado bem	ativo
 a143-x6	143	ditado	143:5	1	h2:b17b9014bc66	cuando hayas terminado avísame	ativo
+a144-p1	144	pausa	P:144:0	1	h2:c6d1576dbe44	por que o imperfecto de subjuntivo é fácil de reconhecer	ativo
+a144-p2	144	pausa	P:144:1	1	h2:362e52d04d25	ojalá ganara la lotería isso é	ativo
+a144-p3	144	pausa	P:144:2	1	h2:dc3aca0df71b	qual construção com esse tempo é a mais fácil de lembrar	ativo
 a144-x1	144	lacuna	144:0	1	h2:c5f6d54c7dd9	me pidió que ___ temprano	ativo
 a144-x2	144	escolha	144:1	1	h2:f4d92b5bedcb	qual é a base do imperfecto de subjuntivo	ativo
 a144-x3	144	ordem	144:2	1	h2:0a6c1f7f1d21	ojalá ganara la lotería	ativo
 a144-x4	144	erro	144:3	1	h2:ff9812782802	quería que habla con el director	ativo
 a144-x5	144	traduzir	144:4	1	h2:9707460d91e5	quem dera eu tivesse mais tempo	ativo
 a144-x6	144	ditado	144:5	1	h2:7739e1a4a449	habla como si fuera de aquí	ativo
+a145-p1	145	pausa	P:145:0	1	h2:2c92112b02cf	para falar do presente ou do futuro em que tempo vai o verbo principal	ativo
+a145-p2	145	pausa	P:145:1	1	h2:3b6ac22cc335	ojalá vayamos a bali com o presente esse desejo é	ativo
+a145-p3	145	pausa	P:145:2	1	h2:2be10223902b	no es cierto que llegara tarde e na afirmativa	ativo
 a145-x1	145	lacuna	145:0	1	h2:3af8f51a8e4e	me gustaría que ___ conmigo	ativo
 a145-x2	145	escolha	145:1	1	h2:e14e33de92f4	complete sería genial que ___ a la fiesta	ativo
 a145-x3	145	ordem	145:2	1	h2:1b43c4161cde	juan me dijo que le acompañara	ativo
 a145-x4	145	erro	145:3	1	h2:a9fcab805239	me gustaría que vienes mañana	ativo
 a145-x5	145	traduzir	145:4	1	h2:f4b9bda33bcc	ela me pediu que eu ligasse	ativo
 a145-x6	145	ditado	145:5	1	h2:72f5daaf4b2c	quisiera hacer una pregunta	ativo
+a146-p1	146	pausa	P:146:0	1	h2:633229c77ea0	yo hubiera preparado la comida pero a comida foi feita	ativo
+a146-p2	146	pausa	P:146:1	1	h2:c57d3fc8378b	complete si hubieras estudiado	ativo
+a146-p3	146	pausa	P:146:2	1	h2:c733e6f0e71b	si me dedicara a la música sería muy feliz essa hipótese é	ativo
 a146-x1	146	lacuna	146:0	1	h2:4e4f0f88159b	ojalá lo ___ sabido antes	ativo
 a146-x2	146	escolha	146:1	1	h2:b20e315bd869	ojalá hubiera venido significa que a pessoa	ativo
 a146-x3	146	ordem	146:2	1	h2:1d73792a9e8b	ojalá lo hubiera sabido antes	ativo
 a146-x4	146	erro	146:3	1	h2:40a2164f03a2	ojalá habría estudiado más	ativo
 a146-x5	146	traduzir	146:4	1	h2:623f2be4cd8f	como se nada tivesse acontecido	ativo
 a146-x6	146	ditado	146:5	1	h2:b1fc625541a7	habría estado bien que hubiéramos llevado unos pasteles	ativo
+a147-p1	147	pausa	P:147:0	1	h2:c7909aff3aed	se ela não tivesse trabalhado como empregada não teria	ativo
+a147-p2	147	pausa	P:147:1	1	h2:5d2eadb2fc5a	voltando da aula de inglês que ideia ela teve	ativo
+a147-p3	147	pausa	P:147:2	1	h2:fc47d5147ee5	se o resultado imaginado é no presente usa se o	ativo
 a147-x1	147	lacuna	147:0	1	h2:b8309bcd6983	si hubiera estudiado ___ aprobado	ativo
 a147-x2	147	escolha	147:1	1	h2:9e3260ddc062	qual frase é uma hipótese impossível sobre o passado	ativo
 a147-x3	147	ordem	147:2	1	h2:6edd25e461a9	qué habría pasado si hubieras aceptado	ativo
 a147-x4	147	erro	147:3	1	h2:7a86244e9a67	si habría sabido habría ido	ativo
 a147-x5	147	traduzir	147:4	1	h2:775104e5b2e2	se você tivesse me ligado eu teria vindo	ativo
 a147-x6	147	ditado	147:5	1	h2:db585365ec49	habría sido más fácil con ayuda	ativo
+a148-p1	148	pausa	P:148:0	1	h2:b015b0cd0ff8	o que o vicente estudava aos 18 anos	ativo
+a148-p2	148	pausa	P:148:1	1	h2:462469f02ba9	se tivesse terminado esse curso onde ele trabalharia hoje	ativo
+a148-p3	148	pausa	P:148:2	1	h2:eadbfca96614	em habría hecho un máster a consequência está	ativo
 a148-x1	148	lacuna	148:0	1	h2:7882b9216d6a	si no ___ profesor sería músico	ativo
 a148-x2	148	escolha	148:1	1	h2:695c82aba1ed	si no me hubiera ido hoy ___ en otra ciudad	ativo
 a148-x3	148	ordem	148:2	1	h2:e9485a5606a1	a qué te dedicarías si pudieras elegir	ativo
 a148-x4	148	erro	148:3	1	h2:737ecd8ee475	si sería rico viajaría mucho	ativo
 a148-x5	148	traduzir	148:4	1	h2:dec8b1da22eb	se eu pudesse moraria na espanha	ativo
 a148-x6	148	ditado	148:5	1	h2:cb8e43da47c9	si hubiera aceptado el trabajo ahora ganaría más	ativo
+a149-p1	149	pausa	P:149:0	1	h2:f5653a84b288	qual será a primeira estrutura que sempre pede subjuntivo	ativo
+a149-p2	149	pausa	P:149:1	1	h2:6ceb5c2a5553	se o sujeito das duas partes é o mesmo o espanhol prefere	ativo
+a149-p3	149	pausa	P:149:2	1	h2:ce576590181a	iremos a la playa si no llueve e com a menos que	ativo
 a149-x1	149	lacuna	149:0	1	h2:904e95bfb5a4	te lo repito para que lo ___ bien	ativo
 a149-x2	149	escolha	149:1	1	h2:efa81eb71a52	qual frase está certa	ativo
 a149-x3	149	ordem	149:2	1	h2:ab4cdd1600cf	llámame en caso de que necesites ayuda	ativo
@@ -1050,72 +1425,107 @@ a150-x3	150	ordem	150:2	1	h2:3ccd8c2e3286	no creo que sea una buena idea	ativo
 a150-x4	150	erro	150:3	1	h2:043649b9b5e7	no creo que es verdad	ativo
 a150-x5	150	traduzir	150:4	1	h2:9dd9f73ec762	acho que ele tem razão	ativo
 a150-x6	150	ditado	150:5	1	h2:d0d1984ef06a	me pareció raro que no viniera nadie	ativo
+a151-p1	151	pausa	P:151:0	1	h2:5b1923918307	com aunque se falo de algo que já conheço uso	ativo
+a151-p2	151	pausa	P:151:1	1	h2:dfa5f62b2d54	complete mañana saldré a la calle aunque	ativo
+a151-p3	151	pausa	P:151:2	1	h2:facb4e70e29b	aunque esté resfriada hoy voy a trabajar o que o subjuntivo acrescenta	ativo
 a151-x1	151	lacuna	151:0	1	h2:9ad0ab19ad52	mañana saldré aunque ___	ativo
 a151-x2	151	escolha	151:1	1	h2:64a7e50836e6	você vê a chuva agora e sai o que diz	ativo
 a151-x3	151	ordem	151:2	1	h2:8006bdf5a2c3	mañana saldré aunque llueva	ativo
 a151-x4	151	erro	151:3	1	h2:94175ae751c9	aunque es rico algún día trabajaré	ativo
 a151-x5	151	traduzir	151:4	1	h2:c1f98b831a7e	embora seja caro eu gosto	ativo
 a151-x6	151	ditado	151:5	1	h2:30b89a25c4a8	a pesar de que es tarde no tengo sueño	ativo
+a152-p1	152	pausa	P:152:0	1	h2:a08f6c722709	com valor de consequência de modo que vai com	ativo
+a152-p2	152	pausa	P:152:1	1	h2:a645cc1e6889	com valor de finalidade de modo que vai com	ativo
 a152-x1	152	lacuna	152:0	1	h2:fefb3a302354	habla despacio de modo que todos te ___	ativo
 a152-x2	152	escolha	152:1	1	h2:58571cd3125d	em estaba cansado de modo que se fue de modo que equivale a	ativo
 a152-x3	152	ordem	152:2	1	h2:9e8e9edd2335	habla alto de modo que todos te oigan	ativo
 a152-x4	152	erro	152:3	1	h2:ab0476338ce3	estaba lloviendo de modo que nos quedemos en casa	ativo
 a152-x5	152	traduzir	152:4	1	h2:d913cefef056	ela estava doente de modo que não veio	ativo
 a152-x6	152	ditado	152:5	1	h2:ac81a193848d	coloca la pantalla de modo que se vea bien	ativo
+a153-p1	153	pausa	P:153:0	1	h2:e8d243ccdff4	para apresentar o último ponto qual conector	ativo
+a153-p2	153	pausa	P:153:1	1	h2:28e7d4a1a501	quais são dois conectores de contraste mais avançados que pero	ativo
+a153-p3	153	pausa	P:153:2	1	h2:2f6737683dd8	uma alternativa mais avançada a porque	ativo
 a153-x1	153	lacuna	153:0	1	h2:990fdc237e5b	en ___ lugar quiero presentarme	ativo
 a153-x2	153	escolha	153:1	1	h2:93dd024523eb	qual conector introduz a causa	ativo
 a153-x3	153	ordem	153:2	1	h2:fe8581ec3c09	no salí ya que estaba lloviendo	ativo
 a153-x4	153	erro	153:3	1	h2:58974e11224f	en primero lugar voy a hablar de mi ciudad	ativo
 a153-x5	153	traduzir	153:4	1	h2:a1817b398f4f	é difícil no entanto vale a pena	ativo
 a153-x6	153	ditado	153:5	1	h2:b8d143cdf874	en resumen fue un buen año	ativo
+a154-p1	154	pausa	P:154:0	1	h2:2937595ec7b1	quais conectores servem para acrescentar informação	ativo
+a154-p2	154	pausa	P:154:1	1	h2:28617441071d	quais conectores unem duas ideias opostas	ativo
+a154-p3	154	pausa	P:154:2	1	h2:c77a8b30dcb0	quais conectores fecham a apresentação	ativo
 a154-x1	154	lacuna	154:0	1	h2:1905c505b629	me gusta mucho de ___ lo compré ayer	ativo
 a154-x2	154	escolha	154:1	1	h2:74db55166774	para comparar duas pessoas opostas uso	ativo
 a154-x3	154	ordem	154:2	1	h2:9ed769498cd8	el español es muy útil de hecho lo hablan millones	ativo
 a154-x4	154	erro	154:3	1	h2:26fbd37e30a2	por un lado es barato por el otro lado está lejos y de hecho es feo pero	ativo
 a154-x5	154	traduzir	154:4	1	h2:3c75bee30d70	quanto ao preço concordo	ativo
 a154-x6	154	ditado	154:5	1	h2:8958e72cb367	a mí me gusta el mar en cambio a ella le gusta la montaña	ativo
+a155-p1	155	pausa	P:155:0	1	h2:59c4fa3d3eab	como introduzir uma explicação com outras palavras	ativo
+a155-p2	155	pausa	P:155:1	1	h2:af84744b57c0	qual conector apresenta um argumento contrário	ativo
+a155-p3	155	pausa	P:155:2	1	h2:5ab37e326f3d	você disse a hora errada e quer corrigir o que usa	ativo
 a155-x1	155	lacuna	155:0	1	h2:479e3dfad73a	vivo en madrid mejor ___ en las afueras	ativo
 a155-x2	155	escolha	155:1	1	h2:c950c776a5be	es útil ___ no es fácil	ativo
 a155-x3	155	ordem	155:2	1	h2:56e79c53fdf6	es un buen plan ahora bien es caro	ativo
 a155-x4	155	erro	155:3	1	h2:afae48d61ce4	mejor decido llego a las siete	ativo
 a155-x5	155	traduzir	155:4	1	h2:59f19ea80c4b	em suma foi um sucesso	ativo
 a155-x6	155	ditado	155:5	1	h2:67676df11267	en definitiva dormir bien es esencial	ativo
+a156-p1	156	pausa	P:156:0	1	h2:fbc770257bb2	de ahí que costuma ir com	ativo
+a156-p2	156	pausa	P:156:1	1	h2:bec1f8310ec3	para pôr a culpa em algo ou alguém qual conector	ativo
+a156-p3	156	pausa	P:156:2	1	h2:cf8ae5386a14	qual conector expressa uma exceção	ativo
 a156-x1	156	lacuna	156:0	1	h2:09e27331aef0	iré siempre y cuando me ___	ativo
 a156-x2	156	escolha	156:1	1	h2:146c3d83c7f6	qual conector pede subjuntivo	ativo
 a156-x3	156	ordem	156:2	1	h2:7b6dc5e73c79	iré siempre y cuando me invites	ativo
 a156-x4	156	erro	156:3	1	h2:86a20433c729	está enfermo de ahí que no viene	ativo
 a156-x5	156	traduzir	156:4	1	h2:d056e8ff0538	dado que você não quer vou sozinho	ativo
 a156-x6	156	ditado	156:5	1	h2:ee676853d046	no tenía coche por lo tanto fui en metro	ativo
+a157-p1	157	pausa	P:157:0	1	h2:83037c2252fc	a raíz de é parecido com	ativo
+a157-p2	157	pausa	P:157:1	1	h2:e162cd21f15b	o que significa en aras de	ativo
+a157-p3	157	pausa	P:157:2	1	h2:f486109e82b7	o que significa sea como fuere	ativo
 a157-x1	157	lacuna	157:0	1	h2:1ec9897ae838	a ___ de la crisis cerraron la fábrica	ativo
 a157-x2	157	escolha	157:1	1	h2:71b63c88d0f1	num contrato qual é o mais adequado	ativo
 a157-x3	157	ordem	157:2	1	h2:3c53db30dfd9	en virtud del contrato tiene derecho a una indemnización	ativo
 a157-x4	157	erro	157:3	1	h2:b2d3f9fb4c09	sea como fuera el proyecto por ende de la crisis paró	ativo
 a157-x5	157	traduzir	157:4	1	h2:882d46e5e256	seja como for vamos continuar	ativo
 a157-x6	157	ditado	157:5	1	h2:31229daeda36	no firmó por ende no hay acuerdo	ativo
+a158-p1	158	pausa	P:158:0	1	h2:8250ff5f6b49	para que serve por cierto	ativo
+a158-p2	158	pausa	P:158:1	1	h2:d11dfb0254b8	aunque sin embargo e en cambio servem para	ativo
+a158-p3	158	pausa	P:158:2	1	h2:79812f17a43f	para que servem total en fin e al fin y al cabo	ativo
 a158-x1	158	lacuna	158:0	1	h2:4b32e0a7e237	por ___ has llamado a ana	ativo
 a158-x2	158	escolha	158:1	1	h2:ae89102d5d74	o que faz de todos modos	ativo
 a158-x3	158	ordem	158:2	1	h2:8ec221bae3d6	no pasa nada de todos modos era viejo	ativo
 a158-x4	158	erro	158:3	1	h2:a3cad1fb496d	por cierto que sí es verdad	ativo
 a158-x5	158	traduzir	158:4	1	h2:4ce34dfa0da4	de qualquer forma obrigado	ativo
 a158-x6	158	ditado	158:5	1	h2:a2625d4790ef	llegó tarde y encima sin dinero	ativo
+a159-p1	159	pausa	P:159:0	1	h2:1f70a683da69	a pesar de ello pode ser trocado por	ativo
+a159-p2	159	pausa	P:159:1	1	h2:27f4efeb505e	para que en definitiva é perfeito	ativo
+a159-p3	159	pausa	P:159:2	1	h2:e87333754a62	complete han aumentado los casos de ahí	ativo
 a159-x1	159	lacuna	159:0	1	h2:9464b3a7f4c7	estudia más de lo ___ suspenderás	ativo
 a159-x2	159	escolha	159:1	1	h2:8eaec4dbd656	qual conector serve para discordar com suavidade	ativo
 a159-x3	159	ordem	159:2	1	h2:53188aac9abf	hemos ahorrado mucho dicho esto queda trabajo	ativo
 a159-x4	159	erro	159:3	1	h2:17226517ea54	a pesar de él el proyecto sigue	ativo
 a159-x5	159	traduzir	159:4	1	h2:9b429cca325d	dito isso concordo com você	ativo
 a159-x6	159	ditado	159:5	1	h2:8e0e44e4e1f0	cabe destacar que todos participaron	ativo
+a160-p1	160	pausa	P:160:0	1	h2:e8e245fbee31	terminó por aceptar el trabajo significa que	ativo
+a160-p2	160	pausa	P:160:1	1	h2:aee9d22a1d9b	viene a costar 10 000 quer dizer que custa	ativo
+a160-p3	160	pausa	P:160:2	1	h2:f5ae098fc1f4	romper a é para ações que acontecem de forma	ativo
 a160-x1	160	lacuna	160:0	1	h2:69997fcafa25	el niño ___ a llorar	ativo
 a160-x2	160	escolha	160:1	1	h2:fa596253eccf	dejé de fumar significa	ativo
 a160-x3	160	ordem	160:2	1	h2:5d6a86b2d5a6	terminó por aceptar el trabajo	ativo
 a160-x4	160	erro	160:3	1	h2:1ecb1b9c8059	acabó aceptar el trabajo	ativo
 a160-x5	160	traduzir	160:4	1	h2:c2b51385cd6b	acabei de comer	ativo
 a160-x6	160	ditado	160:5	1	h2:b211065a3884	acabo de llegar a casa	ativo
+a161-p1	161	pausa	P:161:0	1	h2:542eb551e78b	o que significa tirar la toalla	ativo
+a161-p2	161	pausa	P:161:1	1	h2:a79bb4ab7069	estaba a punto de salir cuando mi tía me llamó ela saiu	ativo
+a161-p3	161	pausa	P:161:2	1	h2:a5ff7f71b01c	lleva sin practicar su español tres años significa que	ativo
 a161-x1	161	lacuna	161:0	1	h2:63da40dbb432	llevo tres años ___ español	ativo
 a161-x2	161	escolha	161:1	1	h2:e8cdefd8ec41	como dizer estou há um mês sem fumar	ativo
 a161-x3	161	ordem	161:2	1	h2:3fe256838b3a	llevo dos años estudiando español	ativo
 a161-x4	161	erro	161:3	1	h2:05ea182e0dbd	estoy al punto de salir	ativo
 a161-x5	161	traduzir	161:4	1	h2:bda30be4b8a2	o trem está prestes a sair	ativo
 a161-x6	161	ditado	161:5	1	h2:fa95ac664269	el perro echó a correr	ativo
+a162-p1	162	pausa	P:162:0	1	h2:206e42afa0fa	uma perífrasis verbal é a união de	ativo
+a162-p2	162	pausa	P:162:1	1	h2:b4eadc355ccc	se o verbo principal está em gerúndio a ação está	ativo
+a162-p3	162	pausa	P:162:2	1	h2:45b2646a02cd	em juan viene cantando o que acontece com os verbos	ativo
 a162-x1	162	lacuna	162:0	1	h2:4e4e570bb050	sigo ___ en la misma empresa	ativo
 a162-x2	162	escolha	162:1	1	h2:a3d53af6a48e	qual é uma perífrasis verbal	ativo
 a162-x3	162	ordem	162:2	1	h2:ae7b423edf9e	sigo trabajando en la misma empresa	ativo

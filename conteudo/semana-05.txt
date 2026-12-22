@@ -14,6 +14,9 @@ M: Como se diz «dá-me isso»? {Dámelo*/Dálome/Medalo} | No imperativo os pro
 E: Le lo digo mañana. => Se lo digo mañana. | Le + lo vira se lo. | Digo-lhe isso amanhã.
 T: Eu te dou isso amanhã. => Te lo doy mañana. | Te lo: te + lo.
 F: Escreva cinco frases com dois pronomes (me lo, te la, se lo, nos las), cada uma sobre algo que você dá.
+Q: 3:52.17 > 3:58.32 | Escribo un poema para ti. Com os dois pronomes: {Te lo escribo*/Lo te escribo/Te le escribo} | Primeiro o indireto, depois o direto.
+Q: 4:44.83 > 5:13.57 | Le los compro não se diz. Então: {Se los compro*/Les los compro/Los le compro} | Le e les viram se antes de lo, la, los, las.
+Q: 10:29.46 > 10:35.89 | ¿Puedes enviar el paquete a Juan? {¿Se lo puedes enviar?*/¿Le lo puedes enviar?/¿Puedes se lo enviar?} | Também vale ¿Puedes enviárselo?
 
 // Aula 77: Los posesivos tónicos
 # 89
@@ -28,6 +31,9 @@ M: Qual frase está correta? {Un amigo mío*/Un mi amigo/Un amigo de mí} | Depo
 E: Este abrigo es mi. => Este abrigo es mío. | Sozinho depois de ser se usa a forma longa: mío. | Este casaco é meu.
 T: Aquele casaco é meu. => Ese abrigo es mío. / Aquel abrigo es mío. | Mío = meu, forma longa.
 F: Escreva cinco frases com formas longas (mío, tuya, suyos, nuestro, vuestras) sobre coisas que estão perto de você.
+Q: 1:40.96 > 1:47.28 | Quantas formas têm os possessivos tônicos, uma por pessoa? {6*/4/3} | «6 formas diferentes», como os átonos.
+Q: 5:05.09 > 5:08.80 | ¿Conoces a Rosa? Es una compañera … {mía*/mi/mío} | Depois do nome vai a forma tônica: mía.
+Q: 7:49.03 > 7:52.74 | «Meu negócio é o basquete.» Como se diz? {Lo mío es el baloncesto*/El mío es el baloncesto/Mi es el baloncesto} | Lo mío = aquilo em que sou bom.
 
 // Aula 78: POR vs PARA
 # 90
@@ -42,6 +48,9 @@ M: Qual preposição indica troca de dinheiro? {Por*/Para/A} | Pago diez euros p
 E: Pago veinte euros para la clase. => Pago veinte euros por la clase. | Troca ou preço usa por. | Pago vinte euros pela aula.
 T: Eu estudo para aprender. => Estudio para aprender. | Para + infinitivo = finalidade.
 F: Escreva três frases com para e três com por sobre sua rotina, mostrando a diferença.
+Q: 0:45.51 > 0:49.56 | Finalidade: He comprado hamburguesas … cenar. {para*/por/a} | O objetivo pede para.
+Q: 2:02.37 > 2:06.32 | Prazo: Tienes que hacer los deberes … mañana. {para*/por/en} | O limite de um prazo vai com para.
+Q: 3:27.01 > 3:29.96 | Meio: Hablé con él … teléfono. {por*/para/a} | O meio ou instrumento vai com por.
 
 // Aula 79: Otros usos de SER y ESTAR
 # 16
@@ -56,6 +65,9 @@ M: Qual verbo se usa para dizer onde você está? {Estar*/Ser/Tener} | Localiza�
 E: Yo soy en la panadería. => Yo estoy en la panadería. / Estoy en la panadería. | Para dizer onde se está usa-se estar, não ser. | Eu estou na padaria.
 T: Nós estamos muito contentes. => Estamos muy contentos. / Nosotros estamos muy contentos. | Estamos = nós estamos. O adjetivo concorda: contentos.
 F: Diga em voz alta onde você está agora e como você se sente, usando estoy.
+Q: 1:37.70 > 1:42.05 | Está muy enfadado contigo. Por que estar? {Expresa un estado*/Expresa una cualidad/Es una profesión} | «Expresan siempre estados».
+Q: 4:00.87 > 4:14.50 | Com bien e mal: Los ejercicios … bien. {están*/son/hay} | Bien e mal vão sempre com estar.
+Q: 4:32.11 > 4:41.26 | Para perguntar o preço total: {¿Cuánto es?*/¿Cuánto está?/¿Cuánto hay?} | «¿Cuánto es? Son 200 euros».
 
 // Aula 80: El género de las cosas
 # 128
@@ -70,6 +82,9 @@ M: Qual palavra é feminina em espanhol? {Costumbre*/Viaje/Color} | As palavras 
 E: Me gusta la color verde. => Me gusta el color verde. | Color e os nomes de cores são masculinos. | Eu gosto da cor verde.
 T: A mensagem é curta. => El mensaje es corto. | Mensaje termina em -aje: masculino, e o adjetivo concorda.
 F: Liste dois exemplos de cada final (-ción, -dad, -aje, -or) com o artigo certo e leia em voz alta.
+Q: 1:40.33 > 1:43.16 | As palavras em -CIÓN, -SIÓN e -ZÓN são… {femeninas: la razón*/masculinas: el razón/neutras: lo razón} | La canción, la pasión, la razón.
+Q: 2:55.95 > 2:58.82 | As palavras em -AJE são… Atenção: não é como no português. {masculinas: el viaje*/femeninas: la viaje/neutras: lo viaje} | El traje, el viaje, el mensaje.
+Q: 4:04.25 > 4:23.71 | Os números e as cores são masculinos. E as letras? {femeninas: la eñe*/masculinas: el eñe/neutras: lo eñe} | La a, la be, la eñe.
 
 // Aula 81: El género de personas y animales I
 # 129
@@ -84,6 +99,9 @@ M: Qual é o feminino de «profesor»? {Profesora*/Profesoresa/La profesor} | As
 E: Carlos es un buen persona. => Carlos es una buena persona. | Persona é sempre feminino, mesmo falando de um homem. | Carlos é uma boa pessoa.
 T: A mulher é cantora. => La mujer es cantante. | Cantante serve para os dois sexos.
 F: Diga a profissão de cinco pessoas da sua família, com el ou la.
+Q: 2:58.79 > 3:14.54 | Como se forma o feminino de profesor? {añadiendo una -a*/cambiando la o/con -esa} | El profesor, la profesora.
+Q: 4:20.69 > 4:29.84 | El rey, e o feminino? {la reina*/la reya/la reyna} | El rey, la reina.
+Q: 6:29.75 > 6:38.33 | El dentista, e o feminino? {la dentista*/la dentisa/la dentistesa} | Os nomes em -ista não mudam: só o artigo.
 
 // Aula 82: Cuándo escribir LL - Y (yeísmo)
 # 6
@@ -98,6 +116,9 @@ M: Como soa o «ll» na maior parte da Espanha? {Como o y*/Como o LH de «filho�
 E: La yave está en la mesa. => La llave está en la mesa. | Chave se escreve llave, com ll, mesmo soando como y. | A chave está na mesa.
 T: A chave está na rua. => La llave está en la calle. | Chave = llave; rua = calle (os dois com ll).
 F: Escreva três frases curtas com llave, calle e pollo e leia em voz alta.
+Q: 0:38.75 > 0:47.90 | Muitos falantes pronunciam LL e Y igual. Isso se chama… {yeísmo*/seseo/ceceo} | «Este fenómeno, llamado yeísmo».
+Q: 2:26.01 > 2:29.32 | Leer não tem LL nem Y. Como se escreve o gerúndio? {leyendo*/lellendo/leiendo} | ¿Qué estás leyendo?, com Y.
+Q: 3:36.53 > 3:40.28 | Ley termina em Y. E o plural? {leyes*/lelles/leis} | Ley → leyes, rey → reyes.
 
 // Aula 83: Verbo SOLER
 # 91
@@ -112,6 +133,9 @@ M: Qual é a forma de «nosotros» de soler? {Solemos*/Suelemos/Soliamos} | Noso
 E: Yo solo ir al banco los lunes. => Yo suelo ir al banco los lunes. | Solo é «apenas»; soler muda o→ue. | Costumo ir ao banco às segundas.
 T: Você costuma comer em casa? => ¿Sueles comer en casa? | Soler + infinitivo.
 F: Escreva cinco hábitos seus com soler e diga em voz alta dois que você tinha na infância.
+Q: 1:40.69 > 1:46.75 | Depois de soler vem sempre um verbo em… {infinitivo*/gerundio/participio} | Suelo ir, suelo trabajar.
+Q: 3:09.37 > 3:18.52 | Como fica soler com yo e nosotros? {suelo, solemos*/solo, suelemos/suelo, suelemos} | O vira UE, menos em nosotros e vosotros.
+Q: 5:36.99 > 5:42.32 | No passado: Cuando era niña, … ir a la playa. {solíamos*/solemos/solimos} | Hábito no passado: imperfecto.
 
 // Aula 84: Significados de VOLVER
 # 92
@@ -126,6 +150,9 @@ M: Como se diz «voltar a tentar»? {Volver a intentar*/Volver intentar/Volver d
 E: Vuelvo llamar mañana. => Vuelvo a llamar mañana. | Falta a: volver a + infinitivo. | Volto a ligar amanhã.
 T: Eles voltam às seis. => Vuelven a las seis. | A las seis = às seis.
 F: Escreva cinco frases com volver, três de «voltar» e duas de «fazer de novo».
+Q: 0:58.39 > 1:11.15 | «¿Cuándo vuelves a clase?» Aqui volver é… {regresar*/repetir/cambiar} | «Regresar a un lugar en el que estabas antes».
+Q: 1:12.58 > 1:35.02 | O que significa volver a + infinitivo? {hacer algo de nuevo*/dejar de hacer algo/empezar algo nuevo} | He vuelto a correr = voltei a correr.
+Q: 3:36.53 > 3:53.74 | Era agradável, mas agora… {se ha vuelto antipático*/ha vuelto antipático/se ha vuelto simpático} | Volverse indica mudança de caráter.
 
 // Aula 85: Usos de SE
 # 93
@@ -140,6 +167,9 @@ M: Qual é o «se» de «se me cayó el móvil»? {Acidental*/Reflexivo/Recípro
 E: Los novios abrazan en la puerta. => Los novios se abrazan en la puerta. | Falta o se recíproco. | Os noivos se abraçam na porta.
 T: Aqui se vive bem. => Aquí se vive bien. | Se impessoal + verbo na 3ª pessoa.
 F: Escreva uma frase para cada um dos seis usos de se.
+Q: 3:47.18 > 3:53.93 | «Se quedó en casa» quer dizer que… {no salió*/tuvo una cita/se fue} | Quedarse = ficar.
+Q: 3:59.75 > 4:08.90 | «Quedó con María», sem se, quer dizer que… {tuvo una cita*/no salió/se enfadó} | Quedar con alguien = marcar encontro.
+Q: 7:56.22 > 8:12.12 | Compro unos regalos para Ana. Com pronomes: {Se los compro*/Le los compro/Los se compro} | Le vira se antes de los.
 
 // Aula 86: SE impersonales vs pasivas reflejas
 # 94
@@ -154,6 +184,9 @@ M: Qual frase está correta? {Se venden pisos*/Se vende pisos/Se vendes pisos} |
 E: Se vende dos pisos en el centro. => Se venden dos pisos en el centro. | Dos pisos é plural. | Vendem-se dois apartamentos no centro.
 T: Fala-se espanhol aqui. => Aquí se habla español. | Habla concorda com español (singular).
 F: Escreva três placas de rua com se impessoal e três com se passivo.
+Q: 1:59.06 > 2:18.53 | Nas impessoais, o verbo vai sempre no… {singular*/plural/infinitivo} | Se obedece a los profesores.
+Q: 6:45.91 > 7:01.70 | Complete: Se … dos pisos en este edificio. {alquilan*/alquila/alquilar} | Passiva refleja: concorda com dos pisos.
+Q: 7:11.68 > 7:22.90 | Complete: Se … de esos temas en todas partes. {habla*/hablan/hablar} | Impessoal, sem objeto direto: singular.
 
 // Aula 87: Reglas de acentuación
 # 95
@@ -168,6 +201,9 @@ M: Qual palavra é esdrújula? {Teléfono*/Canción/Árbol} | Esdrújula tem o a
 E: La cancion es muy bonita. => La canción es muy bonita. | Aguda terminada em n leva til. | A canção é muito bonita.
 T: O telefone está aqui. => El teléfono está aquí. | Teléfono é esdrújula; aquí é aguda terminada em vogal.
 F: Escreva cinco palavras de cada tipo (aguda, llana, esdrújula) e coloque o til onde precisa.
+Q: 0:57.41 > 1:05.08 | Nas palavras agudas, o acento está na… {última sílaba*/penúltima sílaba/primera sílaba} | Café, balón, autobús.
+Q: 2:54.45 > 3:01.80 | As esdrújulas levam acento gráfico… {siempre*/nunca/a veces} | Números, música, médico.
+Q: 5:56.73 > 6:11.38 | Os monossílabos normalmente… {no llevan tilde*/llevan tilde siempre/llevan dos tildes} | Só para distinguir: el e él, tu e tú.
 
 // Aula 88: Top 10 verbos falsos amigos
 # 130
@@ -184,6 +220,9 @@ M: O que significa «tirar la basura»? {Jogar o lixo*/Tirar o lixo do saco/Reco
 E: ¿Puedes responder el teléfono? => ¿Puedes contestar al teléfono? / ¿Puedes coger el teléfono? | Atender o telefone é contestar al teléfono ou coger el teléfono. | Você pode atender o telefone?
 T: Ele não me incomoda. => No me molesta. / Él no me molesta. | Molestar = incomodar.
 F: Escreva quatro frases do seu trabalho com contestar, borrar, asistir e tirar.
+Q: 1:57.89 > 2:06.11 | Asistir em espanhol, no sentido mais comum, é… {ir a un evento*/ayudar/ver un accidente} | Asistir a un concierto = ir ao show.
+Q: 2:48.97 > 2:56.32 | O que significa borrar? {eliminar algo escrito*/pedir prestado/ensuciar} | Borrar = apagar. A borracha é la goma.
+Q: 8:42.30 > 8:48.45 | O que significa recordar? {pensar en algo pasado*/grabar un vídeo/cortar de nuevo} | Recordar = lembrar.
 
 // Aula 89: Top 10 adjetivos falsos amigos
 # 131
@@ -199,6 +238,9 @@ E: Me siento embarazado por el error. => Me siento avergonzado por el error. | E
 E: Es una persona exquisita, no habla con nadie. => Es una persona rara, no habla con nadie. | Esquisito (estranho) se diz raro. | É uma pessoa esquisita, não fala com ninguém.
 T: Até logo! => ¡Hasta pronto! / ¡Hasta luego! | Pronto = em breve; pronto em português é listo.
 F: Escreva uma frase com cada par: largo e ancho, exquisito e raro.
+Q: 1:26.28 > 1:40.08 | Uma mulher embarazada… {espera un hijo*/tiene vergüenza/está cansada} | Embarazada = grávida. Com vergonha é avergonzada.
+Q: 2:26.64 > 2:33.39 | Se você está constipado na Espanha, tem… {un catarro*/problemas de estómago/fiebre alta} | Constipado = resfriado.
+Q: 5:15.37 > 5:22.72 | Largo parece português, mas significa… {de mucha longitud*/de mucha anchura/de mucho tamaño} | Largo = comprido. O nosso largo é ancho.
 
 // Aula 90: Vocabulario de la geografía
 # 132
@@ -213,6 +255,9 @@ M: Como se chama o ponto mais alto da montanha? {La cima*/El pie/El valle} | La 
 E: La playa es rodeada de montañas. => La playa está rodeada de montañas. | Situação e lugar pedem estar: está rodeada. | A praia está rodeada de montanhas.
 T: O rio nasce na montanha. => El río nace en la montaña. | Nacer: nace.
 F: Descreva a geografia da sua região com cinco palavras da aula.
+Q: 2:36.51 > 2:45.66 | Várias ilhas próximas formam um… {archipiélago*/estrecho/golfo} | «Un conjunto de varias islas… forman un archipiélago».
+Q: 2:48.20 > 2:58.40 | Terra cercada de mar por todos os lados, menos um. Como se chama? {península*/isla/cabo} | «Rodeada de mar por todas partes excepto por una»: península.
+Q: 4:50.46 > 4:59.61 | Várias montanhas juntas e unidas formam uma… {cordillera*/colina/llanura} | «Se forma una cordillera».
 
 // Aula 91: Diferencias España vs América Latina
 # 96
@@ -227,6 +272,9 @@ M: Qual palavra é típica da Espanha? {Ordenador*/Computadora/Carro} | Na Espan
 E: Ustedes habláis muy rápido. => Vosotros habláis muy rápido. | Habláis é de vosotros; com ustedes o verbo fica em hablan. | Vocês falam muito rápido.
 T: Obrigado pela ajuda de vocês. => Gracias por vuestra ayuda. | Vuestra = de vocês (Espanha).
 F: Leia em voz alta uma frase com vosotros e a mesma com ustedes, trocando a conjugação.
+Q: 0:48.48 > 0:52.39 | Como os espanhóis chamam o carro? {coche*/carro/auto} | Na Espanha, coche. Em boa parte da América, carro.
+Q: 5:21.11 > 5:24.35 | Como se chama o celular na Espanha? {móvil*/celular/ordenador} | El móvil. O computador é el ordenador.
+Q: 7:55.23 > 7:59.75 | Para dizer «está bem», qual é a palavra mágica na Espanha? {vale*/dale/listo} | Vale: curta, e serve para tudo.
 
 // Aula 92: Expresiones de España (vale, tío, guay)
 # 97
@@ -241,6 +289,9 @@ M: O que significa «vale» ao responder? {Ok, combinado*/Barato/Valioso} | Vale
 E: Esa película es muy guaya. => Esa película es muy guay. | Guay é invariável. | Esse filme é muito legal.
 T: Vou pegar o ônibus. => Voy a coger el autobús. | Na Espanha, coger é pegar.
 F: Responda a cinco convites ou propostas em voz alta usando vale, guay ou me mola.
+Q: 3:00.83 > 3:04.32 | Na Espanha, «tío» também é… {un amigo*/un jefe/un policía} | «Un amigo es un tío, una amiga es una tía».
+Q: 5:26.78 > 5:28.74 | Para o Marcelo, da Bolívia, qual é o plural de tú? {ustedes*/vosotros/ellos} | Em toda a América se diz ustedes.
+Q: 11:26.19 > 11:28.15 | A palavra patata é a mistura de quais duas? {papa y batata*/papa y pasta/pan y batata} | Papa vem do quéchua; batata também é americana.
 
 // Aula 93: Diálogo real de España
 # 98
@@ -255,6 +306,9 @@ M: Como se diz «estou com vontade»? {Me apetece*/Yo apetezco/Apetezco} | Apete
 E: ¿Tú apetece un café? => ¿Te apetece un café? | Apetecer usa o pronome, não tú. | Você quer um café?
 T: Estou com vontade de um café. => Me apetece un café. | Me apetece + substantivo.
 F: Escreva um diálogo de seis falas entre dois amigos que combinam de se encontrar na Espanha.
+Q: 0:27.17 > 0:30.11 | O que aconteceu com o Javi? {Se ha manchado la camiseta*/Ha perdido las llaves/Se ha caído} | Manchar = sujar, manchar. Foi o bocadillo de calamares.
+Q: 0:58.59 > 1:00.91 | Dá para pagar com o celular? {No, no tiene batería*/Sí, sin problema/No, lo ha perdido} | «Sin batería. Se ha muerto».
+Q: 1:09.95 > 1:12.23 | Qual é a solução da Lucía? {Una sudadera limpia*/Una camiseta nueva/Dinero para el taxi} | La sudadera = moletom.
 
 // Aula 94: ¿Por qué pronuncio así la B y la V?
 # 99
@@ -269,6 +323,9 @@ M: Como se pronuncia a letra V em espanhol? {Igual à B*/Como o v do português/
 E: Estube en Barcelona el verano pasado. => Estuve en Barcelona el verano pasado. | Estuve usa v. | Estive em Barcelona no verão passado.
 T: Moro em um bairro bonito. => Vivo en un barrio bonito. | Vivo e barrio com v e b.
 F: Escreva dez palavras com b ou v e verifique cada uma em um dicionário.
+Q: 0:15.95 > 0:19.00 | Em espanhol, como se pronunciam B e V? {igual*/de forma diferente/como en portugués} | Ela corrige: realmente no, «se pronuncian igual».
+Q: 2:49.71 > 2:54.95 | Por que os romanos achavam os hispanos felizes? {Para ellos beber era vivir*/Tenían buen clima/Cantaban mucho} | Vivere e bibere soavam igual: «beber es vivir».
+Q: 8:27.93 > 8:37.67 | Quando se fecha a boca para dizer B ou V? {Al principio de palabra*/Entre vocales/Siempre} | No começo ou depois de consoante. Entre vogais, o som é mais suave.
 
 // Aula 95: El Camino de Santiago
 # 100
@@ -283,3 +340,6 @@ M: O que significa «¡Buen Camino!»? {Bom caminho!*/Boa viagem de volta!/Bom d
 E: Muchos peregrino caminan hacia Santiago. => Muchos peregrinos caminan hacia Santiago. | Muchos pede plural: peregrinos. | Muitos peregrinos caminham em direção a Santiago.
 T: Cada etapa tem vinte quilômetros. => Cada etapa tiene veinte kilómetros. | Cada + singular.
 F: Escreva um pequeno plano de três etapas do Camino, com cidade e distância.
+Q: 3:42.81 > 3:51.02 | Como a maioria faz o Caminho de Santiago? {a pie*/en bicicleta/a caballo} | «La mayoría va a pie».
+Q: 4:05.36 > 4:06.68 | De que cor são as setas que marcam o caminho? {amarillas*/rojas/blancas} | Las flechas amarillas = as setas amarelas.
+Q: 4:41.49 > 4:47.18 | Onde dorme a maioria dos peregrinos? {en albergues*/en hoteles/en iglesias} | Baratos ou até gratuitos.

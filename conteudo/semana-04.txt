@@ -14,6 +14,9 @@ M: Onde se compra carne? {En la carnicería*/En la panadería/En la pescadería}
 E: Compro el pan en la carnicería. => Compro el pan en la panadería. | Pan se compra na padaria. | Compro o pão na padaria.
 T: A farmácia fecha às nove. => La farmacia cierra a las nueve. | Cerrar muda e→ie: cierra.
 F: Escreva uma lista de compras com cinco itens e diga em que loja comprar cada um.
+Q: 1:40.19 > 1:47.54 | Como se chama a loja de sapatos? {la zapatería*/la zapatera/la ropería} | Zapato → zapatería.
+Q: 4:17.31 > 4:25.26 | O que vende una droguería na Espanha? {Productos de limpieza e higiene*/Medicamentos/Golosinas} | Remédio se compra na farmacia.
+Q: 7:00.17 > 7:05.72 | Onde se compra tabaco na Espanha? {en el estanco*/en el quiosco/en la óptica} | El estanco também vende selos.
 
 // Aula 62: En el supermercado
 # 74
@@ -28,6 +31,9 @@ M: Como se diz «em dinheiro» ao pagar? {En efectivo*/En dinero/En cash} | En e
 E: Pago en tarjeta. => Pago con tarjeta. | O cartão se paga com: con tarjeta. | Pago com cartão.
 T: Preciso de uma sacola. => Necesito una bolsa. | Bolsa = sacola, saco.
 F: Escreva em espanhol o que você diria ao caixa de um supermercado: cumprimento, pagamento e despedida.
+Q: 1:01.24 > 1:09.71 | Ao chegar ao supermercado, o que é bom pegar? {una cesta o un carro*/una caja/una mesa} | La cesta = cestinha. El carro = carrinho.
+Q: 3:24.11 > 3:28.35 | Como se compram os ovos? {por docenas*/por barras/por tabletas} | Una docena de huevos.
+Q: 5:53.99 > 6:03.14 | Pagar com notas e moedas é pagar… {con efectivo*/con tarjeta/con cheque} | «Con efectivo, es decir, con billetes y monedas».
 
 // Aula 63: Comer en un restaurante
 # 75
@@ -42,6 +48,9 @@ M: O que é «el menú del día» na Espanha? {Prato do dia com preço fixo*/O m
 E: De postre tomo una sopa. => De primero tomo una sopa. | A sopa é um primero (entrada). O postre é a sobremesa, no fim. | De entrada tomo uma sopa.
 T: A conta, por favor. => La cuenta, por favor. | La cuenta = a conta.
 F: Faça um pedido imaginário em um restaurante na Espanha: mesa, primero, segundo, postre e conta.
+Q: 1:51.59 > 2:00.27 | Comer ali mesmo é para tomar aquí. E para viagem? {para llevar*/para viajar/para salir} | Comida para llevar = para viagem.
+Q: 5:29.75 > 5:47.34 | De segunda a sexta, no almoço, os restaurantes têm… {menú del día*/buffet libre/tapas gratis} | Primeiro prato, segundo prato e sobremesa.
+Q: 8:26.66 > 8:38.59 | A gorjeta na Espanha… {no es obligatoria*/es obligatoria/está prohibida} | «La propina no es obligatoria».
 
 // Aula 64: Los medios de transporte
 # 76
@@ -56,6 +65,9 @@ M: Qual é a preposição usada com transporte? {En*/De/Por} | Voy en metro, voy
 E: Voy de metro al trabajo. => Voy en metro al trabajo. | O meio de transporte usa en. | Vou de metrô ao trabalho.
 T: O ônibus para na praça. => El autobús para en la plaza. | Parar = parar; para (verbo) soa igual a para (preposição).
 F: Diga em voz alta como você chega a cinco lugares diferentes, usando ir en + transporte.
+Q: 1:19.69 > 1:22.52 | O bonde também anda em trilhos. Como se chama? {el tranvía*/el camión/la moto} | El tranvía = bonde, VLT.
+Q: 2:29.89 > 2:36.00 | Diz-se en coche, en tren. Quais são as duas exceções? {a pie y a caballo*/en pie y en caballo/de pie y de caballo} | Ir a pie, ir a caballo.
+Q: 3:14.15 > 3:26.36 | O ônibus para no caminho em… {paradas*/puertos/puntos} | La parada de autobús = ponto de ônibus.
 
 // Aula 65: Viajar en avión
 # 77
@@ -70,6 +82,9 @@ M: O que significa «aterrizar»? {Pousar*/Decolar/Embarcar} | Aterrizar = pousa
 E: El avión despega a las diez de la noche en Madrid. => El avión aterriza a las diez de la noche en Madrid. | Aterrizar é pousar, despegar é decolar. A frase original mudava o sentido. | O avião pousa às dez da noite em Madri.
 T: O voo está com atraso. => El vuelo lleva retraso. / El vuelo va con retraso. | Llevar retraso = estar atrasado.
 F: Escreva em espanhol o que você diria no balcão do aeroporto: voo, bagagem, atraso e portão.
+Q: 1:20.07 > 1:30.04 | Se o voo não é direto, você precisa… {hacer escala*/facturar/aterrizar} | «Coger dos aviones diferentes con una parada».
+Q: 2:29.21 > 2:39.83 | O que é facturar el equipaje? {Dejarlo en el mostrador*/Comprarlo/Llevarlo contigo} | Facturar = despachar a mala.
+Q: 6:03.59 > 6:10.94 | Com permissão da torre, o avião pode… {despegar*/retrasarse/descender} | Despegar = decolar. Aterrizar = pousar.
 
 // Aula 66: En un hotel
 # 78
@@ -84,6 +99,9 @@ M: Como se diz «fazer o check-out»? {Dejar la habitación*/Salir el hotel/Rese
 E: El desayuno está incluso. => El desayuno está incluido. | Em espanhol se usa incluido. | O café da manhã está incluso.
 T: O cartão do quarto não funciona. => La tarjeta de la habitación no funciona. | Tarjeta = cartão. Habitación = quarto.
 F: Simule em voz alta uma reserva de hotel na Espanha: tipo de quarto, noites e pedido de café da manhã.
+Q: 2:20.53 > 2:26.68 | O que inclui a media pensión? {Desayuno y cena*/Solo desayuno/Las tres comidas} | Com as três refeições é pensión completa.
+Q: 4:11.17 > 4:18.38 | Quem leva sua bagagem ao quarto se chama… {botones*/camarero/recepcionista} | El botones: igual no singular e no plural.
+Q: 6:37.43 > 6:43.96 | Para ficar tranquilo, que aviso você pendura na porta? {No molestar*/Cerrado/No fumar} | Molestar = incomodar.
 
 // Aula 67: Centros sanitarios y medicamentos
 # 79
@@ -98,6 +116,9 @@ M: Como se diz «dói-me os pés»? {Me duelen los pies*/Me duele los pies/Me do
 E: Me duele los pies. => Me duelen los pies. | O verbo concorda com o que dói: pies é plural. | Me doem os pés.
 T: Estou com febre. => Tengo fiebre. | Sintomas usam tener.
 F: Imagine uma consulta médica: diga em voz alta três sintomas que você tem e o que o médico vai receitar.
+Q: 0:48.84 > 0:57.99 | Quem precisa de atendimento mais rápido vai a… {Urgencias*/la farmacia/un centro de salud} | Urgencias = pronto-socorro.
+Q: 3:50.44 > 3:57.71 | De noite ou no domingo, você procura uma farmácia… {de guardia*/de noche/de fiesta} | Farmacia de guardia = de plantão.
+Q: 4:28.56 > 4:35.91 | Como se chama o curativo adesivo? {la tirita*/la gasa/la pastilla} | La tirita = band-aid.
 
 // Aula 68: Tiempo libre y ocio I
 # 80
@@ -112,6 +133,9 @@ M: O que significa «quedamos mañana» na Espanha? {Nos encontramos amanhã*/Fi
 E: Me gusta cocino. => Me gusta cocinar. | Depois de me gusta vem o infinitivo: cocinar. | Eu gosto de cozinhar.
 T: Eu gosto de ouvir música. => Me gusta escuchar música. | Gustar + infinitivo.
 F: Diga em voz alta cinco coisas que você gosta de fazer no tempo livre e uma coisa que nunca faz.
+Q: 1:17.63 > 1:24.38 | Como se diz jornal? {el periódico*/la revista/el diccionario} | El periódico. Jornal, em espanhol, é o pagamento do dia.
+Q: 3:14.14 > 3:17.86 | Como se diz xadrez? {el ajedrez*/el puzle/la carta} | Jugar al ajedrez.
+Q: 4:50.52 > 4:55.47 | Com instrumento musical, qual verbo? {tocar*/jugar/hacer} | Tocar un instrumento, como em português.
 
 // Aula 69: Tiempo libre y ocio II
 # 81
@@ -126,6 +150,9 @@ M: Como se diz «fazer yoga»? {Hacer yoga*/Jugar yoga/Correr yoga} | Hacer + at
 E: Juego fútbol los domingos. => Juego al fútbol los domingos. | Jugar leva a: jugar al fútbol. | Jogo futebol aos domingos.
 T: Eu corro de manhã. => Corro por la mañana. | Correr é regular.
 F: Escreva três frases sobre os esportes que você faz e com que frequência.
+Q: 0:44.04 > 0:48.99 | Sair para fazer compras, por lazer, é… {ir de compras*/hacer la compra/ir a compras} | Hacer la compra é o mercado da semana.
+Q: 1:20.38 > 1:25.93 | Encontrar-se com os amigos é… {quedar con tus amigos*/quedar a tus amigos/ficar con tus amigos} | Quedar con alguien = marcar de se encontrar.
+Q: 4:51.33 > 4:55.68 | Fazer trilha na montanha é… {hacer senderismo*/ir de acampada/hacer un puzle} | El sendero = a trilha.
 
 // Aula 70: Pretérito perfecto compuesto (clave España)
 # 82
@@ -141,6 +168,9 @@ M: Qual é o particípio de «hacer»? {Hecho*/Hacido/Hecido} | Hacer: hecho. Ve
 E: Hoy he comí mucho. => Hoy he comido mucho. | Depois de he vem o particípio comido, não comí. | Hoje comi muito.
 T: Eu já vi esse filme. => Ya he visto esta película. | Ya + he visto.
 F: Escreva cinco frases sobre o que você já fez hoje, usando he, has, ha, hemos ou han.
+Q: 7:19.75 > 7:28.90 | Escribir → escrito. E o particípio de hacer? {hecho*/hacido/hacho} | Irregular: he hecho.
+Q: 10:50.82 > 10:59.97 | Complete: Mi jefe no está, … (salir) a tomar un café. {ha salido*/he salido/ha salir} | Él: ha + salido.
+Q: 11:11.05 > 11:14.20 | Complete: ¿Dónde … (poner) tú mi bolso? {has puesto*/has ponido/ha puesto} | Tú: has. Poner → puesto.
 
 // Aula 71: Pretérito perfecto vs indefinido
 # 83
@@ -155,6 +185,9 @@ M: Qual marcador pede o indefinido? {Ayer*/Hoy/Esta semana} | Ayer indica um pas
 E: Ayer he visitado a mi abuela. => Ayer visité a mi abuela. | Com ayer se usa o indefinido, não o perfecto. | Ontem visitei minha avó.
 T: Hoje eu comi pasta. => Hoy he comido pasta. | Hoy ainda está dentro do dia: perfecto.
 F: Escreva três frases com hoje e três com ontem, cada uma com o tempo certo.
+Q: 1:26.41 > 1:29.84 | Hoje ainda não acabou. Como ela diz «comi um hambúrguer»? {Hoy he comido*/Hoy comí/Hoy comía} | Período não terminado: pretérito perfecto.
+Q: 2:26.29 > 2:30.04 | Ontem já acabou: Ayer … un plato de pasta. {comí*/he comido/como} | Período terminado: pretérito indefinido.
+Q: 4:05.79 > 4:40.47 | Complete: Anoche me … tarde. {acosté*/he acostado/acuesto} | Anoche é tempo terminado; esta mañana ainda não.
 
 // Aula 72: Pretérito indefinido vs imperfecto
 # 84
@@ -170,6 +203,9 @@ M: Qual tempo descreve hábitos do passado? {Imperfecto*/Indefinido/Perfecto} | 
 E: Ayer comía con mi familia. => Ayer comí con mi familia. | Ayer marca um fato concluído: indefinido. | Ontem comi com a minha família.
 T: Quando eu era criança, eu vivia em Madri. => Cuando era niño, vivía en Madrid. / Cuando era niña, vivía en Madrid. | Imperfecto: era e vivía.
 F: Conte em voz alta uma lembrança de infância (imperfecto) e um dia especial (indefinido).
+Q: 1:17.11 > 1:21.56 | Hábito no passado: De niño, … todos los días. {leía*/leí/he leído} | Repetição no passado: imperfecto.
+Q: 3:26.11 > 3:43.56 | Complete: Mis padres se … en 1975. {casaron*/casaban/casan} | Aconteceu uma vez: indefinido.
+Q: 4:28.19 > 4:53.64 | Complete: Cuando … pequeño, … en bici. {era, iba*/fui, fui/era, fui} | Circunstância e hábito: os dois no imperfecto.
 
 // Aula 73: Escucha natural: Nunca estoy contento
 # 85
@@ -184,6 +220,9 @@ M: O que indica «de repente»? {Um fato inesperado*/Um hábito/Uma descrição}
 E: Mientras caminó, vio a un amigo. => Mientras caminaba, vio a un amigo. | Mientras acompanha o imperfecto: caminaba. | Enquanto caminhava, viu um amigo.
 T: Ele sempre estava cansado. => Siempre estaba cansado. | Imperfecto de estar: estaba.
 F: Ouça um áudio curto em espanhol e anote só as palavras de tempo que você entender (siempre, un día, de repente).
+Q: 1:57.84 > 2:08.26 | Na Itália faz sol. Ele está contente agora? {No, echa de menos Londres*/Sí, está feliz/No, hace frío} | «Ahora echo de menos Londres»: tem saudade de lá.
+Q: 4:12.90 > 4:22.05 | Ele prova o café italiano. O que prefere agora? {El té*/El vino/El agua} | «¿Qué quieres que te diga? Ahora prefiero el té».
+Q: 5:07.72 > 5:15.47 | «¡Ay, ay, ay!» O que está incomodando ele? {Los mosquitos*/La arena/El ruido} | «Esto está lleno de mosquitos».
 
 // Aula 74: Pronombres objeto directo
 # 86
@@ -198,6 +237,9 @@ M: Como se responde «¿Ves la receta?» com pronome? {Sí, la veo*/Sí, lo veo/
 E: ¿Compras las pastillas? Sí, lo compro. => ¿Compras las pastillas? Sí, las compro. | Pastillas é feminino plural: las. | Você compra os comprimidos? Sim, eu os compro.
 T: Eu o vejo amanhã. => Lo veo mañana. | Lo = o.
 F: Responda em voz alta cinco perguntas do tipo «¿Ves la mesa?» usando lo, la, los ou las.
+Q: 3:49.39 > 4:07.15 | Leo un libro. Sem repetir o livro: {Lo leo*/La leo/Le leo} | Masculino singular: lo.
+Q: 4:46.21 > 5:02.49 | Quando o objeto vem antes: A su novia … quiere mucho. {la*/le/lo} | O pronome é obrigatório: a su novia la quiere.
+Q: 7:03.72 > 7:06.87 | Compra manzanas. E com pronome? {Cómpralas*/Las compra/Cómpralos} | No imperativo afirmativo, o pronome vai colado no fim.
 
 // Aula 75: Pronombres objeto indirecto
 # 87
@@ -212,3 +254,6 @@ M: Qual pronome indica «a eles»? {Les*/Le/Los} | Les = a eles, a elas.
 E: Le doy las toallas a los clientes. => Les doy las toallas a los clientes. | Clientes é plural: les. | Dou as toalhas aos clientes.
 T: Eu dou a água a ele. => Le doy el agua. | Le = a ele.
 F: Escreva cinco frases com le ou les e diga a quem cada coisa é dada.
+Q: 5:00.45 > 5:07.80 | Habla a su jefa. Com pronome: {Le habla*/La habla/Lo habla} | A quem? É objeto indireto: le.
+Q: 5:53.00 > 6:00.35 | Llamo a mis sobrinas. Aqui é objeto direto: {Las llamo*/Les llamo/Los llamo} | Feminino plural direto: las.
+Q: 8:32.22 > 8:42.98 | «¿Puedes enviar el paquete a Juan?» Com pronome: {¿Puedes enviarle el paquete?*/¿Puedes enviarlo el paquete?/¿Puedes le enviar el paquete?} | Pode ir antes (¿Le puedes enviar?) ou colado no fim.

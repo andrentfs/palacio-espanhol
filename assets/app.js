@@ -1414,7 +1414,7 @@ function stepWatch(l, s) {
           ${pt ? `<button class="icon flagbtn" data-act="expt" data-i="${i}" aria-pressed="false" aria-label="Ver em português" title="Ver em português">${FLAG_BR}</button>` : ''}</div>`; }).join('')}
     </div>`;
 }
-/* ---------- paradas no vídeo (piloto: aulas 1 a 9) ---------- */
+/* ---------- paradas no vídeo (todas as aulas com legenda) ---------- */
 const mmss = t => `${Math.floor(t / 60)}:${String(Math.floor(t % 60)).padStart(2, '0')}`;
 function paradasHTML(l, s) {
   const P = l.paradas || []; if (!P.length) return '';

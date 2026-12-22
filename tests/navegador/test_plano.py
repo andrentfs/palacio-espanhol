@@ -224,3 +224,33 @@ def test_nao_entendi_traduz_so_a_frase(pagina):
     assert p.evaluate('videoTeste.st') == 1 and p.evaluate('videoTeste.t') <= frase[1]
     p.evaluate('t => { videoTeste.t = t; }', frase[2] + 3)
     p.wait_for_selector('#vpt', state='hidden')
+
+
+def test_perguntas_durante_o_video(pagina):
+    """Toda aula com legenda pausa e pergunta; a legenda parada não mostra a fala que responde."""
+    pg = pagina(init=PLAYER_TOCANDO)
+    p = pg.abrir('aula-1')
+    aulas = p.evaluate("async () => (await (await fetch('data/curso.json')).json()).aulas")
+    assert [a['num'] for a in aulas if not a.get('paradas')] == [a['num'] for a in aulas if not a['video'].get('legenda')]
+    for num in (11, 48, 92, 121, 148):
+        a = next(x for x in aulas if x['num'] == num)
+        p = pg.abrir(f'aula-{a["id"]}')
+        p.wait_for_function('window.videoTeste')
+        leg = p.evaluate("id => fetch(`data/legendas/${id}.json`).then(r => r.json())", a['video']['id'])
+        for largura, q in zip((1280, 390, 390), a['paradas']):
+            p.set_viewport_size({'width': largura, 'height': 900})
+            p.evaluate('t => { videoTeste.t = t; videoTeste.st = 1; }', q['t'] + 0.05)
+            p.wait_for_function('() => videoTeste.st === 2 && !document.querySelector("#parada").hidden')
+            assert p.inner_text('#parada h3') == q['frase']
+            assert p.locator('#parada [data-act=pz-opt]').count() == 3
+            p.wait_for_timeout(300)
+            resposta = next(x for x in leg if x[1] >= q['t'] - 0.02)
+            assert p.inner_text('#vcap') != resposta[3]
+            assert p.evaluate('document.documentElement.scrollWidth <= innerWidth')
+            if num == 48: p.screenshot(path=f'/tmp/pausa-{num}-{largura}.png')
+            p.click(f'#parada [data-act=pz-opt] >> text="{q["resposta"]}"')
+            p.click('[data-act=pz-go]')
+            p.evaluate('t => { videoTeste.t = t; videoTeste.st = 1; }', q['fim'] + 0.05)
+            p.wait_for_selector('#parada .fb.ok')
+            assert q['explica'] in p.inner_text('#parada')
+            if num == 48: p.screenshot(path=f'/tmp/resposta-{num}-{largura}.png')
