@@ -1405,7 +1405,7 @@ function stepWatch(l, s) {
         ${controleVelocidade(traducaoHTML(l))}
         ${(l.paradas || []).length ? '<div class="parada" id="parada" hidden></div>' : ''}
       </div>`;
-  return `${avisoSemTraducao(l)}${vbox}
+  return `${vbox}
     ${paradasHTML(l, s)}
     <div class="watch">${inArtifact ? '' : `<div class="meter" aria-label="Quanto do vídeo foi assistido"><i id="pct" style="width:${s.pct}%"></i></div><span class="small" id="pcttxt">${s.pct}% assistido</span>`}
       <button class="btn" data-act="viu" ${s.viu ? 'disabled' : ''}>${s.viu ? 'Vídeo assistido ✓' : 'Já assisti: liberar exercícios'}</button></div>
@@ -2000,26 +2000,43 @@ function fimRevisaoHTML() {
 
 /* ---------- player do YouTube ---------- */
 /* legenda própria (aulas com legenda em data/legendas) e capa que esconde a interface do YouTube */
-// O treino é de ouvido: a legenda em espanhol fica sempre na tela. Nas primeiras aulas a tradução pode ficar junto;
-// depois ela é só ajuda pontual, uma frase por vez, no "Não entendi" (ADR 0034).
-const ULTIMA_COM_TRADUCAO = 20;
+// O treino é de ouvido: a legenda em espanhol fica sempre na tela. A tradução pode ficar junto em qualquer aula, mas
+// só vem ligada nas primeiras; depois começa desligada em cada aula e o aluno liga se quiser (ADR 0034).
+const ULTIMA_COM_APOIO = 20;
 const TRAD_KEY = 'palacio-es-traducao', AVISO_KEY = 'palacio-es-aviso-sem-traducao';
 const lerPref = k => { try { return localStorage.getItem(k); } catch (e) { return null; } };
 const gravarPref = (k, v) => { try { localStorage.setItem(k, v); } catch (e) { /* sem armazenamento */ } };
-const podeTraduzirJunto = l => !!l.video.traducao && l.num <= ULTIMA_COM_TRADUCAO;
-let tradJunto = lerPref(TRAD_KEY) !== '0';   // começa ligada: quem está nas primeiras aulas ainda não conhece as palavras
-const ptJunto = l => podeTraduzirJunto(l) && tradJunto;
+const comApoio = l => l.num <= ULTIMA_COM_APOIO;
+let tradInicio = lerPref(TRAD_KEY) !== '0';   // aulas 1 a 20: começa ligada, quem está ali ainda não conhece as palavras
+const tradNaAula = new Set();                 // da 21 em diante: vale só para a aula em que o aluno ligou
+const ptJunto = l => !!l.video.traducao && (comApoio(l) ? tradInicio : tradNaAula.has(l.id));
 function traducaoHTML(l) {
-  if (!podeTraduzirJunto(l)) return '';
-  return `<label class="vtrad"><input type="checkbox" id="vtrad" data-act="trad" ${tradJunto ? 'checked' : ''}><span>Tradução em português <span class="vtrad-ate">até a aula ${ULTIMA_COM_TRADUCAO}</span></span></label>`;
+  if (!l.video.traducao) return '';
+  return `<label class="vtrad"><input type="checkbox" id="vtrad" data-act="trad" ${ptJunto(l) ? 'checked' : ''}><span>Tradução em português</span></label>`;
 }
+function mudarTraducao(l, liga) {
+  if (comApoio(l)) { tradInicio = liga; gravarPref(TRAD_KEY, liga ? '1' : '0'); }
+  else if (liga) tradNaAula.add(l.id); else tradNaAula.delete(l.id);
+  pintarTraducao(l, capAtual ? capAtual[4] || '' : '');
+}
+/* Recado no primeiro play depois da aula 20: aparece uma vez, por cima do player, e o vídeo começa com a escolha do aluno. */
 let avisoVisto = lerPref(AVISO_KEY) === '1';
-function avisoSemTraducao(l) {
-  if (l.num <= ULTIMA_COM_TRADUCAO || !l.video.traducao || avisoVisto) return '';
-  return `<div class="panel semtrad" id="semtrad"><h3>A partir daqui, só em espanhol</h3>
-    <p>Nas primeiras ${ULTIMA_COM_TRADUCAO} aulas a tradução ficava na tela. Agora você já deve conseguir assistir sem ela, e é de propósito: sem o português para ler, seu ouvido precisa trabalhar, e é assim que você aprende.</p>
-    <p>Não precisa entender tudo. Se travar em uma frase, toque em <b>Não entendi</b> e ela aparece traduzida.</p>
-    <button class="btn small" data-act="semtrad-ok">Certo, vamos lá</button></div>`;
+function pedirSemTraducao(l) {
+  const w = $('#vwrap');
+  if (!w || avisoVisto || comApoio(l) || !l.video.traducao) return false;
+  for (const x of w.children) x.inert = true;
+  w.insertAdjacentHTML('beforeend', `<div class="semtrad" id="semtrad" role="dialog" aria-labelledby="semtrad-t" aria-describedby="semtrad-d"><h3 id="semtrad-t">Que tal tentar sem a tradução?</h3>
+    <p id="semtrad-d">Você já passou das primeiras ${ULTIMA_COM_APOIO} aulas. Vai ser difícil no começo, e é normal: é forçando o ouvido que você aprende. Se travar em uma frase, toque em <b>Não entendi</b>.</p>
+    <div class="row"><button class="btn honey" data-act="semtrad-ok">Assistir sem a tradução</button><button class="btn ghost" data-act="semtrad-com">Quero a tradução</button></div></div>`);
+  $('#semtrad .btn').focus({ preventScroll: true });
+  $('#semtrad').scrollIntoView({ block: 'nearest', behavior: reduceMotion() ? 'auto' : 'smooth' });
+  return true;
+}
+function responderSemTraducao(l, com) {
+  avisoVisto = true; gravarPref(AVISO_KEY, '1');
+  $('#semtrad')?.remove(); for (const x of $('#vwrap').children) x.inert = false;
+  const c = $('#vtrad'); if (c) c.checked = com;
+  mudarTraducao(l, com); playGuarded(); $('#vplaybtn')?.focus({ preventScroll: true });
 }
 /* O quadro embaixo do vídeo: a frase pedida no "Não entendi" ou, nas primeiras aulas, a tradução que acompanha a legenda. */
 function pintarTraducao(l, texto) {
@@ -2214,7 +2231,8 @@ document.addEventListener('click', async ev => {
   else if (act === 'pz-go' && player) playGuarded();
   else if (act === 'vplay' && player && typeof player.getPlayerState === 'function') {
     if (pz && pz.fase === 'aposta') { toast('Escolha uma resposta ou toque em Pular.'); const c = $('#parada'); if (c) c.scrollIntoView({ block: 'nearest' }); }
-    else if (player.getPlayerState() === 1) { guard = null; player.pauseVideo(); } else { if (pz && pz.fase === 'resultado') pzClose(); playGuarded(); }
+    else if (player.getPlayerState() === 1) { guard = null; player.pauseVideo(); }
+    else if (!pedirSemTraducao(l)) { if (pz && pz.fase === 'resultado') pzClose(); playGuarded(); }
   }
   else if (act === 'extr') {
     const t = $('#extr'); if (t) { t.hidden = !t.hidden; b.setAttribute('aria-pressed', !t.hidden); b.classList.toggle('on', !t.hidden); if (!t.hidden && s && s.fila) ptVisto.add(s.fila[s.pos]); }
@@ -2224,8 +2242,8 @@ document.addEventListener('click', async ev => {
   }
   else if (act === 'pt') traduzirFrase(l);
   else if (act === 'pt-ouvir') repetirFrase();
-  else if (act === 'trad') { tradJunto = b.checked; gravarPref(TRAD_KEY, tradJunto ? '1' : '0'); pintarTraducao(l, capAtual ? capAtual[4] || '' : ''); }
-  else if (act === 'semtrad-ok') { avisoVisto = true; gravarPref(AVISO_KEY, '1'); $('#semtrad')?.remove(); $('#vplaybtn')?.focus(); }
+  else if (act === 'trad') mudarTraducao(l, b.checked);
+  else if (act === 'semtrad-ok' || act === 'semtrad-com') responderSemTraducao(l, act === 'semtrad-com');
   else if (act === 'vfull') { const w = $('#vwrap'); if (document.fullscreenElement) document.exitFullscreen(); else if (w && w.requestFullscreen) w.requestFullscreen().catch(() => {}); }
   else if (act === 'pz-skip' && pz) { const id = l.paradas[pz.i].id; (s.apostasId ||= {})[id] = ''; s.reveladasId = (s.reveladasId || []).filter(x => x !== id); pzChips(l); save(); pz.fase = 'espera'; pz.escolha = '(pulou)'; playGuarded(); pzCard(); }
   else if (act === 'pz-rever' && pz && player) { const p = l.paradas[pz.i]; pzClose(); player.seekTo(Math.max(0, p.t - 3), true); playGuarded(); }

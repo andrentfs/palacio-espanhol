@@ -256,8 +256,8 @@ def test_perguntas_durante_o_video(pagina):
             if num == 48: p.screenshot(path=f'/tmp/resposta-{num}-{largura}.png')
 
 
-def test_traducao_junto_so_nas_primeiras_aulas(pagina):
-    """Até a aula 20 a tradução acompanha a legenda e a escolha fica guardada; depois, aviso e só espanhol."""
+def test_traducao_na_tela_ligada_no_comeco_e_opcional_depois(pagina):
+    """Até a aula 20 vem ligada e a escolha fica guardada; depois começa desligada em cada aula, com um recado no primeiro play."""
     pg = pagina(init=PLAYER_TOCANDO)
     p = pg.abrir('aula-1')
     aulas = p.evaluate("async () => (await (await fetch('data/curso.json')).json()).aulas")
@@ -281,13 +281,20 @@ def test_traducao_junto_so_nas_primeiras_aulas(pagina):
     tocar(19)
     assert not p.is_checked('#vtrad') and p.locator('#vpt').is_hidden()
     p.check('#vtrad')
-    tocar(21)
-    assert not p.locator('#vtrad').count() and p.locator('#vpt').is_hidden()
-    assert 'só em espanhol' in p.inner_text('#semtrad')
-    p.click('[data-act=semtrad-ok]')
+    f = tocar(21)
+    assert not p.is_checked('#vtrad') and p.locator('#vpt').is_hidden()
     assert not p.locator('#semtrad').count()
-    tocar(22)
-    assert not p.locator('#semtrad').count()
+    p.click('#vplaybtn')                               # pausa: não pergunta nada
+    p.click('#vplaybtn')                               # play: vem o recado, e o vídeo espera
+    assert 'sem a tradução' in p.inner_text('#semtrad') and p.evaluate('videoTeste.st') == 2
+    p.click('[data-act=semtrad-com]')                  # pode preferir com a tradução, só nesta aula
+    assert not p.locator('#semtrad').count() and p.evaluate('videoTeste.st') == 1
+    assert p.is_checked('#vtrad') and p.locator('#vpt').is_visible()
+    p.evaluate("location.hash = 'aula-22'")
+    p.wait_for_function("document.querySelector('.crumbs').textContent.includes('Aula 22 de')")
+    assert not p.is_checked('#vtrad') and p.locator('#vpt').is_hidden()
+    p.wait_for_timeout(100); p.click('#vplaybtn')      # o recado é uma vez só
+    assert not p.locator('#semtrad').count() and p.evaluate('videoTeste.st') == 1
 
 
 def test_topo_em_uma_linha_e_titulo_sem_empurrar_os_botoes(pagina):

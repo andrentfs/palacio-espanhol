@@ -339,12 +339,20 @@ input.wide,textarea.wide{width:100%;min-height:48px;padding:10px 12px;border-rad
 .vpt.junto{min-height:calc(2 * 1.45 * max(14px,var(--tamanho-legenda)) + 22px)}
 .vtrad{display:inline-flex;align-items:center;gap:8px;min-height:44px;cursor:pointer}
 .vtrad input{width:20px;height:20px;margin:0;accent-color:var(--teal);cursor:pointer}
-.vtrad-ate{color:var(--muted);font-weight:600;font-size:14px;white-space:nowrap}
 .vtaxa .vtrad{margin-inline-start:auto}
 #vtaxa-info:empty{flex:none}
 @media (max-width:600px){.vtaxa .vtrad{margin-inline-start:0}}
-.semtrad{margin-bottom:16px;background:var(--teal-bg);box-shadow:none}
-.semtrad .btn{margin-top:8px}
+.vwrap{position:relative}
+.semtrad{position:absolute;inset:0 0 auto;min-height:100%;z-index:6;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:clamp(16px,4vw,40px);
+  text-align:center;border-radius:var(--r);background:#171a22;color:#fff}
+.semtrad h3{font-size:clamp(20px,2.4vw,28px)}
+.semtrad p{max-width:46ch;margin:0;color:#d6dbe4;text-wrap:pretty}
+.semtrad p b{color:#fff}
+.semtrad .row{justify-content:center;margin-top:6px}
+.semtrad .btn.ghost{border-color:#5b6475;color:#fff}
+.semtrad{transition:opacity 200ms var(--ease-out)}
+@starting-style{.semtrad{opacity:0}}
+@media (hover:hover) and (pointer:fine){.semtrad .btn.ghost:hover{background:#262b36}}
 .flag{width:18px;height:13px;flex:none;border-radius:2px}
 .icon.cc.pt{white-space:nowrap;display:inline-flex;align-items:center;gap:5px;width:auto;padding:0 12px;border-radius:999px}
 @media (max-width:560px){.vctl{gap:8px}.vctl .btn{min-width:0}}

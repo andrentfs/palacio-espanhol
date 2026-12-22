@@ -36,7 +36,7 @@ substitui o anterior; o antigo fica, com o status "Substituído por NNNN".
 | [0028](0028-motor-local-correcao.md) | Motor local de correção de frases | Publicado |
 | [0032](0032-origem-do-palacio-do-espanhol.md) | Origem do Palácio do Espanhol a partir do Palácio do Inglês | Aceito |
 | [0033](0033-lista-de-148-aulas-e-id-permanente.md) | Lista de 148 aulas e id permanente da aula | Aceito |
-| [0034](0034-traducao-junto-nas-primeiras-aulas.md) | Tradução na tela nas 20 primeiras aulas | Aceito |
+| [0034](0034-traducao-na-tela.md) | Tradução na tela: ligada no começo, opcional depois | Aceito |
 
 Os ADRs 0003, 0004, 0006 e 0007 foram revistos depois da primeira auditoria independente de F0/F1,
 e os ADRs 0003, 0004 e 0007 de novo depois da segunda (que também levou ao 0010);
