@@ -466,17 +466,20 @@ function speakBrowser(text) {
   if (!('speechSynthesis' in window)) { toast('Seu navegador não fala em voz alta. Tente o Chrome.'); return; }
   speechSynthesis.cancel();
   const u = new SpeechSynthesisUtterance(text); u.lang = 'es-ES'; u.rate = 0.9;
-  const v = speechSynthesis.getVoices().find(v => /es[-_]ES/i.test(v.lang)); if (v) u.voice = v;
+  const v = vozDe(); if (v) u.voice = v;
   speechSynthesis.speak(u);
 }
+const vozDe = genero => FALAR.escolherVoz(genero);   // a melhor voz em espanhol da Espanha que o aparelho tem
 const BrowserSR = window.SpeechRecognition || window.webkitSpeechRecognition;
+let fraseMic = null, recHip = [], memoriaAula = null;   // memoriaAula: aula em que os exemplos estão escondidos para dizer de cor
 const canRecord = () => !!cap.dictation || (!inArtifact && !!BrowserSR);
 function startRec(row) {
   recRow = row; recText = ''; paintRecButtons();
   const heard = $(`#heard-${row}`); if (heard) heard.textContent = 'Ouvindo… fale a frase em espanhol.';
   if (cap.dictation) { cap.dictation.start().catch(e => { recRow = null; paintRecButtons(); toast(e && e.code === 'not_granted' ? 'Microfone não autorizado.' : 'Não consegui ouvir agora.'); }); return; }
   browserRec = new BrowserSR(); browserRec.lang = 'es-ES'; browserRec.interimResults = true;
-  browserRec.onresult = e => { recText = Array.from(e.results).map(r => r[0].transcript).join(' '); const h = $(`#heard-${row}`); if (h) h.textContent = recText; };
+  browserRec.maxAlternatives = 5; recHip = [];
+  browserRec.onresult = e => { const rs = Array.from(e.results), k = Math.max(...rs.map(r => r.length || 1)); recHip = Array.from({ length: k }, (_, i) => rs.map(r => (r[i] || r[0]).transcript).join(' ')); recText = recHip[0]; const h = $(`#heard-${row}`); if (h) h.textContent = recText; };
   browserRec.onerror = () => toast('Não consegui ouvir. Confira o microfone.');
   browserRec.onend = finishRec;
   try { browserRec.start(); } catch (e) { finishRec(); }
@@ -488,11 +491,15 @@ function finishRec() {
   const [lid, idx] = row.split('-').map(Number); const l = BYID.get(lid); if (!l) return;
   const h = $(`#heard-${row}`);
   if (!recText.trim()) { if (h) h.textContent = 'Não captei nada. Tente de novo, mais perto do microfone.'; return; }
-  const r = compareWords(l.exemplos[idx], recText);
-  const s = S(lid); s.voz[idx] = Math.max(s.voz[idx] || 0, r.score); save();
-  if (h) h.innerHTML = `<span class="score" id="score-${row}">${r.score}%</span> Transcrição: “${esc(recText)}”<br>${r.html}`;
+  const r = P.fala.melhor(l.exemplos[idx], recHip.length ? recHip : [recText]);
+  const s = S(lid); s.voz[idx] = Math.max(s.voz[idx] || 0, r.score); P.fala.contar(ST, today());
+  if (memoriaAula === lid && r.score >= 80) P.fala.responder(ST, `E:${lid}:${idx}`, true, agoraIso());   // disse sem ler: entra nas frases de memória
+  save();
+  if (h) h.innerHTML = `<span class="score" id="score-${row}">${r.score}%</span> Transcrição: “${esc(r.ouvido || recText)}”<br>${r.palavras.map(x => x.r === 2 ? `<mark>${esc(x.w)}</mark>` : `<s>${esc(x.w)}</s>`).join(' ')}`;
+  const fim = $('[data-act=done]'); if (fim) fim.textContent = 'Concluir aula';
 }
 const ICON = {
+  painel: '<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M15 4v16"/></svg>',
   pause: '<svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>',
   play: '<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z" fill="currentColor"/></svg>',
   mic: '<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3" fill="currentColor"/><path d="M6 11a6 6 0 0 0 12 0M12 17v4" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>',
@@ -1036,7 +1043,7 @@ function renderMeta() {
   const seq = streak(), dias = seq === 1 ? 'dia' : 'dias';
   $('#meta').innerHTML = `<span class="geral" title="${esc(env.nome)}">Dia <b>${d}</b>/${DAYS}</span><span title="Aulas concluídas hoje">Hoje <b>${feitas}/${dayLessons(d).length}</b></span><span class="geral" title="Aulas concluídas no curso">Total <b>${doneCount()}/${DATA.total}</b></span><span class="seq" title="Sequência: ${seq} ${dias}">${FLAME}<span class="sr-only">Sequência: </span><b>${seq}</b><span class="sr-only"> ${dias}</span></span>`;
   const h = location.hash.replace('#', '') || (ST.plano ? 'plano' : 'palacio');
-  const secao = /^(dia|aula)-/.test(h) ? 'palacio' : h === 'revisar' ? 'revisao' : h;
+  const secao = /^(dia|aula)-/.test(h) ? 'palacio' : h === 'revisar' ? 'revisao' : /^falar/.test(h) ? 'falar' : h;
   document.querySelectorAll('[data-nav]').forEach(a => {
     const ativa = a.dataset.nav === secao;
     a.classList.toggle('on', ativa);
@@ -1093,6 +1100,7 @@ function renderPalace(dia) {
         <h3>${esc(l.titulo)}</h3>
         <span class="status">Aula ${l.num} · ${d ? 'concluída em ' + fmtDate(s.data) : s.viu ? 'em andamento' : 'pendente'}</span>
       </a>`; }).join('')}</div>
+    <div id="fale-hoje" class="fale-hoje"></div>
     <h2 style="margin-top:28px">Semana ${sem}</h2>
     <div class="days">${semDays.map(d => { const dl = dayLessons(d), f = dl.filter(l => done(l.id)).length; return `<a href="#dia-${d}" class="dchip${d === dia ? ' on' : ''}${f === dl.length ? ' full' : ''}"><b>Dia ${d}</b><span>${f}/${dl.length}</span></a>`; }).join('')}</div>
     <h2 style="margin-top:28px">Os 8 ambientes do palácio</h2>
@@ -1102,7 +1110,7 @@ function renderPalace(dia) {
         <p><b>1. Assistir:</b> o vídeo e a cena do palácio lado a lado.</p>
         <p><b>2. Praticar:</b> 10 exercícios, 6 da aula e 4 de revisão. O que você errar volta no fim da rodada.</p>
         <p><b>3. Sua frase:</b> verifique a estrutura no app ou peça uma análise aprofundada à IA.</p>
-        <p><b>4. Falar:</b> ouça os exemplos, repita no microfone e veja o que bateu.</p></div>
+        <p><b>4. Falar:</b> repita os exemplos no microfone e depois diga sem ler.</p></div>
       <div class="panel"><h3>Seus prompts</h3>
         ${atalhosPrompt('super',dia,'Super Prompt 3.0')}
         ${prox ? atalhosPrompt('mentor',prox.id,'Mentor de Áudio · ponto '+prox.ponto) : ''}
@@ -1148,6 +1156,11 @@ function getEx(ref) {
     const seed = hash(ref), outros = perm(dl.length, seed).slice(0, 2).map(i => dl[i].titulo).filter(t => t !== alvo.titulo);
     const opcoes = perm(outros.length + 1, seed + 7).map(i => [alvo.titulo, ...outros][i]);
     return { src: alvo, ex: { tipo: 'cena', frase: `No palácio, o que está ancorado no ponto ${alvo.ponto} (${alvo.movel}) do Dia ${alvo.dia}?`, opcoes, resposta: alvo.titulo, explica: alvo.cena } };
+  }
+  if (ref.startsWith(P.frases.PREFIXO)) {   // ADR 0031: a frase que o aluno escreveu e acertou, como lacuna
+    const alvo = BYID.get(P.frases.aulaDe(ref)); if (!alvo) return null;
+    const ex = P.frases.exercicio(alvo, ST.aulas[alvo.id]);
+    return ex ? { src: alvo, ex } : null;
   }
   // ID permanente (a003-x1); uma referência posicional antiga ("3:0") ainda resolve pelo mapa do curso
   const id = QBYID.has(ref) ? ref : (DATA.legado || {})[ref];
@@ -1295,15 +1308,33 @@ function renderLesson(id) {
     </div>
     ${stepsBar(l, s, step)}
   </div></section>
-  <section class="band"><div class="wrap lgrid">
+  <section class="band"><div class="wrap lgrid${painelOculto() ? ' foco' : ''}">
+    <div class="mostrar-linha">${mostrarPainelHTML()}</div>
     <div id="stepbox">${STEP_FNS()[step - 1](l, s)}</div>
-    <aside>${sceneHTML(l)}${askHTML(l)}</aside>
+    <aside id="painel">${sceneHTML(l)}${askHTML(l)}</aside>
   </div></section>`;
   if (step === 1 && !inArtifact) mountPlayer(l);
 }
+/* A coluna da direita (cena, regra, pronúncia e dúvida) pode ser escondida: o vídeo e os textos crescem.
+   Só troca uma classe, sem redesenhar: o vídeo continua tocando e o que foi digitado na dúvida fica. */
+const PAINEL_KEY = 'palacio-es-painel';
+let painelFechado = (() => { try { return localStorage.getItem(PAINEL_KEY) === '0'; } catch (e) { return false; } })();
+const painelOculto = () => painelFechado;
+const mostrarPainelHTML = () => `<button class="painel-btn" data-act="painel" aria-expanded="false" aria-controls="painel">${ICON.painel} Mostrar painel</button>`;
+function alternarPainel() {
+  painelFechado = !painelFechado;
+  try { localStorage.setItem(PAINEL_KEY, painelFechado ? '0' : '1'); } catch (e) { /* vale só nesta visita */ }
+  const g = $('.lgrid'); if (!g) return;
+  g.classList.toggle('foco', painelFechado);
+  const alvo = painelFechado ? [...g.querySelectorAll('[data-act=painel]')].find(x => x.offsetParent && !x.closest('aside')) : $('#painel [data-act=painel]');
+  if (alvo) alvo.focus({ preventScroll: true });
+  const v = $('#vwrap'); if (v) v.scrollIntoView({ block: 'start', behavior: reduceMotion() ? 'auto' : 'smooth' });
+  anunciar(painelFechado ? 'Painel escondido' : 'Painel visível');
+}
 function sceneHTML(l) {
   return `<div class="scene">
-    <div class="where">Ponto ${l.ponto} · ${esc(l.movel)}</div>
+    <div class="scene-topo"><div class="where">Ponto ${l.ponto} · ${esc(l.movel)}</div>
+      <button class="painel-btn" data-act="painel" aria-expanded="true" aria-controls="painel">${ICON.painel} Esconder</button></div>
     <p class="big">${esc(l.cena)}</p>
     <div class="chips">${l.ancoras.map(a => `<span class="chip">${esc(a)}</span>`).join('')}</div>
     <table class="rule"><tbody>${l.regra.map(r => `<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td></tr>`).join('')}</tbody></table>
@@ -1401,7 +1432,8 @@ function stepWatch(l, s) {
         <div class="vctl"><button class="btn small" data-act="vplay" id="vplaybtn">${ICON.play} Assistir</button>
           <span class="small vtime" id="vtime">0:00</span><div class="vbar" aria-hidden="true"><i id="vprog"></i></div>
           ${l.video.traducao ? `<button class="icon cc pt" data-act="pt" id="ptbtn" aria-expanded="false" aria-controls="vpt" title="Pausa o vídeo e traduz só esta frase">${FLAG_BR}Não entendi</button>` : ''}
-          <button class="icon" data-act="vfull" aria-label="Tela cheia" title="Tela cheia"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button></div>
+          <button class="icon" data-act="vfull" aria-label="Tela cheia" title="Tela cheia"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+          ${mostrarPainelHTML()}</div>
         ${controleVelocidade(traducaoHTML(l))}
         ${(l.paradas || []).length ? '<div class="parada" id="parada" hidden></div>' : ''}
       </div>`;
@@ -1507,7 +1539,7 @@ function stepSentence(l, s) {
     <p><label for="frase"><b>${esc(l.tarefa)}</b></label></p>
     <textarea id="frase" aria-describedby="frase-aviso" placeholder="Escribe tu frase en español…">${esc(s.frase)}</textarea>
     <div id="frase-aviso" role="status"></div>
-    <div class="row"><button class="btn honey" data-act="eval-local" ${v?'hidden':''}>Verificar resposta</button></div>
+    <div class="row"><button class="btn honey" data-act="eval-local" ${v?'hidden':''}>Verificar resposta</button>${canRecord() ? `<button class="btn ghost" data-act="frase-falar">${ICON.mic} Dizer em vez de escrever</button>` : ''}</div>
     <div id="evalout" tabindex="-1" role="status">${avaliacao || retornoLocal(l,s)}</div>
     <div id="frase-proximo">
       ${['correta','pouco_natural'].includes(v) && s.correcoes?.at(-1)?.assistida ? '<p>Acerto com ajuda. Tente outra frase sem consultar o modelo.</p>':''}
@@ -1540,7 +1572,7 @@ function retornoLocal(l,s) {
   const titulo = { correta:'Estrutura correta', incorreta:'Revise sua frase', inconclusiva:'Verificação parcial' };
   return `<div class="ai"><b>${titulo[r.resultado]} · verificação local</b>
     ${r.avisos.map(a=>`<p>${esc(a)}</p>`).join('')}
-    ${r.resultado==='inconclusiva'?'<button class="btn ghost" data-act="eval-skip">Continuar sem avaliação</button>':''}
+    ${r.resultado!=='correta'?'<button class="btn ghost" data-act="eval-skip">Continuar sem avaliação</button>':''}
     ${r.modelo?`<button class="btn ghost" data-act="eval-example">Ver exemplo de resposta</button><p hidden lang="es" id="frase-modelo">${esc(r.modelo)}</p>`:''}
 
   </div>`;
@@ -1588,21 +1620,35 @@ function editarFrase(l, valor) {
 }
 
 function stepSpeak(l, s) {
-  const rec = canRecord();
+  const rec = canRecord(), mem = memoriaAula === l.id && rec, falou = Object.values(s.voz || {}).some(x => x > 0);
   return `<div class="panel"><h2>Fale em voz alta</h2>
-    <p class="muted">Ouça, repita no microfone e veja quais palavras bateram.${rec ? '' : ' (Reconhecimento de voz indisponível aqui: use o Chrome para gravar.)'}</p>
-    <div>${l.exemplos.map((e, i) => { const row = `${l.id}-${i}`, best = s.voz[i]; return `<div class="say">
-      <div class="phrase">${esc(e)}</div>
+    <p class="muted">${mem ? 'Leia em português e diga em espanhol, sem olhar. A frase aparece depois que você fala.' : `Ouça, repita no microfone e veja quais palavras bateram.${rec ? '' : ' (Reconhecimento de voz indisponível aqui: use o Chrome para gravar.)'}`}</p>
+    <div>${l.exemplos.map((e, i) => { const row = `${l.id}-${i}`, best = s.voz[i], pt = (l.exemplos_pt || [])[i]; return `<div class="say">
+      <div class="phrase">${mem && pt ? esc(pt) : esc(e)}</div>
       <button class="icon" data-act="say" data-text="${esc(e)}" aria-label="Ouvir">${ICON.play}</button>
       ${rec ? `<button class="icon" data-act="rec" data-row="${row}" aria-label="Gravar minha voz">${ICON.mic}</button>` : '<span></span>'}
-      <div class="heard" id="heard-${row}">${best ? `Melhor resultado: <span class="score" id="score-${row}">${best}%</span>` : `<span class="score" id="score-${row}"></span>`}</div>
+      <div class="heard" id="heard-${row}">${best && !mem ? `Melhor resultado: <span class="score" id="score-${row}">${best}%</span>` : `<span class="score" id="score-${row}"></span>`}</div>
     </div>`; }).join('')}</div>
+    <div class="row">${rec ? `<button class="btn ghost" data-act="fala-memoria" aria-pressed="${mem}">${mem ? 'Mostrar o espanhol' : 'Agora sem ler: dizer de memória'}</button>` : ''}<a class="btn ghost" href="#falar-sombra-${l.num}">Repetir com o professor</a></div>
     <div class="row mentor-actions">
       ${P.promptsTela.destinos('open-mentor','Mentor de Áudio com')}
       <button class="btn ghost" data-act="copy-mentor" data-id="${l.id}">Copiar prompt</button>
     </div>
-    <div class="row">${done(l.id) ? `<span class="fb ok">Aula concluída em ${fmtDate(s.data)}.</span>` : `<button class="btn honey" data-act="done">Concluir aula</button>`}</div>
+    <div class="row">${done(l.id) ? `<span class="fb ok">Aula concluída em ${fmtDate(s.data)}.</span>` : `<button class="btn honey" data-act="done">${rec && !falou ? 'Concluir sem falar agora' : 'Concluir aula'}</button>`}</div>
   </div>`;
+}
+
+/* ---------- Falar (ADR 0035): as telas ficam em assets/falar.js ---------- */
+const FALAR = P.telaFalar({ $, esc, ICON, toast, anunciar: t => anunciar(t), app, cap, estado: () => ST, noArtefato: () => inArtifact,
+  hoje: () => today(), diaLocal: t => P.tempo.diaLocal(t), diaAtual: () => currentDay(), aulas: () => LESSONS,
+  trechos: () => carregarDitados(), ytPronto: () => ytPronto(), menosMovimento: () => reduceMotion(), gravar: () => save(),
+  destinos: act => P.promptsTela.destinos(act), abrirPrompt: (b, t, privado) => abrirPrompt(b, t, privado), copiar: (t, b) => copy(t, b),
+  redesenhar: () => { if (/^#falar/.test(location.hash)) render(); } });
+/* "Fale hoje": a missão de fala do dia, no fim da página do palácio e do plano. */
+function faleHoje() {
+  const lugar = $('#fale-hoje'); if (!lugar) return;
+  const por = () => { const e = $('#fale-hoje'); if (e) e.innerHTML = `<div class="fl-tit"><h2>Fale hoje</h2><a href="#falar">Tudo de falar</a></div>${FALAR.missaoHTML()}`; };
+  if (FALAR.pronto()) por(); else FALAR.carregar().then(por, () => { const e = $('#fale-hoje'); if (e) e.remove(); });
 }
 
 /* ---------- revisão ---------- */
@@ -1708,7 +1754,9 @@ function revisarHojeHTML() {
     r.proxima && !r.disponiveis ? `Próxima revisão marcada: ${quando(r.proxima)}.` : '',
     ST.fsrs.revlog.length ? `Revisões feitas: ${ST.fsrs.revlog.length}.` : ''
   ].filter(Boolean);
-  return `<div class="panel revhoje" id="revhoje" style="margin-bottom:18px"><h2>Revisar hoje</h2>${corpo}${extra.length ? `<p class="muted small">${extra.join(' ')}</p>` : ''}</div>`;
+  const estudou = LESSONS.some(a => P.passeio.jaEstudada(ST, a.id));
+  const atalhos = P.memorizacaoTela.atalhosHTML({ passeio: estudou, ditado: estudou });   // ADR 0029 e 0030
+  return `<div class="panel revhoje" id="revhoje" style="margin-bottom:18px"><h2>Revisar hoje</h2>${corpo}${extra.length ? `<p class="muted small">${extra.join(' ')}</p>` : ''}${atalhos}</div>`;
 }
 
 function renderRevisar() {
@@ -1750,7 +1798,8 @@ function renderRevisar() {
     const f = RV().fila(ST, agora, RV().LIMITE_POR_SESSAO, aulaExiste);
     if (!f.length) { app.innerHTML = fimRevisaoHTML(); return; }
     const aula = BYID.get(f[0].aula);
-    const qs = RV().escolherQuestoes(aula, ST, { semAudio: !temAudio() });
+    const extra = P.frases.elegivel(aula, ST.aulas[aula.id], agora) ? P.frases.ref(aula.id) : undefined;   // ADR 0031
+    const qs = RV().escolherQuestoes(aula, ST, { semAudio: !temAudio(), extra });
     const versoes = {}; for (const q of qs) versoes[q] = getEx(q).ex.v || null;
     ST.revisaoAtual = sx = RV().iniciarCartao(aula.id, qs, agora.toISOString(), RV().novoId(), versoes);
     REV.fb = null; REV.pick = []; REV.tentadas = []; REV.tr = null; save();
@@ -2175,11 +2224,173 @@ function mountPlayer(l) {
 }
 function currentLesson() { const m = location.hash.match(/^#aula-(\d+)$/); return m ? BYNUM.get(+m[1]) : null; }
 
+/* ---------- Passeio pelo Palácio (ADR 0029) ----------
+   Autoavaliação: grava só a evidência 'passeio'. Não muda cartão FSRS e não guarda o rascunho digitado. */
+const PS = { hash: null, passos: [], i: 0, mostrado: false, marcas: [], sessao: null, rascunho: '', ocupado: false };
+function roteiroPasseio(dia) {
+  const pa = P.passeio;
+  if (dia) return pa.escolher({ aulas: LESSONS, estado: ST, dia });
+  const venc = RV().fila(ST, new Date(), 50, aulaExiste).map(x => x.aula);
+  if (venc.length) return pa.escolher({ aulas: LESSONS, estado: ST, vencidas: venc });
+  const doDia = pa.escolher({ aulas: LESSONS, estado: ST, dia: currentDay() });
+  if (doDia.length) return doDia;
+  return pa.escolher({ aulas: LESSONS, estado: ST, vencidas: LESSONS.filter(a => pa.jaEstudada(ST, a.id)).map(a => a.id).slice(-pa.LIMITE) });
+}
+function renderPasseio() {
+  const T = P.memorizacaoTela, m = location.hash.match(/^#passeio(?:-dia-(\d+))?$/);
+  if (PS.hash !== location.hash) Object.assign(PS, { hash: location.hash, passos: roteiroPasseio(m && m[1] ? +m[1] : null), i: 0, mostrado: false, marcas: [], sessao: RV().novoId('p'), rascunho: '', ocupado: false });
+  if (!PS.passos.length) { app.innerHTML = T.passeioVazioHTML(); return; }
+  if (PS.i >= PS.passos.length) {
+    const rever = [...new Map(PS.passos.filter((p, k) => PS.marcas[k] <= 2).map(p => [p.aula, BYID.get(p.aula)])).values()].map(a => ({ num: a.num, titulo: a.titulo }));
+    app.innerHTML = T.passeioFimHTML({ resumo: P.passeio.resumo(PS.marcas), rever });
+    const h = $('#ps-fim'); if (h) { h.setAttribute('tabindex', '-1'); h.focus({ preventScroll: true }); anunciar(h.textContent); }
+    return;
+  }
+  const passo = PS.passos[PS.i], aula = BYID.get(passo.aula);
+  app.innerHTML = T.passeioPassoHTML({ i: PS.i, n: PS.passos.length, pista: P.passeio.pista(passo, aula, a => envOf(a).nome), mostrado: PS.mostrado, aula, regraHTML: regraHTML(aula), exemplos: aula.exemplos.slice(0, 2), rascunho: PS.rascunho });
+}
+function passeioAcao(act, b) {
+  if (act === 'ps-de-novo') { PS.hash = null; render(); const h = $('#ps-pista'); if (h) h.focus({ preventScroll: true }); return; }
+  if (!PS.passos.length || PS.i >= PS.passos.length || PS.ocupado) return;
+  if (act === 'ps-mostrar') {
+    const campo = $('#ps-rascunho'); PS.rascunho = campo ? campo.value : '';
+    PS.mostrado = true; renderPasseio();
+    const r = $('#ps-resposta'); if (r) r.focus({ preventScroll: false });
+    anunciar('Resposta mostrada. Marque como foi lembrar.');
+  } else if (act === 'ps-marca' && PS.mostrado) {
+    const marca = +b.dataset.m, passo = PS.passos[PS.i];
+    try { P.passeio.registrar(ST, passo, marca, agoraIso(), PS.sessao); } catch (e) { console.warn('[passeio]', e); return toast('Não consegui registrar esta marca.'); }
+    PS.marcas.push(marca); PS.i++; PS.mostrado = false; PS.rascunho = '';
+    save(); renderPasseio();
+    const h = $('#ps-pista'); if (h) { h.focus({ preventScroll: true }); anunciar(h.textContent); }
+  }
+}
+
+/* ---------- Ditado com trechos do vídeo (ADR 0030) ----------
+   O player do YouTube toca só o trecho (início e fim). Sem o vídeo, cai na voz sintética que já existia.
+   A tentativa é evidência 'tentativa' com ctx 'ditado-video'; não muda cartão FSRS. */
+const DV = { hash: null, dados: null, falhou: false, trechos: [], i: 0, fase: 'ouvir', modo: 'video', pronto: false, tocando: false, ouvidas: 0, velocidade: 1,
+  resposta: '', resultado: null, acertos: 0, erroPlayer: '', sessao: null, player: null, ocupado: false };
+let DITADOS_P = null;
+const carregarDitados = () => (DITADOS_P ||= fetch('data/ditados.json').then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).catch(e => { DITADOS_P = null; throw e; }));
+function ytPronto() {
+  return new Promise((ok, falha) => {
+    if (window.YT && window.YT.Player) return ok();
+    const ant = window.onYouTubeIframeAPIReady;
+    window.onYouTubeIframeAPIReady = () => { try { if (ant) ant(); } finally { ok(); } };
+    if (!document.getElementById('ytapi')) {
+      const sc = document.createElement('script'); sc.id = 'ytapi'; sc.src = 'https://www.youtube.com/iframe_api'; sc.onerror = () => falha(new Error('yt')); document.head.appendChild(sc);
+    }
+    setTimeout(() => falha(new Error('tempo esgotado')), 10000);
+  });
+}
+function dvEncerrar() { DV.hash = null; if (DV.player) { try { DV.player.destroy(); } catch (e) { /* já fora da página */ } DV.player = null; } }
+const dvModelo = () => ({ i: DV.i, n: DV.trechos.length, fase: DV.fase, modo: DV.modo, pronto: DV.pronto, ouvidas: DV.ouvidas, maxOuvidas: P.ditados.MAX_OUVIDAS, velocidade: DV.velocidade,
+  tocando: DV.tocando, resposta: DV.resposta, resultado: DV.resultado, erroPlayer: DV.erroPlayer });
+function dvAtualizar() { const c = $('#dv-controles'); if (c) c.innerHTML = P.memorizacaoTela.ditadoControlesHTML(dvModelo()); }
+function dvNovoTrecho() {
+  if (DV.player) { try { DV.player.destroy(); } catch (e) { /* ignorar */ } DV.player = null; }
+  Object.assign(DV, { fase: 'ouvir', pronto: false, tocando: false, ouvidas: 0, resposta: '', resultado: null, erroPlayer: '', modo: 'video', ocupado: false });
+}
+function renderDitado() {
+  const T = P.memorizacaoTela;
+  if (DV.hash !== '#ditado') {
+    dvEncerrar(); DV.hash = '#ditado';
+    Object.assign(DV, { dados: null, falhou: false, trechos: [], i: 0, acertos: 0, sessao: RV().novoId('d') });
+    dvNovoTrecho();
+    app.innerHTML = T.ditadoVazioHTML('carregando');
+    carregarDitados().then(d => {
+      if (DV.hash !== '#ditado') return;
+      DV.dados = d; DV.trechos = P.ditados.escolher({ ditados: d, estado: ST }).filter(t => P.ditados.versaoAtual(t, P.frases.hash32));
+      renderDitado();
+    }, () => { if (DV.hash === '#ditado') { DV.falhou = true; renderDitado(); } });
+    return;
+  }
+  if (DV.falhou) { app.innerHTML = T.ditadoVazioHTML('erro'); return; }
+  if (!DV.dados) { app.innerHTML = T.ditadoVazioHTML('carregando'); return; }
+  if (!DV.trechos.length) { app.innerHTML = T.ditadoVazioHTML('nenhum'); return; }
+  if (DV.i >= DV.trechos.length) {
+    app.innerHTML = T.ditadoFimHTML({ acertos: DV.acertos, total: DV.trechos.length });
+    const h = $('#dv-fim'); if (h) { h.setAttribute('tabindex', '-1'); h.focus({ preventScroll: true }); anunciar(h.textContent); }
+    return;
+  }
+  if (DV.modo === 'voz' && !temAudio()) { app.innerHTML = T.ditadoVazioHTML('sem-som'); return; }
+  app.innerHTML = T.ditadoPassoHTML(dvModelo());
+  if (DV.fase === 'ouvir' && DV.modo === 'video' && !DV.player) dvMontarPlayer();
+  else if (DV.modo === 'voz') { DV.pronto = true; dvAtualizar(); }
+}
+async function dvMontarPlayer() {
+  const t = DV.trechos[DV.i], marca = DV.i;
+  const cair = msg => { if (DV.i !== marca || DV.hash !== '#ditado') return; DV.modo = 'voz'; DV.erroPlayer = msg; DV.pronto = true; renderDitado(); };
+  try { await ytPronto(); } catch (e) { return cair('Não consegui carregar o vídeo. O ditado usa a voz sintética.'); }
+  if (DV.i !== marca || DV.hash !== '#ditado' || !$('#dv-yt')) return;
+  DV.player = new window.YT.Player('dv-yt', {
+    videoId: t.vid, width: '100%', height: '200',
+    playerVars: { controls: 0, rel: 0, modestbranding: 1, playsinline: 1, disablekb: 1, fs: 0, cc_load_policy: 0, iv_load_policy: 3, origin: location.origin },
+    events: {
+      onReady: () => { DV.pronto = true; dvAtualizar(); },
+      onStateChange: e => {
+        if (e.data === 1) { DV.tocando = true; try { e.target.setPlaybackRate(DV.velocidade); } catch (x) { /* taxa indisponível */ } }
+        else if (e.data === 0 || e.data === 2) DV.tocando = false;
+        dvAtualizar();
+      },
+      onError: () => cair('O vídeo não pôde ser tocado aqui. O ditado usa a voz sintética.'),
+    },
+  });
+}
+function dvFalarVoz(texto, taxa) {
+  if (cap.tts) { cap.tts.speak(texto, { language: 'es', rate: taxa }).catch(() => {}); return; }
+  if (!('speechSynthesis' in window)) return;
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(texto); u.lang = 'es-ES'; u.rate = taxa;
+  const v = vozDe(); if (v) u.voice = v;
+  speechSynthesis.speak(u);
+}
+function dvRegistrar(ok, given) {
+  const t = DV.trechos[DV.i];
+  const campo = $('#dv-resp'); DV.resposta = campo ? campo.value : DV.resposta;
+  try { P.ditados.registrar(ST, t, { ok, ouvidas: DV.ouvidas, velocidade: DV.velocidade, sessao: DV.sessao, origem: DV.modo }, agoraIso()); } catch (e) { console.warn('[ditado]', e); toast('Não consegui registrar esta tentativa.'); }
+  if (ok) DV.acertos++;
+  DV.resultado = { ok, en: t.en, pt: t.pt, aula: t.aula, diffHTML: !ok && given ? compareWords(t.en, given).html : '' };
+  DV.fase = 'resultado';
+  if (DV.player) { try { DV.player.stopVideo(); DV.player.destroy(); } catch (e) { /* ignorar */ } DV.player = null; }
+  DV.tocando = false;
+  save(); renderDitado();
+  const r = $('#dv-res'); if (r) { r.focus({ preventScroll: true }); anunciar(r.textContent); }
+}
+function ditadoAcao(act, b) {
+  const t = DV.trechos[DV.i];
+  if (act === 'dv-de-novo') { dvEncerrar(); render(); return; }
+  if (!t || DV.ocupado) return;
+  if (act === 'dv-vel' && DV.fase === 'ouvir') { DV.velocidade = +b.dataset.v === 0.75 ? 0.75 : 1; dvAtualizar(); const o = $('#dv-ouvir'); if (o && !o.disabled) o.focus({ preventScroll: true }); }
+  else if (act === 'dv-ouvir' && DV.fase === 'ouvir' && DV.pronto && !DV.tocando && DV.ouvidas < P.ditados.MAX_OUVIDAS) {
+    DV.ouvidas++;
+    if (DV.modo === 'voz') { dvFalarVoz(t.en, DV.velocidade === 0.75 ? 0.6 : 0.9); dvAtualizar(); }
+    else if (DV.player) {
+      DV.tocando = true;
+      try { DV.player.loadVideoById({ videoId: t.vid, startSeconds: t.ini, endSeconds: t.fim }); DV.player.setPlaybackRate(DV.velocidade); } catch (e) { DV.tocando = false; }
+      dvAtualizar();
+    }
+    const r = $('#dv-resp'); if (r) r.focus({ preventScroll: true });
+  } else if (act === 'dv-conferir' && DV.fase === 'ouvir') {
+    const campo = $('#dv-resp'), given = campo ? campo.value.trim() : '';
+    if (!given) { toast('Escreva o que você ouviu.'); if (campo) campo.focus(); return; }
+    dvRegistrar(sameText(given, t.en), given);
+  } else if (act === 'dv-desistir' && DV.fase === 'ouvir') dvRegistrar(false, '');
+  else if (act === 'dv-proximo' && DV.fase === 'resultado') {
+    DV.i++; dvNovoTrecho(); renderDitado();
+    const h = $('#dv-titulo') || $('#dv-fim'); if (h) { h.setAttribute('tabindex', '-1'); h.focus({ preventScroll: true }); }
+  }
+}
+
 /* ---------- ações ---------- */
 document.addEventListener('click', async ev => {
   const b = ev.target.closest('[data-act]'); if (!b || b.disabled) return;
   const act = b.dataset.act, l = currentLesson(), s = l ? S(l.id) : null;
+  if (act.startsWith('fl-')) { FALAR.acao(act, b); return; }
   if (act.startsWith('rv-')) { revAcao(act, b); return; }
+  if (act.startsWith('ps-')) { passeioAcao(act, b); return; }
+  if (act.startsWith('dv-')) { ditadoAcao(act, b); return; }
   if (act.startsWith('pr-')) { promptsAcao(act, b); return; }
   if (act.startsWith('ai-')) { avaliacoesAcao(act, b); return; }
   // prática da aula: a ação vale só para a questão, a posição e a versão que a tela mostra
@@ -2244,6 +2455,7 @@ document.addEventListener('click', async ev => {
   else if (act === 'pt-ouvir') repetirFrase();
   else if (act === 'trad') mudarTraducao(l, b.checked);
   else if (act === 'semtrad-ok' || act === 'semtrad-com') responderSemTraducao(l, act === 'semtrad-com');
+  else if (act === 'painel') alternarPainel();
   else if (act === 'vfull') { const w = $('#vwrap'); if (document.fullscreenElement) document.exitFullscreen(); else if (w && w.requestFullscreen) w.requestFullscreen().catch(() => {}); }
   else if (act === 'pz-skip' && pz) { const id = l.paradas[pz.i].id; (s.apostasId ||= {})[id] = ''; s.reveladasId = (s.reveladasId || []).filter(x => x !== id); pzChips(l); save(); pz.fase = 'espera'; pz.escolha = '(pulou)'; playGuarded(); pzCard(); }
   else if (act === 'pz-rever' && pz && player) { const p = l.paradas[pz.i]; pzClose(); player.seekTo(Math.max(0, p.t - 3), true); playGuarded(); }
@@ -2310,7 +2522,7 @@ document.addEventListener('click', async ev => {
       save();
       return;
     }
-    if (act === 'eval-skip' && s.veredito==='inconclusiva') {
+    if (act === 'eval-skip' && (s.veredito==='inconclusiva' || (s.veredito==='incorreta' && !s.ai))) {
       registrarFrase(l,s,'nao_avaliada');
       curStep[l.id]=4;
       patchLesson(l,true);
@@ -2368,6 +2580,16 @@ document.addEventListener('click', async ev => {
     catch (e) { out.textContent = e && e.code === 'rate_limited' ? 'Muitas perguntas seguidas. Espere um pouco.' : 'Não consegui responder agora.'; if (e && e.code === 'not_granted') cap.sample = null; }
     b.disabled = false;
   } else if (act === 'rec') { if (recRow === b.dataset.row) { stopRec(); return; } if (recRow) stopRec(); startRec(b.dataset.row); }
+  else if (act === 'fala-memoria') { memoriaAula = memoriaAula === l.id ? null : l.id; rerenderStep(l); }
+  else if (act === 'frase-falar') {
+    const c = $('#frase'), antes = c.value.trim(); if (!c) return;
+    if (fraseMic) { fraseMic.parar(); return; }
+    const volta = () => { fraseMic = null; if (b.isConnected) b.innerHTML = `${ICON.mic} Dizer em vez de escrever`; };
+    const junta = t => { if (c.isConnected) c.value = (antes ? antes + ' ' : '') + t; };
+    b.innerHTML = `${ICON.stop} Parar`;
+    fraseMic = FALAR.ouvir({ parcial: junta, erro: m => { volta(); toast(FALAR.MOTIVO(m)); },
+      fim: r => { volta(); if (!r.hipoteses.length || !c.isConnected) return; const f = r.hipoteses[0]; junta(f.charAt(0).toUpperCase() + f.slice(1)); P.fala.contar(ST, today()); editarFrase(l, c.value); } });
+  }
   else if (act === 'done') {
     s.status = 'concluido'; s.data = today(); P.estado.marcarParaRevisao(ST, l.id, s.data);
     // anuncia a conclusão só depois de gravada
@@ -2586,20 +2808,28 @@ function render() {
   if (recRow) { stopRec(); recRow = null; }
   clearInterval(tick);
   const h = location.hash.replace('#', '') || (ST.plano ? 'plano' : 'palacio');
+  if (!/^passeio/.test(h)) PS.hash = null;       // sair e voltar começa um passeio novo
+  if (h !== 'ditado') dvEncerrar();
+  FALAR.sair();
+  if (!/^aula-/.test(h)) memoriaAula = null;
   let m;
   if ((m = h.match(/^aula-(\d+)$/))) renderLesson((BYNUM.get(+m[1]) || {}).id);
   else if ((m = h.match(/^dia-(\d+)$/)) && dayLessons(+m[1]).length) renderPalace(+m[1]);
   else if (h === 'revisao') renderReview();
   else if (h === 'revisar') renderRevisar();
+  else if (/^passeio(-dia-\d+)?$/.test(h)) renderPasseio();
+  else if (h === 'ditado') renderDitado();
+  else if (/^falar(-|$)/.test(h)) FALAR.render(h);
   else if (h === 'progresso') renderProgresso();
-  else if (h === 'plano') renderPlano();
+  else if (h === 'plano') { renderPlano(); app.insertAdjacentHTML('beforeend', '<section class="band"><div class="wrap"><div id="fale-hoje" class="fale-hoje"></div></div></section>'); }
   else if (h === 'prompts') renderPrompts();
   else if (h === 'avaliacoes') renderAvaliacoes();
   else renderPalace(currentDay());
+  faleHoje();
   renderMeta();
 }
 /* navegação sem recarregar: troca dias no lugar, mantém a rolagem e anima só o que mudou */
-const viewKind = h => /^aula-/.test(h) ? 'aula' : h === 'revisao' || h === 'revisar' || h === 'prompts' || h === 'avaliacoes' || h === 'progresso' || h === 'plano' ? h : 'palacio';
+const viewKind = h => /^aula-/.test(h) ? 'aula' : /^falar/.test(h) ? 'falar' : /^passeio/.test(h) ? 'passeio' : h === 'revisao' || h === 'revisar' || h === 'ditado' || h === 'prompts' || h === 'avaliacoes' || h === 'progresso' || h === 'plano' ? h : 'palacio';
 let lastHash = location.hash.replace('#', '') || (ST.plano ? 'plano' : 'palacio');
 window.addEventListener('hashchange', () => {
   const h = location.hash.replace('#', '') || (ST.plano ? 'plano' : 'palacio');

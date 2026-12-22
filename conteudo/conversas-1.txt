@@ -1,0 +1,169 @@
+# 1 | Conocer a la vecina
+P: Lucía | sua vizinha | f
+S: Você acabou de se mudar para um prédio em Madrid. Na escada, encontra uma vizinha.
+O: me apresentar e dizer de onde sou
+N: ¡Hola! Acabas de llegar al edificio, ¿verdad? | Oi! Você acabou de chegar ao prédio, né?
+T: Cumprimente e diga que sim. | hola/buenas/buenos ; si | Hola, sí, acabo de llegar. || Buenos días, sí, soy nuevo aquí.
+N: ¡Qué bien! Yo soy Lucía. ¿Cómo te llamas? | Que bom! Eu sou a Lucía. Como você se chama?
+T: Diga o seu nome. | me llamo/soy/mi nombre es | Me llamo Ana. || Soy Pedro.
+N: Encantada. ¿De dónde eres? | Prazer. De onde você é?
+T: Diga que é do Brasil. | soy/vengo ; brasil/brasilen* | Soy de Brasil. || Soy brasileña. || Soy brasileño.
+N: ¡Me encanta Brasil! ¿Y en qué piso vives? | Adoro o Brasil! E em que andar você mora?
+T: Diga que mora no segundo andar. | vivo/en el ; segundo | Vivo en el segundo. || Vivo en el segundo piso.
+N: Yo vivo en el tercero. Si necesitas algo, me llamas. | Eu moro no terceiro. Se precisar de algo, me chama.
+T: Agradeça e diga «prazer em conhecer». | gracias ; encantad*/mucho gusto/un placer | Muchas gracias, encantado. || Gracias, mucho gusto.
+N: ¡Hasta luego! | Até logo!
+T: Despeça-se. | hasta/adios/nos vemos/chao | ¡Hasta luego! || ¡Adiós, Lucía!
+
+# 2 | En la cafetería
+P: Camarero | garçom | m
+S: São nove da manhã. Você entra em um bar para tomar café.
+O: pedir um café e pagar
+N: Buenos días. ¿Qué te pongo? | Bom dia. O que vai querer?
+T: Peça um café com leite. | cafe con leche ; pon*/quier*/quisiera/por favor/dame/para mi/me | Un café con leche, por favor. || ¿Me pones un café con leche?
+N: Muy bien. ¿Algo para comer? | Muito bem. Alguma coisa para comer?
+T: Peça uma torrada com tomate. | tostada ; tomate | Sí, una tostada con tomate. || Una tostada con tomate, por favor.
+N: ¿Para tomar aquí o para llevar? | Para tomar aqui ou para viagem?
+T: Diga que é para tomar aqui. | aqui | Para tomar aquí. || Aquí, gracias.
+N: Perfecto, ahora mismo. | Perfeito, já vai.
+T: Pergunte onde fica o banheiro. | donde ; bano/servicio/servicios/aseo/aseos/lavabo | ¿Dónde está el baño? || Perdona, ¿dónde está el servicio?
+N: Al fondo a la derecha. Aquí tienes tu café. | No fundo à direita. Aqui está seu café.
+T: Pergunte quanto é. | cuanto ; es/cuesta/vale/debo/cobra* | ¿Cuánto es? || ¿Me cobras? ¿Cuánto es?
+N: Son tres euros con veinte. | São três euros e vinte.
+T: Entregue o dinheiro e agradeça. | gracias/aqui tien*/toma | Aquí tienes, gracias. || Toma, muchas gracias.
+
+# 3 | El compañero de piso
+P: Javi | colega de apartamento | m
+S: Você divide apartamento com o Javi. Hoje vocês conversam pela primeira vez com calma.
+O: dizer como sou e como estou
+N: ¡Hola! ¿Qué tal estás? | Oi! Como você está?
+T: Diga que está bem, mas cansado(a). | estoy ; cansad* | Estoy bien, pero un poco cansado. || Bien, pero estoy cansada.
+N: Normal, después del viaje. ¿Cuántos años tienes? | Normal, depois da viagem. Quantos anos você tem?
+T: Diga a sua idade (use tener). | tengo | Tengo treinta años. || Tengo veinticinco años.
+N: ¡Como mi hermana! ¿Y en qué trabajas? | Como a minha irmã! E você trabalha com quê?
+T: Diga a sua profissão (sem artigo). | soy/trabajo/estudi* | Soy informático. || Soy profesora. || Trabajo en una empresa.
+N: Qué interesante. ¿Cómo eres? ¿Tranquilo o más bien fiestero? | Que interessante. Como você é? Tranquilo ou mais festeiro?
+T: Diga como você é. | soy | Soy una persona tranquila. || Soy bastante sociable.
+N: Pues nos vamos a llevar muy bien. | Então vamos nos dar muito bem.
+T: Pergunte onde está a chave do apartamento. | donde ; llave/llaves | ¿Dónde está la llave del piso? || ¿Dónde están las llaves?
+N: Está encima de la mesa, en la entrada. | Está em cima da mesa, na entrada.
+T: Agradeça e diga boa noite. | gracias ; buenas noches/hasta manana | Gracias, buenas noches. || Muchas gracias, hasta mañana.
+
+# 4 | ¿Quedamos?
+P: Marta | uma amiga | f
+S: A Marta liga para combinar de sair com você esta semana.
+O: combinar dia e hora
+N: ¡Hola! ¿Te apetece ir al cine esta semana? | Oi! Quer ir ao cinema esta semana?
+T: Diga que sim, com vontade. | si/claro/vale/me apetece/me encanta*/por supuesto | ¡Sí, claro! || Sí, me apetece mucho.
+N: ¿Qué día te viene bien? | Que dia é bom para você?
+T: Sugira sexta-feira. | viernes | El viernes me viene bien. || ¿Qué tal el viernes?
+N: Vale. ¿A qué hora quedamos? | Certo. A que horas a gente se encontra?
+T: Diga às oito da noite (tarde). | a las ; ocho | A las ocho de la tarde. || Quedamos a las ocho.
+N: Perfecto. ¿Y dónde quedamos? | Perfeito. E onde a gente se encontra?
+T: Diga na porta do cinema. | en la puerta/delante/en la entrada ; cine | En la puerta del cine. || Quedamos delante del cine.
+N: ¡Genial! ¿Cuál es tu número de teléfono? | Ótimo! Qual é o seu telefone?
+T: Diga um número de telefone, dígito por dígito. | num:6 | Es el seis uno dos, tres cuatro cinco. || Mi número es seis cero cero, uno dos tres.
+N: Apuntado. ¡Nos vemos el viernes! | Anotado. Nos vemos na sexta!
+T: Despeça-se até sexta. | viernes/hasta/nos vemos | ¡Hasta el viernes! || Vale, nos vemos el viernes.
+
+# 5 | En la frutería
+P: Carmen | vendedora de frutas | f
+S: Você vai à quitanda do bairro comprar frutas.
+O: comprar por quilo e perguntar o preço
+N: Buenos días. ¿Qué te pongo? | Bom dia. O que vai levar?
+T: Peça um quilo de maçãs. | kilo ; manzana* | Un kilo de manzanas, por favor. || Ponme un kilo de manzanas.
+N: Aquí tienes. ¿Algo más? | Aqui está. Mais alguma coisa?
+T: Peça meio quilo de morangos. | medio ; fresa*/fresones | Sí, medio kilo de fresas. || Medio kilo de fresas, por favor.
+N: Están buenísimas hoy. ¿Quieres probar una? | Estão ótimos hoje. Quer provar um?
+T: Aceite e agradeça. | si/vale/claro/gracias/por supuesto | Sí, gracias. || Vale, muchas gracias.
+N: ¿Qué te parece? | O que achou?
+T: Diga que está muito gostoso. | buen*/ric*/riqu*/dulce* | ¡Está muy buena! || Está riquísima.
+N: Me alegro. ¿Quieres algo más? | Que bom. Quer mais alguma coisa?
+T: Diga que é só isso e pergunte quanto é. | cuanto ; nada mas/eso es todo/es todo/ya esta/no gracias/no/solo | No, nada más. ¿Cuánto es? || Eso es todo. ¿Cuánto es?
+N: Son cinco euros con cuarenta. | São cinco euros e quarenta.
+T: Pergunte se pode pagar com cartão. | tarjeta ; puedo/se puede/pag*/con | ¿Puedo pagar con tarjeta? || ¿Se puede pagar con tarjeta?
+
+# 6 | Mi día a día
+P: Álvaro | colega de trabalho | m
+S: Na pausa do café, um colega pergunta sobre a sua rotina.
+O: contar a minha rotina
+N: Tienes cara de sueño. ¿A qué hora te levantas? | Você está com cara de sono. A que horas você levanta?
+T: Diga que se levanta às seis e meia. | me levanto/levanto ; seis ; media | Me levanto a las seis y media. || Todos los días me levanto a las seis y media.
+N: ¡Qué pronto! ¿Y qué haces después? | Que cedo! E o que você faz depois?
+T: Diga que toma banho e toma café da manhã. | me ducho/ducho ; desayun* | Me ducho y desayuno. || Primero me ducho y después desayuno.
+N: ¿Cómo vienes al trabajo? | Como você vem para o trabalho?
+T: Diga que vem de metrô. | metro ; vengo/voy/en | Vengo en metro. || Voy en metro.
+N: Yo vengo en bici. ¿Y comes en casa o fuera? | Eu venho de bicicleta. E você almoça em casa ou fora?
+T: Diga que almoça no escritório. | como ; oficina/trabajo | Como en la oficina. || Normalmente como en la oficina.
+N: ¿Y por la tarde haces deporte? | E à tarde você pratica esporte?
+T: Diga que vai à academia duas vezes por semana. | gimnasio ; dos/veces | Voy al gimnasio dos veces por semana. || Sí, voy al gimnasio dos veces por semana.
+N: ¡Qué energía! ¿A qué hora te acuestas? | Que energia! A que horas você vai dormir?
+T: Diga que se deita às onze. | me acuesto/acuesto ; once | Me acuesto a las once. || Normalmente me acuesto a las once.
+
+# 7 | ¿Qué te gusta?
+P: Elena | nova amiga | f
+S: Você e a Elena estão se conhecendo em um bar de tapas.
+O: falar do que gosto e do que não gosto
+N: Este sitio es genial. ¿Te gusta la comida española? | Este lugar é ótimo. Você gosta de comida espanhola?
+T: Diga que gosta muito. | me gusta/me encanta | Sí, me gusta mucho. || Sí, me encanta.
+N: ¿Qué tapas te gustan más? | De quais tapas você gosta mais?
+T: Diga que gosta das croquetes (plural). | me gustan/me encantan ; croqueta* | Me gustan las croquetas. || Me encantan las croquetas.
+N: ¡A mí también! ¿Hay algo que no te guste? | Eu também! Tem algo de que você não goste?
+T: Diga que não gosta de azeitonas. | no me gustan/no me gusta ; aceituna* | No me gustan las aceitunas. || No me gustan nada las aceitunas.
+N: Pues más para mí. ¿Qué te gusta hacer en tu tiempo libre? | Então sobra mais para mim. O que você gosta de fazer no tempo livre?
+T: Diga duas coisas que gosta de fazer. | me gusta/me encanta | Me gusta leer y escuchar música. || Me gusta viajar y cocinar.
+N: A mí me gusta bailar. ¿Y a ti? | Eu gosto de dançar. E você?
+T: Diga «eu também» ou «eu não». | a mi | A mí también. || A mí no.
+N: ¿Pedimos algo más? | Pedimos mais alguma coisa?
+T: Diga que sim: mais uma porção de croquetes. | otra/otro/mas/racion ; croqueta*/racion | Sí, otra ración de croquetas. || Vale, otra ración de croquetas, por favor.
+
+# 8 | ¿Dónde está?
+P: Una señora | uma senhora na rua | f
+S: Você está perdido(a) no centro e pede ajuda a uma senhora. Use usted.
+O: pedir e entender um caminho
+N: Hola, ¿necesita ayuda? | Olá, precisa de ajuda?
+T: Diga que sim e que procura o museu do Prado. | busco/estoy buscando/donde ; museo/prado | Sí, busco el Museo del Prado. || Sí, por favor. ¿Dónde está el Museo del Prado?
+N: Está cerca. Siga todo recto y gire a la izquierda en el semáforo. | É perto. Siga reto e vire à esquerda no semáforo.
+T: Confirme: reto e depois à esquerda? | recto ; izquierda | ¿Todo recto y después a la izquierda? || Recto y luego a la izquierda, ¿no?
+N: Eso es. El museo está al lado de un parque. | Isso. O museu fica ao lado de um parque.
+T: Pergunte se é longe. | lejos | ¿Está lejos? || ¿Está muy lejos?
+N: No, está a diez minutos andando. | Não, são dez minutos a pé.
+T: Pergunte se há um metrô perto. | metro ; hay/cerca/estacion | ¿Hay un metro cerca? || ¿Hay una estación de metro cerca?
+N: Sí, hay una estación enfrente del banco. | Sim, tem uma estação em frente ao banco.
+T: Agradeça muito. | gracias | Muchas gracias, señora. || Muchísimas gracias.
+N: De nada. ¡Que tenga un buen día! | De nada. Tenha um bom dia!
+T: Responda «igualmente» e despeça-se. | igualmente/usted tambien/adios/hasta luego | Igualmente, adiós. || Igualmente, hasta luego.
+
+# 9 | Buscar piso
+P: Señor Ruiz | corretor | m
+S: Você telefona para saber de um apartamento para alugar.
+O: perguntar sobre um apartamento
+N: Inmobiliaria Ruiz, buenos días. | Imobiliária Ruiz, bom dia.
+T: Diga que está ligando por causa do apartamento. | llamo/llamaba ; piso/apartamento/anuncio | Buenos días, llamo por el piso. || Hola, llamo por el anuncio del piso.
+N: Claro. ¿Qué quiere saber? | Claro. O que quer saber?
+T: Pergunte quantos quartos tem. | cuant* ; habitacion*/dormitorio* | ¿Cuántas habitaciones tiene? || ¿Cuántos dormitorios tiene?
+N: Tiene dos habitaciones, un salón grande y una cocina nueva. | Tem dois quartos, uma sala grande e uma cozinha nova.
+T: Pergunte quanto é o aluguel. | cuanto ; alquiler/cuesta/al mes/es/vale | ¿Cuánto cuesta el alquiler? || ¿Cuánto es el alquiler al mes?
+N: Son novecientos euros al mes. | São novecentos euros por mês.
+T: Pergunte se tem elevador. | ascensor | ¿Tiene ascensor? || ¿El edificio tiene ascensor?
+N: Sí, y además está muy cerca del metro. | Sim, e além disso é muito perto do metrô.
+T: Diga que quer ver o apartamento. | ver/visitar ; quiero/quisiera/puedo/me gustaria/podria | Me gustaría ver el piso. || ¿Puedo ver el piso?
+N: ¿Le viene bien mañana a las cinco? | Amanhã às cinco está bom?
+T: Diga que sim, perfeito, e até amanhã. | si/perfecto/vale/muy bien ; manana | Sí, perfecto. Hasta mañana. || Muy bien, hasta mañana.
+
+# 10 | De compras
+P: Dependienta | vendedora | f
+S: Você está em uma loja de roupas no centro.
+O: comprar roupa e pedir para provar
+N: Hola, ¿te puedo ayudar? | Oi, posso ajudar?
+T: Diga que procura uma camisa branca. | busco/quiero/estoy buscando/queria ; camisa ; blanca | Sí, busco una camisa blanca. || Hola, quiero una camisa blanca.
+N: Tenemos esta y aquella. ¿Qué talla usas? | Temos esta e aquela. Que tamanho você usa?
+T: Diga o seu tamanho: M (mediana). | mediana/eme/m/talla | La mediana. || Uso la talla mediana.
+N: Aquí tienes. | Aqui está.
+T: Pergunte se pode provar. | prob* ; puedo/me/quiero | ¿Me la puedo probar? || ¿Puedo probármela?
+N: Claro, los probadores están al fondo. … ¿Qué tal te queda? | Claro, os provadores ficam no fundo. … Ficou bom?
+T: Diga que está um pouco grande. | grande/pequen* ; queda/esta/es/un poco | Me queda un poco grande. || Me está un poco grande.
+N: Te traigo una talla menos. … ¿Mejor ahora? | Vou trazer um tamanho menor. … Melhor agora?
+T: Diga que sim e que vai levar. | me la llevo/me lo llevo/la compro/me la quedo/la quiero | Sí, me la llevo. || Perfecta, me la quedo.
+N: Muy bien. ¿Pagas en efectivo o con tarjeta? | Muito bem. Paga em dinheiro ou com cartão?
+T: Diga que paga com cartão. | tarjeta | Con tarjeta, por favor. || Pago con tarjeta.

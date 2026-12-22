@@ -19,6 +19,7 @@
   // avaliações externas (F3, ADR 0012): carregadas só quando precisam validar a coleção
   const avaliacoes = () => (typeof module === 'object' && module.exports) ? require('./avaliacoes.js') : raiz.Palacio.avaliacoes;
   const planoValido = p => (typeof module === 'object' && module.exports ? require('./plano.js') : raiz.Palacio.plano).valido(p);
+  const falaValida = f => (typeof module === 'object' && module.exports ? require('./fala.js') : raiz.Palacio.fala).valido(f);
   const clonar = o => JSON.parse(JSON.stringify(o));
 
   function vazio() {
@@ -161,6 +162,7 @@
     const p = [];
     if (!e || typeof e !== 'object') return ['não é um objeto'];
     if ('plano' in e && !planoValido(e.plano)) p.push('plano inválido');
+    if ('fala' in e && !falaValida(e.fala)) p.push('registro de fala inválido');
     if (e.v !== VERSAO) p.push(`versão ${e.v}, esperada ${VERSAO}`);
     if (!e.aulas || typeof e.aulas !== 'object' || Array.isArray(e.aulas)) p.push('aulas ausente');
     if (!Array.isArray(e.eventos)) p.push('eventos não é lista');
@@ -169,7 +171,7 @@
     return p;
   }
 
-  const TIPOS_EVENTO = new Set(['tentativa', 'pulou', 'regra', 'traducao', 'interrompida']);
+  const TIPOS_EVENTO = new Set(['tentativa', 'pulou', 'regra', 'traducao', 'interrompida', 'passeio']);   // 'passeio': autoavaliação do Passeio (ADR 0029)
   /** Acrescenta um evento de evidência (nunca apaga nem resume os anteriores) e devolve-o com `id`. */
   function registrarEvento(e, ev) {
     if (!ev || !TIPOS_EVENTO.has(ev.k)) throw new Error(`evento desconhecido: ${ev && ev.k}`);
@@ -225,6 +227,12 @@
     if (ev.aula !== undefined && !INT(ev.aula, 1)) p.push('aula inválida');
     if ((ev.k === 'tentativa' || ev.k === 'pulou' || ev.k === 'traducao') && typeof ev.q !== 'string') p.push('sem questão');
     if (ev.k === 'tentativa' && typeof ev.ok !== 'boolean') p.push('sem acerto');
+    if (ev.k === 'passeio') {
+      if (!INT(ev.aula, 1)) p.push('passeio sem aula');
+      if (ev.formato !== 'lugar' && ev.formato !== 'ancora') p.push('formato do passeio inválido');
+      if (!INT(ev.marcada, 1) || ev.marcada > 4) p.push('marca do passeio inválida');
+      if (!INT(ev.nota, 1) || ev.nota > 3) p.push('nota do passeio inválida');
+    }
     return p;
   }
   function problemasCartao(c) {
@@ -340,6 +348,7 @@
     const p = [];
     if (!OBJ(e)) return ['o progresso não é um objeto'];
     if ('plano' in e && !planoValido(e.plano)) p.push('plano inválido');
+    if ('fala' in e && !falaValida(e.fala)) p.push('registro de fala inválido');
     if (e.v !== VERSAO) p.push(`versão ${e.v}`);
     if (!OBJ(e.aulas)) p.push('aulas ausente'); else for (const [k, a] of Object.entries(e.aulas)) {
       if (!idValido(k)) p.push(`aulas.${k}: número de aula inválido`);
@@ -382,6 +391,7 @@
       guardar('plano', null, e.plano, 'rotina ou tempos inválidos');
       delete e.plano;
     }
+    if ('fala' in e && !falaValida(e.fala)) { guardar('fala', null, e.fala, 'registro de fala inválido'); delete e.fala; }
     for (const [k, a] of Object.entries(e.aulas)) {
       const x = idValido(k) ? problemasAula(a) : ['número de aula inválido'];
       if (x.length) { guardar('aulas', k, a, x.join(', ')); delete e.aulas[k]; }

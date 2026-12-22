@@ -1,0 +1,169 @@
+# 11 | Mi familia
+P: Isabel | mãe de uma amiga | f
+S: Você está jantando na casa de uma amiga. A mãe dela quer saber da sua família.
+O: falar da minha família
+N: Cuéntame, ¿cómo es tu familia? | Me conta, como é a sua família?
+T: Diga que tem uma família grande ou pequena. | familia/somos/tengo ; grande/pequen*/numerosa/herman*/hij*/padre*/cuatro/tres/cinco | Tengo una familia grande. || Mi familia es pequeña.
+N: ¿Tienes hermanos? | Você tem irmãos?
+T: Diga que tem um irmão e uma irmã. | tengo/no ; herman* | Sí, tengo un hermano y una hermana. || No, no tengo hermanos.
+N: ¿Y a qué se dedican tus padres? | E o que os seus pais fazem?
+T: Diga a profissão da mãe ou do pai. | mi/mis ; es/esta/son/trabaj*/estan | Mi madre es profesora y mi padre está jubilado. || Mi padre es médico.
+N: Qué bien. ¿A quién te pareces más? | Que bom. Com quem você se parece mais?
+T: Diga que se parece com a sua mãe. | me parezco ; madre/padre/abuel*/herman* | Me parezco a mi madre. || Me parezco mucho a mi padre.
+N: Seguro que la echas de menos. | Com certeza você sente falta dela.
+T: Diga que sim, sente muita falta (echar de menos). | echo de menos/extrano/echo mucho de menos | Sí, la echo mucho de menos. || Sí, echo de menos a mi familia.
+N: Pues aquí tienes tu casa. ¿Quieres más tortilla? | Pois aqui você tem a sua casa. Quer mais tortilha?
+T: Aceite um pouco mais e elogie. | si/un poco/vale/gracias ; buen*/ric*/riqu*/deliciosa | Sí, un poco más. ¡Está muy buena! || Sí, gracias. Está riquísima.
+
+# 12 | El primer día de trabajo
+P: Sergio | seu novo chefe | m
+S: É o seu primeiro dia em uma empresa em Madrid.
+O: falar do meu trabalho
+N: ¡Bienvenido al equipo! ¿Has encontrado bien la oficina? | Bem-vindo à equipe! Encontrou bem o escritório?
+T: Diga que sim, sem problema. | si ; problema/bien/facil*/gracias | Sí, sin problema, gracias. || Sí, muy bien.
+N: Me alegro. Cuéntale al equipo a qué te dedicas. | Fico feliz. Conte à equipe o que você faz.
+T: Diga com o que você trabalha. | trabajo/soy/me dedico | Trabajo en informática. || Me dedico a la enseñanza.
+N: ¿Y cuánto tiempo llevas trabajando en eso? | E há quanto tempo você trabalha com isso?
+T: Diga há quantos anos (llevo… / desde hace…). | llevo/desde hace/hace ; ano* | Llevo cinco años. || Trabajo en esto desde hace diez años.
+N: Estupendo. Este es tu escritorio. ¿Necesitas algo? | Ótimo. Esta é a sua mesa. Precisa de algo?
+T: Diga que precisa da senha do wifi. | necesito/puede*/cual/me ; contrasena/clave | Sí, necesito la contraseña del wifi. || ¿Cuál es la contraseña del wifi?
+N: Ahora te la mando. A las once tenemos una reunión. | Já te mando. Às onze temos uma reunião.
+T: Pergunte onde é a reunião. | donde ; es/reunion | ¿Dónde es la reunión? || ¿Dónde es?
+N: En la sala dos, al final del pasillo. | Na sala dois, no fim do corredor.
+T: Agradeça e diga até daqui a pouco. | gracias/vale/perfecto ; luego/ahora/once/vemos/pronto | Gracias, hasta luego. || Perfecto, nos vemos a las once.
+
+# 13 | En el restaurante
+P: Camarera | garçonete | f
+S: É hora do almoço. Você entra em um restaurante com um amigo.
+O: pedir mesa, comida e a conta
+N: Buenas tardes. ¿Tienen reserva? | Boa tarde. Vocês têm reserva?
+T: Diga que não e peça uma mesa para dois. | mesa ; dos | No. Una mesa para dos, por favor. || No, no tenemos. ¿Hay una mesa para dos?
+N: Síganme, por favor. Aquí tienen la carta. ¿Qué van a beber? | Venham comigo, por favor. Aqui está o cardápio. O que vão beber?
+T: Peça uma garrafa de água sem gás. | agua ; sin gas/botella/natural/mineral | Una botella de agua sin gas, por favor. || Agua sin gas, por favor.
+N: Muy bien. ¿Y de primero? | Muito bem. E de primeiro prato?
+T: Pergunte o que ela recomenda. | recomienda*/aconseja* | ¿Qué nos recomienda? || ¿Qué me recomiendas?
+N: El gazpacho está buenísimo. Y de segundo, la merluza. | O gaspacho está ótimo. E de segundo, a merluza.
+T: Peça o gaspacho e a merluza. | gazpacho ; merluza | Pues el gazpacho y la merluza. || Para mí, el gazpacho y la merluza.
+N: Perfecto. … ¿Van a tomar postre? | Perfeito. … Vão querer sobremesa?
+T: Diga que não, só um café. | cafe/no gracias | No, gracias. Solo un café. || Solo un café, por favor.
+N: Aquí tiene. ¿Todo bien? | Aqui está. Tudo certo?
+T: Diga que estava tudo delicioso e peça a conta. | cuenta | Todo muy rico. La cuenta, por favor. || Estaba todo buenísimo. ¿Nos trae la cuenta?
+
+# 14 | En el aeropuerto
+P: Empleado | atendente da companhia aérea | m
+S: Você vai voar de Madrid para Sevilla e está no balcão.
+O: fazer o check-in no aeroporto
+N: Buenos días. ¿Adónde viaja? | Bom dia. Para onde viaja?
+T: Diga que viaja para Sevilha. | sevilla | Viajo a Sevilla. || Voy a Sevilla.
+N: ¿Me deja su pasaporte, por favor? | Pode me dar o passaporte, por favor?
+T: Entregue o passaporte. | aqui/tenga/claro/si | Aquí tiene. || Sí, claro, aquí lo tiene.
+N: Gracias. ¿Va a facturar alguna maleta? | Obrigado. Vai despachar alguma mala?
+T: Diga que sim, uma mala. | una ; maleta/si | Sí, una maleta. || Sí, voy a facturar una maleta.
+N: Muy bien. ¿Prefiere ventanilla o pasillo? | Muito bem. Prefere janela ou corredor?
+T: Diga que prefere a janela. | ventanilla | Prefiero ventanilla. || Ventanilla, por favor.
+N: Aquí tiene su tarjeta de embarque. | Aqui está o seu cartão de embarque.
+T: Pergunte de que portão sai o voo. | puerta ; cual/que/sale/es/donde | ¿De qué puerta sale el vuelo? || ¿Cuál es la puerta de embarque?
+N: La puerta veintidós. El embarque empieza a las diez y media. | O portão vinte e dois. O embarque começa às dez e meia.
+T: Repita o portão e agradeça. | veintidos ; gracias | Puerta veintidós. Muchas gracias. || La veintidós, gracias.
+
+# 15 | En el hotel
+P: Recepcionista | recepcionista | f
+S: Você chega cansado(a) ao hotel em Sevilha.
+O: fazer o check-in no hotel e pedir informações
+N: Buenas noches, bienvenido al hotel. ¿Tiene reserva? | Boa noite, bem-vindo ao hotel. Tem reserva?
+T: Diga que tem uma reserva em seu nome. | reserva ; tengo/nombre/si/he | Sí, tengo una reserva a nombre de Silva. || Buenas noches, he hecho una reserva.
+N: Sí, aquí está. ¿Cuántas noches se queda? | Sim, aqui está. Quantas noites vai ficar?
+T: Diga que fica três noites. | tres ; noche*/me quedo | Me quedo tres noches. || Tres noches.
+N: Perfecto. Su habitación es la doscientos cinco. | Perfeito. Seu quarto é o duzentos e cinco.
+T: Pergunte se o café da manhã está incluído. | desayuno ; incluido/incluye/entra | ¿El desayuno está incluido? || ¿Está incluido el desayuno?
+N: Sí, se sirve de siete a diez en la planta baja. | Sim, é servido das sete às dez no térreo.
+T: Pergunte a que horas precisa deixar o quarto. | hora ; dejar/salir/salida/habitacion | ¿A qué hora tengo que dejar la habitación? || ¿A qué hora es la salida?
+N: Antes de las doce. ¿Necesita algo más? | Antes do meio-dia. Precisa de mais alguma coisa?
+T: Peça outra toalha. | toalla* | Sí, ¿me puede dar otra toalla? || Necesito otra toalla, por favor.
+N: Claro, ahora se la subo. ¡Que descanse! | Claro, já levo. Bom descanso!
+T: Agradeça e dê boa noite. | gracias ; buenas noches/hasta manana/igualmente | Muchas gracias, buenas noches. || Gracias, hasta mañana.
+
+# 16 | ¿Qué tal el fin de semana?
+P: Marta | sua amiga | f
+S: Segunda-feira. A Marta quer saber do seu fim de semana.
+O: contar o que fiz (passado)
+N: ¡Hola! ¿Qué tal el fin de semana? | Oi! Como foi o fim de semana?
+T: Diga que foi muito bom. | bien/genial/estupendo/fenomenal/buenisimo/divertido | ¡Muy bien! || Fue genial.
+N: ¿Qué hiciste el sábado? | O que você fez no sábado?
+T: Diga que foi à praia com amigos. | fui/fuimos ; playa | Fui a la playa con unos amigos. || El sábado fuimos a la playa.
+N: ¡Qué envidia! ¿Qué comisteis? | Que inveja! O que vocês comeram?
+T: Diga que comeram paella. | comimos/comi ; paella | Comimos una paella. || Comimos paella en un restaurante.
+N: Mmm. ¿Y el domingo? | Hmm. E no domingo?
+T: Diga que ficou em casa e viu um filme. | me quede/estuve ; casa ; pelicula/peli/serie | Me quedé en casa y vi una película. || Estuve en casa y vi una peli.
+N: ¿Te gustó la película? | Gostou do filme?
+T: Diga que sim, gostou muito. | me gusto/me encanto | Sí, me gustó mucho. || Sí, me encantó.
+N: Yo trabajé todo el fin de semana… | Eu trabalhei o fim de semana todo…
+T: Diga «que pena!» e convide para sair na sexta. | viernes ; que pena/vaya/lo siento/que mal/quieres/te apetece/quedamos/vamos | ¡Qué pena! ¿Quedamos el viernes? || Vaya. ¿Te apetece salir el viernes?
+
+# 17 | En el taxi
+P: Taxista | taxista | m
+S: Você pega um táxi na estação de Atocha.
+O: ir a um lugar de táxi e conversar
+N: Buenas. ¿Adónde vamos? | Olá. Para onde vamos?
+T: Diga: à rua Mayor, por favor. | calle ; mayor | A la calle Mayor, por favor. || Buenas, voy a la calle Mayor.
+N: Muy bien. ¿Tiene prisa? | Muito bem. Está com pressa?
+T: Diga que sim, tem uma reunião às nove. | reunion/cita/prisa ; nueve | Sí, tengo una reunión a las nueve. || Sí, un poco. Tengo una cita a las nueve.
+N: Hay bastante tráfico. ¿De dónde es usted? | Tem bastante trânsito. De onde o senhor/a senhora é?
+T: Diga que é do Brasil e está aprendendo espanhol. | brasil* ; aprend*/estudi* | Soy de Brasil y estoy aprendiendo español. || De Brasil. Estudio español.
+N: ¡Pues habla muy bien! ¿Es su primera vez en Madrid? | Pois fala muito bem! É a sua primeira vez em Madrid?
+T: Diga que não, já esteve aqui antes. | he estado/estuve/he venido/vine/primera/segunda | No, ya he estado aquí antes. || Sí, es mi primera vez.
+N: Le va a encantar. Ya hemos llegado. | Vai adorar. Já chegamos.
+T: Pergunte quanto deve. | cuanto | ¿Cuánto le debo? || ¿Cuánto es?
+N: Son once euros con cincuenta. | São onze euros e cinquenta.
+T: Dê quinze euros e diga para ficar com o troco. | quedese/cambio/vuelta/asi esta bien/aqui | Aquí tiene. Quédese con el cambio. || Quédese con la vuelta.
+
+# 18 | En la farmacia
+P: Farmacéutica | farmacêutica | f
+S: Você acordou resfriado(a) e vai à farmácia.
+O: comprar um remédio e entender como tomar
+N: Buenos días, dígame. | Bom dia, pois não.
+T: Diga que está com dor de garganta. | duele/dolor ; garganta | Me duele la garganta. || Buenos días, tengo dolor de garganta.
+N: ¿Tiene fiebre? | Está com febre?
+T: Diga que não, mas está com tosse. | tos | No, pero tengo tos. || Fiebre no, pero tengo mucha tos.
+N: Parece un resfriado. ¿Es alérgico a algo? | Parece um resfriado. Tem alergia a alguma coisa?
+T: Diga que não tem alergia a nada. | no ; alergi*/nada/creo | No, no soy alérgico a nada. || No, a nada. || No, no tengo alergias.
+N: Le recomiendo este jarabe. | Recomendo este xarope.
+T: Pergunte como deve tomar. | como/cuant*/cada ; tom*/veces/hora* | ¿Cómo lo tomo? || ¿Cada cuántas horas lo tomo?
+N: Una cucharada cada ocho horas, después de comer. | Uma colher a cada oito horas, depois de comer.
+T: Repita: a cada oito horas. | ocho ; hora* | Cada ocho horas, vale. || Una cucharada cada ocho horas, ¿no?
+N: Eso es. Son siete euros. ¡Que se mejore! | Isso. São sete euros. Melhoras!
+T: Agradeça e despeça-se. | gracias | Muchas gracias, adiós. || Gracias, hasta luego.
+
+# 19 | En el médico
+P: Doctora Vega | médica | f
+S: Você continua mal e marcou uma consulta.
+O: explicar o que sinto ao médico
+N: Buenas tardes, pase. ¿Qué le pasa? | Boa tarde, entre. O que está sentindo?
+T: Diga que não se sente bem e que a cabeça dói. | encuentro/siento/duele/dolor ; cabeza | No me encuentro bien. Me duele la cabeza. || Me siento mal y me duele la cabeza.
+N: ¿Desde cuándo le duele? | Desde quando dói?
+T: Diga que faz três dias. | desde/hace ; tres/lunes/martes/ayer/dos/semana | Desde hace tres días. || Hace tres días.
+N: ¿Duerme bien? | O senhor/a senhora dorme bem?
+T: Diga que não, dorme pouco porque trabalha muito. | duermo ; trabaj*/poco/mal/estres* | No, duermo poco porque trabajo mucho. || No, duermo mal.
+N: Entiendo. Voy a tomarle la tensión. … Está un poco alta. | Entendo. Vou medir a pressão. … Está um pouco alta.
+T: Pergunte se é grave. | grave/preocup*/serio/malo | ¿Es grave? || ¿Tengo que preocuparme?
+N: No, pero tiene que descansar y beber más agua. | Não, mas precisa descansar e beber mais água.
+T: Pergunte se pode trabalhar amanhã. | puedo/debo ; trabajar/trabajo | ¿Puedo trabajar mañana? || ¿Mañana puedo ir al trabajo?
+N: Mejor quédese en casa dos días. | Melhor ficar em casa dois dias.
+T: Concorde e agradeça à doutora. | gracias ; vale/de acuerdo/muy bien/doctora/bien | De acuerdo, gracias, doctora. || Muy bien, muchas gracias.
+
+# 20 | Una llamada
+P: Secretario | secretário | m
+S: Você telefona para falar com a senhora García, mas ela não está.
+O: falar ao telefone e deixar um recado
+N: Empresa Sol, ¿dígame? | Empresa Sol, pois não?
+T: Peça para falar com a senhora García. | hablar/esta ; garcia | Buenos días, ¿puedo hablar con la señora García? || Hola, ¿está la señora García?
+N: ¿De parte de quién? | Quem gostaria?
+T: Diga quem está falando (soy… / de parte de…). | soy/de parte de/me llamo | De parte de Ana Silva. || Soy Pedro, de Brasil.
+N: Lo siento, ahora mismo no está. | Sinto muito, no momento ela não está.
+T: Pergunte a que horas ela volta. | cuando/hora ; vuelve/volvera/viene/llega/esta* | ¿A qué hora vuelve? || ¿Cuándo volverá?
+N: Vuelve a las cuatro. ¿Quiere dejarle un mensaje? | Volta às quatro. Quer deixar um recado?
+T: Diga que sim: que ela ligue para você. | llame/llamarme/llamar/he llamado | Sí, dígale que me llame, por favor. || Sí, que me llame, por favor.
+N: ¿Tiene ella su número? | Ela tem o seu número?
+T: Diga que sim, ela tem. | si ; tiene | Sí, lo tiene. || Sí, ya tiene mi número.
+N: Muy bien, se lo diré. | Muito bem, eu digo a ela.
+T: Agradeça e deseje um bom dia. | gracias ; buen dia/dia/adios/hasta luego | Muchas gracias. Que tenga un buen día. || Gracias, hasta luego.

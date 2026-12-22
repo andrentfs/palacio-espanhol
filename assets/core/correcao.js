@@ -1,13 +1,11 @@
-// ADR 0022 e 0032. Verificação local da frase: sem regras de espanhol ainda; a correção fica com a IA.
+// ADR 0022, 0032 e 0035. Verificação local da frase: aponta o portunhol mais comum; não aprova frase nenhuma sozinha.
 (function (raiz, criar) {
-  const api = criar();
+  const api = criar(typeof module === 'object' && module.exports ? require('./portunhol.js') : raiz.Palacio.portunhol);
   if (typeof module === 'object' && module.exports) module.exports = api;
   else raiz.Palacio.correcao = api;
-})(globalThis, function () {
+})(globalThis, function (portunhol) {
   'use strict';
   const rotulos = { correta:'Correta', pouco_natural:'Compreensível, mas pouco natural', incorreta:'Incorreta' };
-  // A verificação local ainda não tem regras de espanhol: as regras antigas, de inglês, foram removidas.
-  // Sem regra local, a frase vai para análise externa (IA) ou para "continuar sem avaliação".
   function falta(id, frase) {
     if (!frase.trim()) return 'Escreva sua frase primeiro.';
     return '';
@@ -17,7 +15,12 @@
     return !!modelo && limpar(frase) === limpar(modelo);
   }
   function verificar(id, frase) {
-    return { resultado:'inconclusiva', avisos:['A verificação local ainda não cobre o espanhol. Peça uma análise à IA ou continue sem registrar acerto.'] };
+    const f = falta(id, frase);
+    if (f) return { resultado:'inconclusiva', avisos:[f] };
+    const a = portunhol.verificar(frase);
+    // achou portunhol: há o que corrigir. Não achou: isso não garante que a frase está certa.
+    if (a.length) return { resultado:'incorreta', avisos:a.map(x => `«${x.trecho}» → «${x.sugestao}». ${x.explica}`) };
+    return { resultado:'inconclusiva', avisos:['Não encontrei nenhum erro comum de brasileiro. Isso não garante que a frase esteja perfeita: para ter certeza, peça uma análise à IA. Ou siga em frente e fale a frase em voz alta.'] };
   }
 
   function prompt(l, regra, frase) {

@@ -1,0 +1,169 @@
+# 21 | En el banco
+P: Empleada | funcionária do banco | f
+S: Você vai abrir uma conta em um banco espanhol.
+O: abrir uma conta e resolver algo no banco
+N: Buenos días. ¿En qué puedo ayudarle? | Bom dia. Em que posso ajudar?
+T: Diga que gostaria de abrir uma conta. | abrir ; cuenta | Buenos días, me gustaría abrir una cuenta. || Quiero abrir una cuenta.
+N: Muy bien. ¿Tiene la documentación? | Muito bem. Tem os documentos?
+T: Diga que trouxe o passaporte e pergunte se falta algo. | pasaporte | He traído el pasaporte. ¿Falta algo? || Tengo el pasaporte. ¿Necesita algo más?
+N: Necesito también un comprobante de domicilio. | Preciso também de um comprovante de residência.
+T: Pergunte se pode enviar por e-mail. | correo/email/mail/internet ; puedo/podria/envi*/mand*/se puede | ¿Puedo enviarlo por correo electrónico? || ¿Se lo puedo mandar por correo?
+N: Sí, sin problema. ¿Quiere una tarjeta de débito? | Sim, sem problema. Quer um cartão de débito?
+T: Diga que sim e pergunte se tem algum custo. | si/comision/coste/cuesta/gratis/pagar ; comision*/coste/cuesta/gratis/pagar/cuanto | Sí. ¿Tiene alguna comisión? || Sí, ¿es gratis?
+N: No, es gratuita el primer año. Firme aquí, por favor. | Não, é gratuito no primeiro ano. Assine aqui, por favor.
+T: Peça uma caneta. | boligrafo/boli | ¿Me deja un bolígrafo? || ¿Tiene un boli, por favor?
+N: Claro, tenga. La tarjeta le llegará en una semana. | Claro, aqui está. O cartão chegará em uma semana.
+T: Agradeça a ajuda. | gracias | Perfecto, gracias por su ayuda. || Muchas gracias por todo.
+
+# 22 | Se ha estropeado
+P: Recepcionista | recepcionista do hotel | m
+S: O ar-condicionado do quarto não funciona. Você desce à recepção.
+O: reclamar com educação e pedir solução
+N: Buenas tardes. ¿Todo bien en la habitación? | Boa tarde. Tudo bem no quarto?
+T: Diga que há um problema: o ar não funciona. | funciona/estropead*/roto ; aire | No, hay un problema: el aire acondicionado no funciona. || El aire acondicionado está estropeado.
+N: Vaya, lo siento mucho. ¿Desde cuándo? | Puxa, sinto muito. Desde quando?
+T: Diga que desde ontem à noite. | anoche/ayer | Desde anoche. || No funciona desde ayer por la noche.
+N: Ahora mismo llamo al técnico, pero no viene hasta mañana. | Vou chamar o técnico agora, mas ele só vem amanhã.
+T: Diga que assim você não pode dormir. | no ; puedo/se puede/podido ; dormir | Pero así no puedo dormir. || Con este calor no se puede dormir.
+N: Tiene razón. ¿Qué prefiere que hagamos? | Tem razão. O que prefere que a gente faça?
+T: Peça para trocar de quarto. | cambi*/otra ; habitacion | Me gustaría cambiar de habitación. || ¿Me puede dar otra habitación?
+N: Por supuesto. Tengo una libre en la quinta planta, con vistas. | Claro. Tenho um livre no quinto andar, com vista.
+T: Pergunte se o preço é o mesmo. | mismo/pagar/mas/precio ; precio/pagar/cuesta | ¿Es el mismo precio? || ¿Tengo que pagar más?
+N: El mismo precio, y le invitamos al desayuno. | O mesmo preço, e o café da manhã é por nossa conta.
+T: Agradeça e diga que é muito gentil. | gracias ; amable | Muchas gracias, es usted muy amable. || Gracias, muy amable.
+
+# 23 | Cuando era pequeño
+P: Tomás | um amigo | m
+S: Vocês veem fotos antigas e lembram da infância.
+O: contar como era a minha infância
+N: Mira, yo de niño. ¿Dónde vivías tú cuando eras pequeño? | Olha, eu quando criança. Onde você morava quando era pequeno?
+T: Diga que morava em uma cidade pequena. | vivia ; ciudad/pueblo/casa/campo/barrio | Vivía en una ciudad pequeña. || Vivía en un pueblo pequeño.
+N: ¿Y a qué jugabas? | E brincava de quê?
+T: Diga que jogava futebol na rua. | jugaba ; futbol/calle/munec*/escondite/amigos | Jugaba al fútbol en la calle. || Jugaba al escondite con mis amigos.
+N: ¡Yo también! ¿Cómo eras en el colegio? | Eu também! Como você era na escola?
+T: Diga como você era (tímido, estudioso…). | era | Era muy tímido. || Era bastante estudiosa.
+N: Yo era un desastre. ¿Qué hacías los domingos? | Eu era um desastre. O que você fazia aos domingos?
+T: Diga que almoçava na casa da avó. | comia*/iba*/ibamos/visitaba* ; abuel* | Comía en casa de mi abuela. || Íbamos a casa de mis abuelos.
+N: Qué bonito. ¿Y qué querías ser de mayor? | Que bonito. E o que você queria ser quando crescesse?
+T: Diga o que queria ser. | queria | Quería ser médico. || Quería ser cantante.
+N: ¡Todavía estás a tiempo! | Ainda dá tempo!
+T: Diga que agora gosta do que faz. | ahora/me gusta/me encanta/trabajo | Ahora me gusta lo que hago. || Me encanta mi trabajo.
+
+# 24 | Planes de futuro
+P: Nuria | colega do curso | f
+S: No último dia do curso, vocês falam dos planos.
+O: falar dos meus planos
+N: ¿Qué vas a hacer cuando termine el curso? | O que você vai fazer quando o curso terminar?
+T: Diga que vai viajar pela Espanha. | voy a/viajare/quiero/pienso ; viajar/viajare/espana | Voy a viajar por España. || Quiero viajar por España.
+N: ¡Qué guay! ¿Qué ciudades vas a visitar? | Que legal! Que cidades vai visitar?
+T: Diga duas cidades. | sevilla/granada/barcelona/valencia/bilbao/madrid/toledo/salamanca/cadiz/malaga/cordoba/san sebastian | Voy a visitar Granada y Sevilla. || Barcelona y Valencia.
+N: Si vas a Granada, tienes que ver la Alhambra. | Se for a Granada, tem que ver a Alhambra.
+T: Diga que, se tiver tempo, irá. | si ; tengo ; tiempo | Si tengo tiempo, iré. || Claro, si tengo tiempo, voy a ir.
+N: ¿Y después volverás a Brasil? | E depois vai voltar para o Brasil?
+T: Diga que ainda não sabe. | no ; se/estoy segur*/lo tengo claro | Todavía no lo sé. || No lo sé todavía.
+N: ¿Te gustaría trabajar aquí? | Gostaria de trabalhar aqui?
+T: Diga que sim, adoraria. | me gustaria/me encantaria | Sí, me encantaría. || Sí, me gustaría mucho.
+N: Pues ojalá te quedes. | Tomara que você fique.
+T: Diga «tomara!» e prometa manter contato. | ojala/escrib*/llam*/contacto/hablamos/vemos | ¡Ojalá! Seguimos en contacto. || ¡Ojalá! Te escribiré.
+
+# 25 | Un consejo
+P: Raúl | amigo com um problema | m
+S: O Raúl está mal no trabalho e pede a sua opinião.
+O: dar conselhos e animar alguém
+N: Estoy fatal. No aguanto más en el trabajo. | Estou péssimo. Não aguento mais no trabalho.
+T: Pergunte o que aconteceu. | que ; pasa/pasado/paso/ocurre | ¿Qué te pasa? || ¿Qué ha pasado?
+N: Mi jefe me grita y trabajo hasta las diez de la noche. | Meu chefe grita comigo e trabalho até as dez da noite.
+T: Diga que sente muito. | siento/que mal/vaya/que fuerte/que horror | Lo siento mucho. || Vaya, qué mal.
+N: ¿Tú qué harías? | O que você faria?
+T: Diga: no seu lugar, eu falaria com ele. | hablaria/buscaria/dejaria/cambiaria | Yo que tú, hablaría con él. || Yo en tu lugar hablaría con él.
+N: Ya lo he intentado, y nada. | Já tentei, e nada.
+T: Aconselhe a procurar outro trabalho (te recomiendo que…). | recomiendo/aconsejo/deberias/tienes que/podrias/busca ; busc*/trabajo/cambi* | Te recomiendo que busques otro trabajo. || Deberías buscar otro trabajo.
+N: Me da miedo no encontrar nada. | Tenho medo de não achar nada.
+T: Anime: não se preocupe, vai dar tudo certo. | no te preocupes/tranquilo/animo/todo ; bien/animo/seguro/tranquilo | No te preocupes, todo va a salir bien. || Tranquilo, todo irá bien.
+N: Gracias, de verdad. Eres un gran amigo. | Obrigado, de verdade. Você é um grande amigo.
+T: Diga que, se precisar, pode ligar. | llam*/para eso/cuenta conmigo/aqui estoy | Si necesitas algo, llámame. || Para eso están los amigos.
+
+# 26 | He perdido la maleta
+P: Agente | atendente de bagagens | f
+S: A sua mala não apareceu na esteira do aeroporto.
+O: explicar um problema e descrever um objeto
+N: Buenas tardes, ¿qué ha ocurrido? | Boa tarde, o que aconteceu?
+T: Diga que a sua mala não chegou. | maleta/equipaje ; no ; llegado/aparece*/encuentro/llego/ha/esta | Mi maleta no ha llegado. || No encuentro mi maleta.
+N: Lo siento. ¿En qué vuelo ha venido? | Sinto muito. Em que voo veio?
+T: Diga que veio no voo de Lisboa. | lisboa/vuelo/desde/de | En el vuelo de Lisboa. || He venido en el vuelo de Lisboa.
+N: ¿Cómo es la maleta? | Como é a mala?
+T: Diga que é grande e preta. | es ; negr*/grande/azul/roj*/pequen* | Es grande y negra. || Es una maleta negra, bastante grande.
+N: ¿Tiene algo especial para reconocerla? | Tem algo especial para reconhecê-la?
+T: Diga que tem uma fita vermelha. | cinta/lazo/etiqueta/pegatina ; roj*/tiene/lleva/con | Sí, tiene una cinta roja. || Lleva una cinta roja.
+N: Perfecto. ¿Dónde se aloja usted? | Perfeito. Onde está hospedado(a)?
+T: Diga em que hotel você está. | hotel/casa/piso/alojo/estoy | Me alojo en el Hotel Central. || Estoy en el Hotel Sol.
+N: Se la llevaremos allí en cuanto llegue. | Levaremos para lá assim que chegar.
+T: Pergunte quando vai chegar. | cuando/cuanto ; llega*/tarda*/creen/cree/sera | ¿Cuándo cree que llegará? || ¿Cuánto va a tardar?
+
+# 27 | ¿Tú qué opinas?
+P: Clara | amiga que adora discutir | f
+S: Em uma mesa de bar, vocês discutem se é melhor viver na cidade ou no campo.
+O: dar a minha opinião e discordar com educação
+N: Yo creo que en el campo se vive mucho mejor. ¿Tú qué opinas? | Eu acho que no campo se vive muito melhor. O que você acha?
+T: Diga que não concorda. | no ; de acuerdo/creo/lo veo/tan clar* | No estoy de acuerdo. || Pues yo no estoy de acuerdo contigo.
+N: ¿Ah, no? ¿Por qué? | Ah, não? Por quê?
+T: Diga: porque na cidade há mais oportunidades. | porque/creo/pienso/hay ; ciudad/mas/trabajo/oportunidades | Porque en la ciudad hay más oportunidades. || Creo que en la ciudad hay más trabajo.
+N: Ya, pero hay mucho ruido y contaminación. | Sim, mas tem muito barulho e poluição.
+T: Concorde em parte: você tem razão, mas… | razon/es verdad/es cierto/de acuerdo ; pero | Tienes razón, pero hay más cosas que hacer. || Es verdad, pero hay buen transporte.
+N: ¿Y no te cansa tanto estrés? | E tanto estresse não te cansa?
+T: Diga que às vezes sim, por isso vai ao campo no fim de semana. | veces ; campo/por eso/fin de semana/pueblo | A veces sí, por eso voy al campo los fines de semana. || A veces, por eso el fin de semana voy al campo.
+N: ¡Ves! Al final me das la razón. | Viu? No fim você me dá razão.
+T: Diga que para você o ideal é viver perto da cidade. | para mi/lo ideal/lo mejor/prefiero ; vivir/cerca | Para mí, lo ideal es vivir cerca de la ciudad. || Lo mejor es vivir cerca de la ciudad.
+N: Eso sí. Oye, ¿pedimos otra ronda? | Isso sim. Ei, pedimos outra rodada?
+T: Aceite e diga que esta você paga (invitar). | invito/pago | Vale, esta la pago yo. || ¡Sí! Invito yo.
+
+# 28 | La reunión de trabajo
+P: Beatriz | chefe de projeto | f
+S: Reunião semanal da equipe. Você apresenta como vai o seu trabalho.
+O: participar de uma reunião de trabalho
+N: Buenos días a todos. ¿Empiezas tú? | Bom dia a todos. Você começa?
+T: Diga que sim: esta semana terminamos a primeira parte. | semana/hemos/he ; termin*/acab* | Sí. Esta semana hemos terminado la primera parte. || Claro. Hemos acabado la primera parte.
+N: Muy bien. ¿Ha habido algún problema? | Muito bem. Houve algum problema?
+T: Diga que tivemos um atraso com o cliente. | retraso/problema ; cliente/hemos/ha habido/tuvimos | Sí, hemos tenido un retraso con el cliente. || Hemos tenido un pequeño problema con el cliente.
+N: ¿Cómo lo vais a solucionar? | Como vão resolver?
+T: Diga que vai ligar para o cliente amanhã. | llam*/hablar/escrib*/envi* ; cliente/manana/el | Voy a llamar al cliente mañana. || Mañana voy a hablar con él.
+N: De acuerdo. ¿Cuándo estará lista la segunda parte? | Certo. Quando a segunda parte ficará pronta?
+T: Diga que antes do fim do mês. | mes/semana/viernes/lunes ; antes/final/fin/para/en/el | Antes de final de mes. || Estará lista a final de mes.
+N: ¿Necesitáis ayuda? | Precisam de ajuda?
+T: Diga que seria bom ter mais uma pessoa. | persona/ayuda/alguien ; mas/otra/bien/necesit* | Nos vendría bien una persona más. || Sí, necesitamos una persona más.
+N: Lo miro hoy mismo. Buen trabajo. | Vejo isso hoje mesmo. Bom trabalho.
+T: Agradeça e passe a palavra ao próximo. | gracias ; siguiente/ahora/te toca/turno/paso/palabra | Gracias. Ahora le toca a Pablo. || Gracias. Le paso la palabra a Pablo.
+
+# 29 | La entrevista
+P: Señora Molina | recrutadora | f
+S: Entrevista de emprego em Barcelona. Use usted.
+O: passar por uma entrevista de emprego
+N: Buenos días, siéntese. Hábleme un poco de usted. | Bom dia, sente-se. Fale um pouco de você.
+T: Apresente-se: nome e profissão. | me llamo/soy/mi nombre | Me llamo Ana y soy ingeniera. || Soy Pedro y soy técnico de sistemas.
+N: ¿Qué experiencia tiene? | Que experiência você tem?
+T: Diga há quantos anos trabalha na área. | llevo/he trabajado/tengo/trabaje/desde ; ano* | Llevo diez años trabajando en este sector. || He trabajado ocho años en una empresa.
+N: ¿Cuáles son sus puntos fuertes? | Quais são os seus pontos fortes?
+T: Diga duas qualidades. | soy/trabajo/aprendo/se | Soy responsable y trabajo bien en equipo. || Soy organizado y aprendo rápido.
+N: ¿Y por qué quiere trabajar con nosotros? | E por que quer trabalhar conosco?
+T: Diga que a empresa interessa e que quer crescer. | porque/me interesa/me gusta/quiero/me gustaria | Porque me interesa mucho su proyecto y quiero crecer. || Me gustaría aprender y crecer con ustedes.
+N: Su español es muy bueno. ¿Dónde lo ha aprendido? | O seu espanhol é muito bom. Onde aprendeu?
+T: Diga que aprendeu sozinho(a), com vídeos. | aprend*/estudi* ; vide*/internet/solo/sola/cuenta/casa | He aprendido solo, con vídeos. || Lo he aprendido en internet, por mi cuenta.
+N: Impresionante. ¿Tiene alguna pregunta? | Impressionante. Tem alguma pergunta?
+T: Pergunte quando saberá o resultado. | cuando ; sab*/respuesta/resultado/decision/dir*/noticias | ¿Cuándo sabré el resultado? || Sí, ¿cuándo me darán una respuesta?
+
+# 30 | Un café para celebrar
+P: Lucía | sua vizinha e amiga | f
+S: Trinta dias depois, você toma um café com a Lucía, a vizinha do primeiro dia.
+O: manter uma conversa e contar a minha evolução
+N: ¡No me lo puedo creer! ¡Cómo hablas ya! ¿Qué has hecho? | Não acredito! Como você já fala! O que você fez?
+T: Diga que estudou todos os dias. | he estudiado/he practicado/estudi*/practi* ; dia*/mucho | He estudiado todos los días. || He practicado mucho, todos los días.
+N: ¿Qué ha sido lo más difícil? | O que foi mais difícil?
+T: Diga que o mais difícil foi entender rápido, ou outra coisa. | dificil/entender/hablar/verbos/pronunciar/escuchar/subjuntivo/lo mas | Lo más difícil ha sido entender a la gente. || Hablar sin miedo.
+N: Te entiendo. ¿Y lo más divertido? | Entendo você. E o mais divertido?
+T: Diga que o mais divertido foi conversar. | hablar/conversar/conocer/lo mas/videos/charlar | Lo más divertido ha sido hablar con la gente. || Conocer a gente nueva.
+N: ¿Recuerdas el primer día, en la escalera? | Lembra do primeiro dia, na escada?
+T: Diga que sim: não entendia nada! | si ; entendia/sabia/hablaba | ¡Sí! ¡No entendía nada! || Sí, no sabía decir casi nada.
+N: Y mírate ahora. ¿Cuál es tu próximo objetivo? | E olha você agora. Qual é o seu próximo objetivo?
+T: Diga o seu próximo objetivo. | quiero/voy a/me gustaria/mi objetivo | Quiero hablar con más fluidez. || Me gustaría vivir en España.
+N: Lo vas a conseguir. ¡Por ti! | Você vai conseguir. A você!
+T: Brinde: «saúde!» e agradeça a amizade. | salud/chinchin/por ti/por nosotr*/gracias | ¡Salud! Gracias por tu amistad. || ¡Por nosotros!

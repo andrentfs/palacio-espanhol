@@ -11,6 +11,8 @@ O percurso organiza 148 aulas em 30 dias, com até cinco aulas por dia, distribu
 | 4 | Estante, parede ou TV | preposições espaciais, descrições |
 | 5 | Janela, saída ou relógio | marcadores de tempo, fechamento do dia |
 
+**Falar é uma área própria** (`#falar`): 30 conversas em situações reais, frases ditas de memória, repetição com a voz do professor, os 14 sons difíceis para brasileiros e um minuto falando sem parar. Tudo com o microfone do navegador, sem IA e sem servidor. Ver o [ADR 0035](docs/adr/0035-area-falar.md).
+
 Cada aula tem 4 etapas: **Assistir** (vídeo + cena do palácio) → **Praticar** (10 exercícios) → **Sua frase** (veredito: correta, pouco natural ou incorreta) → **Falar** (ouvir, repetir no microfone e comparar).
 
 Depois de concluída, a aula entra na **revisão espaçada** a partir do dia seguinte. Na tela Revisão, a seção **Revisar hoje** mostra as aulas que venceram: para cada uma, até 3 perguntas sem ver a regra antes, e a nota vai para o algoritmo [FSRS](https://github.com/open-spaced-repetition/ts-fsrs), que marca a próxima data. Tudo roda no navegador, sem IA e sem servidor.
@@ -19,7 +21,7 @@ Na seção **Prompts** (`#prompts`) o app gera, a partir do que você já estudo
 
 ## Corrigir uma frase
 
-Em **Sua frase**, escolha **Verificar resposta**. As regras locais de verificação em inglês foram removidas: o navegador não julga mais o espanhol ([ADR 0032](docs/adr/0032-origem-do-palacio-do-espanhol.md)). Por enquanto, use a análise externa (IA) ou **Continuar sem avaliação**. O app registra quando você usou ajuda.
+Em **Sua frase**, escolha **Verificar resposta**. O navegador aponta o portunhol mais comum (*yo gusto de*, *en el lunes*, *muy mucho*), mas não garante que a frase esteja certa. Para ter certeza, use a análise externa (IA), ou **Continuar sem avaliação**. O app registra quando você usou ajuda.
 
 Para frases fora dos padrões conhecidos, escolha a análise externa ou **Continuar sem avaliação**. Você pode seguir para a fala sem registrar acerto. Veja a [ADR 0028](docs/adr/0028-motor-local-correcao.md).
 
@@ -73,6 +75,7 @@ Não abra o `index.html` direto do disco: o navegador bloqueia a leitura do JSON
 index.html                    casca da página
 assets/style.css              visual (claro e escuro)
 assets/app.js                 app: telas e eventos (palácio, aulas, exercícios, voz, revisão)
+assets/falar.js               telas da área Falar (conversas, memória, sombra, sons, minuto)
 assets/core/*.js              núcleo sem DOM: estado e migração, armazém, classificação, revisão, adaptador FSRS, gerador de prompts (F2) e avaliações externas (F3)
 assets/vendor/ts-fsrs-6.0.1/  biblioteca FSRS copiada (MIT), com licenças e origem
 conteudo/ids-questoes.tsv     IDs permanentes de exercícios e pausas (gerado e mantido pelo build)
@@ -80,6 +83,7 @@ docs/adr/                     decisões de arquitetura
 tests/                        testes: unit (Node), conteudo (Python), navegador (Playwright)
 data/curso.json               curso completo gerado (148 aulas) — não edite à mão
 conteudo/semana-01..08.txt    conteúdo das aulas, uma semana por arquivo
+conteudo/conversas-*.txt      conversas, sons e temas de fala → data/fala.json (scripts/build_fala.py)
 planilha/                     planilha das 148 aulas (ordem, links e ambientes)
 scripts/build_curso.py        junta planilha + conteúdo e valida tudo → data/curso.json
 scripts/baixar-legendas.sh    baixa as legendas dos vídeos com yt-dlp
