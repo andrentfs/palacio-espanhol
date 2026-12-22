@@ -254,3 +254,54 @@ def test_perguntas_durante_o_video(pagina):
             p.wait_for_selector('#parada .fb.ok')
             assert q['explica'] in p.inner_text('#parada')
             if num == 48: p.screenshot(path=f'/tmp/resposta-{num}-{largura}.png')
+
+
+def test_traducao_junto_so_nas_primeiras_aulas(pagina):
+    """Até a aula 20 a tradução acompanha a legenda e a escolha fica guardada; depois, aviso e só espanhol."""
+    pg = pagina(init=PLAYER_TOCANDO)
+    p = pg.abrir('aula-1')
+    aulas = p.evaluate("async () => (await (await fetch('data/curso.json')).json()).aulas")
+    def tocar(num):
+        a = next(x for x in aulas if x['num'] == num)
+        pg.abrir(f'aula-{a["id"]}')
+        p.reload(); p.wait_for_function('window.videoTeste')
+        f = p.evaluate("id => fetch(`data/legendas/${id}.json`).then(r => r.json())", a['video']['id'])[5]
+        p.evaluate('t => { videoTeste.t = t; videoTeste.st = 1; }', f[1] + 0.2)
+        p.wait_for_function("t => document.querySelector('#vcap').textContent === t", arg=f[3])
+        return f
+    f = tocar(20)
+    assert p.is_checked('#vtrad') and p.inner_text('#vpt') == f[4]
+    assert p.evaluate('videoTeste.st') == 1            # não pausa
+    p.click('[data-act=pt]')                           # o Não entendi continua: pausa e mostra as duas línguas
+    assert p.evaluate('videoTeste.st') == 2 and p.inner_text('#vpt-es') == f[3]
+    p.click('[data-act=pt]')
+    assert p.inner_text('#vpt') == f[4]
+    p.uncheck('#vtrad')
+    assert p.locator('#vpt').is_hidden()
+    tocar(19)
+    assert not p.is_checked('#vtrad') and p.locator('#vpt').is_hidden()
+    p.check('#vtrad')
+    tocar(21)
+    assert not p.locator('#vtrad').count() and p.locator('#vpt').is_hidden()
+    assert 'só em espanhol' in p.inner_text('#semtrad')
+    p.click('[data-act=semtrad-ok]')
+    assert not p.locator('#semtrad').count()
+    tocar(22)
+    assert not p.locator('#semtrad').count()
+
+
+def test_topo_em_uma_linha_e_titulo_sem_empurrar_os_botoes(pagina):
+    pg = pagina()
+    p = pg.abrir('aula-1')
+    aulas = p.evaluate("async () => (await (await fetch('data/curso.json')).json()).aulas")
+    maior = max(aulas, key=lambda a: len(a['titulo']))
+    pg.abrir(f'aula-{maior["id"]}')
+    for largura in (1440, 1280, 1100, 900):
+        p.set_viewport_size({'width': largura, 'height': 800})
+        m = p.evaluate("""() => {
+          const r = s => document.querySelector(s).getBoundingClientRect(), h = document.querySelector('.lhead h1');
+          return {topo: r('.top').height, livre: r('.top-end').left - r('.nav').right, linhas: h.offsetHeight / parseFloat(getComputedStyle(h).lineHeight),
+            sobra: h.scrollWidth - h.clientWidth, botoes: r('.lnav .row').bottom - r('.lhead h1').top, larg: document.documentElement.scrollWidth - innerWidth};
+        }""")
+        assert m['topo'] < 70 and m['livre'] >= 0, (largura, m)
+        assert m['linhas'] < 1.5 and m['sobra'] <= 0 and m['botoes'] <= 0 and m['larg'] <= 0, (largura, m)

@@ -1030,15 +1030,18 @@ function roomSVG(dia) {
 }
 
 /* ---------- topo ---------- */
+const FLAME = '<svg width="15" height="17" viewBox="0 0 24 27" aria-hidden="true"><path d="M13 1c1 5 8 8 8 15a9 9 0 0 1-18 0c0-4 2-6 4-8 0 3 1 4 3 5 1-4 0-8 3-12z" fill="currentColor"/></svg>';
 function renderMeta() {
   const d = currentDay(), env = envOfDay(d), feitas = dayLessons(d).filter(l => done(l.id)).length;
-  $('#meta').innerHTML = `<span>Dia <b>${d}</b> de ${DAYS} · ${esc(env.nome)}</span><span>Hoje: <b>${feitas}/${dayLessons(d).length}</b></span><span>Total: <b>${doneCount()}/${DATA.total}</b></span><span>Sequência: <b>${streak()}</b> ${streak() === 1 ? 'dia' : 'dias'}</span>`;
+  const seq = streak(), dias = seq === 1 ? 'dia' : 'dias';
+  $('#meta').innerHTML = `<span class="geral" title="${esc(env.nome)}">Dia <b>${d}</b>/${DAYS}</span><span title="Aulas concluídas hoje">Hoje <b>${feitas}/${dayLessons(d).length}</b></span><span class="geral" title="Aulas concluídas no curso">Total <b>${doneCount()}/${DATA.total}</b></span><span class="seq" title="Sequência: ${seq} ${dias}">${FLAME}<span class="sr-only">Sequência: </span><b>${seq}</b><span class="sr-only"> ${dias}</span></span>`;
   const h = location.hash.replace('#', '') || (ST.plano ? 'plano' : 'palacio');
-  const secao = h.startsWith('dia-') ? 'palacio' : h === 'revisar' ? 'revisao' : h;
+  const secao = /^(dia|aula)-/.test(h) ? 'palacio' : h === 'revisar' ? 'revisao' : h;
   document.querySelectorAll('[data-nav]').forEach(a => {
     const ativa = a.dataset.nav === secao;
     a.classList.toggle('on', ativa);
     if (ativa) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
+    if (ativa) { const nav = a.parentElement; if (nav.scrollWidth > nav.clientWidth) nav.scrollLeft = a.offsetLeft - (nav.clientWidth - a.offsetWidth) / 2; }   // celular: o menu rola até a seção atual
   });
 }
 function contextoPlano(p, agora) {
@@ -1285,10 +1288,10 @@ function renderLesson(id) {
   const prev = BYNUM.get(l.num - 1), next = BYNUM.get(l.num + 1);
   app.innerHTML = `
   <section class="band hero"><div class="wrap">
-    <div class="lhead"><div>
-      <div class="crumbs"><a href="#dia-${l.dia}">Dia ${l.dia}</a> · ${esc(envOf(l).nome)} · Ponto ${l.ponto}, ${esc(l.movel)} · Aula ${l.num} de ${DATA.total}${done(l.id) ? ' · concluída em ' + fmtDate(s.data) : ''}</div>
-      <h1>${esc(l.titulo)}</h1></div>
-      <div class="row" style="margin:0">${prev ? `<a class="btn ghost" href="#aula-${prev.num}">← Aula ${prev.num}</a>` : `<a class="btn ghost" href="#palacio">← Palácio</a>`}${next ? `<a class="btn ghost" href="#aula-${next.num}">Aula ${next.num} →</a>` : ''}</div>
+    <div class="lhead" style="--n:${l.titulo.length}">
+      <div class="lnav"><div class="crumbs"><a href="#dia-${l.dia}">Dia ${l.dia}</a><span class="longe"> · ${esc(envOf(l).nome)} · Ponto ${l.ponto}, ${esc(l.movel)}</span> · Aula ${l.num} de ${DATA.total}${done(l.id) ? `<span class="longe"> · concluída em ${fmtDate(s.data)}</span>` : ''}</div>
+        <div class="row">${prev ? `<a class="btn ghost" href="#aula-${prev.num}" aria-label="Aula anterior: ${prev.num}">← <span>Aula</span> ${prev.num}</a>` : `<a class="btn ghost" href="#palacio" aria-label="Voltar ao palácio">← <span>Palácio</span></a>`}${next ? `<a class="btn ghost" href="#aula-${next.num}" aria-label="Próxima aula: ${next.num}"><span>Aula</span> ${next.num} →</a>` : ''}</div></div>
+      <h1>${esc(l.titulo)}</h1>
     </div>
     ${stepsBar(l, s, step)}
   </div></section>
@@ -1318,14 +1321,14 @@ function askHTML(l) {
     <div class="ai" id="ask-out" hidden></div></div>`;
 }
 const taxaTexto = n => n.toLocaleString('pt-BR') + '×';
-function controleVelocidade() {
+function controleVelocidade(extra = '') {
   const plano = ST.plano?.config.velocidade;
   const taxas = [0.5, 0.75, 1, 1.25, 1.5, 1.75, 2];
   return `<div class="vtaxa">
     <label for="vtaxa">Velocidade</label>
     <select id="vtaxa" aria-describedby="vtaxa-info" disabled>
       ${taxas.map(n => `<option value="${n}" ${n === (plano || 1) ? 'selected' : ''}>${taxaTexto(n)}</option>`).join('')}
-    </select>
+    </select>${extra}
     <span id="vtaxa-info" class="small" role="status">${plano ? 'Seu plano prevê ' + taxaTexto(plano) + '.' : ''}</span>
     <button type="button" id="vtaxa-voltar" hidden></button>
   </div>`;
@@ -1394,15 +1397,15 @@ function stepWatch(l, s) {
         <div class="video"><div id="yt"></div><button class="vshield" data-act="vplay" aria-label="Tocar ou pausar o vídeo"></button>
           <div class="vcap" id="vcap" aria-live="off"></div>
           <button class="vcover" id="vcover" data-act="vplay" aria-label="Tocar o vídeo"><span class="vcover-in"><span class="vcover-play">${ICON.play}</span><b id="vcover-t">Toque para assistir</b><span class="small" id="vcover-s">${esc(l.titulo)}</span></span></button></div>
-        ${l.video.traducao ? `<div class="vpt" id="vpt" role="status" hidden><span id="vpt-es" lang="es"></span><span id="vpt-t" lang="pt-BR"></span><button class="btn small" data-act="pt-ouvir">Ouvir a frase de novo</button></div>` : ''}
+        ${l.video.traducao ? `<div class="vpt" id="vpt" role="status" ${ptJunto(l) ? '' : 'hidden'}><span id="vpt-es" lang="es"></span><span id="vpt-t" lang="pt-BR"></span><button class="btn small" data-act="pt-ouvir">Ouvir a frase de novo</button></div>` : ''}
         <div class="vctl"><button class="btn small" data-act="vplay" id="vplaybtn">${ICON.play} Assistir</button>
           <span class="small vtime" id="vtime">0:00</span><div class="vbar" aria-hidden="true"><i id="vprog"></i></div>
           ${l.video.traducao ? `<button class="icon cc pt" data-act="pt" id="ptbtn" aria-expanded="false" aria-controls="vpt" title="Pausa o vídeo e traduz só esta frase">${FLAG_BR}Não entendi</button>` : ''}
           <button class="icon" data-act="vfull" aria-label="Tela cheia" title="Tela cheia"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button></div>
-        ${controleVelocidade()}
+        ${controleVelocidade(traducaoHTML(l))}
         ${(l.paradas || []).length ? '<div class="parada" id="parada" hidden></div>' : ''}
       </div>`;
-  return `${vbox}
+  return `${avisoSemTraducao(l)}${vbox}
     ${paradasHTML(l, s)}
     <div class="watch">${inArtifact ? '' : `<div class="meter" aria-label="Quanto do vídeo foi assistido"><i id="pct" style="width:${s.pct}%"></i></div><span class="small" id="pcttxt">${s.pct}% assistido</span>`}
       <button class="btn" data-act="viu" ${s.viu ? 'disabled' : ''}>${s.viu ? 'Vídeo assistido ✓' : 'Já assisti: liberar exercícios'}</button></div>
@@ -1997,7 +2000,37 @@ function fimRevisaoHTML() {
 
 /* ---------- player do YouTube ---------- */
 /* legenda própria (aulas com legenda em data/legendas) e capa que esconde a interface do YouTube */
-// O treino é de ouvido: a legenda em espanhol fica sempre na tela e a tradução é ajuda pontual, uma frase por vez.
+// O treino é de ouvido: a legenda em espanhol fica sempre na tela. Nas primeiras aulas a tradução pode ficar junto;
+// depois ela é só ajuda pontual, uma frase por vez, no "Não entendi" (ADR 0034).
+const ULTIMA_COM_TRADUCAO = 20;
+const TRAD_KEY = 'palacio-es-traducao', AVISO_KEY = 'palacio-es-aviso-sem-traducao';
+const lerPref = k => { try { return localStorage.getItem(k); } catch (e) { return null; } };
+const gravarPref = (k, v) => { try { localStorage.setItem(k, v); } catch (e) { /* sem armazenamento */ } };
+const podeTraduzirJunto = l => !!l.video.traducao && l.num <= ULTIMA_COM_TRADUCAO;
+let tradJunto = lerPref(TRAD_KEY) !== '0';   // começa ligada: quem está nas primeiras aulas ainda não conhece as palavras
+const ptJunto = l => podeTraduzirJunto(l) && tradJunto;
+function traducaoHTML(l) {
+  if (!podeTraduzirJunto(l)) return '';
+  return `<label class="vtrad"><input type="checkbox" id="vtrad" data-act="trad" ${tradJunto ? 'checked' : ''}><span>Tradução em português <span class="vtrad-ate">até a aula ${ULTIMA_COM_TRADUCAO}</span></span></label>`;
+}
+let avisoVisto = lerPref(AVISO_KEY) === '1';
+function avisoSemTraducao(l) {
+  if (l.num <= ULTIMA_COM_TRADUCAO || !l.video.traducao || avisoVisto) return '';
+  return `<div class="panel semtrad" id="semtrad"><h3>A partir daqui, só em espanhol</h3>
+    <p>Nas primeiras ${ULTIMA_COM_TRADUCAO} aulas a tradução ficava na tela. Agora você já deve conseguir assistir sem ela, e é de propósito: sem o português para ler, seu ouvido precisa trabalhar, e é assim que você aprende.</p>
+    <p>Não precisa entender tudo. Se travar em uma frase, toque em <b>Não entendi</b> e ela aparece traduzida.</p>
+    <button class="btn small" data-act="semtrad-ok">Certo, vamos lá</button></div>`;
+}
+/* O quadro embaixo do vídeo: a frase pedida no "Não entendi" ou, nas primeiras aulas, a tradução que acompanha a legenda. */
+function pintarTraducao(l, texto) {
+  const v = $('#vpt'); if (!v) return;
+  const junto = !ptFrase && ptJunto(l);
+  v.hidden = !ptFrase && !junto;
+  v.classList.toggle('junto', junto);
+  v.setAttribute('aria-live', junto ? 'off' : 'polite');   // o leitor de tela não fala por cima do vídeo
+  const novo = ptFrase ? ptFrase[4] || 'Esta frase ainda não tem tradução.' : junto ? texto : '';
+  if ($('#vpt-t').textContent !== novo) $('#vpt-t').textContent = novo;
+}
 const caps = {};
 let ptFrase = null, capAtual = null;       // frase traduzida a pedido · última frase que apareceu na legenda
 const FLAG_BR = '<svg class="flag" viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="3" fill="#169c46"/><path d="M14 3 25 10 14 17 3 10z" fill="#fcd116"/><circle cx="14" cy="10" r="4.1" fill="#1f3a93"/><path d="M10.2 9.2c2.6-.6 5.3-.2 7.6 1.2" stroke="#fff" stroke-width=".8" fill="none"/></svg>';
@@ -2024,8 +2057,11 @@ function vcaption(l, t) {
   }
   const txt = cur ? cur[3] : '';
   if (cur) capAtual = cur;
+  // a tradução fica até 2,5 s depois da fala: ler em outra língua leva mais tempo que ouvir
+  const pt = cur || (capAtual && t >= capAtual[0] && t < capAtual[2] + 2.5 ? capAtual : null);
   if (ptFrase && (t > ptFrase[2] + 1.5 || t < ptFrase[1] - 8)) fecharTraducao();   // a frase passou: volta a ser só espanhol
   if (box && txt !== capTxt) { capTxt = txt; box.hidden = !txt; box.innerHTML = txt ? `<span>${esc(txt)}</span>` : ''; }
+  pintarTraducao(l, pt ? pt[4] || '' : '');
 }
 /* "Não entendi": pausa e traduz só a frase que está (ou acabou de passar) na legenda. */
 function traduzirFrase(l) {
@@ -2033,12 +2069,12 @@ function traduzirFrase(l) {
   if (ptFrase) { fecharTraducao(); return; }
   if (!capAtual || t < capAtual[0] - 0.5) { toast('Toque aqui quando aparecer uma frase que você não entendeu.'); return; }
   ptFrase = capAtual;
-  const v = $('#vpt'); if (!v) return;
-  $('#vpt-es').textContent = ptFrase[3]; $('#vpt-t').textContent = ptFrase[4] || 'Esta frase ainda não tem tradução.';
-  v.hidden = false; $('#ptbtn')?.setAttribute('aria-expanded', 'true');
+  if (!$('#vpt')) return;
+  $('#vpt-es').textContent = ptFrase[3]; pintarTraducao(l, '');
+  $('#ptbtn')?.setAttribute('aria-expanded', 'true');
   if (player.getPlayerState() === 1) { guard = null; player.pauseVideo(); }
 }
-function fecharTraducao() { ptFrase = null; const v = $('#vpt'); if (v) v.hidden = true; $('#ptbtn')?.setAttribute('aria-expanded', 'false'); }
+function fecharTraducao() { ptFrase = null; const l = currentLesson(); if (l) pintarTraducao(l, capAtual ? capAtual[4] || '' : ''); $('#ptbtn')?.setAttribute('aria-expanded', 'false'); }
 function repetirFrase() {
   if (!player || !ptFrase) return;
   const f = ptFrase; if (pz) pzClose();
@@ -2188,6 +2224,8 @@ document.addEventListener('click', async ev => {
   }
   else if (act === 'pt') traduzirFrase(l);
   else if (act === 'pt-ouvir') repetirFrase();
+  else if (act === 'trad') { tradJunto = b.checked; gravarPref(TRAD_KEY, tradJunto ? '1' : '0'); pintarTraducao(l, capAtual ? capAtual[4] || '' : ''); }
+  else if (act === 'semtrad-ok') { avisoVisto = true; gravarPref(AVISO_KEY, '1'); $('#semtrad')?.remove(); $('#vplaybtn')?.focus(); }
   else if (act === 'vfull') { const w = $('#vwrap'); if (document.fullscreenElement) document.exitFullscreen(); else if (w && w.requestFullscreen) w.requestFullscreen().catch(() => {}); }
   else if (act === 'pz-skip' && pz) { const id = l.paradas[pz.i].id; (s.apostasId ||= {})[id] = ''; s.reveladasId = (s.reveladasId || []).filter(x => x !== id); pzChips(l); save(); pz.fase = 'espera'; pz.escolha = '(pulou)'; playGuarded(); pzCard(); }
   else if (act === 'pz-rever' && pz && player) { const p = l.paradas[pz.i]; pzClose(); player.seekTo(Math.max(0, p.t - 3), true); playGuarded(); }

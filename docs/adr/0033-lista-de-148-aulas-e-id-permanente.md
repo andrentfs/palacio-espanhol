@@ -8,7 +8,7 @@ A lista de 123 aulas tinha vídeos que explicavam o espanhol em português. O cu
 - `num` é a posição na planilha. É o que aparece na tela, no link `#aula-<num>` e define a ordem (anterior, próxima, revisões).
 - Nos prompts para IA, o texto usa o número e avisa qual `aula` (id) deve voltar no JSON quando os dois diferem.
 - Os assuntos das aulas removidas viraram regra e exercícios extras da aula mais próxima.
-- A legenda em espanhol não desliga. A tradução é ajuda pontual: **Não entendi** pausa o vídeo e traduz só aquela frase.
+- A legenda em espanhol não desliga. A tradução é ajuda pontual: **Não entendi** pausa o vídeo e traduz só aquela frase. (Revisto no ADR 0034 para as 20 primeiras aulas.)
 
 ## Consequências
 Progresso e backups antigos continuam válidos sem migração. Um link antigo `#aula-N` abre a aula que hoje está na posição N.

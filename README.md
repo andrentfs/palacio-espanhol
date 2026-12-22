@@ -87,7 +87,7 @@ scripts/baixar-legendas.sh    baixa as legendas dos vídeos com yt-dlp
 
 ## O curso
 
-- **30 dias, 8 ambientes**, 5 aulas por dia (o dia 30 tem 3). Todos os vídeos são em espanhol: a legenda em espanhol fica sempre na tela e a tradução aparece só na frase em que o aluno toca em **Não entendi**. Cada grupo de aulas é um ambiente do palácio, com seus 5 pontos: Sua Casa, Comércio da Rua, Escritório, Restaurante, Aeroporto, Clínica, Centro da Cidade e Auditório.
+- **30 dias, 8 ambientes**, 5 aulas por dia (o dia 30 tem 3). Todos os vídeos são em espanhol: a legenda em espanhol fica sempre na tela. Nas aulas 1 a 20 a tradução pode ficar junto; depois ela aparece só na frase em que o aluno toca em **Não entendi**. Cada grupo de aulas é um ambiente do palácio, com seus 5 pontos: Sua Casa, Comércio da Rua, Escritório, Restaurante, Aeroporto, Clínica, Centro da Cidade e Auditório.
 - **10 exercícios por aula**: 6 da própria aula (lacuna, múltipla escolha, montar a frase, achar o erro, traduzir e ditado) e 4 de revisão (uma pergunta sobre a cena do palácio e 3 exercícios de aulas anteriores, priorizando os que você errou). O que você erra volta no fim da rodada.
 - **Id e número da aula são coisas diferentes.** O id (`# 11` nos arquivos de conteúdo, registrado em `conteudo/ids-aulas.tsv`) nunca muda: o progresso do aluno fica preso a ele. O número que aparece na tela e no link é a posição na planilha. Veja `docs/adr/0033-lista-de-148-aulas-e-id-permanente.md`.
 
