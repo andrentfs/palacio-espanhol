@@ -46,3 +46,17 @@ def test_nada_passa_da_largura(pagina, largura):
         p.evaluate(f"location.hash = '#{h}'")
         p.wait_for_timeout(250)
         assert p.evaluate('document.documentElement.scrollWidth') <= largura, h
+
+
+def test_menu_do_topo_nao_encosta_no_contador(pagina):
+    # com avisos de revisão (o selo alarga o menu), em toda largura de computador
+    feita = {'status': 'concluido', 'data': '2026-11-01'}
+    ids = [str(i) for i in range(1, 12)]
+    p = pagina(estado={'v': 2, 'aulas': {i: feita for i in ids}, 'videos': {}, 'erros': {},
+                       'fsrs': {'cartoes': {i: {'pendente': True, 'desde': '2026-11-01', 'origem': 'aula'} for i in ids}, 'revlog': []}}).abrir('palacio')
+    p.evaluate('document.fonts.ready')
+    assert p.locator('.nav .selo').is_visible()
+    for w in range(821, 1600, 13):
+        p.set_viewport_size({'width': w, 'height': 800})
+        vao = p.evaluate("document.querySelector('.top-end').getBoundingClientRect().left - [...document.querySelectorAll('.nav a')].at(-1).getBoundingClientRect().right")
+        assert vao >= 12, f'{w}px: {vao}'
