@@ -1,0 +1,169 @@
+# 31 | La reunión diaria | ti
+P: Sergio | o líder técnico | m
+S: Reunião rápida da manhã com o time de infraestrutura, em espanhol.
+O: contar o andamento do meu trabalho na daily
+N: Buenos días a todos. ¿En qué trabajaste ayer? | Bom dia a todos. Em que você trabalhou ontem?
+T: Diga que corrigiu um erro no deploy. | arregl*/correg*/resolv*/solucion* ; error/fallo/bug/problema | Ayer arreglé un error en el despliegue. || Resolví un problema del despliegue.
+N: ¡Bien! ¿Ya está en producción? | Boa! Já está em produção?
+T: Diga que ainda não: está esperando a revisão. | no ; revis* | Todavía no, estoy esperando la revisión. || No, falta la revisión del código.
+N: Vale, lo reviso después de la reunión. ¿Y hoy qué vas a hacer? | Certo, reviso depois da reunião. E hoje, o que você vai fazer?
+T: Diga que vai atualizar o cluster. | actualiz* ; cluster/kubernetes/servidor* | Hoy voy a actualizar el clúster. || Voy a actualizar los servidores.
+N: Perfecto. ¿Tienes algún bloqueo? | Perfeito. Você tem algum impedimento?
+T: Diga que precisa de acesso ao servidor. | necesit*/falta/no tengo ; acceso/permiso* | Sí, necesito acceso al servidor. || Me falta el permiso para entrar en el servidor.
+N: Se lo pido al equipo de seguridad. ¿Cuánto vas a tardar? | Eu peço ao time de segurança. Quanto tempo você vai levar?
+T: Diga que umas duas horas. | dos horas | Unas dos horas. || Creo que voy a tardar dos horas.
+N: Genial. Si algo falla, avísanos. | Ótimo. Se algo falhar, avise a gente.
+T: Diga que avisa quando terminar. | avis*/escrib*/dig*/mando/cuento ; termin*/acab*/cuando | Claro, os aviso cuando termine. || Vale, os escribo cuando acabe.
+
+# 32 | La web está caída | ti
+P: Marta | gerente de produto | f
+S: São três da tarde e o site caiu. A Marta entra na chamada preocupada.
+O: explicar um incidente enquanto ele acontece
+N: ¡La web no funciona! ¿Qué está pasando? | O site não funciona! O que está acontecendo?
+T: Diga que vocês já estão investigando. | investig*/mirando/revisando/buscando/trabajando | Ya lo estamos investigando. || Estamos mirando el problema ahora mismo.
+N: ¿Desde cuándo está caída? | Desde quando está fora do ar?
+T: Diga que há dez minutos. | diez minutos | Desde hace diez minutos. || Lleva diez minutos caída.
+N: ¿Sabéis la causa? | Vocês sabem a causa?
+T: Diga que o banco de dados está sem espaço em disco. | base de datos ; espacio/disco/llen* | La base de datos se ha quedado sin espacio en el disco. || El disco de la base de datos está lleno.
+N: ¿Afecta a todos los clientes? | Afeta todos os clientes?
+T: Diga que não, só os da Europa. | europ* | No, solo a los clientes de Europa. || Solo afecta a los clientes europeos.
+N: ¿Cuánto vais a tardar en arreglarlo? | Quanto tempo vocês vão levar para consertar?
+T: Diga que mais ou menos meia hora. | media hora/treinta minutos | Más o menos media hora. || Unos treinta minutos.
+N: Vale. ¿Qué les digo a los clientes? | Certo. O que eu digo aos clientes?
+T: Diga para avisar que o serviço volta logo. | vuelv*/volver*/pronto/disponible/funcionar* | Diles que el servicio vuelve pronto. || Que en media hora va a funcionar otra vez.
+
+# 33 | Ayuda a un usuario | ti
+P: Antonio | usuário do sistema | m
+S: O Antonio liga para o suporte: não consegue entrar no sistema.
+O: atender um chamado de suporte passo a passo
+N: Hola, no puedo entrar en el sistema. | Olá, não consigo entrar no sistema.
+T: Pergunte que mensagem aparece. | mensaje/error/pone/aparece/sale | ¿Qué mensaje te aparece? || ¿Qué error te sale en la pantalla?
+N: Dice que la contraseña es incorrecta. | Diz que a senha está incorreta.
+T: Pergunte se ele mudou a senha há pouco tempo. | contrasena/clave ; cambi* | ¿Has cambiado la contraseña hace poco? || ¿Cambiaste la contraseña?
+N: Sí, la cambié ayer. | Sim, mudei ontem.
+T: Peça para ele fechar o navegador e abrir de novo. | cierr*/cerrar ; abr*/navegador/nuevo/otra vez | Cierra el navegador y ábrelo de nuevo, por favor. || ¿Puedes cerrar el navegador y abrirlo otra vez?
+N: Ya está. Pero sigue sin funcionar. | Pronto. Mas continua sem funcionar.
+T: Diga que vai mandar um link para criar uma senha nova. | envi*/mand* ; enlace/correo/link/contrasena | Te envío un enlace para crear una contraseña nueva. || Voy a mandarte un correo con un enlace.
+N: Ah, ya lo he recibido. ¡Ahora sí funciona! | Ah, já recebi. Agora funciona!
+T: Pergunte se ele precisa de mais alguma coisa. | algo mas/necesit*/ayud*/otra cosa | ¡Qué bien! ¿Necesitas algo más? || Perfecto. ¿Te puedo ayudar en algo más?
+N: No, nada más. Muchas gracias por tu ayuda. | Não, mais nada. Muito obrigado pela ajuda.
+T: Responda ao agradecimento e se despeça. | de nada/a ti/no hay de que/adios/hasta/buen dia | De nada, Antonio. ¡Que tengas un buen día! || No hay de qué. ¡Hasta luego!
+
+# 34 | La revisión de código | ti
+P: Lucía | colega desenvolvedora | f
+S: A Lucía está revisando o seu pull request e chama você para conversar.
+O: defender e ajustar meu código em uma revisão
+N: Hola, he visto tu código. ¿Me explicas qué hace? | Oi, vi o seu código. Me explica o que ele faz?
+T: Diga que ele faz uma cópia do banco de dados todas as noites. | copia*/backup/respaldo ; noche*/diari*/dia* | Hace una copia de la base de datos cada noche. || Es un script que copia la base de datos todas las noches.
+N: Entiendo. ¿Y por qué no hay pruebas? | Entendi. E por que não há testes?
+T: Diga que não teve tempo e que vai escrever hoje. | tiempo/hoy ; escrib*/hac*/anad*/hoy | No tuve tiempo, pero las escribo hoy. || Las voy a añadir hoy mismo.
+N: Perfecto. Esta función es muy larga, ¿no? | Perfeito. Esta função está muito comprida, não?
+T: Concorde e diga que vai dividi-la em duas. | divid*/separ*/dos | Tienes razón, voy a dividirla en dos. || Es verdad, la separo en dos funciones.
+N: También he visto una contraseña en el código. | Também vi uma senha no código.
+T: Peça desculpas e diga que vai tirá-la. | perdon/siento/disculp*/uy/error ; quit*/sac*/borr*/elimin*/mov* | ¡Perdón! La quito ahora mismo. || Lo siento, voy a borrarla ya.
+N: Mejor usa una variable de entorno. | Melhor usar uma variável de ambiente.
+T: Diga que é uma boa ideia. | buena idea/razon/vale/acuerdo/claro | Vale, es una buena idea. || Claro, tienes razón.
+N: Cuando esté listo, lo apruebo. | Quando estiver pronto, eu aprovo.
+T: Agradeça e diga que avisa quando terminar. | gracias ; avis*/escrib*/dig*/termin*/luego | Gracias, te aviso cuando termine. || Muchas gracias. Te escribo luego.
+
+# 35 | ¿Qué arquitectura elegimos? | ti
+P: Raúl | arquiteto de software | m
+S: Reunião para decidir como montar um sistema novo na nuvem.
+O: propor uma solução técnica e dar meus motivos
+N: Tenemos que elegir: ¿servidores propios o la nube? | Temos que escolher: servidores próprios ou a nuvem?
+T: Diga que prefere a nuvem. | nube | Yo prefiero la nube. || En mi opinión, la nube es mejor.
+N: ¿Por qué? | Por quê?
+T: Dê um motivo: é mais fácil crescer. | facil/crec*/escal*/rapid*/flexib* | Porque es más fácil crecer. || Porque podemos escalar más rápido.
+N: Pero la nube puede ser cara. | Mas a nuvem pode ser cara.
+T: Concorde, mas diga que dá para controlar os custos. | control*/reduc*/ahorr*/limit* ; coste*/gasto*/dinero/precio* | Es verdad, pero podemos controlar los costes. || Sí, pero se puede reducir el gasto.
+N: ¿Y si se cae una región? | E se uma região cair?
+T: Diga que vão usar duas regiões. | dos ; region*/zona* | Vamos a usar dos regiones. || Podemos tener el sistema en dos zonas.
+N: Me gusta. ¿Cuánto tiempo necesitas? | Gostei. De quanto tempo você precisa?
+T: Diga que precisa de três semanas. | tres semanas | Necesito tres semanas. || Creo que unas tres semanas.
+N: De acuerdo. ¿Puedes preparar un documento? | Combinado. Você pode preparar um documento?
+T: Diga que sim, para sexta-feira. | viernes | Sí, lo tengo listo para el viernes. || Claro, te lo mando el viernes.
+
+# 36 | La migración | ti
+P: Carmen | gerente de projeto | f
+S: A empresa vai mudar de servidor no fim de semana. A Carmen quer os detalhes.
+O: explicar um plano de mudança e os riscos
+N: ¿Cuándo vamos a hacer la migración? | Quando vamos fazer a migração?
+T: Diga que no sábado à noite. | sabado ; noche | El sábado por la noche. || Vamos a hacerla el sábado por la noche.
+N: ¿Por qué por la noche? | Por que à noite?
+T: Diga que há menos usuários. | menos/poc* ; usuari*/gente/client*/trafico | Porque hay menos usuarios. || Porque por la noche hay poca gente conectada.
+N: ¿Va a dejar de funcionar el sistema? | O sistema vai parar de funcionar?
+T: Diga que sim, durante uma hora. | una hora | Sí, durante una hora. || Sí, va a estar parado una hora.
+N: ¿Y si algo sale mal? | E se algo der errado?
+T: Diga que voltam para o servidor antigo. | volv*/vuelv*/regres* ; antiguo/anterior/viejo | Volvemos al servidor antiguo. || Si algo falla, volvemos al sistema anterior.
+N: ¿Hay una copia de los datos? | Existe uma cópia dos dados?
+T: Diga que sim, foi feita ontem. | ayer | Sí, la hicimos ayer. || Sí, hicimos una copia ayer.
+N: Muy bien. ¿Quién va a estar de guardia? | Muito bem. Quem vai ficar de plantão?
+T: Diga que você e o Pablo. | pablo ; yo/nosotros/conmigo | Pablo y yo. || Yo voy a estar de guardia con Pablo.
+
+# 37 | No llegamos a la fecha | ti
+P: Javier | diretor de tecnologia | m
+S: O projeto está atrasado e você precisa contar ao diretor.
+O: avisar um atraso e negociar um prazo novo
+N: Hola. ¿Cómo va el proyecto? | Oi. Como vai o projeto?
+T: Diga que há um problema: estão atrasados. | retras*/tarde/problema/no llegamos | Tenemos un problema: vamos con retraso. || Lo siento, estamos retrasados.
+N: ¿Cuánto retraso lleváis? | De quanto é o atraso?
+T: Diga que uma semana. | una semana | Una semana. || Más o menos una semana.
+N: ¿Qué ha pasado? | O que aconteceu?
+T: Diga que a integração foi mais difícil do que pensavam. | dificil/complic*/problema* | La integración ha sido más difícil de lo que pensábamos. || Hemos tenido problemas con la integración.
+N: El cliente espera el producto el lunes. | O cliente espera o produto na segunda.
+T: Proponha entregar uma parte na segunda. | parte/version/primer* | Podemos entregar una parte el lunes. || El lunes entregamos una primera versión.
+N: ¿Y el resto? | E o resto?
+T: Diga que o resto fica pronto na outra segunda-feira. | lunes/semana/siguiente/proxim* | El resto, el lunes siguiente. || Lo demás está listo la próxima semana.
+N: ¿Necesitas más gente? | Você precisa de mais gente?
+T: Diga que sim, uma pessoa para os testes. | persona/alguien/uno/una ; prueba*/test*/probar | Sí, necesito una persona para las pruebas. || Sí, alguien que nos ayude con los tests.
+
+# 38 | Después del incidente | ti
+P: Nuria | líder de confiabilidade | f
+S: O problema de ontem já foi resolvido. Hoje o time se reúne para aprender com ele, sem procurar culpados.
+O: contar o que aconteceu e propor melhorias
+N: Vamos a hablar de ayer. ¿A qué hora empezó el problema? | Vamos falar de ontem. A que horas começou o problema?
+T: Diga que às três da tarde. | tres/quince | Empezó a las tres de la tarde. || A las tres.
+N: ¿Cómo os enterasteis? | Como vocês ficaram sabendo?
+T: Diga que receberam um alerta. | alerta*/aviso*/alarma*/avis* | Recibimos una alerta. || Nos llegó un aviso del sistema.
+N: ¿Y cuál fue la causa? | E qual foi a causa?
+T: Diga que o disco ficou cheio. | disco/espacio ; llen*/sin/quedo | El disco se llenó. || Nos quedamos sin espacio en el disco.
+N: ¿Cómo lo solucionasteis? | Como vocês resolveram?
+T: Diga que apagaram arquivos antigos. | borr*/elimin*/limpi* ; archivo*/fichero*/log*/dato* | Borramos los archivos antiguos. || Eliminamos ficheros viejos.
+N: ¿Qué podemos hacer para que no vuelva a pasar? | O que podemos fazer para não acontecer de novo?
+T: Proponha criar um alerta de espaço em disco. | alerta*/aviso*/alarma*/monitor* | Podemos crear una alerta para el espacio en el disco. || Hay que poner un aviso antes de que se llene.
+N: Buena idea. ¿Quién se encarga? | Boa ideia. Quem cuida disso?
+T: Diga que você faz isso esta semana. | yo/encargo/hago/me ocupo ; semana/hoy/manana | Me encargo yo esta semana. || Yo lo hago esta semana.
+
+# 39 | Entrevista de SRE I | ti
+P: Beatriz | recrutadora técnica | f
+S: Primeira entrevista, por vídeo, para uma vaga de SRE em uma empresa espanhola.
+O: falar da minha experiência em uma entrevista de tecnologia
+N: Hola, gracias por venir. Háblame de ti. | Olá, obrigada por vir. Fale de você.
+T: Diga que é engenheiro e há quantos anos trabalha com isso. | ingenier*/devops/sre/infraestructura/sistemas ; anos | Soy ingeniero de sistemas y trabajo en esto desde hace diez años. || Soy ingeniera de infraestructura, con ocho años de experiencia.
+N: ¿Qué haces en tu trabajo actual? | O que você faz no seu trabalho atual?
+T: Diga que cuida dos servidores e da nuvem. | servidor*/nube/kubernetes/cluster*/infraestructura/sistemas | Me encargo de los servidores y de la nube. || Llevo la infraestructura en la nube.
+N: ¿Con qué herramientas trabajas? | Com quais ferramentas você trabalha?
+T: Cite pelo menos duas ferramentas. | kubernetes/terraform/docker/aws/linux/python/prometheus/grafana/azure/google/jenkins/git* ; y/con/tambien/uso/utilizo | Trabajo con Kubernetes y Terraform. || Uso Docker, Linux y Grafana.
+N: ¿Por qué quieres cambiar de empresa? | Por que você quer mudar de empresa?
+T: Diga que quer aprender e crescer. | aprend*/crec*/reto*/mejorar/nuev* | Porque quiero aprender y crecer. || Busco un nuevo reto.
+N: ¿Cómo es tu nivel de español? | Como é o seu nível de espanhol?
+T: Diga que entende bem e pratica todos os dias. | entiend*/intermedio/bien/basico/hablo/bueno ; practic*/estudi*/dia*/aprend* | Entiendo bien y practico todos los días. || Hablo bastante bien y sigo estudiando.
+N: ¿Tienes alguna pregunta? | Você tem alguma pergunta?
+T: Pergunte como é a equipe. | equipo/companeros/gente | Sí, ¿cómo es el equipo? || ¿Cuántas personas hay en el equipo?
+
+# 40 | Entrevista de SRE II | ti
+P: Óscar | gerente de engenharia | m
+S: Segunda entrevista: agora é com o gerente, e as perguntas são técnicas.
+O: responder perguntas técnicas e falar de um problema que resolvi
+N: Cuéntame un problema difícil que hayas resuelto. | Conte um problema difícil que você resolveu.
+T: Diga que uma vez o sistema ficou muito lento. | lent*/caid*/cayo/fallo/fallaba | Una vez el sistema iba muy lento. || Un día se cayó la aplicación.
+N: ¿Qué hiciste primero? | O que você fez primeiro?
+T: Diga que olhou as métricas e os logs. | metric*/log*/registro*/grafic*/monitor* | Primero miré las métricas y los logs. || Revisé los registros del sistema.
+N: ¿Y qué encontraste? | E o que você encontrou?
+T: Diga que uma consulta ao banco de dados era lenta demais. | consulta*/base de datos/query | Encontré una consulta muy lenta en la base de datos. || El problema era una consulta a la base de datos.
+N: ¿Cómo evitas los errores en producción? | Como você evita erros em produção?
+T: Diga que faz testes e mudanças pequenas. | prueba*/test*/probar/pequen*/automatiz* | Hago pruebas y cambios pequeños. || Con pruebas automáticas antes de cada cambio.
+N: Si no estás de acuerdo con un compañero, ¿qué haces? | Se você não concorda com um colega, o que faz?
+T: Diga que escuta e fala com calma. | escuch*/habl*/dato*/explic* | Escucho sus ideas y hablamos con calma. || Lo hablamos y miramos los datos.
+N: Me ha gustado mucho hablar contigo. ¿Cuándo podrías empezar? | Gostei muito de falar com você. Quando você poderia começar?
+T: Diga que no próximo mês. | mes/semanas/enero/febrero/marzo/abril/mayo/junio/julio/agosto/septiembre/octubre/noviembre/diciembre | Podría empezar el próximo mes. || En un mes, más o menos.

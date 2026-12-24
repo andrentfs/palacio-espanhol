@@ -11,13 +11,27 @@ O percurso organiza 148 aulas em 30 dias, com até cinco aulas por dia, distribu
 | 4 | Estante, parede ou TV | preposições espaciais, descrições |
 | 5 | Janela, saída ou relógio | marcadores de tempo, fechamento do dia |
 
-**Falar é uma área própria** (`#falar`): 30 conversas em situações reais, frases ditas de memória, repetição com a voz do professor, os 14 sons difíceis para brasileiros e um minuto falando sem parar. Tudo com o microfone do navegador, sem IA e sem servidor. Ver o [ADR 0035](docs/adr/0035-area-falar.md).
-
 Cada aula tem 4 etapas: **Assistir** (vídeo + cena do palácio) → **Praticar** (10 exercícios) → **Sua frase** (veredito: correta, pouco natural ou incorreta) → **Falar** (ouvir, repetir no microfone e comparar).
 
 Depois de concluída, a aula entra na **revisão espaçada** a partir do dia seguinte. Na tela Revisão, a seção **Revisar hoje** mostra as aulas que venceram: para cada uma, até 3 perguntas sem ver a regra antes, e a nota vai para o algoritmo [FSRS](https://github.com/open-spaced-repetition/ts-fsrs), que marca a próxima data. Tudo roda no navegador, sem IA e sem servidor.
 
 Na seção **Prompts** (`#prompts`) o app gera, a partir do que você já estudou, um prompt em seis modalidades. A geração é local. Depois de conferir o texto, escolha **Enviar para ChatGPT**, **Enviar para Claude**, **Copiar prompt** ou **Baixar como .txt**. O envio abre uma nova aba e pode incluir dados do estudo na URL. Se o serviço não preencher o campo, copie e cole o prompt. Ver o [ADR 0011](docs/adr/0011-gerador-adaptativo-de-prompts.md).
+
+## O palácio mostra a sua memória
+
+O cômodo começa desenhado a lápis. Cada aula concluída **pinta o seu móvel** e deixa nele os símbolos da cena. A cor desbota quando a revisão vence e volta quando você revisa. Na tela Revisão, o **mapa da memória** mostra as 148 aulas na mesma escala ([ADR 0036](docs/adr/0036-palacio-vivo.md)).
+
+- **Estudar agora:** escolha 10, 20 ou 40 minutos (ou um bloco do seu plano) e o site conduz a sessão: rever o que está desbotando, a próxima aula, falar e um passeio ([ADR 0044](docs/adr/0044-estudar-agora.md)).
+- **Falar:** 30 conversas de situações reais e 10 de espanhol para TI, frases de memória, 14 sons difíceis para brasileiros e um minuto falando, com o microfone do navegador ([ADR 0035](docs/adr/0035-area-falar.md)).
+- **Sombra:** ouça uma frase do professor, repita e veja quais palavras saíram, com o seu ritmo ao lado do dele ([ADR 0042](docs/adr/0042-sombra.md)).
+- **Palavras** (`#palavras`): toque em uma palavra da legenda ou dos exemplos para traduzir. Guarde, e ela volta na data certa dentro da frase em que o professor a disse ([ADR 0038](docs/adr/0038-palavras-e-legenda-interativa.md)).
+- **Minha cena:** na aula, troque a cena e os símbolos pelos seus.
+- **Passeio** (`#passeio`): a câmera anda pelo cômodo e você lembra o que guardou em cada móvel.
+- **Treino dos erros** (`#treino`): só o que você errou, até acertar ([ADR 0037](docs/adr/0037-treino-dos-erros-e-sequencia.md)).
+- **Por onde começar** (`#nivelamento`): poucas perguntas para achar o cômodo certo ([ADR 0039](docs/adr/0039-nivelamento.md)).
+- **Espanhol ouvido:** horas de escuta em Progresso ([ADR 0040](docs/adr/0040-horas-de-escuta.md)).
+
+Tudo roda no navegador, sem conta, e entra no arquivo de progresso exportado.
 
 ## Corrigir uma frase
 
@@ -75,7 +89,8 @@ Não abra o `index.html` direto do disco: o navegador bloqueia a leitura do JSON
 index.html                    casca da página
 assets/style.css              visual (claro e escuro)
 assets/app.js                 app: telas e eventos (palácio, aulas, exercícios, voz, revisão)
-assets/falar.js               telas da área Falar (conversas, memória, sombra, sons, minuto)
+assets/{falar,sombra,estudar}.js  telas de Falar, da Sombra e do Estudar agora
+assets/fontes/                Fredoka e Nunito Sans (OFL), com licenças
 assets/core/*.js              núcleo sem DOM: estado e migração, armazém, classificação, revisão, adaptador FSRS, gerador de prompts (F2) e avaliações externas (F3)
 assets/vendor/ts-fsrs-6.0.1/  biblioteca FSRS copiada (MIT), com licenças e origem
 conteudo/ids-questoes.tsv     IDs permanentes de exercícios e pausas (gerado e mantido pelo build)
@@ -83,7 +98,11 @@ docs/adr/                     decisões de arquitetura
 tests/                        testes: unit (Node), conteudo (Python), navegador (Playwright)
 data/curso.json               curso completo gerado (148 aulas) — não edite à mão
 conteudo/semana-01..08.txt    conteúdo das aulas, uma semana por arquivo
-conteudo/conversas-*.txt      conversas, sons e temas de fala → data/fala.json (scripts/build_fala.py)
+conteudo/conversas-*.txt      conversas, sons e temas de fala → data/fala.json (node scripts/build_fala.js)
+conteudo/simbolos.txt         símbolos das cenas → data/simbolos.json (scripts/build_simbolos.py)
+conteudo/dicionario.tsv       dicionário das legendas → data/dicionario.json (scripts/build_dicionario.py)
+scripts/versionar.js          põe a versão dos arquivos no index.html; rode por último, depois de mudar assets/ ou data/ (ADR 0043)
+scripts/perguntas_video.py    mostra os trechos da legenda e grava as perguntas do vídeo
 planilha/                     planilha das 148 aulas (ordem, links e ambientes)
 scripts/build_curso.py        junta planilha + conteúdo e valida tudo → data/curso.json
 scripts/baixar-legendas.sh    baixa as legendas dos vídeos com yt-dlp

@@ -19,19 +19,20 @@
   function passeioPassoHTML(m) {
     const lugar = m.pista.formato === 'lugar';
     const topo = lugar
-      ? `<h2 id="ps-pista" tabindex="-1">Você está em: ${esc(m.pista.texto)}</h2><p>O que está guardado aqui? Lembre a regra e um exemplo, em voz alta ou escrevendo. Só depois toque em <b>Mostrar</b>.</p>`
+      ? `<div class="kicker">Você está em: ${esc(m.pista.texto.split(' · ')[0])}</div><h2 id="ps-pista" tabindex="-1">${esc(m.pista.texto.split(' · ').slice(1).join(' · '))}</h2><p>O que você guardou aqui? Lembre a regra e um exemplo, em voz alta ou escrevendo. Só depois toque em <b>Mostrar</b>.</p>`
       : `<h2 id="ps-pista" tabindex="-1">Pista: ${esc(m.pista.texto)}</h2><p>De que aula é esta pista, e qual é a regra? Diga em voz alta ou escreva, e só depois toque em <b>Mostrar</b>.</p>`;
     const rascunho = `<label for="ps-rascunho" class="sr-only">Seu rascunho (não é salvo)</label>
       <textarea id="ps-rascunho" class="wide" rows="2" placeholder="Opcional: escreva o que lembrou. Este texto não é salvo." autocomplete="off" autocapitalize="off" spellcheck="false"${m.mostrado ? ' disabled' : ''}>${esc(m.rascunho || '')}</textarea>`;
     let corpo;
     if (!m.mostrado) {
-      corpo = `${rascunho}<div class="row"><button class="btn honey" data-act="ps-mostrar" id="ps-mostrar">Mostrar</button></div>`;
+      corpo = `${rascunho}<div class="row"><button class="btn honey" data-act="ps-mostrar" id="ps-mostrar">Mostrar</button>${m.podePista ? '<button class="btn ghost" data-act="ps-dica">Ver só os símbolos</button>' : ''}</div>`;
     } else {
       const a = m.aula;
       corpo = `${rascunho}
         <div class="panel" id="ps-resposta" tabindex="-1" style="margin-top:12px">
           <h3>Aula ${a.num ?? a.id}: ${esc(a.titulo)}</h3>
-          <div class="chips">${(a.ancoras || []).map(x => `<span class="chip">${esc(x)}</span>`).join('')}</div>
+          ${m.minhaCena ? `<p class="mcena-t"><b>Sua cena:</b> ${esc(m.minhaCena)}</p>` : ''}
+          <div class="chips">${(a.ancoras || []).map((x, i) => `<span class="chip">${(m.simbolos || [])[i] ? `<span class="chip-s" aria-hidden="true">${esc(m.simbolos[i])}</span> ` : ''}${esc(x)}</span>`).join('')}</div>
           <p>${esc(a.cena)}</p>
           ${m.regraHTML}
           <p class="small muted">${(m.exemplos || []).map(esc).join(' · ')}</p>
@@ -39,7 +40,7 @@
         <p id="ps-como"><b>Como foi lembrar?</b> <span class="muted small">É sua própria avaliação: ela não muda a agenda das revisões.</span></p>
         <div class="verdict" role="group" aria-labelledby="ps-como">${MARCAS.map(([k, n, nome]) => `<button type="button" data-act="ps-marca" data-m="${n}" data-marca="${k}">${nome}</button>`).join('')}</div>`;
     }
-    return casca('passeio', `${barra('Passeio · ponto', m.i, m.n)}${topo}${corpo}`);
+    return casca('passeio', `${barra('Passeio · ponto', m.i, m.n)}<div class="palco-caixa">${m.palcoHTML || ''}</div><div class="palco-texto">${topo}${corpo}</div>`);
   }
 
   /** Fim do Passeio. modelo: { resumo:{errei,dificil,bom,facil,total}, rever:[{id,titulo}] } */
@@ -64,7 +65,7 @@
    */
   function ditadoPassoHTML(m) {
     const ouvindo = m.fase === 'ouvir';
-    const player = m.modo === 'video' ? `<div id="dv-player" class="dvplayer" aria-hidden="false"><div id="dv-yt"></div></div>` : '';
+    const player = m.modo === 'video' ? `<div id="dv-player" class="dvplayer parado"><div class="dv-video"><div id="dv-yt"></div></div><div class="dv-capa" aria-hidden="true"><svg width="54" height="54" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14v-2a8 8 0 0 1 16 0v2M4 14h3v6H5a1 1 0 0 1-1-1zM20 14h-3v6h2a1 1 0 0 0 1-1z"/></svg></div></div>` : '';
     const controles = `<div id="dv-controles">${ditadoControlesHTML(m)}</div>`;
     let fim;
     if (ouvindo) {
@@ -78,7 +79,7 @@
     }
     return casca('ditado', `${barra('Ditado do professor ·', m.i, m.n)}
       <h2 id="dv-titulo">Ouça e escreva</h2>
-      <p class="muted small">Um trecho curto da aula, na voz do professor. Você pode ouvir até ${m.maxOuvidas} vezes.</p>
+      <p class="muted small">Um trecho curto da aula, na voz do professor. Você pode ouvir até ${m.maxOuvidas} vezes.</p>${m.parte && ouvindo && m.modo === 'video' ? `<p id="dv-parte">Aqui o professor fala um pouco mais. Escreva só <b>${m.parte.n} palavras</b>, a partir de <b lang="es">“${esc(m.parte.primeira)}”</b>.</p>` : ''}
       ${player}${controles}${fim}`);
   }
 
@@ -106,14 +107,5 @@
     return casca('ditado', `<h2>Ditado do professor</h2><p role="status">${txt}</p><div class="row"><a class="btn honey" href="#palacio">Voltar ao palácio</a></div>`);
   }
 
-  /** Atalhos exibidos no painel "Revisar hoje". */
-  function atalhosHTML({ passeio, ditado }) {
-    const itens = [
-      passeio ? '<a class="btn ghost" href="#passeio" id="atalho-passeio">Passeio pelo Palácio</a>' : '',
-      ditado ? '<a class="btn ghost" href="#ditado" id="atalho-ditado">Ditado do professor</a>' : '',
-    ].filter(Boolean);
-    return itens.length ? `<div class="row" id="atalhos-memorizar">${itens.join('')}</div><p class="muted small">Passeio: lembre a regra pela pista do palácio. Ditado: ouça um trecho da aula e escreva.</p>` : '';
-  }
-
-  return { esc, passeioPassoHTML, passeioFimHTML, passeioVazioHTML, ditadoPassoHTML, ditadoControlesHTML, ditadoFimHTML, ditadoVazioHTML, atalhosHTML };
+  return { esc, passeioPassoHTML, passeioFimHTML, passeioVazioHTML, ditadoPassoHTML, ditadoControlesHTML, ditadoFimHTML, ditadoVazioHTML };
 });

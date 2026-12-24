@@ -15,8 +15,10 @@ ESTADO = {'v': 2, 'aulas': {str(i): {'status': 'concluido', 'data': '2026-12-01'
 YT_FALSO = """
 window.__yt = {cargas: [], taxas: []};
 window.YT = {Player: function (id, op) {
-  const self = this;
-  this.loadVideoById = a => { window.__yt.cargas.push(a); setTimeout(() => { op.events.onStateChange({data: 1, target: self}); setTimeout(() => op.events.onStateChange({data: 0, target: self}), 30); }, 10); };
+  window.__yt.p = this; this.t = 0; this.st = 5; this.passo = 5;           // cada consulta avança 5 s de vídeo
+  this.seekTo = t => { this.t = t; window.__yt.cargas.push({videoId: op.videoId, startSeconds: t}); };
+  this.playVideo = () => { this.st = 1; }; this.pauseVideo = () => { this.st = 2; };
+  this.getCurrentTime = () => { const t = this.t; if (this.st === 1) this.t += this.passo; return t; }; this.getPlayerState = () => this.st;
   this.setPlaybackRate = r => window.__yt.taxas.push(r);
   this.stopVideo = () => {}; this.destroy = () => {};
   setTimeout(() => op.events.onReady({target: this}), 10);
@@ -68,7 +70,7 @@ def test_ditado_toca_so_o_trecho_limita_ouvidas_e_registra_com_origem_video(pagi
         p.click('#dv-ouvir')
     p.wait_for_function("document.querySelector('#dv-ouvir').disabled")
     cargas = p.evaluate('window.__yt.cargas')
-    assert len(cargas) == 3 and all(c['endSeconds'] > c['startSeconds'] for c in cargas)
+    assert len(cargas) == 3 and len({c['startSeconds'] for c in cargas}) == 1, 'sempre do mesmo ponto'
     assert set(p.evaluate('window.__yt.taxas')) == {0.75}
     p.fill('#dv-resp', 'zzz')
     p.click('[data-act=dv-conferir]')
@@ -79,6 +81,27 @@ def test_ditado_toca_so_o_trecho_limita_ouvidas_e_registra_com_origem_video(pagi
     assert not pg.estado().get('fsrs', {}).get('revlog'), 'o ditado não grava revlog'
     assert 'Ainda não' in p.inner_text('#dv-res')
     assert not pg.externos - FONTES - {'www.youtube.com', 'youtube.com', 's.ytimg.com', 'www.youtube-nocookie.com'}
+
+
+def test_ditado_nao_corta_a_fala_e_diz_que_parte_escrever(pagina):
+    # aula 42: a frase divide a linha da legenda com outra; o trecho tem de tocar até o fim da linha (8:29,2)
+    pg = pagina(estado={**ESTADO, 'aulas': {'42': ESTADO['aulas']['2']}}, relogio=MANHA, init=YT_FALSO)
+    p = pg.abrir('ditado')
+    p.wait_for_selector('#dv-ouvir:not([disabled])')
+    assert '5 palavras' in p.inner_text('#dv-parte') and 'Tú' in p.inner_text('#dv-parte')
+    assert not p.locator('.dv-video').is_visible() and p.locator('.dv-capa').is_visible()
+    p.evaluate('__yt.p.passo = 0')
+    p.click('#dv-ouvir')
+    assert p.locator('.dv-video').is_visible()
+    p.wait_for_timeout(200)
+    p.evaluate('__yt.p.t = 508.9'); p.wait_for_timeout(250)
+    assert p.evaluate('__yt.p.st') == 1, 'ainda está falando'
+    p.evaluate('__yt.p.t = 509.4')
+    p.wait_for_selector('#dv-ouvir:not([disabled])')
+    assert p.evaluate('__yt.p.st') == 2 and not p.locator('.dv-video').is_visible()
+    p.fill('#dv-resp', 'tú también juegas al baloncesto')
+    p.click('[data-act=dv-conferir]')
+    p.wait_for_selector('#dv-res.ok')
 
 
 def test_ditado_acertando_a_frase_conta_certo(pagina):

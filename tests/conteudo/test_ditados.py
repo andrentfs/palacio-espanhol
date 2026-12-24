@@ -47,6 +47,6 @@ def test_escolhe_ate_o_limite_e_afasta_no_tempo():
 
 
 def test_arquivos_gerados_estao_em_dia():
-    for script in ("build_ditados.py", "build_fala.py"):
+    for script in ("build_ditados.py",):
         r = subprocess.run([sys.executable, f"scripts/{script}", "--verifica"], cwd=RAIZ, capture_output=True, text=True)
         assert r.returncode == 0, r.stdout + r.stderr

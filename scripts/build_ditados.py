@@ -11,6 +11,9 @@ Por isso as frases são remontadas palavra por palavra:
 - começa frase depois de . ? ! ou em palavra com maiúscula que também aparece em minúscula no curso (não é nome próprio);
 - entram frases inteiras de 4 a 12 palavras e 1,4 a 7 s, em ritmo de fala possível, sem algarismos nem símbolos;
 - até 6 por aula, afastadas 12 s ou mais, com preferência para palavras da regra e dos exemplos da aula;
+- o áudio toca da primeira à última linha em que a frase aparece, inteiras: só a legenda sabe o tempo de cada linha, e cortar
+  dentro dela cortaria a fala. Quando sobra fala de outra frase (até 3,5 s de cada lado), o item leva "folga" e a tela avisa;
+  as que cabem certinho têm preferência;
 - a tradução só acompanha quando a frase coincide com a linha da legenda (senão ficaria trocada).
 """
 import json
@@ -24,9 +27,11 @@ POR_AULA = 6
 MIN_PAL, MAX_PAL = 4, 12
 MIN_DUR, MAX_DUR = 1.4, 7.0
 AFASTAMENTO = 12.0
-MARGEM = 0.2
+MARGEM = 0.25    # segundos antes do trecho, para não cortar a fala
+MARGEM_FIM = 0.4 # e depois dele: a legenda costuma sumir um pouco antes de a pessoa terminar
+SOBRA, TOL = 3.5, 0.35
 LETRAS = "A-Za-zÁÉÍÓÚÜÑáéíóúüñ"
-FORA = re.compile(r"escuela de español|saber más|premium|cursos? online|suscr|necesitas un complemento|mejorar tu español|burbuja|perdértelo|_", re.I)
+FORA = re.compile(r"escuela de español|saber más|premium|cursos? online|suscr|necesitas un complemento|mejorar tu español|burbuja|perdértelo|únete|inscríbete|aprende español con|_", re.I)
 POUCO_UTEIS = set("el la los las un una unos unas de del a al en y e o u que se es son no lo le su mi tu me te con por para como muy más".split())
 FIM_RUIM = set("sobre sin desde hasta entre cada ni puede pueden usar decir quiero dice tenemos utilizamos utilizar tener mm eh algunos nos el la los las un una unos unas de del a al en y e o u que se lo le su mi tu me te con por para como muy más si porque pero cuando es son".split())
 
@@ -100,7 +105,7 @@ def candidatas(cues, comuns):
         if FORA.search(txt):
             continue
         prim = palavras(txt)[0]
-        if not (prim[0].isupper()) or ws[-1].lower() in FIM_RUIM or any(len(w) == 1 and w.lower() not in "aeoyu" for w in ws):
+        if not (prim[0].isupper()) or (len(prim) > 2 and prim.isupper()) or ws[-1].lower() in FIM_RUIM or any(len(w) == 1 and w.lower() not in "aeoyu" for w in ws):
             continue
         txt = txt.strip(" ,")
         if "¿" in txt and "?" not in txt or "¡" in txt and "!" not in txt or "?" in txt and "¿" not in txt:
@@ -112,7 +117,13 @@ def candidatas(cues, comuns):
             pt = cues[linhas[0]][4].strip()
         elif len(linhas) == 2 and len(txt) >= 0.88 * sum(len(cues[i][3]) for i in linhas) and all(len(cues[i]) > 4 for i in linhas):
             pt = " ".join(cues[i][4].strip() for i in linhas)
-        r.append({"ini": ini, "fim": fim, "en": txt, "pt": pt, "ws": {w.lower() for w in ws}})
+        a, b = cues[linhas[0]], cues[linhas[-1]]
+        de, ate = (a[5][0] if len(a) > 5 else a[1]), (b[5][1] if len(b) > 5 else b[2])
+        if ini - de > SOBRA or ate - fim > SOBRA:
+            continue
+        if not pt and (ini - de > TOL or ate - fim > TOL):
+            continue              # pedaço sem tradução própria e com outra fala junto: em geral é meia frase
+        r.append({"ini": ini, "fim": fim, "de": de, "ate": ate, "folga": ini - de > TOL or ate - fim > TOL, "en": txt, "pt": pt, "ws": {w.lower() for w in ws}})
     return r
 
 
@@ -120,7 +131,7 @@ def escolher(aula, cues, comuns):
     vocab = vocabulario(aula)
     cands = candidatas(cues, comuns)
     for x in cands:
-        x["pontos"] = min(3, len(x["ws"] & vocab)) + (1.5 if x["pt"] else 0)
+        x["pontos"] = min(3, len(x["ws"] & vocab)) + (1.5 if x["pt"] else 0) + (0 if x["folga"] else 2.5)
     cands.sort(key=lambda x: (-x["pontos"], x["ini"]))
     sel, textos = [], set()
     for x in cands:
@@ -147,8 +158,8 @@ def montar():
             continue
         itens = []
         for x in escolher(a, leg[a["id"]], comuns):
-            itens.append({"id": f"D:{a['id']}:{int(round(x['ini'] * 10))}", "vid": a["video"]["id"], "ini": round(max(0.0, x["ini"] - MARGEM), 2),
-                          "fim": round(x["fim"] + MARGEM, 2), "en": x["en"], "pt": x["pt"], "v": hash32(x["en"])})
+            itens.append({"id": f"D:{a['id']}:{int(round(x['ini'] * 10))}", "vid": a["video"]["id"], "ini": round(max(0.0, x["de"] - MARGEM), 2),
+                          "fim": round(x["ate"] + MARGEM_FIM, 2), "en": x["en"], "pt": x["pt"], "v": hash32(x["en"]), **({"folga": True} if x["folga"] else {})})
         if itens:
             out[str(a["id"])] = itens
         else:

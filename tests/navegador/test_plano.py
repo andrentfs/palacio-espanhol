@@ -27,7 +27,7 @@ def test_plano_simulacao_hoje_e_navegacao(pagina):
     assert pg.estado()['plano']['hoje']['meta'] == 20
     assert not p.locator('.pl-pausa').count()
     p.click('.pl-hoje a')
-    p.wait_for_selector('#vcover')
+    p.wait_for_selector('.vctl')
     p.click('[data-act=viu]')
     p.click('[data-nav=plano]')
     p.wait_for_selector('.pl-hoje:has-text("Praticar")')
@@ -209,7 +209,7 @@ def test_nao_entendi_traduz_so_a_frase(pagina):
     assert not p.locator('[data-act=cc]').count()
     assert p.locator('#vpt').is_hidden()
     p.click('[data-act=pt]')
-    assert p.inner_text('#vpt-es') == frase[3] and p.inner_text('#vpt-t') == frase[4]
+    assert p.inner_text('#vpt-t') == frase[4]
     assert p.evaluate('videoTeste.st') == 2
     for largura in (1280, 390):
         p.set_viewport_size({'width': largura, 'height': 900})
@@ -220,8 +220,9 @@ def test_nao_entendi_traduz_so_a_frase(pagina):
             getComputedStyle(document.querySelector('#vpt-t')).textAlign==='center';
         }""")
         p.screenshot(path=f'/tmp/nao-entendi-{largura}.png')
-    p.click('[data-act=pt-ouvir]')
+    p.click('#lin-rep')                                # ouvir a frase de novo
     assert p.evaluate('videoTeste.st') == 1 and p.evaluate('videoTeste.t') <= frase[1]
+    p.click('#lin-rep')
     p.evaluate('t => { videoTeste.t = t; }', frase[2] + 3)
     p.wait_for_selector('#vpt', state='hidden')
 
@@ -270,12 +271,12 @@ def test_traducao_na_tela_ligada_no_comeco_e_opcional_depois(pagina):
         p.wait_for_function("t => document.querySelector('#vcap').textContent === t", arg=f[3])
         return f
     f = tocar(20)
-    assert p.is_checked('#vtrad') and p.inner_text('#vpt') == f[4]
+    assert p.is_checked('#vtrad') and p.inner_text('#vpt-t') == f[4]
     assert p.evaluate('videoTeste.st') == 1            # não pausa
-    p.click('[data-act=pt]')                           # o Não entendi continua: pausa e mostra as duas línguas
-    assert p.evaluate('videoTeste.st') == 2 and p.inner_text('#vpt-es') == f[3]
+    p.click('[data-act=pt]')                           # o Não entendi continua: pausa e mostra a tradução
+    assert p.evaluate('videoTeste.st') == 2 and p.inner_text('#vpt-t') == f[4]
     p.click('[data-act=pt]')
-    assert p.inner_text('#vpt') == f[4]
+    assert p.inner_text('#vpt-t') == f[4]
     p.uncheck('#vtrad')
     assert p.locator('#vpt').is_hidden()
     tocar(19)
@@ -284,16 +285,17 @@ def test_traducao_na_tela_ligada_no_comeco_e_opcional_depois(pagina):
     f = tocar(21)
     assert not p.is_checked('#vtrad') and p.locator('#vpt').is_hidden()
     assert not p.locator('#semtrad').count()
-    p.click('#vplaybtn')                               # pausa: não pergunta nada
-    p.click('#vplaybtn')                               # play: vem o recado, e o vídeo espera
+    p.evaluate('videoTeste.eventos.onStateChange({data: 1})')   # primeiro play: vem o recado, no lugar do vídeo
     assert 'sem a tradução' in p.inner_text('#semtrad') and p.evaluate('videoTeste.st') == 2
+    p.wait_for_timeout(900)
+    assert p.locator('#semtrad').count() and not p.locator('.video').is_visible()
     p.click('[data-act=semtrad-com]')                  # pode preferir com a tradução, só nesta aula
     assert not p.locator('#semtrad').count() and p.evaluate('videoTeste.st') == 1
     assert p.is_checked('#vtrad') and p.locator('#vpt').is_visible()
     p.evaluate("location.hash = 'aula-22'")
     p.wait_for_function("document.querySelector('.crumbs').textContent.includes('Aula 22 de')")
     assert not p.is_checked('#vtrad') and p.locator('#vpt').is_hidden()
-    p.wait_for_timeout(100); p.click('#vplaybtn')      # o recado é uma vez só
+    p.evaluate('videoTeste.st = 1; videoTeste.eventos.onStateChange({data: 1})')      # o recado é uma vez só
     assert not p.locator('#semtrad').count() and p.evaluate('videoTeste.st') == 1
 
 

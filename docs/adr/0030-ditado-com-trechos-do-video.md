@@ -25,7 +25,7 @@ Criar o ditado **com o áudio do professor**:
    O ditado é um **modo à parte**: não entra na nota FSRS, não gera revlog e não mexe no mapa de habilidades.
 
 Sem conexão (ou se o vídeo não carregar), o ditado usa a voz sintética existente, com `origem: 'voz'`; sem as duas coisas, avisa que não está disponível. As aulas sem trecho aproveitável
-(hoje 11 de 148) ficam de fora.
+(hoje 19 de 148) ficam de fora.
 
 ## Alternativas
 
@@ -37,3 +37,9 @@ direitos. Reconhecimento de fala para conferir: desnecessário, o aluno digita.
 Depende do YouTube estar acessível no momento do ditado, ao contrário da voz sintética. O
 conteúdo já está no repositório (texto das legendas) e nada novo vai a terceiros. Testes: o
 trecho respeita início e fim, o script é determinístico, só passa frase inteira, o fallback funciona sem rede.
+
+## Revisão de 24/12/2026: a fala saía cortada
+
+O tempo de cada frase era estimado pelo tamanho das palavras dentro da linha, e o áudio podia começar ou parar no meio da fala.
+Agora o trecho toca da primeira à última linha da legenda em que a frase aparece, inteiras. São 475 trechos em 120 aulas;
+83 deles têm um pouco de outra frase junto (até 3,5 s de cada lado), e a tela diz qual parte escrever.

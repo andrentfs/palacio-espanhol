@@ -18,8 +18,11 @@
   const VERSAO = 2;
   // avaliações externas (F3, ADR 0012): carregadas só quando precisam validar a coleção
   const avaliacoes = () => (typeof module === 'object' && module.exports) ? require('./avaliacoes.js') : raiz.Palacio.avaliacoes;
+  // coleções opcionais acrescentadas depois (ADRs 0038 a 0040, 0042, 0035 e 0044): ausentes até o primeiro uso; presentes, são validadas pelo próprio módulo
+  const COLECOES = { vocab: 'vocabulario', escuta: 'escuta', nivelamento: 'nivelamento', sombra: 'sombra', fala: 'fala', estudo: 'estudo' };
+  const modulo = n => (typeof module === 'object' && module.exports) ? require(`./${n}.js`) : raiz.Palacio[n];
+  const colecoesInvalidas = e => Object.keys(COLECOES).filter(k => k in e && !modulo(COLECOES[k]).valido(e[k]));
   const planoValido = p => (typeof module === 'object' && module.exports ? require('./plano.js') : raiz.Palacio.plano).valido(p);
-  const falaValida = f => (typeof module === 'object' && module.exports ? require('./fala.js') : raiz.Palacio.fala).valido(f);
   const clonar = o => JSON.parse(JSON.stringify(o));
 
   function vazio() {
@@ -162,7 +165,7 @@
     const p = [];
     if (!e || typeof e !== 'object') return ['não é um objeto'];
     if ('plano' in e && !planoValido(e.plano)) p.push('plano inválido');
-    if ('fala' in e && !falaValida(e.fala)) p.push('registro de fala inválido');
+    for (const k of colecoesInvalidas(e)) p.push(`${k} inválido`);
     if (e.v !== VERSAO) p.push(`versão ${e.v}, esperada ${VERSAO}`);
     if (!e.aulas || typeof e.aulas !== 'object' || Array.isArray(e.aulas)) p.push('aulas ausente');
     if (!Array.isArray(e.eventos)) p.push('eventos não é lista');
@@ -217,6 +220,8 @@
       (r.assistida === undefined || typeof r.assistida==='boolean') &&
       ['manual','ia','local'].includes(r.origem) && ['tarefa','gramatica','naturalidade','rever','ok','sem_avaliacao'].includes(r.motivo)));
     tipo('ai', x => x === null || OBJ(x));
+    tipo('minhaCena', x => typeof x === 'string' && x.length <= 600);
+    tipo('simbolos', x => Array.isArray(x) && x.length <= 6 && x.every(r => typeof r === 'string' && r.length > 0 && r.length <= 16));
     return p;
   }
   function problemasEvento(ev) {
@@ -348,7 +353,7 @@
     const p = [];
     if (!OBJ(e)) return ['o progresso não é um objeto'];
     if ('plano' in e && !planoValido(e.plano)) p.push('plano inválido');
-    if ('fala' in e && !falaValida(e.fala)) p.push('registro de fala inválido');
+    for (const k of colecoesInvalidas(e)) p.push(`${k} inválido`);
     if (e.v !== VERSAO) p.push(`versão ${e.v}`);
     if (!OBJ(e.aulas)) p.push('aulas ausente'); else for (const [k, a] of Object.entries(e.aulas)) {
       if (!idValido(k)) p.push(`aulas.${k}: número de aula inválido`);
@@ -391,7 +396,11 @@
       guardar('plano', null, e.plano, 'rotina ou tempos inválidos');
       delete e.plano;
     }
-    if ('fala' in e && !falaValida(e.fala)) { guardar('fala', null, e.fala, 'registro de fala inválido'); delete e.fala; }
+    if (OBJ(e.vocab) && e.vocab.v === 1 && OBJ(e.vocab.itens)) {     // uma palavra estragada não leva as outras junto
+      const V = modulo('vocabulario');
+      for (const [k, i] of Object.entries(e.vocab.itens)) if (!V.chaveValida(k) || !V.itemValido(i)) { guardar('vocab', k, i, 'palavra inválida'); delete e.vocab.itens[k]; }
+    }
+    for (const k of colecoesInvalidas(e)) { guardar(k === 'vocab' ? 'vocabulario' : k, null, e[k], 'conteúdo inválido'); delete e[k]; }
     for (const [k, a] of Object.entries(e.aulas)) {
       const x = idValido(k) ? problemasAula(a) : ['número de aula inválido'];
       if (x.length) { guardar('aulas', k, a, x.join(', ')); delete e.aulas[k]; }

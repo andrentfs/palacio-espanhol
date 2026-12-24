@@ -50,7 +50,7 @@ def test_conversa_inteira_por_voz_com_ajuda_e_estrelas(falar):
         p.wait_for_function('t => __falas.includes(t)', arg=t['es'])
         if i == 1:
             dizer(p, 'eu não sei', '.fl-res.no')
-            assert 'Em vez de «eu», yo.' in p.inner_text('.fl-avisos')
+            assert 'Em vez de “eu”, yo.' in p.inner_text('.fl-avisos')
             p.click('[data-act=fl-cv-ajuda]')
             p.click('[data-act=fl-cv-ver]')
             assert t['modelos'][0] in p.inner_text('.fl-vez')
@@ -124,28 +124,30 @@ def test_minuto_mede_aponta_portunhol_e_registra(falar):
 
 
 def test_sombra_sem_youtube_usa_a_voz(falar):
-    p = falar('#falar-sombra-3')
-    p.wait_for_selector('[data-act=fl-sb-ouvir]:not([disabled])', timeout=15000)
-    t = p.inner_text('.fl-trecho')
-    p.click('[data-act=fl-sb-ouvir]')
+    p = falar('#falar-sombra-3')                         # o endereço antigo leva para a tela nova
+    p.wait_for_function("location.hash === '#sombra-3'")
+    p.wait_for_selector('[data-act=sb-ouvir]:not([disabled])', timeout=15000)
+    t = p.inner_text('.sb-frase')
+    p.click('[data-act=sb-ouvir]')
     assert p.evaluate('__falas.at(-1)') == t
-    dizer(p, t, '#fl-res.ok')
+    p.evaluate('t => __dizer.push(t)', t)
+    p.click('#sb-mic')
+    p.wait_for_selector('#sb-res.ok')
 
 
-def test_missao_no_palacio_e_menu(falar):
+def test_missao_e_menu(falar):
     p = falar('#palacio')
-    p.wait_for_selector('#fale-hoje .fl-missao')
-    assert p.locator('#fale-hoje .fl-missao a').count() == 3
     p.click('.nav [data-nav=falar]')
     p.wait_for_selector('.fl-conv')
+    assert p.locator('.fl-missao a').count() == 3
     assert p.get_attribute('[data-nav=falar]', 'aria-current') == 'page'
-    assert p.locator('.fl-conv').count() == 30
+    assert p.locator('.fl-conv').count() == 40
 
 
 def test_nenhuma_tela_estoura_no_celular(falar):
     p = falar('#falar')
     p.set_viewport_size({'width': 320, 'height': 700})
-    for h in ['#falar', '#falar-conversa-9', '#falar-som-z', '#falar-minuto-12', '#falar-sombra-3', '#palacio']:
+    for h in ['#falar', '#falar-conversa-9', '#falar-som-z', '#falar-minuto-12', '#sombra-3', '#palacio']:
         p.evaluate('h => { location.hash = h; }', h)
         p.wait_for_timeout(200)
         assert p.evaluate('document.documentElement.scrollWidth') <= 320, h

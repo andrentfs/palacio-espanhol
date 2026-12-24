@@ -1,0 +1,241 @@
+"""Estudar agora (ADR 0044): a sessão guiada, do botão ao resumo, em navegador real."""
+import json
+import pathlib
+
+import pytest
+
+from test_falar import D, MIC, dizer
+
+RAIZ = pathlib.Path(__file__).resolve().parents[2]
+AULAS = {a['id']: a for a in json.loads((RAIZ / 'data/curso.json').read_text(encoding='utf-8'))['aulas']}
+
+
+def estado(n=3, **mais):
+    feita = {'viu': True, 'pratica': True, 'veredito': 'correta', 'status': 'concluido', 'data': '2026-12-01', 'voz': {}}
+    return {'v': 2, 'aulas': {str(i): dict(feita) for i in range(1, n + 1)}, 'videos': {}, 'erros': {}, 'eventos': [], 'seq': 0, 'revisaoAtual': None,
+            'avaliacoes': {'v': 1, 'sessoes': {}},
+            'fsrs': {'cartoes': {str(i): {'pendente': True, 'desde': '2026-12-01', 'origem': 'aula'} for i in range(1, n + 1)}, 'revlog': []}, **mais}
+
+
+@pytest.fixture
+def estudar(pagina):
+    def ir(hash_='palacio', init=MIC, **kw):
+        kw.setdefault('estado', estado())
+        pg = pagina(init=init, **kw)
+        pg.abrir(hash_)
+        return pg.page
+    return ir
+
+
+def salvo(p):
+    p.evaluate('Palacio.ocioso()')
+    return p.evaluate('Palacio.depuracao.salvo()')
+
+
+def rever(p, cartoes):
+    """Responde as revisões pulando as perguntas: o que se testa aqui é a condução, não a correção."""
+    for k in range(cartoes):
+        for _ in range(12):                                             # o agendador carrega depois da última pergunta
+            p.wait_for_selector('[data-act=rv-skip], [data-act=rv-next], [data-act=rv-seguir]')
+            if p.locator('[data-act=rv-seguir]').count():
+                break
+            p.click('[data-act=rv-skip], [data-act=rv-next]')
+            p.wait_for_timeout(60)
+        if k < cartoes - 1:
+            p.click('[data-act=rv-seguir]')
+
+
+def test_sessao_inteira_conduz_resume_e_oferece_copia_e_lembrete(estudar):
+    p = estudar()
+    p.wait_for_selector('.est-plano li:nth-child(4)')
+    assert [x.split('\n')[0] for x in p.locator('.est-plano li').all_inner_texts()] == ['Rever 2 aulas', f'Aula 2: {AULAS[4]["titulo"]}', f'Conversa: {D["conversas"][0]["titulo"]}', 'Falar da sua vida']
+    p.click('[data-act=es-ir]')
+    p.wait_for_selector('.guia-in')                                     # o endereço muda antes de a tela ser desenhada
+    assert p.evaluate('location.hash') == '#revisar'
+    assert '1 de 4' in p.inner_text('#guia') and 'Pular' in p.inner_text('#guia')
+    rever(p, 2)
+    p.wait_for_function("/Feito/.test(document.querySelector('#guia').innerText)")
+    p.click('#guia [data-act=es-prox]')
+    p.wait_for_function("location.hash === '#aula-2'")
+    p.click('#guia [data-act=es-prox]')                                  # pula a aula
+    p.wait_for_function("location.hash === '#falar-conversa-1'")
+    p.evaluate('Palacio.ocioso()')
+    p.reload()                                                          # fechar e voltar no mesmo dia não perde a sessão
+    p.wait_for_function("/3 de 4/.test(document.querySelector('#guia').innerText)")
+    p.click('[data-act=fl-cv-comecar]')
+    for t in D['conversas'][0]['turnos']:
+        dizer(p, t['modelos'][0], '.fl-res.ok')
+        p.click('[data-act=fl-cv-segue]')
+    p.wait_for_function("/Feito/.test(document.querySelector('#guia').innerText)")
+    p.click('#guia [data-act=es-prox]')
+    p.wait_for_function("location.hash === '#falar-minuto-aula-5'")
+    assert AULAS[3]['tarefa'].split(' ', 1)[1] in p.inner_text('.fl-tema')
+    p.evaluate("__dizer.push('mi hermana tiene un perro y un coche viejo')")
+    p.click('[data-act=fl-mn-ir]')
+    p.wait_for_function("/coche viejo/.test(document.querySelector('#fl-vivo').textContent)")
+    p.click('[data-act=fl-mn-parar]')
+    p.wait_for_function("/Terminar/.test(document.querySelector('#guia').innerText) && /Feito/.test(document.querySelector('#guia').innerText)")
+    p.click('#guia [data-act=es-prox]')
+    p.wait_for_selector('#es-fim')
+    assert p.locator('#guia').is_hidden()
+    txt = p.inner_text('.est-fim')
+    assert all(AULAS[int(i)]['titulo'] in txt for i in salvo(p)['fsrs']['cartoes'] if 'cartao' in salvo(p)['fsrs']['cartoes'][i])
+    assert 'falas em voz alta' in txt and f'Ficou para depois: Aula 2: {AULAS[4]["titulo"]}' in txt and 'Amanhã:' in txt
+    s = salvo(p)
+    assert s['estudo']['atual'] is None and sum(d['n'] for d in s['estudo']['dias'].values()) == 1
+    assert s['fala']['minutos'][0]['tema'] == 1003 and len(s['fsrs']['revlog']) == 2
+    with p.expect_download() as d:
+        p.click('#es-copia [data-act=es-copia]')
+    copia = json.loads(pathlib.Path(d.value.path()).read_text(encoding='utf-8'))
+    assert copia['estudo']['copia'] and p.evaluate('e => Palacio.estado.validarCompleto(e)', copia) == []
+    p.fill('#es-lembrete [name=hora]', '07:15')
+    with p.expect_download() as d:
+        p.click('#es-lembrete button')
+    ics = pathlib.Path(d.value.path()).read_text(encoding='utf-8')
+    assert d.value.suggested_filename.endswith('.ics') and 'T071500' in ics and 'RRULE:FREQ=DAILY' in ics
+    p.click('[href="#palacio"].btn')
+    p.wait_for_selector('[data-act=es-ir]')
+    assert p.locator('.est-copia').count() == 0
+
+
+def test_escolher_o_tempo_muda_o_que_vem_e_fica_para_a_proxima(estudar):
+    p = estudar()
+    p.wait_for_selector('.est-plano li:nth-child(4)')
+    p.click('[data-act=es-min][data-m="40"]')
+    assert p.get_attribute('[data-act=es-min][data-m="40"]', 'aria-pressed') == 'true'
+    assert 'Passeio' in p.inner_text('.est-plano')
+    assert p.evaluate('document.activeElement.dataset.m') == '40'
+    p.click('[data-act=es-min][data-m="10"]')
+    assert 'Aula' not in p.inner_text('.est-plano')
+    p.click('[data-act=es-ir]')
+    p.wait_for_selector('.guia-in')
+    p.click('#guia [data-act=es-fim]')
+    p.wait_for_selector('#es-fim')
+    assert 'Nada foi registrado' in p.inner_text('.est-fim')
+    assert salvo(p)['estudo']['dias'] == {} and salvo(p)['estudo']['minutos'] == 10
+
+
+def test_sair_da_etapa_mostra_o_caminho_de_volta(estudar):
+    p = estudar()
+    p.wait_for_selector('.est-plano li:nth-child(4)')
+    p.click('[data-act=es-ir]')
+    p.wait_for_selector('.guia-in')
+    p.click('.nav [data-nav=progresso]')
+    p.wait_for_function("/Você saiu desta etapa/.test(document.querySelector('#guia').innerText)")
+    p.click('.nav [data-nav=palacio]')
+    p.wait_for_selector('.est h2')
+    assert p.locator('#guia').is_hidden() and 'Etapa 1 de 4' in p.inner_text('#est')
+    p.click('#est [data-act=es-voltar]')
+    p.wait_for_selector('.guia-in')
+    assert p.evaluate('location.hash') == '#revisar'
+
+
+def test_primeira_vez_vai_para_a_aula_1_e_o_plano_tambem_tem_o_botao(estudar):
+    p = estudar(estado={'v': 2, 'aulas': {}, 'videos': {}, 'erros': {}})
+    p.wait_for_selector('.est-plano li:nth-child(2)')
+    assert p.locator('.est-copia').count() == 0
+    p.click('[data-act=es-ir]')
+    p.wait_for_function("location.hash === '#aula-1'")
+    p.evaluate("location.hash = '#plano'")
+    p.wait_for_selector('#pl-form')
+    p.click('#pl-form button:not([type=button])')
+    p.wait_for_selector('.est-plano-caixa [data-act=es-voltar]')
+    p.click('.est-plano-caixa [data-act=es-voltar]')
+    p.wait_for_function("location.hash === '#aula-1'")
+
+
+def test_celular_barra_no_lugar_do_menu_sem_cobrir_nem_estourar(estudar):
+    p = estudar()
+    p.set_viewport_size({'width': 360, 'height': 700})
+    p.wait_for_selector('.est-plano li:nth-child(4)')
+    p.click('[data-act=es-ir]')
+    p.wait_for_selector('.guia-in')
+    assert p.locator('.abas').is_hidden()
+    for _ in range(4):
+        p.wait_for_timeout(250)
+        assert p.evaluate('document.documentElement.scrollWidth') <= 360
+        p.evaluate('window.scrollTo(0, document.body.scrollHeight)')
+        assert p.evaluate("document.querySelector('.foot').getBoundingClientRect().bottom <= document.querySelector('#guia').getBoundingClientRect().top + 1")
+        p.click('#guia [data-act=es-prox]')
+    p.wait_for_selector('#es-fim')
+    assert p.locator('.abas').is_visible() and p.evaluate('document.documentElement.scrollWidth') <= 360
+
+
+def test_trilha_de_ti_entra_na_sessao(estudar):
+    p = estudar('falar')
+    p.wait_for_selector('#fl-ti')
+    p.check('[data-act=fl-trilha]')
+    p.wait_for_selector('#fl-ti .fl-conv.hoje')
+    assert salvo(p)['fala']['trilha'] == 'ti'
+    p.click('.nav [data-nav=palacio]')
+    p.wait_for_selector('.est-plano')
+    assert 'La reunión diaria' in p.inner_text('.est-plano')
+
+
+def test_aula_concluida_oferece_falar_da_propria_vida(estudar):
+    p = estudar('aula-3')
+    p.click('[data-act=step][data-n="4"]')
+    p.click('a[href="#falar-minuto-aula-5"]')
+    p.wait_for_selector('.fl-tema')
+    assert 'Fale da sua vida' in p.inner_text('.fl')
+
+
+def com_plano(ativo=0, data='2026-12-07', dias=None, **config):
+    """Segunda-feira, 7/12/2026: 180 minutos por dia, domingo de folga."""
+    c = {'dias': dias or [0, 180, 180, 180, 180, 180, 180], 'inicio': 1140, 'velocidade': 1, 'bloco': 50, 'pausa': 10, 'objetivo': 'geral', 'ritmo': 'regular', 'conversa': False, **config}
+    return {'plano': {'v': 1, 'config': c, 'hoje': {'data': data, 'ativo': ativo, 'intervalos': 0, 'reforco': 0, 'conversa': 0, 'revisao': 0}, 'tempos': {}}}
+
+
+SEGUNDA = '2026-12-07T13:00:00Z'
+
+
+def test_com_plano_mostra_quanto_falta_a_previsao_e_oferece_o_bloco(estudar):
+    p = estudar(estado=estado(**com_plano(ativo=50 * 60)), relogio=SEGUNDA)
+    p.wait_for_selector('.est-dia')
+    t = p.inner_text('.est-dia')
+    assert 'Faltam 2h 10 min do seu plano hoje' in t
+    fim, *_ = p.evaluate("[...document.querySelector('.est-dia p').textContent.matchAll(/(\\d\\d)\\/(\\d\\d)\\/(\\d{4})/g)].map(m => m[3] + m[2] + m[1])")
+    assert 'o plano se refaz' in t
+    assert p.locator('[data-act=es-min]').all_inner_texts() == ['10 min', '20 min', '50 min\ndo plano']
+    assert p.get_attribute('[data-act=es-min][data-m="50"]', 'aria-pressed') == 'true'
+    p.evaluate("location.hash = '#plano'")
+    p.wait_for_selector('.est-plano-caixa .est-dia')
+    assert fim[6:] + '/' + fim[4:6] + '/' + fim[:4] in p.inner_text('.pl aside'), 'a mesma data da jornada'
+
+
+def test_plano_cumprido_descanso_e_volta_depois_de_dias(estudar):
+    p = estudar(estado=estado(**com_plano(ativo=180 * 60)), relogio=SEGUNDA)
+    p.wait_for_selector('.est-dia')
+    assert 'Você cumpriu o plano de hoje' in p.inner_text('.est-dia') and p.locator('[data-act=es-min]').all_inner_texts() == ['10 min', '20 min', '40 min']
+    p = estudar(estado=estado(**com_plano(dias=[180, 0, 180, 180, 180, 180, 180])), relogio=SEGUNDA)
+    p.wait_for_selector('.est-dia')
+    assert 'dia de descanso' in p.inner_text('.est-dia')
+    p = estudar(estado=estado(**com_plano(ativo=900, data='2026-12-03')), relogio=SEGUNDA)      # quinta; faltou sexta e sábado, domingo é folga
+    p.wait_for_selector('.est-dia')
+    assert 'Você ficou 2 dias de estudo sem vir, e o plano já se refez.' in p.inner_text('.est-dia')
+
+
+def test_sem_plano_nada_muda(estudar):
+    p = estudar()
+    p.wait_for_selector('.est-tempos')
+    assert p.locator('.est-dia').count() == 0
+
+
+def test_tempo_de_conversa_conta_no_dia_e_o_fim_oferece_o_proximo_bloco(estudar):
+    p = estudar(estado=estado(**com_plano()), relogio=SEGUNDA)
+    p.wait_for_selector('.est-dia')
+    p.click('[data-act=es-ir]')
+    p.wait_for_selector('.guia-in')
+    p.evaluate("location.hash = '#falar-conversa-1'")
+    p.wait_for_selector('[data-act=fl-cv-comecar]')
+    p.click('[data-act=fl-cv-comecar]')
+    p.wait_for_function("document.querySelector('#guia').hidden === false")
+    p.wait_for_timeout(3300)
+    p.click('#guia [data-act=es-fim]')
+    p.wait_for_selector('#es-fim')
+    s = salvo(p)
+    assert s['plano']['hoje']['ativo'] >= 2 and s['plano']['hoje']['revisao'] == 0
+    assert 'Próximo bloco: 50 min' in p.inner_text('.est-fim')
+    p.click('[data-act=es-outra]')
+    p.wait_for_selector('.guia-in')
+    assert salvo(p)['estudo']['atual']['minutos'] == 50

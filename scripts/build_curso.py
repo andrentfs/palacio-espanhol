@@ -17,6 +17,7 @@ Formato de cada aula em conteudo/semana-XX.txt:
   T: frase em português => tradução / alternativa | explicação           (traduzir)
   F: tarefa da frase própria
   Q: m:ss > m:ss | pergunta {opção/opção certa*/opção} | explicação        (parada no vídeo: pausa > fala que responde)
+     Com ~ antes do tempo (Q: ~m:ss > m:ss), a pausa já cai entre duas linhas da legenda e não corta nenhuma: é o que scripts/perguntas_video.py grava.
 L, M, E, T e Q podem se repetir: as repetições viram exercícios extras.
 """
 import csv, json, re, sys, pathlib
@@ -29,28 +30,28 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 AMBIENTES = [
     {"n": 1, "nome": "Sua Casa", "foco": "Pronúncia, saudações, SER e ESTAR, artigos, gênero, plural, números e datas",
      "locais": ["Porta de entrada", "Sofá da sala", "Mesa de centro", "Estante com TV", "Janela com relógio"],
-     "parede": "#fde7b0", "chao": "#e6b873"},
+     "parede": "#fbd25f", "chao": "#d08e4a"},
     {"n": 2, "nome": "Comércio da Rua e Vizinhança", "foco": "Presente regular e irregular, GUSTAR, reflexivos, possessivos, negação e preposições",
      "locais": ["Porta da padaria", "Banco da praça", "Balcão do mercadinho", "Vitrine da loja", "Ponto de ônibus"],
-     "parede": "#ffd6c2", "chao": "#c9a27c"},
+     "parede": "#a5d5f3", "chao": "#86b4cf"},
     {"n": 3, "nome": "Escritório Tech em Madrid", "foco": "Conectores, rotina, casa, família, roupas, clima e profissões",
      "locais": ["Porta da recepção", "Cadeira giratória", "Mesa de reunião", "Quadro branco", "Janela com relógio de ponto"],
-     "parede": "#d9e6f4", "chao": "#aeb9c6"},
+     "parede": "#b9d8ae", "chao": "#8fae8b"},
     {"n": 4, "nome": "Restaurante, Café e Tapas", "foco": "Compras, restaurante, viagem, saúde, lazer, passado e pronomes de objeto",
      "locais": ["Porta do café", "Banqueta do balcão", "Mesa do jantar", "Balcão de tapas", "Varanda com vista"],
-     "parede": "#f7d3cc", "chao": "#a8744f"},
+     "parede": "#f8ab90", "chao": "#d08059"},
     {"n": 5, "nome": "Aeroporto, Hotel e Viagens", "foco": "POR e PARA, usos de SE, acentuação, falsos amigos e cultura da Espanha",
      "locais": ["Portão de embarque", "Poltrona do avião", "Balcão do check-in", "Painel de voos", "Janela do quarto de hotel"],
-     "parede": "#d3edf5", "chao": "#c3ccd3"},
+     "parede": "#c9bdf0", "chao": "#a08fd1"},
     {"n": 6, "nome": "Clínica, Academia e Bem-Estar", "foco": "Condicional, subjuntivo, estilo indireto e escuta natural",
      "locais": ["Porta da clínica", "Maca do consultório", "Mesa do médico", "Espelho da academia", "Janela do spa"],
-     "parede": "#dbf2e8", "chao": "#bfd3ca"},
+     "parede": "#9fe0d2", "chao": "#6fb9ac"},
     {"n": 7, "nome": "Centro da Cidade, Banco e Serviços", "foco": "Estilo indireto, vocabulário da cidade, SER e ESTAR avançado e tempos do subjuntivo",
      "locais": ["Porta giratória do banco", "Cadeira de espera", "Guichê do caixa", "Mural da prefeitura", "Saída para a praça"],
-     "parede": "#e6def4", "chao": "#b8ab9b"},
+     "parede": "#dce38d", "chao": "#a8b061"},
     {"n": 8, "nome": "Auditório, Imprensa e Entrevistas", "foco": "Subjuntivo avançado, conectores, perífrases e preparação para o nível B2",
      "locais": ["Porta do auditório", "Poltrona da plateia", "Púlpito do palestrante", "Telão de notícias", "Cabine de imprensa"],
-     "parede": "#ead7ef", "chao": "#8d6f86"},
+     "parede": "#f3aecb", "chao": "#d187ab"},
 ]
 CHECKINS = [
     {"hora": "08:00", "acao": "Início da trilha: primeiras aulas"},
@@ -134,12 +135,16 @@ def secs(v, where):
     if not m: fail(f"{where} tempo inválido: {v}")
     return round(int(m.group(1)) * 60 + float(m.group(2)), 2)
 
+SEM_CORTE = set()            # tempos das pausas que não cortam a legenda (zerado a cada aula)
+
 def build_parada(v, where):
     parts = [p.strip() for p in v.split("|")]
     if len(parts) != 3 or " > " not in parts[0]: fail(f"{where} Q precisa de 'pausa > resposta | pergunta {{...}} | explicação'")
-    a, b = [secs(x, where) for x in parts[0].split(" > ")]
+    livre = parts[0].startswith("~")
+    a, b = [secs(x, where) for x in parts[0].lstrip("~").split(" > ")]
     if b <= a: fail(f"{where} Q: a resposta precisa vir depois da pausa")
     e = build_ex("M", parts[1] + " | " + parts[2], where)
+    if livre: SEM_CORTE.add(a)
     return {"t": a, "fim": b, "frase": e["frase"], "opcoes": e["opcoes"], "resposta": e["resposta"], "explica": e["explica"]}
 
 def gravar_arquivos(arquivos):
@@ -165,6 +170,7 @@ def main(argv=None):
     blocks = parse_blocks()
     ids = ler_ids()
     aulas, faltando, usados = [], [], []
+    livres = {}
     for r in rows:
         num = int(r["Nº Aula"])
         vid = re.search(r"v=([\w-]{11})", r["Link YouTube"])
@@ -195,7 +201,9 @@ def main(argv=None):
                   {"tipo": "ditado", "en": ex[3], "explica": "Exemplo-chave da aula: ouça de novo e repare em cada palavra."}]
         if yy: nucleo[2]["trad"] = yy[1]; nucleo[5]["trad"] = yy[3]
         extras = L[1:] + M[1:] + E[1:] + T[1:]
+        SEM_CORTE.clear()
         paradas = [build_parada(v, where) for v in b["Q"]]
+        livres[n] = set(SEM_CORTE)
         if any(paradas[i]["t"] >= paradas[i + 1]["t"] for i in range(len(paradas) - 1)): fail(f"{where} Q fora de ordem")
         ponto = int(r["Ponto do Cômodo & Âncora Visual"].split(".")[0])
         sem = int(re.match(r"\s*(\d+)", r["Ambiente do Palácio"]).group(1))   # no app, "semana" é o ambiente (1 a 8)
@@ -222,15 +230,18 @@ def main(argv=None):
     for vid_id, grupo in por_video.items():
         src = [f for f in (ROOT / "legendas").glob(f"{vid_id}.*") if f.suffix in (".srt", ".vtt")]
         if not src: continue
-        cuts = sorted({q["t"] for a in grupo for q in a.get("paradas", [])})
-        leg = build_legendas.convert(src[0], cuts)
+        cuts = sorted({q["t"] for a in grupo for q in a.get("paradas", []) if q["t"] not in livres[a["id"]]})
+        leg = build_legendas.convert(src[0], cuts, sorted({t for a in grupo for t in livres[a["id"]]}))
         tsv = ROOT / "legendas" / "pt" / f"{vid_id}.tsv"
         trad = tsv.exists()
         if trad:                                               # tradução: casada pelo texto em inglês da frase
             pt = dict(ln.split("\t", 1) for ln in tsv.read_text(encoding="utf-8").splitlines() if "\t" in ln)
             falta = [x[3] for x in leg if x[3] not in pt]
             if falta: print(f"aviso: vídeo {vid_id} (aulas {[a['id'] for a in grupo]}): {len(falta)} frases sem tradução (ex.: {falta[0][:50]})")
-            for x in leg: x.append(pt.get(x[3], ""))
+            for x in leg: x.insert(4, pt.get(x[3], ""))        # antes do [de, até], quando ele existe
+        else:
+            for x in leg:
+                if len(x) > 4: x.insert(4, "")
         # "\\h" é espaço rígido do formato de legenda; só limpa depois de casar a tradução pelo texto original
         for x in leg: x[3] = " ".join(x[3].replace("\\h", " ").replace("\ufeff", "").split())
         leg = [x for x in leg if x[3]]

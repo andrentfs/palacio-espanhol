@@ -5,8 +5,8 @@ const D = JSON.parse(fs.readFileSync(path.join(__dirname, '../../data/fala.json'
 test('números do reconhecedor viram palavras', () => {
   assert.equal(F.norm('Me levanto a las 6:30'), 'me levanto a las seis y media');
   assert.equal(F.norm('Son 205 €, ¿no?'), 'son doscientos cinco no');
-  assert.equal(F.extenso(1999), 'mil novecientos noventa y nueve');
-  assert.equal(F.extenso(500), 'quinientos');
+  assert.equal(F.norm('1999'), 'mil novecientos noventa y nueve');
+  assert.equal(F.norm('500'), 'quinientos');
 });
 test('comparar: certa, quase e faltou', () => {
   assert.equal(F.comparar('¿Dónde está el baño?', 'donde esta el baño').score, 100);
@@ -16,11 +16,12 @@ test('comparar: certa, quase e faltou', () => {
   assert.equal(F.comparar('Son las 8:15', 'son las ocho y cuarto').score, 100);
 });
 test('toda resposta-modelo das conversas é aceita, e a de outra fala não', () => {
-  assert.equal(D.conversas.length, 30);
+  assert.equal(D.conversas.length, 40);
   for (const c of D.conversas) for (const t of c.turnos) {
     for (const m of t.modelos) assert.ok(F.avaliarTurno(t, [m]).ok, `${c.id}: ${m}`);
     assert.ok(!F.avaliarTurno(t, ['el perro verde salta']).ok, `${c.id}: aceita qualquer coisa em "${t.meta}"`);
     assert.ok(!F.avaliarTurno(t, []).ok);
+    if (F.melhor(t.modelos, t.es).score < 90) assert.ok(!F.avaliarTurno(t, [t.es]).ok, `${c.id}: aceita a pergunta repetida em "${t.es}"`);
     for (const m of [...t.modelos, t.es]) assert.deepEqual(P.verificar(m), [], `portunhol falso em: ${m}`);
   }
 });
@@ -65,7 +66,7 @@ test('estrelas, sequência e minuto', () => {
   F.contar(st, '2026-12-20'); F.contar(st, '2026-12-21', { n: 2, s: 9.6 });
   assert.equal(F.sequencia(st, '2026-12-22'), 2); assert.equal(st.fala.dias['2026-12-21'].s, 10);
   const m = F.registrarMinuto(st, 1, 'Me llamo Ana y me gusta el café', 30, '2026-12-22T10:00:00Z'); assert.equal(m.porMinuto, 16); assert.equal(m.diferentes, 7);
-  assert.equal(F.proximaConversa(st, D.conversas, 1).id, 2);
+  assert.equal(F.proximaConversa(st, D.conversas).id, 2);
   assert.ok(F.valido(st.fala));
 });
 test('estado: fala inválida vai para a quarentena, e a importação recusa', () => {

@@ -1,9 +1,9 @@
 /* Palácio do Espanhol — fala: núcleo da área Falar (ADR 0035), sem DOM.
-   - comparar: o que o aluno disse × a frase esperada, palavra por palavra;
    - avaliarTurno: a resposta em uma conversa cumpre o objetivo? (chaves, não frase decorada);
    - baralho de frases para dizer de memória, com intervalos crescentes;
    - registro do que foi falado (por dia, por conversa, por som, por minuto falado). Só texto e números:
-     o áudio nunca é guardado. */
+     o áudio nunca é guardado.
+   Normalizar e comparar palavra por palavra ficam em sombra.js, que já faz isso para o espanhol. */
 (function (raiz, nome, fabrica) {
   const m = fabrica(raiz);
   if (typeof module === 'object' && module.exports) module.exports = m;
@@ -12,55 +12,8 @@
   const dep = n => (typeof module === 'object' && module.exports) ? require(`./${n}.js`) : raiz.Palacio[n];
 
   /* ---------- texto ---------- */
-  const UN = 'cero uno dos tres cuatro cinco seis siete ocho nueve diez once doce trece catorce quince dieciseis diecisiete dieciocho diecinueve veinte veintiuno veintidos veintitres veinticuatro veinticinco veintiseis veintisiete veintiocho veintinueve'.split(' ');
-  const DEZ = ['', '', '', 'treinta', 'cuarenta', 'cincuenta', 'sesenta', 'setenta', 'ochenta', 'noventa'];
-  const CEM = ['', 'ciento', 'doscientos', 'trescientos', 'cuatrocientos', 'quinientos', 'seiscientos', 'setecientos', 'ochocientos', 'novecientos'];
-  function extenso(n) {
-    if (n < 30) return UN[n];
-    if (n < 100) return DEZ[Math.floor(n / 10)] + (n % 10 ? ' y ' + UN[n % 10] : '');
-    if (n === 100) return 'cien';
-    if (n < 1000) return CEM[Math.floor(n / 100)] + (n % 100 ? ' ' + extenso(n % 100) : '');
-    if (n < 1e6) { const k = Math.floor(n / 1000); return (k === 1 ? 'mil' : extenso(k) + ' mil') + (n % 1000 ? ' ' + extenso(n % 1000) : ''); }
-    return String(n);
-  }
-  const semAcento = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
-  /** Minúsculas, sem acento nem pontuação, números por extenso (o reconhecedor escreve "6:30" e "10"). */
-  function norm(s) {
-    return semAcento(String(s == null ? '' : s).toLowerCase())
-      .replace(/\b(\d{1,2})[:.](\d{2})\b(?!\d)/g, (_, h, m) => ` ${extenso(+h)}${+m === 0 ? '' : +m === 30 ? ' y media' : +m === 15 ? ' y cuarto' : ' y ' + extenso(+m)} `)
-      .replace(/\d+/g, d => d.length > 6 ? ` ${d.split('').map(x => UN[+x]).join(' ')} ` : ` ${extenso(+d)} `)
-      .replace(/[^a-z0-9 ]+/g, ' ').replace(/\s+/g, ' ').trim();
-  }
-  function distancia(a, b) {
-    if (Math.abs(a.length - b.length) > 2) return 3;
-    let p = Array.from({ length: b.length + 1 }, (_, i) => i);
-    for (let i = 1; i <= a.length; i++) { const q = [i]; for (let j = 1; j <= b.length; j++) q[j] = Math.min(p[j] + 1, q[j - 1] + 1, p[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); p = q; }
-    return p[b.length];
-  }
-  const UNOS = new Set(['un', 'una', 'uno']);
-  // o reconhecedor troca letras que soam iguais: vaca/baca, hola/ola, calle/caye
-  const som = w => w.replace(/^h/, '').replace(/v/g, 'b').replace(/ll/g, 'y').replace(/z(?=[ei])/g, 'c');
-  const igual = (a, b) => a === b || som(a) === som(b) || (UNOS.has(a) && UNOS.has(b));
-  const quase = (a, b) => a.length >= 5 && b.length >= 4 && distancia(a, b) === 1;
-
-  /** Alinha a frase esperada com a ouvida. palavras: [{ w, r: 2 certa | 1 quase | 0 faltou }], score 0–100. */
-  function comparar(alvo, ouvido) {
-    const originais = String(alvo).split(/\s+/).filter(x => norm(x));
-    // cada palavra original pode virar mais de uma ("6:30"): guarda de quem veio
-    const t = [], dono = []; originais.forEach((o, i) => norm(o).split(' ').forEach(w => { t.push(w); dono.push(i); }));
-    const h = norm(ouvido).split(' ').filter(Boolean);
-    const v = (a, b) => igual(a, b) ? 2 : quase(a, b) ? 1 : 0;
-    const M = Array.from({ length: t.length + 1 }, () => Array(h.length + 1).fill(0));
-    for (let i = t.length - 1; i >= 0; i--) for (let j = h.length - 1; j >= 0; j--) { const x = v(t[i], h[j]); M[i][j] = Math.max(M[i + 1][j], M[i][j + 1], x ? M[i + 1][j + 1] + x : 0); }
-    const r = originais.map(() => 2), nota = Array(t.length).fill(0);
-    for (let i = 0, j = 0; i < t.length && j < h.length;) {
-      const x = v(t[i], h[j]);
-      if (x && M[i][j] === M[i + 1][j + 1] + x) { nota[i] = x; i++; j++; } else if (M[i + 1][j] >= M[i][j + 1]) i++; else j++;
-    }
-    nota.forEach((x, i) => { r[dono[i]] = Math.min(r[dono[i]], x); });
-    const soma = nota.reduce((a, b) => a + b, 0);
-    return { score: t.length ? Math.round(100 * soma / (2 * t.length)) : 0, palavras: originais.map((w, i) => ({ w, r: r[i] })) };
-  }
+  const { norm, som, comparar } = dep('sombra');
+  const canon = t => norm(t).split(' ').map(som).join(' ');     // "vaca" e "baca" soam igual: contam como a mesma palavra
   /** O reconhecedor devolve várias hipóteses: vale a melhor. */
   function melhor(alvos, hipoteses) {
     let b = null;
@@ -69,29 +22,26 @@
   }
 
   /* ---------- conversas ---------- */
-  const NUMS = new Set(['un', 'una', ...UN.slice(0, 16)]);
-  function temChave(alt, frase) {
-    if (alt.startsWith('num:')) return frase.split(' ').filter(w => NUMS.has(w)).length >= +alt.slice(4) || digitos(frase) >= +alt.slice(4);
-    const pref = alt.endsWith('*'), a = pref ? alt.slice(0, -1) : alt;
-    return pref ? (' ' + frase).includes(' ' + a) : (` ${frase} `).includes(` ${a} `);
-  }
-  // "seiscientos doce trescientos cuarenta y cinco": conta o equivalente em algarismos
-  function digitos(frase) {
-    let n = 0;
-    for (const w of frase.split(' ')) { if (/^(cien|ciento|[a-z]+cientos|quinientos)$/.test(w)) n += 1; else if (DEZ.includes(w) && w) n += 1; else if (UN.includes(w)) n += UN.indexOf(w) > 9 ? 2 : 1; }
-    return n;
+  const NUMS = new Set('cero un uno una dos tres cuatro cinco seis siete ocho nueve diez once doce trece catorce quince dieciseis diecisiete dieciocho diecinueve veinte treinta cuarenta cincuenta sesenta setenta ochenta noventa cien ciento doscientos trescientos cuatrocientos quinientos seiscientos setecientos ochocientos novecientos'.split(' '));
+  /** Quantos algarismos ou números falados há na frase: "612 345" tem 6; "seis uno dos" tem 3. */
+  const numeros = t => (String(t).match(/\d/g) || []).length + norm(String(t).replace(/\d/g, ' ')).split(' ').filter(w => NUMS.has(w) || /^veinti/.test(w)).length;
+  /** `alt` já vem normalizada pelo build: "ticket*" aceita o começo da palavra; "num:6" pede ao menos 6 números. */
+  function temChave(alt, dito) {
+    if (alt.startsWith('num:')) return numeros(dito) >= +alt.slice(4);
+    return alt.endsWith('*') ? ` ${norm(dito)}`.includes(' ' + alt.slice(0, -1)) : ` ${canon(dito)} `.includes(` ${canon(alt)} `);
   }
   /** Cumpriu o objetivo? ok = todas as chaves (em alguma hipótese) ou frase muito parecida com um modelo. */
   function avaliarTurno(turno, hipoteses) {
     const hs = [].concat(hipoteses).filter(x => x && x.trim());
     let b = { ok: false, tem: 0, ouvido: hs[0] || '' };
     for (const h of hs) {
-      const f = norm(h), tem = turno.chaves.filter(g => g.some(a => temChave(a, f))).length;
+      if (turno.es && comparar(turno.es, h).score >= 90 && melhor(turno.modelos, h).score < 90) continue;      // só repetiu o que a pessoa disse ("¡Hasta luego!" pode)
+      const tem = turno.chaves.filter(g => g.some(a => temChave(a, h))).length;
       if (tem > b.tem) b = { ok: tem === turno.chaves.length, tem, ouvido: h };
       if (b.ok) break;
     }
     const m = melhor(turno.modelos, b.ouvido);
-    return { ok: b.ok || m.score >= 85, tem: b.tem, total: turno.chaves.length, ouvido: b.ouvido, parecido: m.score, modelo: m.alvo };
+    return { ok: b.ok || (m.score >= 85 && b.tem > 0), tem: b.tem, total: turno.chaves.length, ouvido: b.ouvido, parecido: m.score, modelo: m.alvo };
   }
 
   /* ---------- estado ---------- */
@@ -99,7 +49,7 @@
   const OBJ = x => !!x && typeof x === 'object' && !Array.isArray(x), INT = x => Number.isInteger(x) && x >= 0;
   const DIA = x => /^\d{4}-\d{2}-\d{2}$/.test(x), ISO = x => typeof x === 'string' && !isNaN(Date.parse(x));
   function valido(f) {
-    return OBJ(f) && f.v === 1 && OBJ(f.dias) && OBJ(f.cartoes) && OBJ(f.conversas) && OBJ(f.sons) && Array.isArray(f.minutos)
+    return OBJ(f) && f.v === 1 && OBJ(f.dias) && OBJ(f.cartoes) && OBJ(f.conversas) && OBJ(f.sons) && Array.isArray(f.minutos) && (f.trilha === undefined || f.trilha === 'ti')
       && Object.entries(f.dias).every(([k, d]) => DIA(k) && OBJ(d) && INT(d.n) && INT(d.s))
       && Object.values(f.cartoes).every(c => OBJ(c) && INT(c.caixa) && c.caixa < CAIXAS.length && ISO(c.vence) && INT(c.n) && INT(c.erros))
       && Object.values(f.conversas).every(c => OBJ(c) && INT(c.n) && INT(c.estrelas) && c.estrelas <= 3 && ISO(c.t))
@@ -111,8 +61,9 @@
   /** Uma fala em voz alta (n) e o tempo falado em segundos (s), por dia. */
   function contar(estado, dia, { n = 1, s = 0 } = {}) { const d = (de(estado).dias[dia] ||= { n: 0, s: 0 }); d.n += n; d.s += Math.round(s); return d; }
   const META_DIA = 20;
-  const doDia = (estado, dia) => (estado.fala && estado.fala.dias && estado.fala.dias[dia]) || { n: 0, s: 0 };
-  /** Dias seguidos falando (hoje ainda sem fala não quebra a sequência). `anterior(dia)` devolve o dia de calendário anterior. */
+  /** O que foi falado no dia, na área Falar e na sombra. */
+  function doDia(estado, dia) { const d = (estado.fala && estado.fala.dias && estado.fala.dias[dia]) || {}; return { n: (d.n || 0) + ((estado.sombra && estado.sombra.dias[dia]) || 0), s: d.s || 0 }; }
+  /** Dias seguidos falando (hoje ainda sem fala não quebra a sequência). */
   function sequencia(estado, hoje) {
     const tem = d => doDia(estado, d).n > 0;
     const ant = d => { const x = new Date(d + 'T12:00:00Z'); x.setUTCDate(x.getUTCDate() - 1); return x.toISOString().slice(0, 10); };
@@ -136,7 +87,7 @@
     const out = [], f = estado.fala || {};
     for (const a of aulas) {
       const s = estado.aulas[a.id];
-      if (!s || !(s.status === 'concluido' || s.pratica)) continue;
+      if (!(s && s.pratica) && !dep('passeio').jaEstudada(estado, a.id)) continue;
       (a.exemplos_pt || []).forEach((pt, i) => { if (pt && a.exemplos[i] && a.exemplos[i].split(' ').length <= 12) out.push({ id: `E:${a.id}:${i}`, pt, es: [a.exemplos[i]], de: `Aula ${a.num}` }); });
     }
     for (const c of conversas || []) if (f.conversas && f.conversas[c.id]) c.turnos.forEach((t, i) => out.push({ id: `C:${c.id}:${i}`, pt: t.meta, es: t.modelos, de: c.titulo, turno: t }));
@@ -177,11 +128,22 @@
     f.minutos.push(r); if (f.minutos.length > 200) f.minutos.splice(0, f.minutos.length - 200);
     return { ...r, porMinuto: m.porMinuto };
   }
-  /** Por onde continuar: a conversa do dia do curso; se já foi feita, a primeira ainda não feita. */
-  function proximaConversa(estado, conversas, dia) {
-    const f = (estado.fala && estado.fala.conversas) || {};
-    return conversas.find(c => c.id === dia && !f[c.id]) || conversas.find(c => !f[c.id]) || conversas.find(c => f[c.id].estrelas < 3) || conversas[0];
+  /** As conversas de uma trilha ('ti') ou, sem ela, as do dia a dia. */
+  const daTrilha = (conversas, trilha) => conversas.filter(c => (c.trilha || '') === (trilha || ''));
+  /**
+   * Por onde continuar: a primeira ainda não feita; com todas feitas, a primeira sem três estrelas.
+   * Quem pediu a trilha de TI (`fala.trilha`) alterna uma dela e uma do dia a dia, até acabar uma das duas.
+   * `trilha` fixa uma das listas ('' ou 'ti').
+   */
+  function proximaConversa(estado, conversas, trilha) {
+    const fala = estado.fala || {}, f = fala.conversas || {}, nova = l => l.find(c => !f[c.id]);
+    const daqui = l => nova(l) || l.find(c => f[c.id].estrelas < 3) || l[0], dia = daTrilha(conversas, ''), ti = daTrilha(conversas, 'ti');
+    if (trilha !== undefined) return daqui(trilha ? ti : dia);
+    if (fala.trilha !== 'ti' || !ti.length) return daqui(dia);
+    const ultima = conversas.filter(c => f[c.id]).sort((a, b) => f[a.id].t.localeCompare(f[b.id].t)).at(-1);
+    const [vez, outra] = ultima && ultima.trilha === 'ti' ? [dia, ti] : [ti, dia];
+    return nova(vez) || nova(outra) || daqui(vez);
   }
 
-  return { extenso, norm, comparar, melhor, temChave, avaliarTurno, vazia, valido, de, contar, doDia, META_DIA, sequencia, CAIXAS, SESSAO, responder, frases, sessao, vencidas, firmes, estrelas, registrarConversa, registrarSom, medir, registrarMinuto, proximaConversa };
+  return { norm, canon, comparar, melhor, numeros, temChave, avaliarTurno, vazia, valido, de, contar, doDia, META_DIA, sequencia, CAIXAS, SESSAO, responder, frases, sessao, vencidas, firmes, estrelas, registrarConversa, registrarSom, medir, registrarMinuto, daTrilha, proximaConversa };
 });

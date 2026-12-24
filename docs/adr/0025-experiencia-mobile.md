@@ -1,6 +1,6 @@
 # 0025 — Navegação no celular
 
-**Status** — Proposto em 12/12/2026.
+**Status** — Implementado localmente em 24/12/2026: barra inferior com Palácio, Revisão, Falar, Progresso e Mais.
 
 ## Contexto
 

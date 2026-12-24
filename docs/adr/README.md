@@ -41,6 +41,18 @@ substitui o anterior; o antigo fica, com o status "Substituído por NNNN".
 | [0033](0033-lista-de-148-aulas-e-id-permanente.md) | Lista de 148 aulas e id permanente da aula | Aceito |
 | [0034](0034-traducao-na-tela.md) | Tradução na tela: ligada no começo, opcional depois | Aceito |
 | [0035](0035-area-falar.md) | Área Falar: conversas, frases de memória, sombra, sons e um minuto falando | Aceito |
+| [0036](0036-palacio-vivo.md) | Palácio vivo: o cômodo mostra a memória | Aceito |
+| [0037](0037-treino-dos-erros-e-sequencia.md) | Treino dos erros e sequência que conta revisão | Aceito |
+| [0038](0038-palavras-e-legenda-interativa.md) | Palavras da legenda e repetição de frase | Aceito |
+| [0039](0039-nivelamento.md) | Por onde começar | Aceito |
+| [0040](0040-horas-de-escuta.md) | Horas de espanhol ouvido | Aceito |
+| [0041](0041-player-dentro-das-regras.md) | Player do YouTube sem nada por cima | Aceito |
+| [0042](0042-sombra.md) | Sombra: repetir com o professor | Aceito |
+| [0043](0043-versao-dos-arquivos.md) | Versão no endereço dos arquivos | Aceito |
+| [0044](0044-estudar-agora.md) | Estudar agora: a sessão guiada | Aceito |
+| [0045](0045-perguntas-durante-o-video.md) | Perguntas durante o vídeo | Aceito |
+| [0046](0046-o-comodo-como-pagina.md) | O cômodo como página: cor por ambiente e móvel a lápis | Aceito |
+| [0047](0047-plano-no-estudar-agora.md) | O plano dentro do Estudar agora | Aceito |
 
 Os ADRs 0003, 0004, 0006 e 0007 foram revistos depois da primeira auditoria independente de F0/F1,
 e os ADRs 0003, 0004 e 0007 de novo depois da segunda (que também levou ao 0010);
