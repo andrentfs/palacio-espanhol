@@ -22,6 +22,7 @@ L, M, E, T e Q podem se repetir: as repetições viram exercícios extras.
 """
 import csv, json, re, sys, pathlib
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import build_conectada
 import build_legendas
 import ids_questoes
 
@@ -227,6 +228,7 @@ def main(argv=None):
     por_video = {}
     for a in aulas: por_video.setdefault(a["video"]["id"], []).append(a)
     (ROOT / "data" / "legendas").mkdir(parents=True, exist_ok=True)
+    conectada = build_conectada.compilar((ROOT / "conteudo" / "fala-conectada.txt").read_text(encoding="utf-8"), len(rows), ROOT / "data" / "ditados.json")
     for vid_id, grupo in por_video.items():
         src = [f for f in (ROOT / "legendas").glob(f"{vid_id}.*") if f.suffix in (".srt", ".vtt")]
         if not src: continue
@@ -287,7 +289,7 @@ def main(argv=None):
            + json.dumps({"estimativas": {}, "segundos": dict(sorted(segs.items()))}, ensure_ascii=False, indent=2)
            + ';\n  if (typeof module === "object" && module.exports) module.exports = catalogo;\n  else root.Palacio.duracoes = catalogo;\n})(globalThis);\n')
     arquivos.append((ROOT / "assets" / "core" / "duracoes.js", dur))
-    out = {"ambientes": AMBIENTES, "checkins": CHECKINS, "total": len(rows), "aulas": aulas, "legado": legado}
+    out = {"ambientes": AMBIENTES, "checkins": CHECKINS, "total": len(rows), "aulas": aulas, "legado": legado, "conectada": conectada}
     arquivos.append((ROOT / "data" / "curso.json", json.dumps(out, ensure_ascii=False, separators=(",", ":"))))
     arquivos.append((registro_tsv, ids_questoes.texto(registro)))
     gravar_arquivos(arquivos)

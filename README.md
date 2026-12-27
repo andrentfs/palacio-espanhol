@@ -23,6 +23,8 @@ O cômodo começa desenhado a lápis. Cada aula concluída **pinta o seu móvel*
 
 - **Estudar agora:** escolha 10, 20 ou 40 minutos (ou um bloco do seu plano) e o site conduz a sessão: rever o que está desbotando, a próxima aula, falar e um passeio ([ADR 0044](docs/adr/0044-estudar-agora.md)).
 - **Falar:** 30 conversas de situações reais e 10 de espanhol para TI, frases de memória, 14 sons difíceis para brasileiros e um minuto falando, com o microfone do navegador ([ADR 0035](docs/adr/0035-area-falar.md)).
+- **Fala conectada:** 12 lições curtas, uma por dia no máximo, sobre como as palavras se juntam na fala, com frases ditas pelos professores do curso e treino no ChatGPT ou no Claude ([ADR 0049](docs/adr/0049-fala-conectada.md)).
+- **Conversa com IA:** com a opção marcada no Meu plano, a sessão termina com uma conversa no ChatGPT ou no Claude, com o pedido pronto ([ADR 0048](docs/adr/0048-conversa-com-ia-no-plano.md)).
 - **Sombra:** ouça uma frase do professor, repita e veja quais palavras saíram, com o seu ritmo ao lado do dele ([ADR 0042](docs/adr/0042-sombra.md)).
 - **Palavras** (`#palavras`): toque em uma palavra da legenda ou dos exemplos para traduzir. Guarde, e ela volta na data certa dentro da frase em que o professor a disse ([ADR 0038](docs/adr/0038-palavras-e-legenda-interativa.md)).
 - **Minha cena:** na aula, troque a cena e os símbolos pelos seus.
@@ -89,7 +91,7 @@ Não abra o `index.html` direto do disco: o navegador bloqueia a leitura do JSON
 index.html                    casca da página
 assets/style.css              visual (claro e escuro)
 assets/app.js                 app: telas e eventos (palácio, aulas, exercícios, voz, revisão)
-assets/{falar,sombra,estudar}.js  telas de Falar, da Sombra e do Estudar agora
+assets/{falar,sombra,conectada,estudar}.js  telas de Falar, da Sombra, da Fala conectada e do Estudar agora
 assets/fontes/                Fredoka e Nunito Sans (OFL), com licenças
 assets/core/*.js              núcleo sem DOM: estado e migração, armazém, classificação, revisão, adaptador FSRS, gerador de prompts (F2) e avaliações externas (F3)
 assets/vendor/ts-fsrs-6.0.1/  biblioteca FSRS copiada (MIT), com licenças e origem
@@ -98,6 +100,7 @@ docs/adr/                     decisões de arquitetura
 tests/                        testes: unit (Node), conteudo (Python), navegador (Playwright)
 data/curso.json               curso completo gerado (148 aulas) — não edite à mão
 conteudo/semana-01..08.txt    conteúdo das aulas, uma semana por arquivo
+conteudo/fala-conectada.txt   lições de fala conectada → data/curso.json (scripts/build_conectada.py)
 conteudo/conversas-*.txt      conversas, sons e temas de fala → data/fala.json (node scripts/build_fala.js)
 conteudo/simbolos.txt         símbolos das cenas → data/simbolos.json (scripts/build_simbolos.py)
 conteudo/dicionario.tsv       dicionário das legendas → data/dicionario.json (scripts/build_dicionario.py)

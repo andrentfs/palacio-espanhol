@@ -1,0 +1,140 @@
+# Fala conectada em espanhol (ADR 0049). Compilado por scripts/build_curso.py.
+# == número | depois da aula (número na ordem do curso) | título
+# ? como funciona     R escreve => soa     ! aviso da lição (opcional)
+# P espanhol | como soa | português            frase que um professor do curso diz: tem de existir em data/ditados.json
+# F espanhol | como soa | português | leitura   frase nova, lida pela voz do navegador (leitura: o que a voz lê, se for diferente)
+# A coluna "soa" separa as sílabas como elas saem. As letras têm o som do espanhol; o H some porque é mudo.
+== 1 | 5 | Vogais iguais viram uma só
+? Quando uma palavra termina com uma vogal e a próxima começa com a mesma, o espanhol diz uma só. O H não atrapalha, porque é mudo.
+R la amiga => la-mi-ga
+R de España => des-pa-ña
+R mi hijo => mi-jo
+P ¿Dónde está el balón? | dón-des-táel ba-lón | Onde está a bola?
+P El señor Pérez te está esperando. | el se-ñor pé-rez tes-táes-pe-ran-do | O senhor Pérez está esperando você.
+P Estuve en casa hasta las seis. | es-tu-ven ca-sas-ta las seis | Fiquei em casa até as seis.
+P Si Ana ha comprado comida, cenaremos en casa. | sia-na com-pra-do co-mi-da, ce-na-re-mo-sen ca-sa | Se a Ana comprou comida, vamos jantar em casa.
+F La amiga de Ernesto vive aquí. | la-mi-ga der-nes-to vi-vea-quí | A amiga do Ernesto mora aqui.
+F Mi hijo habla alemán. | mi-joa-bla-le-mán | Meu filho fala alemão.
+== 2 | 10 | Vogais diferentes cabem em uma sílaba
+? Se as vogais são diferentes, as duas soam, mas juntas, em uma sílaba só. Não pare entre uma palavra e outra.
+R mi amigo => mia-mi-go
+R no es => noes
+R la escuela => laes-cue-la
+P Mi hermano es alto, delgado y guapo. | mier-ma-noe-sal-to, del-ga-doy gua-po | Meu irmão é alto, magro e bonito.
+P La camiseta está sucia. | la ca-mi-se-taes-tá su-cia | A camiseta está suja.
+P El niño está en el parque. | el ni-ñoes-táe-nel par-que | O menino está no parque.
+P Nadie está en la oficina. | na-dies-táen lao-fi-ci-na | Ninguém está no escritório.
+F No es importante. | noe-sim-por-tan-te | Não é importante.
+F Yo estudio en casa. | yoes-tu-dioen ca-sa | Eu estudo em casa.
+== 3 | 15 | A consoante pula para a palavra seguinte
+? A consoante do fim vai morar na vogal da próxima palavra. E cuidado: em português, “os amigos” soa com Z. Em espanhol, o S continua sendo S.
+R los amigos => lo-sa-mi-gos
+R un hotel => u-no-tel
+R el agua => e-la-gua
+P Es una persona tranquila. | e-su-na per-so-na tran-qui-la | É uma pessoa tranquila.
+P Los ejercicios están bien. | lo-se-jer-ci-cio-ses-tán bien | Os exercícios estão certos.
+P Juan es una persona optimista. | jua-ne-su-na per-so-naop-ti-mis-ta | O Juan é uma pessoa otimista.
+P Este mes he trabajado mucho. | es-te me-se tra-ba-ja-do mu-cho | Este mês trabalhei muito.
+F Mis hermanos son altos. | mi-ser-ma-no-so-nal-tos | Meus irmãos são altos.
+F Vamos a comer. | va-mo-sa co-mer | Vamos comer.
+== 4 | 20 | B, D e G bem fracos no meio da frase
+? No começo da fala e depois de M ou N, eles são firmes, como os nossos. No meio, a boca quase não fecha: os lábios não chegam a se apertar no B, e o D é a língua encostando de leve nos dentes. B e V soam igual. Entre parênteses, a letra fraquinha.
+R la vaca => la (b)a-ca
+R todo => to-(d)o
+R amigo => a-mi-(g)o
+P Ayer fui al trabajo en bici. | a-yer fuial tra-(b)a-joem bi-ci | Ontem fui ao trabalho de bicicleta.
+P Cada alumno tiene una silla. | ca-(d)a-lum-no tie-neu-na si-lla | Cada aluno tem uma cadeira.
+P Odio que la gente fume. | o-(d)io que la gen-te fu-me | Odeio que as pessoas fumem.
+P Nosotros vamos a la universidad. | no-so-tros (b)a-mo-sa lau-ni-(b)er-si-(d)á | Nós vamos à universidade.
+F Mi abuela vive con nosotros. | mia-(b)ue-la (b)i-(b)e con no-so-tros | Minha avó mora com a gente.
+F El vaso está vacío. | el (b)a-soes-tá (b)a-cí-o | O copo está vazio.
+== 5 | 25 | Duas consoantes iguais viram uma
+? Quando uma palavra termina com a mesma consoante que começa a próxima, você ouve uma só. Ela pode durar um pouco mais, mas não sai duas vezes.
+R el lado => e-la-do
+R los sábados => lo-sá-ba-dos
+R son nuevos => so-nue-vos
+P El coche está al lado de la casa. | el co-ches-tá-la-do de la ca-sa | O carro está ao lado da casa.
+P Las tuyas son más bonitas. | las tu-ya-son más bo-ni-tas | As suas são mais bonitas.
+P La mayoría de los verbos son regulares. | la ma-yo-rí-a de los ver-bo-son re-gu-la-res | A maioria dos verbos é regular.
+P Mario siempre defiende a los suyos. | ma-rio siem-pre de-fien-dea lo-su-yos | O Mario sempre defende os seus.
+F Los sábados salgo con mis sobrinos. | lo-sá-ba-do-sal-go con mi-so-bri-nos | Aos sábados saio com meus sobrinhos.
+F Ellos son nuevos aquí. | e-llo-so-nue-vo-sa-quí | Eles são novos aqui.
+== 6 | 30 | Me, te, se e lo grudam no verbo
+? Essas palavrinhas não têm força própria: saem junto com o verbo, como se fossem uma palavra só. Se o verbo começa com vogal, elas quase somem.
+R me he levantado => me-le-van-ta-do
+R te espero => tes-pe-ro
+R se acuerda => sea-cuer-da
+P Siempre se acuerda de mi cumpleaños. | siem-pre sea-cuer-da de mi cum-ple-a-ños | Ele sempre se lembra do meu aniversário.
+P ¿Qué profesor te ha dicho eso? | qué pro-fe-sor tea di-choe-so | Que professor te disse isso?
+P ¿Te hago la comida? | tea-go la co-mi-da | Faço a comida para você?
+P Se arrepiente de dejar los estudios. | sea-rre-pien-te de de-jar lo-ses-tu-dios | Ele se arrepende de largar os estudos.
+F Me he levantado temprano. | me-le-van-ta-do tem-pra-no | Levantei cedo.
+F Lo he visto esta mañana. | loe vis-toes-ta ma-ña-na | Eu o vi hoje de manhã.
+== 7 | 40 | O N muda antes de B, P, C e G
+? Antes de P, B, V e M, o N vira M. Antes do som de K, de G e de J, ele vai para o fundo da boca, como o N de “manga”. A vogal antes dele fica limpa, sem sair pelo nariz como em português.
+R en bici => em-bi-ci
+R un vaso => um-ba-so
+R un gato => ung-ga-to
+P Suelo ir a trabajar en bici. | sue-loi-ra tra-ba-ja-rem bi-ci | Costumo ir trabalhar de bicicleta.
+P Espero que encuentres un buen trabajo. | es-pe-ro queng-cuen-tre-sum buen tra-ba-jo | Espero que você encontre um bom trabalho.
+P Me gustan mucho los helados. | me gus-tam mu-cho lo-se-la-dos | Eu gosto muito de sorvete.
+P Han acordado invertir en mi empresa. | a-na-cor-da-doim-ber-ti-rem miem-pre-sa | Combinaram de investir na minha empresa.
+F Quiero un vaso de agua. | quie-roum ba-so dea-gua | Quero um copo de água.
+F Tengo un gato en casa. | ten-goung ga-toeng ca-sa | Tenho um gato em casa.
+== 8 | 50 | O D do fim quase some
+? Em “Madrid”, “usted” e “verdad”, o D final sai muito fraco ou nem sai. E nunca ponha um I depois dele: não é “madridji”.
+R Madrid => ma-drí
+R usted => us-té
+R verdad => ver-dá
+P El tren de Sevilla pasa por Madrid. | el tren de se-vi-lla pa-sa por ma-drí | O trem de Sevilha passa por Madri.
+P En la sanidad trabajan los médicos. | en la sa-ni-dá tra-ba-jan los mé-di-cos | Na saúde trabalham os médicos.
+P Si hay un atasco reduce la velocidad. | siai-u-na-tas-co re-du-ce la ve-lo-ci-dá | Se houver engarrafamento, reduza a velocidade.
+F ¿Es usted de Madrid? | e-sus-té de ma-drí | O senhor é de Madri?
+F La ciudad tiene una universidad. | la ciu-dá tie-neu-nau-ni-ver-si-dá | A cidade tem uma universidade.
+F La verdad, no tengo edad para eso. | la ver-dá, no ten-goe-dá pa-rae-so | A verdade é que não tenho idade para isso.
+== 9 | 65 | Três vogais de uma vez
+? Às vezes três vogais se encontram entre as palavras. Continua sendo um fôlego só, e a mais aberta das três é a que você mais ouve.
+R vuelvo a hablar => vuel-voa-blar
+R estudio español => es-tu-dioes-pa-ñol
+R el agua está => e-la-guaes-tá
+P Estudio español porque me gusta. | es-tu-dioes-pa-ñol por-que me gus-ta | Estudo espanhol porque gosto.
+P El Mediterráneo está al sur de Europa. | el me-di-te-rrá-neoes-táal sur deu-ro-pa | O Mediterrâneo fica ao sul da Europa.
+P La tienda ha anunciado grandes descuentos. | la tien-da-nun-cia-do gran-des des-cuen-tos | A loja anunciou grandes descontos.
+P Este hijo mío es un desastre. | es-tei-jo mí-oe-sun de-sas-tre | Este meu filho é um desastre.
+F Vuelvo a hablar con ella. | vuel-voa-blar co-ne-lla | Volto a falar com ela.
+F El agua está fría. | e-la-guaes-tá frí-a | A água está fria.
+== 10 | 75 | “Pa”, “cansao” e “na”: a fala do dia a dia
+? Na conversa informal, na Espanha e em muitos lugares da América, “para” vira “pa” e o “-ado” do fim perde o D. Aprenda a reconhecer. Ao escrever, e em situação formal, use a forma completa.
+R para ti => pa ti
+R cansado => can-sao
+R nada => na
+! Estas formas quase não aparecem nas aulas, então quem lê é a voz do navegador. Preste atenção nelas nos vídeos de conversa.
+F Estoy cansado. | es-toy can-sao | Estou cansado. | Estoy cansao.
+F Esto es para ti. | es-toes pa ti | Isto é para você. | Esto es pa ti.
+F ¿Para dónde vas? | pa dón-de vas | Para onde você vai? | ¿Pa dónde vas?
+F El pescado está buenísimo. | el pes-caoes-tá bue-ní-si-mo | O peixe está ótimo. | El pescao está buenísimo.
+F He quedado con mi hermano. | e que-dao con mier-ma-no | Combinei de encontrar meu irmão. | He quedao con mi hermano.
+F No pasa nada. | no pa-sa na | Não foi nada. | No pasa na.
+== 11 | 95 | O S que vira um sopro
+? No sul da Espanha, no Caribe, no Chile e na Argentina, entre outros lugares, o S no fim da sílaba vira um sopro, como o H do inglês. Em alguns lugares ele some. Você não precisa falar assim: basta reconhecer.
+R los niños => loh ni-ñoh
+R ¿cómo estás? => có-moeh-táh
+R las dos => lah doh
+! A voz do navegador diz o S inteiro. Ouça, leia a linha “soa” e imagine o sopro no lugar do S.
+F ¿Cómo estás? | có-moeh-táh | Como você está?
+F ¿Qué quieres? | qué quie-reh | O que você quer?
+F Los niños están en casa. | loh ni-ño-heh-tá-nen ca-sa | As crianças estão em casa.
+F Son las dos y media. | son lah do-hi me-dia | São duas e meia.
+F Nos vemos el martes. | noh ve-mo-hel mar-teh | A gente se vê na terça.
+F ¿Has visto a mis amigos? | ah vih-toa mi-ha-mi-goh | Você viu os meus amigos?
+== 12 | 105 | Tudo junto, em um fôlego só
+? Agora as regras aparecem misturadas. Não tente pegar palavra por palavra: espere a frase inteira e procure onde uma palavra gruda na outra.
+R ¿qué vas a hacer? => qué va-sa-cer
+R lo he hecho => loe-cho
+R está en el hotel => es-táe-ne-lo-tel
+P Hoy he comido una hamburguesa. | o-ye co-mi-dou-nam-bur-gue-sa | Hoje comi um hambúrguer.
+P Nunca hemos estado en la India. | nun-cae-mo-ses-ta-doen lain-dia | Nunca estivemos na Índia.
+P ¿A qué hora te sueles acostar? | a queo-ra te sue-le-sa-cos-tar | A que horas você costuma se deitar?
+P No sé qué hacer, estoy aburrido. | no sé quea-cer, es-to-ya-bu-rri-do | Não sei o que fazer, estou entediado.
+F ¿Qué vas a hacer este fin de semana? | qué va-sa-ce-res-te fin de se-ma-na | O que você vai fazer neste fim de semana?
+F Te lo he dicho un montón de veces. | te loe di-choum mon-tón de ve-ces | Eu já te disse um monte de vezes.

@@ -1169,3 +1169,40 @@ html:has(.com-guia){scroll-padding-top:136px}
 .est-fim .est-dia{max-width:560px;margin:14px 0;padding:14px;border-radius:16px;background:var(--card)}
 @media (min-width:821px){.est-plano-caixa .est .est-dia{grid-column:1/-1}.est-plano-caixa .est-plano{grid-row:auto/span 3}}
 .casa-acoes:has(.est-dia) .daybar{display:none}      /* com plano, a barra que vale é a dos minutos do dia */
+
+/* conversar com a IA (ADR 0048) */
+.ci{max-width:760px}
+.ci-passos{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:14px}
+.ci-passos .panel,.ci .panel{margin:0}
+.ci h2{font-size:20px;margin:0 0 6px}
+.ci details{margin-top:12px}.ci summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-weight:700}
+.ci textarea{font-size:16px}
+
+/* fala conectada (ADR 0049) */
+.cn-lista ul{list-style:none;margin:10px 0 26px;padding:0;display:grid;gap:8px}
+.cn-item,.cn-dia{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:12px;min-height:60px;padding:10px 14px;border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);text-decoration:none}
+.cn-item b,.cn-item .small,.cn-dia b,.cn-dia .small{display:block}
+.cn-item .cn-quando,.cn-item .cn-quando b{white-space:nowrap}
+.cn-item.hoje{border:2px solid var(--honey)}
+.cn-item.ok .badge,.cn-dia.ok .badge{background:var(--teal);color:light-dark(#fff,#10201d)}
+.cn-dia{margin-top:12px;grid-template-columns:auto minmax(0,1fr)}
+.cn-dia svg{width:16px;height:16px}
+.cn-duas{display:grid;gap:18px;align-items:start}
+@media (min-width:900px){.cn-duas{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.cn-treinar{grid-column:2;grid-row:1/3}.cn-duas{grid-template-rows:auto 1fr}}
+.cn-treinar{display:grid;gap:14px;min-width:0}
+.cn .panel{margin:0}
+.cn-capa{place-content:center;place-items:center;gap:6px;padding:16px;text-align:center}
+.cn-capa>*{grid-area:auto}.cn-capa .btn{margin:0}
+.cn-regra table{width:100%;border-collapse:collapse;margin:8px 0}
+.cn-regra th,.cn-regra td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+.cn-frase{font:600 24px/1.25 Fredoka,sans-serif;margin:14px 0 2px}
+.cn-som{margin:0;font-size:19px;color:var(--teal)}
+.cn #cn-treino h2{font-size:20px;margin:16px 0 6px}
+.cn #cn-texto{margin:12px 0 4px;font-size:18px}
+@media (max-width:600px){.cn-item{grid-template-columns:auto minmax(0,1fr)}.cn-item .cn-quando{grid-column:2}}
+.cn h1{margin-bottom:14px}
+.cn-ia h2{font-size:20px;margin:0 0 6px}
+#cx{margin-block:14px}#cx h2{margin-top:0}#cx details{margin-top:12px}#cx summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-weight:700}#cx textarea,#cx select{font-size:16px}#cx select{max-width:100%}
+.fc-modo{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 8px}
+.fc-modo .chip{min-height:44px;display:inline-flex;align-items:center;gap:6px}.fc-modo svg{width:16px;height:16px}
+.fc-modo .chip{cursor:pointer;color:var(--ink)}.fc-modo .chip.on{background:var(--teal);border-color:var(--teal);color:light-dark(#fff,#10201d)}

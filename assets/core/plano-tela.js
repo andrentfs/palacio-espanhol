@@ -27,7 +27,8 @@
         <label>Objetivo<select name="objetivo">${opcoes([['geral','Equilíbrio'],['fala','Conversação'],['escrita','Escrita']],c.objetivo)}</select></label>
         <label>Ritmo<select name="ritmo">${opcoes([['leve','Leve · 15 min de reforço'],['regular','Regular · 10 min de reforço'],['intensivo','Intensivo · 5 min de reforço']],c.ritmo)}</select></label>
       </div>
-      <label class="pl-check"><input type="checkbox" name="conversa" ${c.conversa?'checked':''}> Reservar tempo para conversa com IA externa (opcional)</label>
+      <label class="pl-check"><input type="checkbox" name="conversa" ${c.conversa?'checked':''}> Treinar conversa com IA, no ChatGPT ou no Claude (opcional)</label>
+      <p class="muted small">Marcada, a conversa entra no Estudar agora e soma no seu dia uma estimativa de 5 a 20 minutos, que cresce com a prática. Desmarcada, nada disso é contado.</p>
       <p class="muted">O objetivo amplia o tempo previsto para falar ou escrever. O reforço entra quando há dificuldades. Com o plano ativo, o app estima o tempo de estudo nesta aba e salva os totais com seu progresso.</p>
       <output id="pl-previa" aria-live="polite"></output>
       <div class="row"><button class="btn honey" type="submit">${ativo?'Salvar alterações':'Criar meu plano'}</button>
@@ -41,6 +42,7 @@
   }
   function titulo(x, esc) {
     if (x.tipo==='aula') return nome[x.etapa]+' · Aula '+num(x.id)+(esc?' — '+esc(x.titulo):'');
+    if (x.tipo==='conectada') return 'Fala conectada'+(esc?': '+esc(x.titulo):'');
     return {pausa:'Intervalo',revisao:'Revisão espaçada',reforco:'Reforçar a aula '+num(x.id),conversa:'Conversação com IA'}[x.tipo];
   }
   function resumoDia(d, minutos) {
@@ -57,7 +59,7 @@
     const inicio=p.config.inicio;
     const horario=d.meta ? ' · '+hora(inicio)+'–'+hora(inicio+d.meta)+(inicio+d.meta>=1440?' (+1)':'') : '';
     function destino(x) {
-      return x.tipo==='revisao'?'#revisao':x.tipo==='conversa'?'#prompts':x.tipo==='pausa'?'#plano':'#aula-'+num(x.id);
+      return x.tipo==='revisao'?'#revisao':x.tipo==='conversa'?'#conversar-ia':x.tipo==='conectada'?'#conectada-'+x.lic:x.tipo==='pausa'?'#plano':'#aula-'+num(x.id);
     }
     function linha(x,i) {
       const fonte = x.etapa===1 && P.duracoes.estimativas[aulas.get(x.id).video.id];
