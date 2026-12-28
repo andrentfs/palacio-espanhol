@@ -23,7 +23,7 @@ def test_painel_vazio_nao_grava_nem_exige_ia(pagina):
 def test_periodo_atividade_ajuda_mapa_e_atalho(pagina):
     hoje = datetime.now(timezone.utc)
     def item(i, dias, ok, assist=False):
-        return ev(i, 'a001-x8', 1, ok, assist=assist, t=(hoje - timedelta(days=dias)).isoformat(timespec='milliseconds').replace('+00:00', 'Z'))
+        return ev(i, 'a001-x1', 1, ok, assist=assist, t=(hoje - timedelta(days=dias)).isoformat(timespec='milliseconds').replace('+00:00', 'Z'))
     base = estado_v2(eventos=[item(1, 12, False), item(2, 3, True, True), item(3, 1, True)], seq=3)
     pg = pagina(estado=base)
     p = pg.abrir('progresso')
@@ -47,6 +47,7 @@ def test_comparar_detalhar_e_excluir_sem_alterar_fsrs(pagina):
                          exercicios=[{'aula': 2, 'ordem': 1, 'resultado': 'independente'}],
                          dificuldades=[{'aula': 2, 'descricao': 'Distinguir singular e plural.'}]))
     antes = pg.estado()
+    assert 'Aula 4' in p.inner_text('.av-hist')  # id permanente 2
     p.click('#av-progresso')
     p.wait_for_selector('.ap')
     assert p.inner_text('.ap-num strong') == '50%'

@@ -1,7 +1,12 @@
 /* Palácio do Espanhol — app estático (GitHub Pages) que também roda como artefato do Claude.
    No GitHub Pages: vídeo embutido (YouTube IFrame API), voz pelo navegador, correção via prompt copiado.
    No artefato: vídeo abre no YouTube, correção e dúvidas pelo Claude (sample), ditado e voz (dictation/tts). */
-{
+if (!window.Palacio?.classificar || !window.Palacio.avaliacoes) {
+  // Sem estes módulos a revisão e o progresso ficam incompletos. Não abrir nem gravar o banco.
+  document.querySelector('#meta').textContent = '';
+  document.querySelector('#app').innerHTML = '<section class="band"><div class="wrap" role="alert"><h2>Não consegui carregar a revisão e o progresso</h2><p>Confira sua conexão e tente de novo. Seu progresso não foi alterado.</p><button class="btn" id="recarregar">Recarregar</button></div></section>';
+  document.querySelector('#recarregar').onclick = () => location.reload();
+} else {
 const $ = (s, r = document) => r.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const app = $('#app');
@@ -439,7 +444,7 @@ async function copy(text, btn) {
     }
   }
 }
-const norm = s => String(s).toLowerCase().replace(/[’‘`]/g, "'").replace(/[^a-z0-9à-ÿ' ]+/g, ' ').replace(/\s+/g, ' ').trim();
+const norm = s => String(s).normalize('NFC').toLowerCase().replace(/[’‘`]/g, "'").replace(/[^a-z0-9à-ÿ' ]+/g, ' ').replace(/\s+/g, ' ').trim();
 const CONTR = [];   // sem contrações a expandir em espanhol
 function canon(s) { let t = norm(s); for (const [a, b] of CONTR) t = t.split(a).join(b); return t.replace(/\s+/g, ' ').trim(); }
 const sameText = (a, b) => canon(a) === canon(b);
@@ -902,7 +907,7 @@ const FLAME = '<svg width="15" height="17" viewBox="0 0 24 27" aria-hidden="true
 /** A página toda toma a cor do ambiente: o do dia ou da aula aberta; nas outras telas, o do dia atual. */
 function vestir(h) {
   const m = /^(dia|aula|sombra)-(\d+)/.exec(h), n = m && +m[2];
-  const env = (m && (m[1] === 'dia' ? DATA.ambientes.length && LESSONS.some(l => l.dia === n) && envOfDay(n) : BYID.has(n) && envOf(BYID.get(n)))) || envOfDay(currentDay());
+  const env = (m && (m[1] === 'dia' ? DATA.ambientes.length && LESSONS.some(l => l.dia === n) && envOfDay(n) : BYNUM.has(n) && envOf(BYNUM.get(n)))) || envOfDay(currentDay());
   document.documentElement.style.setProperty('--amb', env.parede); document.documentElement.style.setProperty('--amb-chao', env.chao);
 }
 function renderMeta() {
@@ -1003,7 +1008,7 @@ function renderPalace(dia) {
     <div class="cols2" style="margin-top:22px">
       <div class="panel"><h3>Como cada aula funciona</h3>
         <p><b>1. Assistir:</b> o vídeo e a cena do palácio lado a lado.</p>
-        <p><b>2. Praticar:</b> 10 exercícios, 6 da aula e 4 de revisão. O que você errar volta no fim da rodada.</p>
+        <p><b>2. Praticar:</b> Até 10 exercícios da aula, das pausas e do que você já estudou. O que você errar volta no fim da rodada.</p>
         <p><b>3. Sua frase:</b> verifique a estrutura no app ou peça uma análise aprofundada à IA.</p>
         <p><b>4. Falar:</b> repita os exemplos no microfone e depois diga sem ler.</p></div>
       <div class="panel"><h3>Seus prompts</h3>
@@ -1020,7 +1025,7 @@ function poolOf(l) { return l.exercicios.map(e => e.id); }
 function pzPool(l) { return (l.paradas || []).map(p => p.id); }
 function buildQueue(l) {
   const own = poolOf(l).slice(0, NUCLEO);
-  const prev = LESSONS.filter(x => x.num < l.num);
+  const prev = percurso().filter(x => x.id !== l.id && P.passeio.jaEstudada(ST, x.id));
   const review = [];
   if (prev.length) {
     const recent = prev.slice(-15), seed = hash('rev' + l.id);
@@ -1135,7 +1140,7 @@ function stepPractice(l, s) {
       ${!a.ok && CONTESTAVEIS.includes(e.tipo) ? '<button class="btn ghost small" data-act="mine-ok" style="margin-top:8px">Minha resposta também estava certa</button>' : ''}`;
   }
   return `<div class="panel">
-    <div class="pbar"><span><b>Exercício ${Math.min(s.pos + 1, total)} de ${total}</b>${total > META_EX ? ' (com repetições)' : ''}</span><span class="small muted">${s.primeira} acertos de primeira</span></div>
+    <div class="pbar"><span><b>Exercício ${Math.min(s.pos + 1, total)} de ${total}</b>${s.erradas.length ? ' (com repetições)' : ''}</span><span class="small muted">${s.primeira} acertos de primeira</span></div>
     <div class="meter"><i style="width:${s.pos / total * 100}%"></i></div>
     <div class="ex" data-ref="${esc(ref)}" data-pos="${s.pos}" data-v="${esc(e.v || '')}">
       <div class="exhead"><div class="extag${isRev ? ' rev' : ''}">${TIPO[e.tipo]}${e.tipo === 'parada' && !isRev ? ` · aos ${mmss(e.t)}` : ''}${isRev && e.tipo !== 'cena' ? ` · revisão da aula ${src.num}: ${esc(short(src.titulo, 40))}` : ''}</div>
@@ -2354,9 +2359,9 @@ const fimDeAmanha = () => { const d = new Date(); d.setDate(d.getDate() + 1); d.
 const ESTUDAR = P.telaEstudar({ $, esc, toast, app, anunciar: t => anunciar(t), estado: () => ST, falar: () => FALAR, hoje: () => today(), atividades: () => atividades(),
   aula: id => BYID.get(id), feita: id => !!id && done(id), concluidas: () => doneCount(), passos: () => roteiroPasseio(null).length,
   /** As próximas aulas, em ordem, com os minutos que faltam de cada uma. */
-  proximasAulas: () => { const ls = LESSONS.filter(l => !done(l.id)).slice(0, 6), n = nextLesson(); if (!n) return [];
+  proximasAulas: () => { const ls = percurso().filter(l => !done(l.id)).slice(0, 6); if (!ls.length) return [];
     const p = ST.plano || { config: P.plano.padrao(), tempos: {} }, { lista } = P.plano.tarefas(p, LESSONS, ST.aulas, P.duracoes.segundos);
-    return [n, ...ls.filter(l => l.id !== n.id)].map(l => ({ id: l.id, min: lista.filter(x => x.id === l.id).reduce((t, x) => t + x.min, 0) })); },
+    return ls.map(l => ({ id: l.id, min: lista.filter(x => x.id === l.id).reduce((t, x) => t + x.min, 0) })); },
   plano: () => resumoPlano(), dur: n => P.planoTela.dur(n), data: d => P.planoTela.data(d),
   /** A pausa entre blocos conta como intervalo do plano, até o tamanho combinado. */
   pausar: seg => { if (!ST.plano) return; const p = ST.plano, ch = today(); if (p.hoje.data !== ch) p.hoje = P.plano.novoDia(ch);

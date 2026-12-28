@@ -11,7 +11,7 @@ O percurso organiza 148 aulas em 30 dias, com até cinco aulas por dia, distribu
 | 4 | Estante, parede ou TV | preposições espaciais, descrições |
 | 5 | Janela, saída ou relógio | marcadores de tempo, fechamento do dia |
 
-Cada aula tem 4 etapas: **Assistir** (vídeo + cena do palácio) → **Praticar** (10 exercícios) → **Sua frase** (veredito: correta, pouco natural ou incorreta) → **Falar** (ouvir, repetir no microfone e comparar).
+Cada aula tem 4 etapas: **Assistir** (vídeo + cena do palácio) → **Praticar** (até 10 exercícios) → **Sua frase** (veredito: correta, pouco natural ou incorreta) → **Falar** (ouvir, repetir no microfone e comparar).
 
 Depois de concluída, a aula entra na **revisão espaçada** a partir do dia seguinte. Na tela Revisão, a seção **Revisar hoje** mostra as aulas que venceram: para cada uma, até 3 perguntas sem ver a regra antes, e a nota vai para o algoritmo [FSRS](https://github.com/open-spaced-repetition/ts-fsrs), que marca a próxima data. Tudo roda no navegador, sem IA e sem servidor.
 
@@ -111,7 +111,7 @@ scripts/baixar-legendas.sh    baixa as legendas dos vídeos com yt-dlp
 ## O curso
 
 - **30 dias, 8 ambientes**, 5 aulas por dia (o dia 30 tem 3). Todos os vídeos são em espanhol: a legenda em espanhol fica sempre na tela. A tradução vem ligada nas aulas 1 a 20 e, da 21 em diante, começa desligada: o aluno pode ligar na aula ou tocar em **Não entendi** para traduzir só uma frase. Cada grupo de aulas é um ambiente do palácio, com seus 5 pontos: Sua Casa, Comércio da Rua, Escritório, Restaurante, Aeroporto, Clínica, Centro da Cidade e Auditório.
-- **10 exercícios por aula**: 6 da própria aula (lacuna, múltipla escolha, montar a frase, achar o erro, traduzir e ditado) e 4 de revisão (uma pergunta sobre a cena do palácio e 3 exercícios de aulas anteriores, priorizando os que você errou). O que você erra volta no fim da rodada.
+- **Até 10 exercícios por aula**. A prática combina questões da aula, perguntas das pausas e revisão de aulas já estudadas. O que você errar volta no fim da rodada.
 - **Id e número da aula são coisas diferentes.** O id (`# 11` nos arquivos de conteúdo, registrado em `conteudo/ids-aulas.tsv`) nunca muda: o progresso do aluno fica preso a ele. O número que aparece na tela e no link é a posição na planilha. Veja `docs/adr/0033-lista-de-148-aulas-e-id-permanente.md`.
 
 ## Editar ou adicionar conteúdo
@@ -138,7 +138,7 @@ Depois de editar, gere o curso de novo (o script para com uma mensagem clara se 
 python3 scripts/build_curso.py planilha/plano_estudos_espanhol_148_aulas.csv
 ```
 
-O `scripts/baixar-legendas.sh` ainda baixa legendas em inglês (herança do Palácio do Inglês). Não o use para o espanhol sem adaptar.
+Use `scripts/baixar-legendas.sh data/curso.json` para baixar legendas em espanhol com yt-dlp e jq.
 
 ## Como a correção funciona
 

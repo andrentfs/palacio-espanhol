@@ -3,19 +3,19 @@
   "versao": 1,
   "sessao": {"id": "ia-treino000001", "modalidade": "revisao", "estado": "concluida", "aulas": [1]},
   "exercicios": [
-    {"ordem": 1, "aula": 1, "tipo": "lacuna", "resultado": "independente", "enunciado": "The train ___ early. (leave)", "resposta": "leaves"},
-    {"ordem": 2, "aula": 1, "tipo": "traduzir", "resultado": "erro", "resposta": "He reads in Friday.", "evidencia": "Preposição temporal incorreta."},
-    {"ordem": 3, "aula": 1, "tipo": "escolha", "resultado": "erro", "resposta": "Do the bus stop here?", "evidencia": "Auxiliar incorreto para o sujeito singular."},
-    {"ordem": 4, "aula": 1, "tipo": "erro", "resultado": "erro", "resposta": "She reads a books.", "evidencia": "Concordância incorreta entre artigo e plural."},
-    {"ordem": 5, "aula": 1, "tipo": "ditado", "resultado": "erro", "resposta": "We play tenis.", "evidencia": "Erro de ortografia em tennis."},
-    {"ordem": 6, "aula": 1, "tipo": "traduzir", "resultado": "erro", "resposta": "The team runs.", "evidencia": "Erro de interpretação do enunciado."},
-    {"ordem": 7, "aula": 1, "tipo": "lacuna", "resultado": "erro", "resposta": "borrow", "evidencia": "Erro de vocabulário na escolha entre lend e borrow."},
-    {"ordem": 8, "aula": 1, "tipo": "ordem", "resultado": "erro", "resposta": "Does the cats sleep?", "evidencia": "Auxiliar incorreto para sujeito plural."}
+    {"ordem": 1, "aula": 1, "tipo": "lacuna", "resultado": "independente", "enunciado": "El tren ___ temprano. (salir)", "resposta": "sale"},
+    {"ordem": 2, "aula": 1, "tipo": "traduzir", "resultado": "erro", "resposta": "Lee en el viernes.", "evidencia": "Preposição temporal incorreta."},
+    {"ordem": 3, "aula": 1, "tipo": "escolha", "resultado": "erro", "resposta": "¿El autobús paran aquí?", "evidencia": "Verbo incorreto para o sujeito singular."},
+    {"ordem": 4, "aula": 1, "tipo": "erro", "resultado": "erro", "resposta": "Ella lee un libros.", "evidencia": "Concordância incorreta entre artigo e plural."},
+    {"ordem": 5, "aula": 1, "tipo": "ditado", "resultado": "erro", "resposta": "Jugamos al tennis.", "evidencia": "Erro de ortografia em tennis."},
+    {"ordem": 6, "aula": 1, "tipo": "traduzir", "resultado": "erro", "resposta": "El equipo corre.", "evidencia": "Erro de interpretação do enunciado."},
+    {"ordem": 7, "aula": 1, "tipo": "lacuna", "resultado": "erro", "resposta": "pedir", "evidencia": "Erro de vocabulário na escolha entre pedir e prestar."},
+    {"ordem": 8, "aula": 1, "tipo": "ordem", "resultado": "erro", "resposta": "¿Los gatos duerme?", "evidencia": "Verbo incorreto para sujeito plural."}
   ],
   "dificuldades": [
-    {"aula": 1, "descricao": "Distinguir do e does nas perguntas."},
+    {"aula": 1, "descricao": "Distinguir ser e estar."},
     {"aula": 1, "descricao": "Escolher preposições de tempo."}
   ],
-  "recuperacoes": [{"aula": 1, "descricao": "Usou does após uma explicação."}],
+  "recuperacoes": [{"aula": 1, "descricao": "Distinguiu ser e estar após uma explicação."}],
   "resumo": "Sessão fictícia para experimentar o mapa de habilidades."
 }

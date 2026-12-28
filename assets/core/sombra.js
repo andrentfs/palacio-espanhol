@@ -21,13 +21,13 @@
     if (n < 1e6) { const k = Math.floor(n / 1000); return (k === 1 ? 'mil' : extenso(k) + ' mil') + (n % 1000 ? ' ' + extenso(n % 1000) : ''); }
     return String(n);
   }
-  const semAcento = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  const semAcento = s => s.normalize('NFD').replace(/([aeiou])[\u0301\u0308]/g, '$1').normalize('NFC');
   /** Minúsculas, sem acento nem pontuação, números por extenso (o reconhecedor escreve "6:30" e "10"). */
   function norm(s) {
     return semAcento(String(s == null ? '' : s).toLowerCase())
       .replace(/\b(\d{1,2})[:.](\d{2})\b(?!\d)/g, (_, h, m) => ` ${extenso(+h)}${+m === 0 ? '' : +m === 30 ? ' y media' : +m === 15 ? ' y cuarto' : ' y ' + extenso(+m)} `)
       .replace(/\d+/g, d => d.length > 6 ? ` ${d.split('').map(x => UN[+x]).join(' ')} ` : ` ${extenso(+d)} `)
-      .replace(/[^a-z0-9 ]+/g, ' ').replace(/\s+/g, ' ').trim();
+      .replace(/[^a-zñ0-9 ]+/g, ' ').replace(/\s+/g, ' ').trim();
   }
   // o reconhecedor troca letras que soam iguais: vaca/baca, hola/ola, calle/caye; e escolhe entre un, una e uno
   const som = w => (w === 'una' || w === 'uno' ? 'un' : w.replace(/^h/, '').replace(/v/g, 'b').replace(/ll/g, 'y').replace(/z(?=[ei])/g, 'c'));
@@ -44,11 +44,17 @@
     const originais = String(alvo).split(/\s+/).filter(x => norm(x)), t = [], dono = [];
     originais.forEach((o, i) => norm(o).split(' ').forEach(w => { t.push(w); dono.push(i); }));     // "8:15" vira quatro palavras de um dono só
     const h = norm(ouvido).split(' ').filter(Boolean);
+    // Não deixar o alinhamento ignorar os minutos em "a las seis y media".
+    const minutos = (palavras, i) => palavras[i + 1] === 'y' && /^(media|cuarto)$/.test(palavras[i + 2]) ? palavras[i + 2] : '';
+    const compararEm = (i, j) => {
+      if (i > 0 && (t[i - 1] === 'las' || t[i - 1] === 'la') && UN.includes(t[i]) && minutos(t, i) !== minutos(h, j)) return 0;
+      return nota(t[i], h[j]);
+    };
     const M = Array.from({ length: t.length + 1 }, () => Array(h.length + 1).fill(0));
-    for (let i = t.length - 1; i >= 0; i--) for (let j = h.length - 1; j >= 0; j--) { const x = nota(t[i], h[j]); M[i][j] = Math.max(M[i + 1][j], M[i][j + 1], x ? M[i + 1][j + 1] + x : 0); }
+    for (let i = t.length - 1; i >= 0; i--) for (let j = h.length - 1; j >= 0; j--) { const x = compararEm(i, j); M[i][j] = Math.max(M[i + 1][j], M[i][j + 1], x ? M[i + 1][j + 1] + x : 0); }
     const n = Array(t.length).fill(0), r = originais.map(() => 2);
     for (let i = 0, j = 0; i < t.length && j < h.length;) {
-      const x = nota(t[i], h[j]);
+      const x = compararEm(i, j);
       if (x && M[i][j] === M[i + 1][j + 1] + x) { n[i] = x; i++; j++; } else if (M[i + 1][j] >= M[i][j + 1]) i++; else j++;
     }
     n.forEach((x, i) => { r[dono[i]] = Math.min(r[dono[i]], x); });

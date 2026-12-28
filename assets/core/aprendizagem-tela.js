@@ -135,7 +135,7 @@
       ${externa ? `<section class="panel"><h2>Histórico e comparação</h2>${historico(m, ui.escolha)}</section>` : ''}
       <div class="ap-dupla ap-base"><section class="panel">${mapa(m, externa)}</section>
         <section class="panel"><h2>Por aula</h2><p class="muted">Percentual de acertos sem ajuda.</p>
-        ${lista.length ? `<ul class="ap-lista">${lista.map(a => `<li><div>${aula(a.id, a.id + '. ' + a.titulo)}<p>${resumo(a[ui.fonte])}</p></div><b>${percentual(a[ui.fonte])}</b></li>`).join('')}</ul>` : '<p>Nenhuma resposta neste período.</p>'}</section></div>
+        ${lista.length ? `<ul class="ap-lista">${lista.map(a => `<li><div>${aula(a.id, num(a.id) + '. ' + a.titulo)}<p>${resumo(a[ui.fonte])}</p></div><b>${percentual(a[ui.fonte])}</b></li>`).join('')}</ul>` : '<p>Nenhuma resposta neste período.</p>'}</section></div>
       `}
       </div></section>`;
   }

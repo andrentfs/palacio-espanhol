@@ -47,8 +47,11 @@ test('frases de memória: sobe e volta de caixa', () => {
   const st = E.vazio(), t0 = '2026-12-22T15:00:00.000Z';
   assert.equal(F.responder(st, 'E:1:0', true, t0).caixa, 1);
   assert.ok(st.fala.cartoes['E:1:0'].vence > t0);
-  F.responder(st, 'E:1:0', true, t0); assert.equal(st.fala.cartoes['E:1:0'].caixa, 2);
-  const c = F.responder(st, 'E:1:0', false, t0); assert.equal(c.caixa, 0); assert.equal(c.vence, t0); assert.equal(c.erros, 1);
+  const vence = st.fala.cartoes['E:1:0'].vence;
+  for (let i = 0; i < 3; i++) F.responder(st, 'E:1:0', true, t0);
+  assert.deepEqual(st.fala.cartoes['E:1:0'], { caixa: 1, n: 4, erros: 0, vence });
+  assert.equal(F.responder(st, 'E:1:0', true, vence).caixa, 2);
+  const c = F.responder(st, 'E:1:0', false, vence); assert.equal(c.caixa, 0); assert.equal(c.vence, vence); assert.equal(c.erros, 1);
   assert.ok(F.valido(st.fala)); assert.deepEqual(E.validar(st), []);
 });
 test('sessão: vencidas antes, até 6 novas, só de aulas praticadas', () => {
@@ -77,4 +80,13 @@ test('estado: fala inválida vai para a quarentena, e a importação recusa', ()
 test('sons e temas completos', () => {
   assert.ok(D.sons.length >= 14 && D.temas.length === 30);
   for (const s of D.sons) assert.ok(s.pares.length >= 2 && s.palavras.length === 5 && s.frase.length === 2 && s.trava);
+});
+
+test('o treino de Ñ distingue a letra mesmo com texto Unicode decomposto', () => {
+  for (const alvo of ['año', 'mañana', 'niño', 'español', 'baño']) {
+    const dito = alvo.replace('ñ', 'n');
+    assert.notEqual(F.norm(alvo), F.norm(dito));
+    assert.ok(F.comparar(alvo, dito).score < 100);
+    assert.equal(F.comparar(alvo, alvo.normalize('NFD')).score, 100);
+  }
 });

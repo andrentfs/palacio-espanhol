@@ -239,7 +239,7 @@ def test_falha_de_gravacao_avisa_e_nao_perde_o_que_esta_na_tela(pagina):
     p.wait_for_selector('#ans')
     antes = pg.estado()
     p.evaluate(falha_gravacao('QuotaExceededError', '*'))      # simulação de falta de espaço
-    p.fill('#ans', 'an')
+    p.fill('#ans', 'jirafa')
     p.click('[data-act=check]')
     p.wait_for_selector('#aviso:not([hidden])')
     assert 'sem espaço' in p.inner_text('#aviso')

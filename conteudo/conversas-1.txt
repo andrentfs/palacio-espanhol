@@ -7,7 +7,7 @@ T: Cumprimente e diga que sim. | hola/buenas/buenos ; si | Hola, sí, acabo de l
 N: ¡Qué bien! Yo soy Lucía. ¿Cómo te llamas? | Que bom! Eu sou a Lucía. Como você se chama?
 T: Diga o seu nome. | me llamo/soy/mi nombre es | Me llamo Ana. || Soy Pedro.
 N: Encantada. ¿De dónde eres? | Prazer. De onde você é?
-T: Diga que é do Brasil. | soy/vengo ; brasil/brasilen* | Soy de Brasil. || Soy brasileña. || Soy brasileño.
+T: Diga que é do Brasil. | soy/vengo ; brasil/brasileñ* | Soy de Brasil. || Soy brasileña. || Soy brasileño.
 N: ¡Me encanta Brasil! ¿Y en qué piso vives? | Adoro o Brasil! E em que andar você mora?
 T: Diga que mora no segundo andar. | vivo/en el ; segundo | Vivo en el segundo. || Vivo en el segundo piso.
 N: Yo vivo en el tercero. Si necesitas algo, me llamas. | Eu moro no terceiro. Se precisar de algo, me chama.
@@ -26,7 +26,7 @@ T: Peça uma torrada com tomate. | tostada ; tomate | Sí, una tostada con tomat
 N: ¿Para tomar aquí o para llevar? | Para tomar aqui ou para viagem?
 T: Diga que é para tomar aqui. | aqui | Para tomar aquí. || Aquí, gracias.
 N: Perfecto, ahora mismo. | Perfeito, já vai.
-T: Pergunte onde fica o banheiro. | donde ; bano/servicio/servicios/aseo/aseos/lavabo | ¿Dónde está el baño? || Perdona, ¿dónde está el servicio?
+T: Pergunte onde fica o banheiro. | donde ; baño/servicio/servicios/aseo/aseos/lavabo | ¿Dónde está el baño? || Perdona, ¿dónde está el servicio?
 N: Al fondo a la derecha. Aquí tienes tu café. | No fundo à direita. Aqui está seu café.
 T: Pergunte quanto é. | cuanto ; es/cuesta/vale/debo/cobra* | ¿Cuánto es? || ¿Me cobras? ¿Cuánto es?
 N: Son tres euros con veinte. | São três euros e vinte.
@@ -47,7 +47,7 @@ T: Diga como você é. | soy | Soy una persona tranquila. || Soy bastante sociab
 N: Pues nos vamos a llevar muy bien. | Então vamos nos dar muito bem.
 T: Pergunte onde está a chave do apartamento. | donde ; llave/llaves | ¿Dónde está la llave del piso? || ¿Dónde están las llaves?
 N: Está encima de la mesa, en la entrada. | Está em cima da mesa, na entrada.
-T: Agradeça e diga boa noite. | gracias ; buenas noches/hasta manana | Gracias, buenas noches. || Muchas gracias, hasta mañana.
+T: Agradeça e diga boa noite. | gracias ; buenas noches/hasta mañana | Gracias, buenas noches. || Muchas gracias, hasta mañana.
 
 # 4 | ¿Quedamos?
 P: Marta | uma amiga | f
@@ -149,7 +149,7 @@ T: Pergunte se tem elevador. | ascensor | ¿Tiene ascensor? || ¿El edificio tie
 N: Sí, y además está muy cerca del metro. | Sim, e além disso é muito perto do metrô.
 T: Diga que quer ver o apartamento. | ver/visitar ; quiero/quisiera/puedo/me gustaria/podria | Me gustaría ver el piso. || ¿Puedo ver el piso?
 N: ¿Le viene bien mañana a las cinco? | Amanhã às cinco está bom?
-T: Diga que sim, perfeito, e até amanhã. | si/perfecto/vale/muy bien ; manana | Sí, perfecto. Hasta mañana. || Muy bien, hasta mañana.
+T: Diga que sim, perfeito, e até amanhã. | si/perfecto/vale/muy bien ; mañana | Sí, perfecto. Hasta mañana. || Muy bien, hasta mañana.
 
 # 10 | De compras
 P: Dependienta | vendedora | f
@@ -162,7 +162,7 @@ T: Diga o seu tamanho: M (mediana). | mediana/eme/m/talla | La mediana. || Uso l
 N: Aquí tienes. | Aqui está.
 T: Pergunte se pode provar. | prob* ; puedo/me/quiero | ¿Me la puedo probar? || ¿Puedo probármela?
 N: Claro, los probadores están al fondo. … ¿Qué tal te queda? | Claro, os provadores ficam no fundo. … Ficou bom?
-T: Diga que está um pouco grande. | grande/pequen* ; queda/esta/es/un poco | Me queda un poco grande. || Me está un poco grande.
+T: Diga que está um pouco grande. | grande/pequeñ* ; queda/esta/es/un poco | Me queda un poco grande. || Me está un poco grande.
 N: Te traigo una talla menos. … ¿Mejor ahora? | Vou trazer um tamanho menor. … Melhor agora?
 T: Diga que sim e que vai levar. | me la llevo/me lo llevo/la compro/me la quedo/la quiero | Sí, me la llevo. || Perfecta, me la quedo.
 N: Muy bien. ¿Pagas en efectivo o con tarjeta? | Muito bem. Paga em dinheiro ou com cartão?

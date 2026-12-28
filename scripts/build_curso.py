@@ -234,7 +234,7 @@ def main(argv=None):
         leg = build_legendas.convert(src[0], cuts, sorted({t for a in grupo for t in livres[a["id"]]}))
         tsv = ROOT / "legendas" / "pt" / f"{vid_id}.tsv"
         trad = tsv.exists()
-        if trad:                                               # tradução: casada pelo texto em inglês da frase
+        if trad:                                               # tradução: casada pelo texto em espanhol da frase
             pt = dict(ln.split("\t", 1) for ln in tsv.read_text(encoding="utf-8").splitlines() if "\t" in ln)
             falta = [x[3] for x in leg if x[3] not in pt]
             if falta: print(f"aviso: vídeo {vid_id} (aulas {[a['id'] for a in grupo]}): {len(falta)} frases sem tradução (ex.: {falta[0][:50]})")
@@ -249,14 +249,14 @@ def main(argv=None):
         for a in grupo:
             a["video"]["legenda"] = True
             if trad: a["video"]["traducao"] = True
-    # tradução dos exemplos-chave (conteudo/traducoes-pt.tsv: inglês<TAB>português — exemplos e frases dos exercícios)
+    # tradução dos exemplos-chave (conteudo/traducoes-pt.tsv: espanhol<TAB>português — exemplos e frases dos exercícios)
     tsv_ex = ROOT / "conteudo" / "traducoes-pt.tsv"
     if tsv_ex.exists():
         tr = dict(ln.split("\t", 1) for ln in tsv_ex.read_text(encoding="utf-8").splitlines() if "\t" in ln)
         sem = [e for a in aulas for e in a["exemplos"] if e not in tr]
         if sem: print(f"aviso: {len(sem)} exemplos sem tradução (ex.: {sem[0][:50]})")
         for a in aulas: a["exemplos_pt"] = [tr.get(e, "") for e in a["exemplos"]]
-        def chave(e):                                          # a frase em inglês que o exercício mostra
+        def chave(e):                                          # a frase em espanhol que o exercício mostra
             t = e["tipo"]
             if t in ("lacuna", "escolha"): return e["frase"]
             if t == "erro": return e["resposta"][0]

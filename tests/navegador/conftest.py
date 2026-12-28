@@ -43,10 +43,15 @@ class _Silencioso(http.server.SimpleHTTPRequestHandler):
         return super().do_GET()
 
 
+class _ServidorLocal(socketserver.ThreadingTCPServer):
+    # Há mais de 40 scripts na página. A fila padrão pode recusar conexões simultâneas.
+    request_queue_size = 128
+
+
 @pytest.fixture(scope='session')
 def servidor():
     handler = functools.partial(_Silencioso, directory=str(RAIZ))
-    srv = socketserver.ThreadingTCPServer(('127.0.0.1', 0), handler)
+    srv = _ServidorLocal(('127.0.0.1', 0), handler)
     srv.daemon_threads = True
     threading.Thread(target=srv.serve_forever, daemon=True).start()
     yield f'http://127.0.0.1:{srv.server_address[1]}'
@@ -201,7 +206,7 @@ def servidor_pages(tmp_path_factory):
     raiz = tmp_path_factory.mktemp('pages')
     (raiz / 'palacio-espanhol').symlink_to(RAIZ, target_is_directory=True)
     handler = functools.partial(_Silencioso, directory=str(raiz))
-    srv = socketserver.ThreadingTCPServer(('127.0.0.1', 0), handler)
+    srv = _ServidorLocal(('127.0.0.1', 0), handler)
     srv.daemon_threads = True
     threading.Thread(target=srv.serve_forever, daemon=True).start()
     yield f'http://127.0.0.1:{srv.server_address[1]}'
@@ -219,7 +224,7 @@ def servidor_duas_versoes(tmp_path_factory):
     (raiz / 'novo').symlink_to(RAIZ, target_is_directory=True)
     (raiz / 'antigo').symlink_to(antigo, target_is_directory=True)
     handler = functools.partial(_Silencioso, directory=str(raiz))
-    srv = socketserver.ThreadingTCPServer(('127.0.0.1', 0), handler)
+    srv = _ServidorLocal(('127.0.0.1', 0), handler)
     srv.daemon_threads = True
     threading.Thread(target=srv.serve_forever, daemon=True).start()
     yield f'http://127.0.0.1:{srv.server_address[1]}'
@@ -239,7 +244,7 @@ def servidor_v2_antigo(tmp_path_factory):
     (raiz / 'novo').symlink_to(RAIZ, target_is_directory=True)
     (raiz / 'antigo').symlink_to(antigo, target_is_directory=True)
     handler = functools.partial(_Silencioso, directory=str(raiz))
-    srv = socketserver.ThreadingTCPServer(('127.0.0.1', 0), handler)
+    srv = _ServidorLocal(('127.0.0.1', 0), handler)
     srv.daemon_threads = True
     threading.Thread(target=srv.serve_forever, daemon=True).start()
     yield f'http://127.0.0.1:{srv.server_address[1]}'

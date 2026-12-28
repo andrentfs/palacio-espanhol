@@ -84,7 +84,7 @@
         <div class="row"><button class="btn honey" data-act="ai-confirmar" id="ai-confirmar"${p.status === 'nova' && !m.ocupado ? '' : ' disabled'}>Importar esta avaliação</button><button class="btn ghost" data-act="ai-cancelar">Cancelar</button></div></div>`;
     }
     const hist = m.historico.length ? `<ul class="av-hist">${m.historico.map(r => `<li class="panel"><div>
-        <b>${esc(NOME_MOD[r.dados.modalidade] || r.dados.modalidade)}</b> · ${esc(ESTADO[r.dados.estado])} · ${r.dados.aulas.length === 1 ? 'Aula' : 'Aulas'} ${esc(arr(r.dados.aulas).join(', '))}
+        <b>${esc(NOME_MOD[r.dados.modalidade] || r.dados.modalidade)}</b> · ${esc(ESTADO[r.dados.estado])} · ${r.dados.aulas.length === 1 ? 'Aula' : 'Aulas'} ${esc(aulasTxt(r.dados.aulas))}
         <div class="muted small">Importada em ${esc(data(r.importadaEm))} · ${esc(arr(r.dados.exercicios).length)} ${r.dados.exercicios.length === 1 ? 'exercício' : 'exercícios'} · ${esc(r.totais.independentes)} sem ajuda · ${esc(r.totais.assistidos)} com ajuda · ${esc(r.totais.erros)} ${r.totais.erros === 1 ? 'erro' : 'erros'}${arr(r.avisos).length ? ` · ${esc(arr(r.avisos).length)} aviso(s)` : ''} · <span class="av-tag">externa, não verificada</span></div></div>
         <div class="row"><button class="btn ghost" data-act="ai-ver" data-id="${esc(r.id)}" aria-label="Ver detalhes da avaliação de ${esc(NOME_MOD[r.dados.modalidade] || r.dados.modalidade)} importada em ${esc(data(r.importadaEm))}">Ver detalhes</button>
         <button class="btn ghost" data-act="ai-excluir" data-id="${esc(r.id)}" aria-label="Excluir a avaliação de ${esc(NOME_MOD[r.dados.modalidade] || r.dados.modalidade)} importada em ${esc(data(r.importadaEm))}">Excluir</button></div></li>`).join('')}</ul>`

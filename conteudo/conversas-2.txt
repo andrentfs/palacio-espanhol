@@ -3,7 +3,7 @@ P: Isabel | mãe de uma amiga | f
 S: Você está jantando na casa de uma amiga. A mãe dela quer saber da sua família.
 O: falar da minha família
 N: Cuéntame, ¿cómo es tu familia? | Me conta, como é a sua família?
-T: Diga que tem uma família grande ou pequena. | familia/somos/tengo ; grande/pequen*/numerosa/herman*/hij*/padre*/cuatro/tres/cinco | Tengo una familia grande. || Mi familia es pequeña.
+T: Diga que tem uma família grande ou pequena. | familia/somos/tengo ; grande/pequeñ*/numerosa/herman*/hij*/padre*/cuatro/tres/cinco | Tengo una familia grande. || Mi familia es pequeña.
 N: ¿Tienes hermanos? | Você tem irmãos?
 T: Diga que tem um irmão e uma irmã. | tengo/no ; herman* | Sí, tengo un hermano y una hermana. || No, no tengo hermanos.
 N: ¿Y a qué se dedican tus padres? | E o que os seus pais fazem?
@@ -11,7 +11,7 @@ T: Diga a profissão da mãe ou do pai. | mi/mis ; es/esta/son/trabaj*/estan | M
 N: Qué bien. ¿A quién te pareces más? | Que bom. Com quem você se parece mais?
 T: Diga que se parece com a sua mãe. | me parezco ; madre/padre/abuel*/herman* | Me parezco a mi madre. || Me parezco mucho a mi padre.
 N: Seguro que la echas de menos. | Com certeza você sente falta dela.
-T: Diga que sim, sente muita falta (echar de menos). | echo de menos/extrano/echo mucho de menos | Sí, la echo mucho de menos. || Sí, echo de menos a mi familia.
+T: Diga que sim, sente muita falta (echar de menos). | echo de menos/extraño/echo mucho de menos | Sí, la echo mucho de menos. || Sí, echo de menos a mi familia.
 N: Pues aquí tienes tu casa. ¿Quieres más tortilla? | Pois aqui você tem a sua casa. Quer mais tortilha?
 T: Aceite um pouco mais e elogie. | si/un poco/vale/gracias ; buen*/ric*/riqu*/deliciosa | Sí, un poco más. ¡Está muy buena! || Sí, gracias. Está riquísima.
 
@@ -24,9 +24,9 @@ T: Diga que sim, sem problema. | si ; problema/bien/facil*/gracias | Sí, sin pr
 N: Me alegro. Cuéntale al equipo a qué te dedicas. | Fico feliz. Conte à equipe o que você faz.
 T: Diga com o que você trabalha. | trabajo/soy/me dedico | Trabajo en informática. || Me dedico a la enseñanza.
 N: ¿Y cuánto tiempo llevas trabajando en eso? | E há quanto tempo você trabalha com isso?
-T: Diga há quantos anos (llevo… / desde hace…). | llevo/desde hace/hace ; ano* | Llevo cinco años. || Trabajo en esto desde hace diez años.
+T: Diga há quantos anos (llevo… / desde hace…). | llevo/desde hace/hace ; año* | Llevo cinco años. || Trabajo en esto desde hace diez años.
 N: Estupendo. Este es tu escritorio. ¿Necesitas algo? | Ótimo. Esta é a sua mesa. Precisa de algo?
-T: Diga que precisa da senha do wifi. | necesito/puede*/cual/me ; contrasena/clave | Sí, necesito la contraseña del wifi. || ¿Cuál es la contraseña del wifi?
+T: Diga que precisa da senha do wifi. | necesito/puede*/cual/me ; contraseña/clave | Sí, necesito la contraseña del wifi. || ¿Cuál es la contraseña del wifi?
 N: Ahora te la mando. A las once tenemos una reunión. | Já te mando. Às onze temos uma reunião.
 T: Pergunte onde é a reunião. | donde ; es/reunion | ¿Dónde es la reunión? || ¿Dónde es?
 N: En la sala dos, al final del pasillo. | Na sala dois, no fim do corredor.
@@ -81,7 +81,7 @@ T: Pergunte a que horas precisa deixar o quarto. | hora ; dejar/salir/salida/hab
 N: Antes de las doce. ¿Necesita algo más? | Antes do meio-dia. Precisa de mais alguma coisa?
 T: Peça outra toalha. | toalla* | Sí, ¿me puede dar otra toalla? || Necesito otra toalla, por favor.
 N: Claro, ahora se la subo. ¡Que descanse! | Claro, já levo. Bom descanso!
-T: Agradeça e dê boa noite. | gracias ; buenas noches/hasta manana/igualmente | Muchas gracias, buenas noches. || Gracias, hasta mañana.
+T: Agradeça e dê boa noite. | gracias ; buenas noches/hasta mañana/igualmente | Muchas gracias, buenas noches. || Gracias, hasta mañana.
 
 # 16 | ¿Qué tal el fin de semana?
 P: Marta | sua amiga | f

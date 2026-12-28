@@ -39,11 +39,11 @@ O: atender um chamado de suporte passo a passo
 N: Hola, no puedo entrar en el sistema. | Olá, não consigo entrar no sistema.
 T: Pergunte que mensagem aparece. | mensaje/error/pone/aparece/sale | ¿Qué mensaje te aparece? || ¿Qué error te sale en la pantalla?
 N: Dice que la contraseña es incorrecta. | Diz que a senha está incorreta.
-T: Pergunte se ele mudou a senha há pouco tempo. | contrasena/clave ; cambi* | ¿Has cambiado la contraseña hace poco? || ¿Cambiaste la contraseña?
+T: Pergunte se ele mudou a senha há pouco tempo. | contraseña/clave ; cambi* | ¿Has cambiado la contraseña hace poco? || ¿Cambiaste la contraseña?
 N: Sí, la cambié ayer. | Sim, mudei ontem.
 T: Peça para ele fechar o navegador e abrir de novo. | cierr*/cerrar ; abr*/navegador/nuevo/otra vez | Cierra el navegador y ábrelo de nuevo, por favor. || ¿Puedes cerrar el navegador y abrirlo otra vez?
 N: Ya está. Pero sigue sin funcionar. | Pronto. Mas continua sem funcionar.
-T: Diga que vai mandar um link para criar uma senha nova. | envi*/mand* ; enlace/correo/link/contrasena | Te envío un enlace para crear una contraseña nueva. || Voy a mandarte un correo con un enlace.
+T: Diga que vai mandar um link para criar uma senha nova. | envi*/mand* ; enlace/correo/link/contraseña | Te envío un enlace para crear una contraseña nueva. || Voy a mandarte un correo con un enlace.
 N: Ah, ya lo he recibido. ¡Ahora sí funciona! | Ah, já recebi. Agora funciona!
 T: Pergunte se ele precisa de mais alguma coisa. | algo mas/necesit*/ayud*/otra cosa | ¡Qué bien! ¿Necesitas algo más? || Perfecto. ¿Te puedo ayudar en algo más?
 N: No, nada más. Muchas gracias por tu ayuda. | Não, mais nada. Muito obrigado pela ajuda.
@@ -56,7 +56,7 @@ O: defender e ajustar meu código em uma revisão
 N: Hola, he visto tu código. ¿Me explicas qué hace? | Oi, vi o seu código. Me explica o que ele faz?
 T: Diga que ele faz uma cópia do banco de dados todas as noites. | copia*/backup/respaldo ; noche*/diari*/dia* | Hace una copia de la base de datos cada noche. || Es un script que copia la base de datos todas las noches.
 N: Entiendo. ¿Y por qué no hay pruebas? | Entendi. E por que não há testes?
-T: Diga que não teve tempo e que vai escrever hoje. | tiempo/hoy ; escrib*/hac*/anad*/hoy | No tuve tiempo, pero las escribo hoy. || Las voy a añadir hoy mismo.
+T: Diga que não teve tempo e que vai escrever hoje. | tiempo/hoy ; escrib*/hac*/añad*/hoy | No tuve tiempo, pero las escribo hoy. || Las voy a añadir hoy mismo.
 N: Perfecto. Esta función es muy larga, ¿no? | Perfeito. Esta função está muito comprida, não?
 T: Concorde e diga que vai dividi-la em duas. | divid*/separ*/dos | Tienes razón, voy a dividirla en dos. || Es verdad, la separo en dos funciones.
 N: También he visto una contraseña en el código. | Também vi uma senha no código.
@@ -132,14 +132,14 @@ T: Diga que apagaram arquivos antigos. | borr*/elimin*/limpi* ; archivo*/fichero
 N: ¿Qué podemos hacer para que no vuelva a pasar? | O que podemos fazer para não acontecer de novo?
 T: Proponha criar um alerta de espaço em disco. | alerta*/aviso*/alarma*/monitor* | Podemos crear una alerta para el espacio en el disco. || Hay que poner un aviso antes de que se llene.
 N: Buena idea. ¿Quién se encarga? | Boa ideia. Quem cuida disso?
-T: Diga que você faz isso esta semana. | yo/encargo/hago/me ocupo ; semana/hoy/manana | Me encargo yo esta semana. || Yo lo hago esta semana.
+T: Diga que você faz isso esta semana. | yo/encargo/hago/me ocupo ; semana/hoy/mañana | Me encargo yo esta semana. || Yo lo hago esta semana.
 
 # 39 | Entrevista de SRE I | ti
 P: Beatriz | recrutadora técnica | f
 S: Primeira entrevista, por vídeo, para uma vaga de SRE em uma empresa espanhola.
 O: falar da minha experiência em uma entrevista de tecnologia
 N: Hola, gracias por venir. Háblame de ti. | Olá, obrigada por vir. Fale de você.
-T: Diga que é engenheiro e há quantos anos trabalha com isso. | ingenier*/devops/sre/infraestructura/sistemas ; anos | Soy ingeniero de sistemas y trabajo en esto desde hace diez años. || Soy ingeniera de infraestructura, con ocho años de experiencia.
+T: Diga que é engenheiro e há quantos anos trabalha com isso. | ingenier*/devops/sre/infraestructura/sistemas ; años | Soy ingeniero de sistemas y trabajo en esto desde hace diez años. || Soy ingeniera de infraestructura, con ocho años de experiencia.
 N: ¿Qué haces en tu trabajo actual? | O que você faz no seu trabalho atual?
 T: Diga que cuida dos servidores e da nuvem. | servidor*/nube/kubernetes/cluster*/infraestructura/sistemas | Me encargo de los servidores y de la nube. || Llevo la infraestructura en la nube.
 N: ¿Con qué herramientas trabajas? | Com quais ferramentas você trabalha?
@@ -149,7 +149,7 @@ T: Diga que quer aprender e crescer. | aprend*/crec*/reto*/mejorar/nuev* | Porqu
 N: ¿Cómo es tu nivel de español? | Como é o seu nível de espanhol?
 T: Diga que entende bem e pratica todos os dias. | entiend*/intermedio/bien/basico/hablo/bueno ; practic*/estudi*/dia*/aprend* | Entiendo bien y practico todos los días. || Hablo bastante bien y sigo estudiando.
 N: ¿Tienes alguna pregunta? | Você tem alguma pergunta?
-T: Pergunte como é a equipe. | equipo/companeros/gente | Sí, ¿cómo es el equipo? || ¿Cuántas personas hay en el equipo?
+T: Pergunte como é a equipe. | equipo/compañeros/gente | Sí, ¿cómo es el equipo? || ¿Cuántas personas hay en el equipo?
 
 # 40 | Entrevista de SRE II | ti
 P: Óscar | gerente de engenharia | m
@@ -162,7 +162,7 @@ T: Diga que olhou as métricas e os logs. | metric*/log*/registro*/grafic*/monit
 N: ¿Y qué encontraste? | E o que você encontrou?
 T: Diga que uma consulta ao banco de dados era lenta demais. | consulta*/base de datos/query | Encontré una consulta muy lenta en la base de datos. || El problema era una consulta a la base de datos.
 N: ¿Cómo evitas los errores en producción? | Como você evita erros em produção?
-T: Diga que faz testes e mudanças pequenas. | prueba*/test*/probar/pequen*/automatiz* | Hago pruebas y cambios pequeños. || Con pruebas automáticas antes de cada cambio.
+T: Diga que faz testes e mudanças pequenas. | prueba*/test*/probar/pequeñ*/automatiz* | Hago pruebas y cambios pequeños. || Con pruebas automáticas antes de cada cambio.
 N: Si no estás de acuerdo con un compañero, ¿qué haces? | Se você não concorda com um colega, o que faz?
 T: Diga que escuta e fala com calma. | escuch*/habl*/dato*/explic* | Escucho sus ideas y hablamos con calma. || Lo hablamos y miramos los datos.
 N: Me ha gustado mucho hablar contigo. ¿Cuándo podrías empezar? | Gostei muito de falar com você. Quando você poderia começar?

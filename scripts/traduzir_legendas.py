@@ -2,7 +2,7 @@
 """Traduz para o português do Brasil as legendas que ainda não têm tradução.
 
 Lê data/legendas/<vídeo>.json (gerado por build_curso.py) e grava legendas/pt/<vídeo>.tsv
-(inglês<TAB>português, uma frase por linha) — o mesmo formato das traduções feitas à mão.
+(espanhol<TAB>português, uma frase por linha) — o mesmo formato das traduções feitas à mão.
 Depois é só rodar build_curso.py de novo para a tradução aparecer no site.
 
 Uso:
@@ -22,16 +22,16 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 PT_DIR = ROOT / "legendas" / "pt"
 LOTE, CONTEXTO = 40, 6           # frases por pedido e frases anteriores enviadas só como contexto
 
-SISTEMA = """Você traduz legendas de videoaulas de inglês para alunos brasileiros iniciantes.
+SISTEMA = """Você traduz legendas de videoaulas de espanhol para alunos brasileiros iniciantes.
 Regras:
 1. Português do Brasil, natural e falado, como uma legenda de verdade.
 2. Traduza CADA linha numerada separadamente e devolva exatamente uma tradução por linha, na mesma ordem.
    Nunca junte, divida ou mova palavras entre linhas: as frases foram cortadas de propósito
    (cada corte pode ser uma pausa com pergunta no vídeo, e a linha não pode adiantar o que vem depois).
    Se a linha é um pedaço de frase, traduza só aquele pedaço.
-3. Quando o professor está ensinando uma palavra ou estrutura em inglês (exemplos, entre aspas, listas
-   de vocabulário, "say X", "we use X"), mantenha a palavra em inglês; se ajudar, ponha o sentido entre
-   parênteses: "a recliner (poltrona reclinável)". Nomes próprios, marcas e números continuam iguais.
+3. Quando o professor está ensinando uma palavra ou estrutura em espanhol (exemplos, entre aspas, listas
+   de vocabulário, "se dice X", "usamos X"), mantenha a palavra em espanhol; se ajudar, ponha o sentido entre
+   parênteses: "un sillón (uma poltrona)". Nomes próprios, marcas e números continuam iguais.
 4. Legendas automáticas têm erros de reconhecimento (sem pontuação, palavras trocadas pelo som).
    Traduza o que o professor quis dizer, pelo contexto.
 5. Linhas de música, ruído ou vazias: devolva "…".

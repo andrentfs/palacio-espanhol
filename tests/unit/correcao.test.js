@@ -71,3 +71,10 @@ test('modelos locais foram removidos; comparação exata continua funcionando',(
   assert.ok(C.mesmoModelo("Ella no corre!", "ella no corre"));
   assert.ok(!C.mesmoModelo("Ella come.", "Ella no corre."));
 });
+
+test('possessivos e perguntas indiretas não viram erro de portunhol', () => {
+  for (const frase of ['Mi viaje fue muy bonito.', 'Mi color favorito es el azul.', 'Me preguntó si podría venir.'])
+    assert.equal(C.verificar(1, frase).resultado, 'inconclusiva');
+  for (const frase of ['La viaje fue larga.', 'Si tendría dinero, viajaría.'])
+    assert.equal(C.verificar(1, frase).resultado, 'incorreta');
+});

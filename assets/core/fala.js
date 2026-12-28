@@ -78,6 +78,11 @@
   const NOVAS_POR_SESSAO = 6, SESSAO = 12;
   function responder(estado, id, ok, agora) {
     const f = de(estado), c = f.cartoes[id] || { caixa: 0, n: 0, erros: 0 };
+    // Repetir antes do vencimento conta como prática, sem adiar a próxima revisão.
+    if (ok && Date.parse(c.vence) > Date.parse(agora)) {
+      c.n++;
+      return c;
+    }
     const caixa = ok ? Math.min(c.caixa + 1, CAIXAS.length - 1) : 0;
     const v = new Date(agora); v.setDate(v.getDate() + (ok ? CAIXAS[caixa] : 0)); if (ok) v.setHours(3, 0, 0, 0);
     return (f.cartoes[id] = { caixa, n: c.n + 1, erros: c.erros + (ok ? 0 : 1), vence: v.toISOString() });

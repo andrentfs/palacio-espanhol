@@ -5,21 +5,21 @@
     "id": "ia-exemplov2001",
     "modalidade": "revisao",
     "estado": "concluida",
-    "aulas": [1]
+    "aulas": [17]
   },
   "exercicios": [
     {
       "ordem": 1,
-      "aula": 1,
+      "aula": 17,
       "tipo": "traduzir",
       "resultado": "erro",
-      "enunciado": "Seus amigos trabalham todos os dias?",
-      "resposta": "Does your friends work every day?",
-      "esperada": "Do your friends work every day?",
-      "habilidade": "Do e does",
+      "enunciado": "Seus amigos estão em Madri?",
+      "resposta": "¿Tus amigos son en Madrid?",
+      "esperada": "¿Tus amigos están en Madrid?",
+      "habilidade": "Ser e estar",
       "tipoErro": "Gramática",
-      "explicacao": "Your friends está no plural. Use do para fazer a pergunta.",
-      "acertoParcial": "Você usou o verbo work na forma base e escreveu every day corretamente."
+      "explicacao": "Para localizar pessoas, use estar. Com tus amigos, use están.",
+      "acertoParcial": "Você usou tus amigos e en Madrid corretamente."
     }
   ]
 }

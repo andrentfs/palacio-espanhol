@@ -8,8 +8,8 @@
     "aulas": [1]
   },
   "exercicios": [
-    {"ordem": 1, "aula": 1, "resultado": "erro", "enunciado": "She ___ here. (work)", "resposta": "work", "evidencia": "Faltou o -s da terceira pessoa."},
-    {"ordem": 2, "aula": 1, "resultado": "independente", "enunciado": "He ___ coffee. (like)", "resposta": "likes"}
+    {"ordem": 1, "aula": 1, "resultado": "erro", "enunciado": "La letra ___ es muda.", "resposta": "j", "evidencia": "Confundiu os sons das letras."},
+    {"ordem": 2, "aula": 1, "resultado": "independente", "enunciado": "¿Qué letra se escribe en hola y no suena?", "resposta": "h"}
   ],
-  "resumo": "Exemplo fictício de revisão do presente simples."
+  "resumo": "Exemplo fictício de revisão do alfabeto espanhol."
 }

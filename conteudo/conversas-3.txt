@@ -54,7 +54,7 @@ P: Nuria | colega do curso | f
 S: No último dia do curso, vocês falam dos planos.
 O: falar dos meus planos
 N: ¿Qué vas a hacer cuando termine el curso? | O que você vai fazer quando o curso terminar?
-T: Diga que vai viajar pela Espanha. | voy a/viajare/quiero/pienso ; viajar/viajare/espana | Voy a viajar por España. || Quiero viajar por España.
+T: Diga que vai viajar pela Espanha. | voy a/viajare/quiero/pienso ; viajar/viajare/españa | Voy a viajar por España. || Quiero viajar por España.
 N: ¡Qué guay! ¿Qué ciudades vas a visitar? | Que legal! Que cidades vai visitar?
 T: Diga duas cidades. | sevilla/granada/barcelona/valencia/bilbao/madrid/toledo/salamanca/cadiz/malaga/cordoba/san sebastian | Voy a visitar Granada y Sevilla. || Barcelona y Valencia.
 N: Si vas a Granada, tienes que ver la Alhambra. | Se for a Granada, tem que ver a Alhambra.
@@ -92,7 +92,7 @@ T: Diga que a sua mala não chegou. | maleta/equipaje ; no ; llegado/aparece*/en
 N: Lo siento. ¿En qué vuelo ha venido? | Sinto muito. Em que voo veio?
 T: Diga que veio no voo de Lisboa. | lisboa/vuelo/desde/de | En el vuelo de Lisboa. || He venido en el vuelo de Lisboa.
 N: ¿Cómo es la maleta? | Como é a mala?
-T: Diga que é grande e preta. | es ; negr*/grande/azul/roj*/pequen* | Es grande y negra. || Es una maleta negra, bastante grande.
+T: Diga que é grande e preta. | es ; negr*/grande/azul/roj*/pequeñ* | Es grande y negra. || Es una maleta negra, bastante grande.
 N: ¿Tiene algo especial para reconocerla? | Tem algo especial para reconhecê-la?
 T: Diga que tem uma fita vermelha. | cinta/lazo/etiqueta/pegatina ; roj*/tiene/lleva/con | Sí, tiene una cinta roja. || Lleva una cinta roja.
 N: Perfecto. ¿Dónde se aloja usted? | Perfeito. Onde está hospedado(a)?
@@ -126,7 +126,7 @@ T: Diga que sim: esta semana terminamos a primeira parte. | semana/hemos/he ; te
 N: Muy bien. ¿Ha habido algún problema? | Muito bem. Houve algum problema?
 T: Diga que tivemos um atraso com o cliente. | retraso/problema ; cliente/hemos/ha habido/tuvimos | Sí, hemos tenido un retraso con el cliente. || Hemos tenido un pequeño problema con el cliente.
 N: ¿Cómo lo vais a solucionar? | Como vão resolver?
-T: Diga que vai ligar para o cliente amanhã. | llam*/hablar/escrib*/envi* ; cliente/manana/el | Voy a llamar al cliente mañana. || Mañana voy a hablar con él.
+T: Diga que vai ligar para o cliente amanhã. | llam*/hablar/escrib*/envi* ; cliente/mañana/el | Voy a llamar al cliente mañana. || Mañana voy a hablar con él.
 N: De acuerdo. ¿Cuándo estará lista la segunda parte? | Certo. Quando a segunda parte ficará pronta?
 T: Diga que antes do fim do mês. | mes/semana/viernes/lunes ; antes/final/fin/para/en/el | Antes de final de mes. || Estará lista a final de mes.
 N: ¿Necesitáis ayuda? | Precisam de ajuda?
@@ -141,7 +141,7 @@ O: passar por uma entrevista de emprego
 N: Buenos días, siéntese. Hábleme un poco de usted. | Bom dia, sente-se. Fale um pouco de você.
 T: Apresente-se: nome e profissão. | me llamo/soy/mi nombre | Me llamo Ana y soy ingeniera. || Soy Pedro y soy técnico de sistemas.
 N: ¿Qué experiencia tiene? | Que experiência você tem?
-T: Diga há quantos anos trabalha na área. | llevo/he trabajado/tengo/trabaje/desde ; ano* | Llevo diez años trabajando en este sector. || He trabajado ocho años en una empresa.
+T: Diga há quantos anos trabalha na área. | llevo/he trabajado/tengo/trabaje/desde ; año* | Llevo diez años trabajando en este sector. || He trabajado ocho años en una empresa.
 N: ¿Cuáles son sus puntos fuertes? | Quais são os seus pontos fortes?
 T: Diga duas qualidades. | soy/trabajo/aprendo/se | Soy responsable y trabajo bien en equipo. || Soy organizado y aprendo rápido.
 N: ¿Y por qué quiere trabajar con nosotros? | E por que quer trabalhar conosco?

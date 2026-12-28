@@ -15,8 +15,10 @@ test('catálogo cobre cada aula e explicita as estimativas',()=>{
     const n=C.segundos[a.video.id];
     assert.ok(Number.isInteger(n) && n>0);
   }
-  assert.equal(C.segundos[aulas[0].video.id],326);
-  assert.equal(C.segundos[aulas[259].video.id],434);
+  for (const {video} of aulas) {
+    const [min, seg] = video.duracao.split(':').map(Number);
+    assert.equal(C.segundos[video.id], min * 60 + seg, video.id);
+  }
 });
 
 test('3h com pausas, revisão e reforço antes da próxima aula',()=>{

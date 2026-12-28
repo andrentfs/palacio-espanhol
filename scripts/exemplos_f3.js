@@ -7,6 +7,8 @@
 const fs = require('fs'), path = require('path');
 const estado = require('../assets/core/estado.js'), prompts = require('../assets/core/prompts.js'), sessao = require('../assets/core/sessao.js'), A = require('../assets/core/avaliacoes.js');
 const curso = JSON.parse(fs.readFileSync(path.join(__dirname, '../data/curso.json'), 'utf8'));
+const numero = id => curso.aulas.find(a => a.id === id)?.num ?? id;
+globalThis.Palacio = { numAula: numero };
 const e = estado.vazio();
 for (const i of [1, 2, 3]) e.aulas[i] = { viu: true, pratica: true, status: 'concluido', data: `2026-12-0${i}`, voz: {}, frase: '', veredito: '' };
 const Q = (a, t) => curso.aulas.find(x => x.id === a).exercicios.filter(x => x.tipo === t)[0];
@@ -21,24 +23,24 @@ const J = o => JSON.stringify(o, null, 2);
 /** Um retorno plausível por modalidade, nas aulas que o próprio prompt pediu. */
 function retornoDe(m, aulas) {
   const a = aulas[0], b = aulas[1] || null;
-  const q = (aula, t) => { const x = Q(aula, t) || curso.aulas.find(y => y.id === aula).exercicios[0]; return x.id; };
+  const q = Q(a, 'lacuna'), certa = q.resposta[0];
   const base = { schema: A.SCHEMA, versao: A.VERSAO, sessao: { id: ID, modalidade: m, estado: 'concluida', aulas, encerradaEm: '2026-12-07T16:10:00Z' } };
   if (m === 'plano') return { ...base, exercicios: [], resumo: 'Plano montado: revisões vencidas primeiro, depois um bloco curto de conversa. Nenhum exercício foi feito nesta sessão.', recomendacoes: ['Começar pela revisão vencida', 'Fazer uma verificação inicial curta na próxima sessão'] };
   const ex = [
-    { ordem: 1, aula: a, questao: q(a, 'lacuna'), tipo: 'lacuna', resultado: 'erro', resposta: 'She work at a bank.', habilidade: 'Terceira pessoa', tipoErro: 'Gramática', esperada: 'She works at a bank.', explicacao: 'Com she, work recebe -s.', acertoParcial: 'A expressão at a bank está correta.' },
-    { ordem: 2, aula: a, questao: q(a, 'lacuna'), tipo: 'lacuna', resultado: 'independente', resposta: 'She works at a bank.' },
+    { ordem: 1, aula: a, questao: q.id, tipo: 'lacuna', resultado: 'erro', enunciado: q.frase, resposta: 'No sé', habilidade: 'Alfabeto e pronúncia', tipoErro: 'Ortografia', esperada: certa, explicacao: q.explica },
+    { ordem: 2, aula: a, questao: q.id, tipo: 'lacuna', resultado: 'independente', resposta: certa },
     ...(b ? [{ ordem: 3, aula: b, tipo: m === 'conversacao' ? 'conversa' : 'outro', resultado: 'assistido', evidencia: 'acertou depois de uma dica' }] : []),
   ];
   const r = { ...base, exercicios: ex, totaisDeclarados: { independentes: 1, assistidos: b ? 1 : 0, erros: 1, naoAvaliados: 0 },
-    dificuldades: [{ aula: a, descricao: 'concordância do verbo na terceira pessoa' }],
+    dificuldades: [{ aula: a, descricao: 'ortografia da palavra' }],
     recuperacoes: [{ aula: a, descricao: 'acertou de forma independente depois de errar' }],
-    resumo: 'A pessoa errou uma vez e depois acertou sem ajuda. Ainda vale revisar a terceira pessoa.', recomendacoes: ['Revisar a aula ' + a + ' em outra sessão'] };
+    resumo: 'A pessoa errou uma vez e depois acertou sem ajuda. Ainda vale revisar a escrita.', recomendacoes: ['Revisar a aula ' + numero(a) + ' em outra sessão'] };
   return r;
 }
 
 let out = `# Exemplos de prompts e retornos da F3
 
-Gerados por \`node scripts/exemplos_f3.js\` com um progresso **sintético** (aulas 1 a 3 concluídas). O id da sessão destes exemplos (\`${ID}\`) é fixo só para o documento; no app ele é sorteado a cada prompt gerado. Cada retorno "válido" abaixo é conferido pelo validador ao gerar este arquivo. Nenhum dado pessoal.\n`;
+Gerados por \`node scripts/exemplos_f3.js\` com um progresso **sintético** (aulas 1, 4 e 5 concluídas). O id da sessão destes exemplos (\`${ID}\`) é fixo só para o documento; no app ele é sorteado a cada prompt gerado. Cada retorno "válido" abaixo é conferido pelo validador ao gerar este arquivo. Nenhum dado pessoal.\n`;
 for (const m of sessao.MODALIDADES) {
   const r = prompts.gerar(e, curso, { modalidade: m.id, duracao: 10, contexto: m.id === 'conversacao' ? 'viagem' : 'cotidiano' }, agora, { sessaoId: ID });
   const aulas = r.recomendacao.foco.map(f => f.aula).sort((x, y) => x - y);
@@ -48,7 +50,7 @@ for (const m of sessao.MODALIDADES) {
 // sessão interrompida: só o que foi observado
 {
   const ret = { schema: A.SCHEMA, versao: A.VERSAO, sessao: { id: ID, modalidade: 'revisao', estado: 'interrompida', aulas: [2], motivoInterrupcao: 'a pessoa parou depois da primeira pergunta' },
-    exercicios: [{ ordem: 1, aula: 2, tipo: 'lacuna', resultado: 'independente', resposta: 'She works at a bank.' }], recomendacoes: [] };
+    exercicios: [{ ordem: 1, aula: 2, tipo: 'lacuna', resultado: 'independente', resposta: 'zapatos' }], recomendacoes: [] };
   const v = validar(ret, 'interrompida');
   out += `\n## Sessão interrompida\n\nA IA devolve **só o que observou**. Aqui houve um exercício; nada é inventado para completar a sessão (avisos: ${v.avisos.length}).\n\n\`\`\`json\n${J(ret)}\n\`\`\`\n`;
 }

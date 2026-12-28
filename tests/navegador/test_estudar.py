@@ -239,3 +239,30 @@ def test_tempo_de_conversa_conta_no_dia_e_o_fim_oferece_o_proximo_bloco(estudar)
     p.click('[data-act=es-outra]')
     p.wait_for_selector('.guia-in')
     assert salvo(p)['estudo']['atual']['minutos'] == 50
+
+
+def test_nivelamento_respeita_a_ordem_e_nao_cobra_cenas_ineditas(pagina):
+    inicio = next(a for a in AULAS.values() if a['num'] == 21)
+    e = estado(0, nivelamento={'v': 1, 'comeco': inicio['id'], 't': '2026-12-01T12:00:00Z'})
+    e['aulas'][str(inicio['id'])] = {'viu': True, 'voz': {}}
+    pg = pagina(estado=e)
+    p = pg.abrir('palacio')
+    p.wait_for_selector('.est-plano li')
+    assert 'Aula 21:' in p.inner_text('.est-plano')
+    p = pg.abrir(f"aula-{inicio['id']}")
+    p.wait_for_selector('.pbar')
+    fila = pg.estado()['aulas'][str(inicio['id'])]['fila']
+    proprias = {q['id'] for q in inicio['exercicios'] + inicio['paradas']}
+    assert fila and set(fila) <= proprias
+    ambiente = json.loads((RAIZ / 'data/curso.json').read_text())['ambientes'][inicio['semana'] - 1]
+    assert p.evaluate("document.documentElement.style.getPropertyValue('--amb')") == ambiente['parede']
+
+
+@pytest.mark.parametrize('modulo', ['classificar', 'avaliacoes'])
+def test_falha_ao_carregar_modulo_oferece_recuperacao(pagina, modulo):
+    pg = pagina()
+    pg.page.route(f'**/core/{modulo}.js*', lambda rota: rota.abort(), times=1)
+    p = pg.abrir('progresso')
+    assert 'Seu progresso não foi alterado' in p.inner_text('[role=alert]')
+    p.click('#recarregar')
+    p.wait_for_selector('.ap')

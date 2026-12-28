@@ -15,10 +15,17 @@
 
   // Correspondências locais em descrições explícitas. Não interpretar a resposta do aluno.
   const catalogo = [
+    ['Gramática', 'Ser e estar', /\b(?:ser\s*(?:e|ou|\/|x|vs\.?)\s*estar|estar\s*(?:e|ou|\/|x|vs\.?)\s*ser)\b/],
+    ['Gramática', 'Gustar', /\bgustar\b/],
+    ['Gramática', 'Subjuntivo', /\bsubjuntivo\b/],
+    ['Gramática', 'Tempos do passado', /\b(?:preteritos?|imperfecto|indefinido|pluscuamperfecto)\b/],
+    ['Gramática', 'Pronomes', /\b(?:pronomes?|pronombres?)\b/],
+    ['Gramática', 'Por e para', /\bpor\s*(?:e|ou|\/|x|vs\.?)\s*para\b/],
+    ['Vocabulário', 'Falsos amigos', /\bfalsos? (?:amigos?|cognatos?)\b/],
     ['Gramática', 'Singular e plural', /\b(?:plural|singular|plurais|concordancia)\b/],
     ['Gramática', 'Terceira pessoa', /terceira pessoa|3a pessoa/],
     ['Gramática', 'Preposições de tempo', /preposi\w+ .*?(?:tempo|temporal|temporais)/],
-    ['Gramática', 'Expressões de tempo', /express\w+ (?:de tempo|tempora\w*)|every day/],
+    ['Gramática', 'Expressões de tempo', /express\w+ (?:de tempo|tempora\w*)/],
     ['Gramática', 'Artigos', /\bartigos?\b/],
     ['Ortografia', 'Escrita das palavras', /ortograf|soletr|grafia|escrev\w* (?:corretamente|incorretamente)|escrit[oa] incorret/],
     ['Interpretação', 'Compreensão do enunciado', /interpretacao|compreensao d[ao] (?:frase|pergunta|enunciado)|troca (?:do|de) sujeito/],

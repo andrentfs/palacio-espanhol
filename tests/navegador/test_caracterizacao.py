@@ -30,24 +30,24 @@ def test_pratica_erro_volta_para_a_fila_e_vira_ponto_fraco(pagina):
     pg = pagina(estado={'aulas': {'3': aula(viu=True)}, 'videos': {}, 'erros': {}})
     p = pg.abrir('aula-3')
     p.wait_for_selector('#ans')
-    assert 'hour' in p.inner_text('.ex')
-    p.fill('#ans', 'a')
+    assert 'come hojas verdes' in p.inner_text('.ex')
+    p.fill('#ans', 'girafa')
     p.click('[data-act=check]')
     p.wait_for_selector('.fb.no')
-    assert 'an' in p.inner_text('.fb.no')
+    assert 'jirafa' in p.inner_text('.fb.no')
     total = p.inner_text('.pbar')
     assert 'com repetições' in total  # o erro voltou para o fim da fila
     p.goto(pg.base + '/#revisao')
     p.wait_for_selector('h2:has-text("Pontos fracos")')
     fracos = p.inner_text('h2:has-text("Pontos fracos") + .panel')
-    assert 'It takes an hour to get there.' in fracos and 'errou 1x' in fracos
+    assert 'La jirafa come hojas verdes.' in fracos and 'errou 1x' in fracos
 
 
 def test_acerto_de_primeira_conta_e_avanca(pagina):
     pg = pagina(estado={'aulas': {'3': aula(viu=True)}, 'videos': {}, 'erros': {}})
     p = pg.abrir('aula-3')
     p.wait_for_selector('#ans')
-    p.fill('#ans', 'an')
+    p.fill('#ans', 'jirafa')
     p.click('[data-act=check]')
     p.wait_for_selector('.fb.ok')
     assert '1 acertos de primeira' in p.inner_text('.pbar')

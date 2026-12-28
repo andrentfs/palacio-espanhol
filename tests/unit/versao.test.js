@@ -6,6 +6,18 @@ const path = require('node:path');
 const { execFileSync } = require('node:child_process');
 const RAIZ = path.join(__dirname, '../..'), V = require('../../assets/core/versao.js');
 
+test('Open Graph e Twitter apontam para a mesma capa JPEG publicada com o site', () => {
+  const html = fs.readFileSync(path.join(RAIZ, 'index.html'), 'utf8');
+  const meta = Object.fromEntries([...html.matchAll(/<meta (?:name|property)="([^"]+)" content="([^"]+)"/g)]
+    .map(([, chave, valor]) => [chave, valor]));
+  const base = 'https://andrentfs.github.io/palacio-espanhol/';
+  assert.strictEqual(meta['og:url'], base);
+  assert.ok(meta['og:image'].startsWith(base + 'assets/'));
+  assert.strictEqual(meta['twitter:image'], meta['og:image']);
+  const capa = fs.readFileSync(path.join(RAIZ, meta['og:image'].slice(base.length)));
+  assert.strictEqual(capa.subarray(0, 3).toString('hex'), 'ffd8ff');
+});
+
 test('index.html em dia: se falhar, rode node scripts/versionar.js', () => { execFileSync('node', [path.join(RAIZ, 'scripts/versionar.js'), '--verifica'], { stdio: 'pipe' }); });
 test('todo script e estilo do site tem versão', () => {
   const html = fs.readFileSync(path.join(RAIZ, 'index.html'), 'utf8'), refs = [...html.matchAll(/(?:<script src|rel="stylesheet" href)="([^"]+)"/g)].map(m => m[1]);

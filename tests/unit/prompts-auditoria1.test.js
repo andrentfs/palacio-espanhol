@@ -234,7 +234,7 @@ test('P3: os exemplos documentados batem com o que o script gera e a descrição
   const doc = fs.readFileSync(path.join(RAIZ, 'docs/f2-exemplos-de-prompts.md'), 'utf8');
   assert.equal(doc, gerado, 'docs/f2-exemplos-de-prompts.md está desatualizado: rode node scripts/exemplos_prompts.js > docs/f2-exemplos-de-prompts.md');
   assert.doesNotMatch(gerado, /3 erros e 1 acerto/);
-  assert.match(gerado, /aula 2, lacuna: erro ×2 → acerto independente ×1/);   // o que a fixture realmente registra
+  assert.match(gerado, /aula 4, lacuna: erro ×2 → acerto independente ×1/);   // o que a fixture realmente registra
   assert.match(gerado, /aula 1, escolha: acerto independente ×1 → erro ×1/);
   assert.doesNotMatch(gerado, /iniciante/i);
 });

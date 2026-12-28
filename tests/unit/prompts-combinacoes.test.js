@@ -18,7 +18,7 @@ const ids = l => l.map(x => x.id);
 const MODALIDADES = ids(sessao.MODALIDADES), CONTEXTOS = ids(sessao.CONTEXTOS), IDIOMAS = ids(sessao.IDIOMAS), NIVEIS = ids(sessao.NIVEIS), CORRECOES = ids(sessao.CORRECOES);
 
 const TEXTO_CONTEXTO = { cotidiano: 'situações do dia a dia', profissional: 'situações de trabalho', viagem: 'situações de viagem' };
-const TEXTO_IDIOMA = { pt: 'Explique em português do Brasil', en: 'Explique em inglês simples e curto', misto: 'Comece explicando em português' };
+const TEXTO_IDIOMA = { pt: 'Explique em português do Brasil', en: 'Explique em espanhol simples e curto', misto: 'Comece explicando em português' };
 const TEXTO_NIVEL = { mais_facil: 'dê dicas antes de corrigir', adequado: 'Mantenha o nível do conteúdo estudado', mais_dificil: 'Aumente a exigência' };
 const TEXTO_CORRECAO = { apos_cada: 'Depois de cada resposta, diga se está correta', ao_final: 'Não corrija durante a avaliação' };
 const ESSENCIAIS = {

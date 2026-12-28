@@ -256,7 +256,7 @@ test('versão antiga da questão não conta como erro da versão atual', () => {
   assert.equal(evi.erros, 0); assert.equal(evi.outraVersao, 1);
 });
 
-test('pulo por falta de voz em inglês não é erro nem acerto', () => {
+test('pulo por falta de voz em espanhol não é erro nem acerto', () => {
   const e = novo(); concluida(e, 1); const q = Q(1, 'ditado')[0];
   estado.registrarEvento(e, { k: 'pulou', t: '2026-12-02T10:00:00.000Z', q: q.id, aula: 1, ctx: 'aula', motivo: 'sem-voz', v: q.v });
   const evi = evidencias.construir(e, CURSO, AGORA).questoes.get(q.id);
