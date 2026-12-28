@@ -261,8 +261,9 @@ def test_nivelamento_respeita_a_ordem_e_nao_cobra_cenas_ineditas(pagina):
 @pytest.mark.parametrize('modulo', ['classificar', 'avaliacoes'])
 def test_falha_ao_carregar_modulo_oferece_recuperacao(pagina, modulo):
     pg = pagina()
-    pg.page.route(f'**/core/{modulo}.js*', lambda rota: rota.abort(), times=1)
+    pg.indisponiveis.add(f'/assets/core/{modulo}.js')
     p = pg.abrir('progresso')
     assert 'Seu progresso não foi alterado' in p.inner_text('[role=alert]')
+    pg.indisponiveis.clear()
     p.click('#recarregar')
     p.wait_for_selector('.ap')

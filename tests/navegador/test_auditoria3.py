@@ -173,7 +173,7 @@ def test_C5_importar_estudar_exportar_reimportar_e_restaurar(pagina):
     p.goto(pg.base + f'/#aula-{NUM[3]}')                               # estuda
     p.wait_for_selector('.ex')
     if p.locator('#ans').count():
-        p.fill('#ans', 'an')
+        p.fill('#ans', 'jirafa')
         p.click('[data-act=check]')
     else:
         p.locator('.opts button').first.click()
@@ -226,7 +226,7 @@ def ida_e_volta(pg, p, fonte):
         p.click('[data-act=viu]')                     # 'já assisti': libera os exercícios
     p.wait_for_selector('.ex')
     if p.locator('#ans').count():
-        p.fill('#ans', 'an')
+        p.fill('#ans', 'jirafa')
         p.click('[data-act=check]')
     elif p.locator('.opts button').count():
         p.locator('.opts button').first.click()
@@ -328,7 +328,7 @@ def test_C6_acao_numa_tela_de_pratica_obsoleta_e_ignorada(pagina):
     # a tela mostra uma questão que não é mais a da fila (atualização vinda de outra aba)
     p.evaluate("() => { const x = document.querySelector('.ex'); x.dataset.ref = 'a999-x1'; x.dataset.pos = '42'; }")
     if p.locator('#ans').count():
-        p.fill('#ans', 'an')
+        p.fill('#ans', 'jirafa')
         p.click('[data-act=check]')
     else:
         p.locator('.opts button').first.click()

@@ -116,7 +116,7 @@ class Pagina:
     """Uma aba com estado inicial controlado e registro de requisições externas."""
 
     def __init__(self, navegador, servidor, estado=None, mobile=False, relogio=None, fuso='America/Sao_Paulo', texto_bruto=None, caminho='', init=None, chave=None):
-        opts = {'viewport': {'width': 390, 'height': 844}, 'is_mobile': True, 'has_touch': True} if mobile else {}
+        opts = {'viewport': {'width': 390, 'height': 844}, 'is_mobile': MOTOR != 'firefox', 'has_touch': True} if mobile else {}
         opts['timezone_id'] = fuso
         self.ctx = navegador.new_context(**opts)
         if MOTOR == 'chromium':   # só o Chromium tem essas permissões (o WebKit as recusa ao abrir a página); nos outros, os testes usam a caixa de texto
@@ -124,11 +124,15 @@ class Pagina:
         self.externos = set()
         self.base = servidor + caminho
         self.locais = []
+        self.indisponiveis = set()
 
         def rota(route):
             host = urlparse(route.request.url).hostname
             if host in ('127.0.0.1', 'localhost'):
-                self.locais.append(urlparse(route.request.url).path)
+                caminho = urlparse(route.request.url).path
+                self.locais.append(caminho)
+                if caminho in self.indisponiveis:
+                    return route.fulfill(status=503, body='')
                 return route.continue_()
             self.externos.add(host)
             return route.abort()
@@ -213,43 +217,14 @@ def servidor_pages(tmp_path_factory):
     srv.shutdown()
 
 
-@pytest.fixture(scope='session')
-def servidor_duas_versoes(tmp_path_factory):
-    """Mesma origem servindo a versão nova (/novo/) e a publicada antes desta etapa (/antigo/),
-    para testar uma aba antiga aberta durante a migração."""
-    import subprocess
-    raiz = tmp_path_factory.mktemp('versoes')
-    antigo = raiz / 'antigo-worktree'
-    subprocess.run(['git', '-C', str(RAIZ), 'worktree', 'add', '-f', '--detach', str(antigo), '77f0674'], check=True, capture_output=True)
-    (raiz / 'novo').symlink_to(RAIZ, target_is_directory=True)
-    (raiz / 'antigo').symlink_to(antigo, target_is_directory=True)
-    handler = functools.partial(_Silencioso, directory=str(raiz))
-    srv = _ServidorLocal(('127.0.0.1', 0), handler)
-    srv.daemon_threads = True
-    threading.Thread(target=srv.serve_forever, daemon=True).start()
-    yield f'http://127.0.0.1:{srv.server_address[1]}'
-    srv.shutdown()
-    subprocess.run(['git', '-C', str(RAIZ), 'worktree', 'remove', '--force', str(antigo)], capture_output=True)
-
-
-@pytest.fixture(scope='session')
-def servidor_v2_antigo(tmp_path_factory):
-    """Mesma origem servindo a versão nova (/novo/) e a versão 2 em localStorage (/antigo/,
-    commit 0972053, a auditada), para testar uma aba v2 que continua aberta depois da migração
-    para o IndexedDB."""
-    import subprocess
-    raiz = tmp_path_factory.mktemp('v2')
-    antigo = raiz / 'antigo-worktree'
-    subprocess.run(['git', '-C', str(RAIZ), 'worktree', 'add', '-f', '--detach', str(antigo), '0972053'], check=True, capture_output=True)
-    (raiz / 'novo').symlink_to(RAIZ, target_is_directory=True)
-    (raiz / 'antigo').symlink_to(antigo, target_is_directory=True)
-    handler = functools.partial(_Silencioso, directory=str(raiz))
-    srv = _ServidorLocal(('127.0.0.1', 0), handler)
-    srv.daemon_threads = True
-    threading.Thread(target=srv.serve_forever, daemon=True).start()
-    yield f'http://127.0.0.1:{srv.server_address[1]}'
-    srv.shutdown()
-    subprocess.run(['git', '-C', str(RAIZ), 'worktree', 'remove', '--force', str(antigo)], capture_output=True)
+def aba_legada(pg):
+    """A origem espanhola nunca publicou os commits antigos do inglês.
+    Reproduz o escritor localStorage em outra aba, sem inicializar o IndexedDB.
+    """
+    aba = pg.page
+    aba.route('**/legado.html', lambda r: r.fulfill(content_type='text/html', body='<title>Legado</title>'))
+    aba.goto(pg.base + '/legado.html')
+    return aba
 
 
 @pytest.fixture

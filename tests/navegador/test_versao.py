@@ -3,13 +3,12 @@ import functools
 import http.server
 import json
 import shutil
-import socketserver
 import subprocess
 import threading
 
 import pytest
 
-from conftest import MOTOR, RAIZ
+from conftest import MOTOR, RAIZ, _ServidorLocal
 
 
 class _ComCache(http.server.SimpleHTTPRequestHandler):
@@ -27,7 +26,7 @@ def site(tmp_path):
     for d in ('assets', 'data'):
         shutil.copytree(RAIZ / d, tmp_path / d)
     shutil.copy(RAIZ / 'index.html', tmp_path)
-    srv = socketserver.ThreadingTCPServer(('127.0.0.1', 0), functools.partial(_ComCache, directory=str(tmp_path)))
+    srv = _ServidorLocal(('127.0.0.1', 0), functools.partial(_ComCache, directory=str(tmp_path)))
     srv.daemon_threads = True
     threading.Thread(target=srv.serve_forever, daemon=True).start()
     yield tmp_path, f'http://127.0.0.1:{srv.server_address[1]}/'

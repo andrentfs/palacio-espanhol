@@ -8,6 +8,10 @@ RAIZ = pathlib.Path(__file__).resolve().parents[2]
 D = json.loads((RAIZ / 'data/fala.json').read_text(encoding='utf-8'))
 CURSO = json.loads((RAIZ / 'data/curso.json').read_text(encoding='utf-8'))
 MIC = """
+// O reconhecimento é simulado. A gravação opcional também não pode pedir o microfone real.
+Object.defineProperty(navigator, 'mediaDevices', { configurable: true, value: {
+  getUserMedia: async () => { throw new DOMException('Microfone simulado', 'NotAllowedError'); }
+} });
 window.__dizer = []; window.__falas = [];
 class SR {
   start() { setTimeout(() => { if (!__dizer.length) return; const r = [].concat(__dizer.shift()).map(x => ({ transcript: x }));
@@ -127,7 +131,7 @@ def test_sombra_sem_youtube_usa_a_voz(falar):
     p = falar('#falar-sombra-3')                         # o endereço antigo leva para a tela nova
     p.wait_for_function("location.hash === '#sombra-3'")
     p.wait_for_selector('[data-act=sb-ouvir]:not([disabled])', timeout=15000)
-    t = p.inner_text('.sb-frase')
+    t = p.text_content('.sb-frase').strip()
     p.click('[data-act=sb-ouvir]')
     assert p.evaluate('__falas.at(-1)') == t
     p.evaluate('t => __dizer.push(t)', t)

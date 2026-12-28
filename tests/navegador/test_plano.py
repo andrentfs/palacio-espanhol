@@ -14,7 +14,7 @@ def test_plano_simulacao_hoje_e_navegacao(pagina):
     p = configurar(pg)
     antes = pg.estado()
     assert antes['plano']['config']['velocidade'] == 1.25
-    assert 'Present Simple' in p.inner_text('.pl-hoje')
+    assert 'El alfabeto español' in p.inner_text('.pl-hoje')
     assert p.locator('.pl-pausa').count() == 2
     p.click('[data-pl-dia="1"]')
     assert p.locator('#pl-hoje').count() == 0

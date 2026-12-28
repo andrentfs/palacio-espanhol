@@ -360,7 +360,7 @@ def test_B12_traducao_vista_na_pratica_continua_contando_depois_de_recarregar(pa
     p.reload()
     p.wait_for_selector('.ex')
     if p.locator('#ans').count():
-        p.fill('#ans', 'an')
+        p.fill('#ans', 'jirafa')
         p.click('[data-act=check]')
     else:
         p.locator('.opts button').first.click()
@@ -392,7 +392,7 @@ def test_B13_pausa_continua_depois_de_recarregar(pagina):
 
 # ---------------------------------------------------------------- B15 — voz para ditado (P2)
 
-def test_B15_sem_voz_em_ingles_a_revisao_nao_pede_ditado(pagina):
+def test_B15_sem_voz_em_espanhol_a_revisao_nao_pede_ditado(pagina):
     # redefine getVoices na instância e no protótipo: no WebKit a simples atribuição pode não valer
     sem_voz = """if (window.speechSynthesis) { const so_pt = () => [{ lang: 'pt-BR', name: 'Português' }];
       for (const alvo of [speechSynthesis, Object.getPrototypeOf(speechSynthesis)]) {
@@ -402,8 +402,8 @@ def test_B15_sem_voz_em_ingles_a_revisao_nao_pede_ditado(pagina):
     estado = {'aulas': {str(i): dict(feita, data=f'2026-11-2{i}') for i in (1, 2, 3)}, 'videos': {}, 'erros': {f'{i}:5': 4 for i in (1, 2, 3)}}
     pg = pagina(estado=estado, relogio=MANHA, init=sem_voz)
     p = pg.abrir('revisar')
-    # a simulação precisa estar valendo neste navegador: sem voz em inglês de fato
-    assert p.evaluate("!window.speechSynthesis || !speechSynthesis.getVoices().some(v => /^en/i.test(v.lang))")
+    # a simulação precisa estar valendo neste navegador: sem voz em espanhol de fato
+    assert p.evaluate("!window.speechSynthesis || !speechSynthesis.getVoices().some(v => /^es/i.test(v.lang))")
     tipos = []
     for _ in range(3):
         for _ in range(3):
@@ -472,21 +472,29 @@ def test_B20_lacuna_errada_pode_ser_contestada_na_pratica_como_na_revisao(pagina
 
 # ---------------------------------------------------------------- migração com aba v2 aberta e nova tentativa
 
-def test_B3_aba_v2_aberta_depois_da_migracao_nao_sobrescreve_e_pode_ser_usada(pagina, servidor_v2_antigo):
-    base = servidor_v2_antigo
-    estado = {'aulas': {'3': aula_pronta_para_concluir(), '4': aula_pronta_para_concluir()}, 'videos': {}, 'erros': {}}
-    pg = pagina(servidor_base=base, estado=estado)
-    velha = pg.abrir('revisao', base=f'{base}/antigo')        # versão 2 (localStorage), aberta antes da atualização
-    nova = pg.abrir('revisao', aba=pg.nova_aba(), base=f'{base}/novo')
-    concluir(nova, f'{base}/novo', 3)                          # na versão nova: aula 3
-    concluir(velha, f'{base}/antigo', 4)                       # a aba v2 continua sendo usada: aula 4
+def test_B3_aba_v2_aberta_depois_da_migracao_nao_sobrescreve_e_pode_ser_usada(pagina):
+    from conftest import aba_legada
+    estado = {'v': 2, 'aulas': {'3': aula_pronta_para_concluir(), '4': aula_pronta_para_concluir()},
+              'videos': {}, 'erros': {}, 'eventos': [], 'seq': 0, 'fsrs': {'cartoes': {}, 'revlog': []}, 'revisaoAtual': None}
+    pg = pagina()
+    velha = aba_legada(pg)
+    base = pg.base
+    gravar = """e => localStorage.setItem('palacio-espanhol-v2', JSON.stringify({
+        formato:'palacio/2', estado:e, autor:'legado', rev:e.seq+1, gravadoEm:new Date().toISOString()
+    }))"""
+    velha.evaluate(gravar, estado)
+    nova = pg.abrir('revisao', aba=pg.nova_aba())
+    concluir(nova, base, 3)
+    estado['aulas']['4'].update(status='concluido', data='2026-12-01')
+    estado['seq'] += 1
+    velha.evaluate(gravar, estado)
     nova.wait_for_selector('[data-aviso=v1]', timeout=5000)
     st = pg.estado(aba=nova)
     assert CONCLUIDAS(st) == {'3'}, 'o progresso da aba antiga entrou sem o aluno decidir'
     nova.click('[data-act=av-v1-usar]')
     nova.wait_for_function("document.querySelector('#toast').textContent.includes('aba antiga')")
     assert CONCLUIDAS(pg.estado(aba=nova)) == {'4'}
-    nova.goto(f'{base}/novo/#revisao')
+    nova.goto(f'{base}/#revisao')
     nova.click('[data-act=restore-prev]')                    # o progresso novo virou a cópia anterior
     nova.wait_for_function("document.querySelector('#toast').textContent.includes('restaurada')")
     assert CONCLUIDAS(pg.estado(aba=nova)) == {'3'}

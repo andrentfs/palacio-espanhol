@@ -80,7 +80,7 @@ def test_A1_gravacao_obsoleta_e_bloqueada_e_preservada(pagina):
     b = pg.nova_aba(init="window.addEventListener('storage', e => e.stopImmediatePropagation(), true);")
     pg.abrir('aula-4', aba=b)
     a.wait_for_selector('#ans')
-    a.fill('#ans', 'an')
+    a.fill('#ans', 'jirafa')
     a.click('[data-act=check]')
     a.wait_for_selector('.fb.ok')
     esperar(a)
@@ -100,25 +100,23 @@ def test_A1_gravacao_obsoleta_e_bloqueada_e_preservada(pagina):
         assert any(k.startswith('palacio-es-nao-gravado') for k in pg.chaves()), 'a resposta da aba B não foi preservada'
 
 
-def test_A1_aba_da_versao_anterior_nao_apaga_o_progresso_novo(pagina, servidor_duas_versoes):
-    base = servidor_duas_versoes
-    pg = pagina(servidor_base=base, texto_bruto=TEXTO_V1, relogio=MANHA)
-    velha = pg.abrir('aula-4', base=f'{base}/antigo')        # aba antiga, aberta antes da atualização
-    nova = pg.abrir('revisar', aba=pg.nova_aba(), base=f'{base}/novo')
+def test_A1_aba_da_versao_anterior_nao_apaga_o_progresso_novo(pagina):
+    from conftest import aba_legada
+    pg = pagina(texto_bruto=TEXTO_V1, relogio=MANHA)
+    velha = aba_legada(pg)
+    nova = pg.abrir('revisar', aba=pg.nova_aba())
     for _ in range(3):
         responder(nova, certo=True)
         nova.wait_for_selector('.fb.ok')
         proxima(nova)
     nova.wait_for_selector('#rvres')
     # a aba antiga continua sendo usada e grava no formato v1
-    velha.wait_for_selector('.ex')
-    if velha.locator('#ans').count():
-        velha.fill('#ans', 'xyz')
-        velha.click('[data-act=check]')
-    else:
-        velha.locator('.opts button').first.click()
-    esperar(velha)
-    pg.abrir('revisao', aba=nova, base=f'{base}/novo')
+    velha.evaluate("""() => {
+        const k = 'palacio-espanhol-v1', estado = JSON.parse(localStorage.getItem(k));
+        estado.aulas[4].primeira = 1;
+        localStorage.setItem(k, JSON.stringify(estado));
+    }""")
+    pg.abrir('revisao', aba=nova)
     st = pg.estado(aba=nova)              # o progresso confirmado da versão nova (no código auditado, a chave v2)
     assert st and st.get('v') == 2 and any(r['aula'] == 1 for r in st['fsrs']['revlog']), 'a revisão feita na versão nova foi apagada'
     assert nova.locator('#aviso:not([hidden])').count(), 'o aluno precisa saber que a aba antiga gravou progresso à parte'
@@ -503,9 +501,9 @@ def test_P2_ajuda_na_pratica_vale_so_para_aquela_tentativa(pagina):
         if p.locator('#nextbtn').count():
             p.click('#nextbtn')
             p.wait_for_timeout(80)
-        if p.locator('#ans').count() and 'hour' in p.inner_text('.ex'):
+        if p.locator('#ans').count() and 'come hojas verdes' in p.inner_text('.ex'):
             break
-        if p.locator('[data-act=ditado-sem-voz]').count():      # navegador sem voz em inglês: pula sem contar
+        if p.locator('[data-act=ditado-sem-voz]').count():      # navegador sem voz em espanhol: pula sem contar
             p.click('[data-act=ditado-sem-voz]')
             p.wait_for_timeout(80)
             continue
@@ -519,7 +517,7 @@ def test_P2_ajuda_na_pratica_vale_so_para_aquela_tentativa(pagina):
             p.fill('#ans', 'x')
             p.click('[data-act=check]')
         p.wait_for_selector('.fb')
-    p.fill('#ans', 'an')
+    p.fill('#ans', 'jirafa')
     p.click('[data-act=check]')
     p.wait_for_selector('.fb.ok')
     leitura = p.evaluate("Palacio.depuracao.lerPrincipal()")

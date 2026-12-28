@@ -46,8 +46,11 @@ def conferir(p, t):
 
 def confirmar(p):
     p.click('#ai-confirmar')
-    p.wait_for_selector('#ai-msg')
-    return p.inner_text('#ai-msg')
+    # Capture a mensagem visível no mesmo quadro, antes de um novo desenho da tela.
+    return p.wait_for_function("""() => {
+        const el = document.querySelector('#ai-msg');
+        return el && el.getClientRects().length && el.innerText;
+    }""").json_value()
 
 
 def importar_ok(p, t=None):

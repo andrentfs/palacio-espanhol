@@ -858,8 +858,8 @@ h2.sec{margin-top:34px}
 .sb-capa>*{grid-area:1/1}
 .sb-capa .room{width:100%;height:100%;border-radius:0;box-shadow:none}
 .sb-capa .btn{margin-bottom:16px;min-height:52px;padding-inline:22px;z-index:1;opacity:1}
-.sb-aula{display:flex;align-items:center;gap:10px;margin-top:10px;font-weight:700}
-.sb-aula select{flex:1;min-height:46px;padding:0 10px;border-radius:12px;border:2px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-weight:400;text-overflow:ellipsis}
+.sb-aula{display:flex;overflow:clip;overflow-clip-margin:5px;align-items:center;gap:10px;margin-top:10px;font-weight:700}
+.sb-aula select{flex:1;min-width:0;min-height:46px;padding:0 10px;border-radius:12px;border:2px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-weight:400;text-overflow:ellipsis}
 .sb .panel{text-align:center}
 .sb-passos{display:flex;justify-content:center;gap:6px}
 .sb-passos i{width:26px;height:7px;border-radius:9px;background:var(--line);transition:background-color 200ms ease}

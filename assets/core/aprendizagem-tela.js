@@ -90,7 +90,7 @@
     }
     return `<section class="panel"><h2>Produção de frases</h2>
       <p class="muted">Verificações locais e análises externas no período. Não entram na taxa dos exercícios nem na revisão espaçada.</p>
-      <ul class="ap-lista">${frases.map(f=>`<li><div>${aula(f.id,f.id+'. '+f.titulo)}
+      <ul class="ap-lista">${frases.map(f=>`<li><div>${aula(f.id,num(f.id)+'. '+f.titulo)}
         <p>Acertos locais · ${f.independentes} sem ajuda · ${f.assistidos} com ajuda</p>
         <p>${qtd(f.externas,'análise externa','análises externas')} · ${f.semAvaliacao} sem avaliação</p>
         ${f.motivo?`<p>Última dificuldade · ${motivos[f.motivo]}</p>`:''}

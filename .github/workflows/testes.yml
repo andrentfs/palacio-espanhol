@@ -20,8 +20,6 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v5
-        with:
-          fetch-depth: 0          # os testes de aba antiga usam commits anteriores (git worktree)
       - uses: actions/setup-node@v5
         with:
           node-version: '22'
@@ -43,8 +41,6 @@ jobs:
         navegador: [chromium, firefox, webkit]
     steps:
       - uses: actions/checkout@v5
-        with:
-          fetch-depth: 0
       - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
