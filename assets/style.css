@@ -1256,3 +1256,29 @@ html:has(.com-guia){scroll-padding-top:136px}
 .ct-dupla{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px}
 .ct-dupla p{white-space:pre-wrap;overflow-wrap:anywhere}
 .ct-voltar{padding:10px;background:var(--teal-bg);border-radius:12px}
+
+/* Prática no aparelho */
+.bl-inicio{border-block:1px solid var(--line);padding:18px 0;margin-block:12px}
+.bl-inicio summary,#bl-extra summary,.bl summary{cursor:pointer;color:var(--teal);font-weight:750;padding-block:10px}
+.bl-inicio fieldset{display:flex;gap:12px;flex-wrap:wrap;border:0;min-width:0;padding:10px 0}
+.bl-inicio label,.bl label{display:block;margin-block:8px}
+.bl-inicio input[type=checkbox],.bl input[type=checkbox]{width:auto;accent-color:var(--teal)}
+.bl-inicio .row,.bl .row,.bl-aula{flex-wrap:wrap;gap:12px}
+.bl-aula{margin-block:10px;font-size:15px}
+.bl :is(select,input,textarea),.bl-inicio select{max-width:100%;min-width:0;font:inherit}
+.bl select{width:100%;text-overflow:ellipsis}
+.bl,.bl-inicio,.bl .row>*,.bl .vj-lista>*{min-width:0;overflow-wrap:anywhere}
+.bl article{padding:18px 0;border-bottom:1px solid var(--line)}
+.bl article p,.bl-ex label{white-space:pre-wrap}
+.bl button[aria-pressed=true]{color:var(--teal);background:var(--teal-bg);border-color:var(--teal)}
+.bl #bl-chat,.bl #bl-lab{margin-block:18px}
+.bl #bl-linha{font-size:1.3rem}
+.bl #bl-msg{font-weight:700}
+@media print{
+  body:has(#bl-notas)>:not(#app),#app:has(#bl-notas) .bl>:not(h1,#bl-notas),#bl-notas :is(.row,.bl-ex),#app:has(#bl-notas) .ct-voltar{display:none!important}
+  #bl-notas article{break-inside:avoid}
+  #bl-notas article>p{display:block!important}
+}
+.bl-resumo{font-size:14px;margin-bottom:14px}
+.bl-resumo .row{gap:10px;flex-wrap:wrap}
+.bl-resumo p{margin:8px 0}

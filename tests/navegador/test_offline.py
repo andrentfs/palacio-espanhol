@@ -27,3 +27,10 @@ def test_reabre_e_estuda_com_servidor_desligado(navegador):
         p.wait_for_selector('#vj-texto')
         assert p.evaluate("fetch(Palacio.versao.dado('data/ditados.json')).then(r=>r.ok)")
         assert p.evaluate("Palacio.depuracao.salvo()")['viagem']['cartoes']['cafe']['caixa'] == 1
+        p.goto(base + 'index.html#guia')
+        p.reload()
+        p.select_option('#bl-cat', 'Emergência')
+        assert 'ambulancia' in p.inner_text('#bl-cartoes')
+        p.goto(base + 'index.html#ouvido-1')
+        p.wait_for_selector('#bl-resposta')
+        assert 'Saludos' in p.inner_text('#bl-linha')

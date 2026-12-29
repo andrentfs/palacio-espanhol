@@ -213,3 +213,12 @@ Em **Mais**, abra a Central para montar um roteiro de 15, 30 ou 40 minutos. A et
 O treino por erro usa questões pendentes. Nas lacunas, depois de acertar a palavra, reconstrua a frase inteira. Três dias de acerto indicam recuperação nesse treino separado, sem modificar os cartões do curso. O relatório compara o mês anterior com o atual, mostra sinais de portunhol repetidos e permite comparar entradas do diário localmente. O desafio mensal usa quatro modelos exclusivos com variações de contexto. Não equivale a um exame de proficiência.
 
 Em **Memória da IA**, escolha entre seis estilos de conversa e decida se quer incluir palavras salvas. Revise o texto antes de copiar para o serviço escolhido. A avaliação volta por importação manual.
+
+### Prática no aparelho
+
+Na página inicial, **Continuar estudando** retoma uma sessão, roteiro ou revisão em andamento e, na ausência deles, abre a próxima aula. Personalize até cinco atalhos. O modo avançado expande as opções de prática do palácio. As preferências, anotações, caminhos concluídos, favoritos de viagem e a fila de escuta acompanham o backup.
+
+- **Laboratório auditivo** usa a voz do aparelho para ler trechos de podcasts e legendas das aulas, com exemplos como alternativa. Ajuste a velocidade e o número de repetições. A ajuda automática passa da legenda para lacunas e depois para o ditado. Os últimos 100 trechos com erros podem ser praticados novamente.
+- **Simulador** apresenta oito situações com duas escolhas cada. A resposta livre fica na tela e pode ser copiada com o diálogo para uma conversa externa. O navegador registra o caminho concluído.
+- **Caderno** guarda até 500 anotações, frases e regras. O filtro seleciona o conteúdo para impressão, PDF pelo navegador ou cópia para IA. Confira a prévia antes de compartilhar.
+- **Espanhol de viagem** inclui cartões e favoritos. Atualize o pacote em Offline para consultar o texto sem conexão. Para ouvir offline, o dispositivo precisa ter uma voz em espanhol instalada.

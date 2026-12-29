@@ -21,6 +21,7 @@
       'Eventos':e.eventos.length,'Palavras':Object.keys(e.vocab?.itens||{}).length,
       'Diário':Object.keys(e.fluencia?.diario||{}).length,'Avaliações':Object.keys(e.avaliacoes?.sessoes||{}).length,
       'Missões':Object.keys(e.viagem?.cartoes||{}).length,'Práticas':e.pratica?.resultados.length||0,
+      'Anotações':e.bolso?.notas.length||0,'Caminhos':e.bolso?.finais.length||0,'Para ouvir':e.bolso?.repetir.length||0,'Frases de viagem':e.bolso?.favoritos.length||0,
       'Favoritos':e.central?.favoritos.length||0,'Listas':e.central?.listas.length||0,'Treinos':e.central?.treinos.length||0,'Desafios':e.central?.provas.length||0,
       'Reforços':Object.keys(e.oficina?.revisoes||{}).length};
   }
