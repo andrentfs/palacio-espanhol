@@ -88,7 +88,7 @@
     const op = tempos(pl), T = op.marcado, etapas = E.montar(dados(T)), total = etapas.reduce((n, e) => n + e.min, 0);
     return `<div class="est" id="est">${planoHTML(pl)}
       <div class="est-tempos" role="group" aria-label="Quanto tempo você tem agora?">${op.opcoes.map(m => `<button data-act="es-min" data-m="${m}" aria-pressed="${m === T}">${m} min${m === op.sessao ? '<small>do plano</small>' : ''}</button>`).join('')}</div>
-      <button class="btn honey est-ir" data-act="es-ir">Estudar agora</button>
+      <button class="btn honey est-ir" data-act="es-ir">Estudar agora</button> <a href="#central">${ST().central?.plano?"Retomar roteiro":"Roteiro com áudio, leitura e IA"}</a>
       <ol class="est-plano" aria-label="O que vem nesta sessão, cerca de ${total} minutos">${etapas.map(e => `<li><span>${esc(titulo(e))}</span><i>${e.min} min</i></li>`).join('')}</ol>
       ${avisoCopia(5)}</div>`;
   }

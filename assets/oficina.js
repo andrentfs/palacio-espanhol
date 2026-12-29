@@ -54,7 +54,7 @@ window.Palacio.criarOficina = function({app,estado,estadoAula,curso,save,esc,cop
     const frase=ex[indice], pt=a.exemplos_pt?.[indice], palavras=frase.match(/\p{L}+/gu);
     const chave=[...palavras].sort((x,y)=>y.length-x.length)[0];
     const normal=t=>P.fala.norm(t);
-    pagina('Reforço · '+a.titulo,`<p>${fila.length} revisões para hoje · ${foco?.aula.id===a.id?'Aula com erros pendentes':'Prática de recuperação'}</p>
+    pagina('Reforço · '+a.titulo,`<p><a href="#precisao">Treinar a questão que errei</a></p><p>${fila.length} revisões para hoje · ${foco?.aula.id===a.id?'Aula com erros pendentes':'Prática de recuperação'}</p>
       <div class="vj-links">${fila.map(l=>`<a href="#reforco-${l.num}">Aula ${l.num}</a>`).join('')}</div>
       <details><summary>Rever a explicação</summary><p>${esc(a.foco)}</p>${a.regra.map(([x,y])=>`<p>${esc(x)} · ${esc(y)}</p>`).join('')}</details>
       <div class="panel" id="of-rodada"></div><a href="#aula-${a.num}">Ver aula ${a.num}</a>`);

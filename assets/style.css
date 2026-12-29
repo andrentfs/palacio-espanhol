@@ -1241,3 +1241,18 @@ html:has(.com-guia){scroll-padding-top:136px}
 .oficina select{display:block;margin:12px 0}
 #of-drop{border:2px dashed var(--teal)}
 #of-comparar button{overflow-wrap:anywhere;max-width:100%;margin-block:10px}
+
+/* Estudo personalizado */
+.ct .row{align-items:end;flex-wrap:wrap}
+.ct :is(select,input,textarea){max-width:100%;min-width:0}
+.ct-item{display:flex;align-items:center;gap:12px;border-bottom:1px solid var(--line);padding:14px 0;flex-wrap:wrap}
+.ct-item a{flex:1 1 180px;text-decoration:none;overflow-wrap:anywhere}
+.ct-item select{width:auto;max-width:min(100%,230px)}
+.ct-item [aria-pressed=true],.ct [aria-current]{color:var(--teal);background:var(--teal-bg);font-weight:bold}
+.ct li{padding:8px}
+.ct progress{accent-color:var(--teal);max-width:100%}
+.ct table{width:100%;text-align:left;font-variant-numeric:tabular-nums}
+.ct :is(th,td){border-bottom:1px solid var(--line);padding:8px 1px}
+.ct-dupla{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px}
+.ct-dupla p{white-space:pre-wrap;overflow-wrap:anywhere}
+.ct-voltar{padding:10px;background:var(--teal-bg);border-radius:12px}

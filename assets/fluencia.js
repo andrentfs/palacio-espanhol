@@ -47,12 +47,25 @@ window.Palacio.criarFluencia = function({app, estado, curso, save, esc, copy, to
       ultima && 'Última avaliação externa não verificada: '+JSON.stringify([ultima.resumo,ultima.recomendacoes])
     ].filter(Boolean).join('\n');
   }
+  const modos=[
+    ['Conversação livre','Converse sobre meu cotidiano e adapte as perguntas às respostas.'],
+    ['Professor rigoroso','Corrija cada deslize, explique a regra e peça uma reformulação antes de avançar.'],
+    ['Simulação de viagem','Simule uma viagem pela Espanha, com um imprevisto na estação e outro no hotel.'],
+    ['Entrevista de emprego','Entreviste-me para uma vaga. Peça exemplos de decisões e negocie as condições.'],
+    ['Revisão dos meus erros','Priorize erros recorrentes e teste a mesma regra em frases inéditas.'],
+    ['Somente em espanhol','Habla y corrige exclusivamente en español, incluso las explicaciones. Conserva las claves del JSON de evaluación.']
+  ];
   function memoria() {
+    const plano=estado().central?.plano, etapa=plano?.etapas[plano.i];
+    const duracao=etapa?.id==='memoria'?etapa.min:15;
     pagina(nomes.memoria,`<p>Guarde onde parou e o que quer praticar. O contexto usa seu progresso, estas notas e o resumo da última avaliação importada. O diário e os áudios ficam de fora.</p>
       <div class="panel"><label>Notas para a próxima conversa<textarea id="fu-notas" maxlength="1500" rows="5">${esc(dados().notas)}</textarea></label>
       ${btn('salvar','Salvar notas')}<p>${P.avaliacoes.listar(estado()).length} avaliações externas importadas</p></div>
       <h2>Continuar com seu professor</h2><p>Salve as notas antes de preparar a sessão. A prévia inclui os exercícios selecionados e o formato de avaliação para importar depois em <a href="#avaliacoes">Avaliações de IA</a>.</p>
-      ${btn('gerar','Preparar sessão de 15 min')}`);
+      <label>Estilo de conversa<select id="fu-modo">${modos.map(([t],i)=>`<option value="${i}">${t}</option>`).join('')}</select></label>
+      <label><input type="checkbox" id="fu-vocab"> Incluir até oito palavras guardadas, priorizando as que errei</label>
+      ${btn('gerar','Preparar sessão de '+duracao+' min')}<p>Copie a prévia para ChatGPT, Claude ou Gemini. Depois, <a href="#avaliacoes">importe a avaliação</a>.</p>`);
+    for(const id of ['modo','vocab']) $('#fu-'+id).onchange=()=>$('#fu-previa').replaceChildren();
     const original = dados().notas;
     $('#fu-notas').oninput = ()=>$('#fu-previa').replaceChildren();
     $('#fu-salvar').onclick = async ()=>{
@@ -61,8 +74,13 @@ window.Palacio.criarFluencia = function({app, estado, curso, save, esc, copy, to
     };
     $('#fu-gerar').onclick = ()=>{
       if ($('#fu-notas').value.trim()!==dados().notas) { $('#fu-aviso').textContent='Salve as alterações nas notas primeiro.'; return; }
-      const r = P.prompts.gerar(estado(),curso(),{modalidade:'tutor',duracao:15,retorno:true},new Date(),{sessaoId:novoIdSessao()});
-      previa(contexto()+'\n\n'+r.texto);
+      const i=+$('#fu-modo').value;
+      const palavras=$('#fu-vocab').checked?Object.entries(P.vocabulario.itens(estado())).sort((a,b)=>b[1].erros-a[1].erros).slice(0,8).map(([k])=>k):[];
+      const config={modalidade:i===4?'revisao':i===1?'tutor':'conversacao',duracao,retorno:true,
+        contexto:i===2?'viagem':i===3?'profissional':'cotidiano',idioma:i===5?'en':'pt',correcao:i===1?'apos_cada':'ao_final'};
+      if(i===4) config.foco='dificuldade';
+      const r = P.prompts.gerar(estado(),curso(),config,new Date(),{sessaoId:novoIdSessao()});
+      previa(modos[i][1]+'\n'+contexto()+(palavras.length?'\nPratique estas palavras: '+JSON.stringify(palavras):'')+'\n\n'+r.texto);
     };
   }
   function diario(dia=today()) {
@@ -216,7 +234,7 @@ window.Palacio.criarFluencia = function({app, estado, curso, save, esc, copy, to
     const resumo = `${vocab.length} palavras guardadas · ${vocab.filter(i=>i.n>0).length} já revisadas`;
     const data = d=>d.slice(5).split('-').reverse().join('/');
     const periodo = x=>data(x.dias[0])+' a '+data(x.dias.at(-1));
-    pagina(nomes.fluencia,`<p>Compare dias consecutivos de prática. Os números mostram atividade registrada, sem estimar nível ou pronúncia.</p>
+    pagina(nomes.fluencia,`<a href="#evolucao">Ver evolução mensal e comparar diário</a><p>Compare dias consecutivos de prática. Os números mostram atividade registrada, sem estimar nível ou pronúncia.</p>
       <div class="row">${[7,30].map(m=>`<button class="btn ${n===m?'honey':'ghost'}" data-periodo="${m}" aria-pressed="${n===m}">${m} dias</button>`).join('')}</div>
       <div class="panel"><h2>Meta semanal · ${semana}/${f.meta} dias</h2><progress max="${f.meta}" value="${Math.min(semana,f.meta)}"></progress>
       <label>Dias de prática nos últimos sete <select id="fu-meta">${Array.from({length:7},(_,i)=>`<option ${i+1===f.meta?'selected':''}>${i+1}</option>`).join('')}</select></label></div>

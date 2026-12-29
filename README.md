@@ -205,3 +205,11 @@ Em **Continuar com IA**, importe uma avaliação pelo fluxo de prévia e confirm
 O acervo inclui 50 leituras, 50 episódios com voz sintetizada, 25 minissimulados, 30 histórias, 100 missões e 20 personagens. Parte das atividades explora caminhos diferentes dos mesmos roteiros. O diário alterna 365 propostas, incluindo combinações de temas e tarefas de escrita.
 
 Em **Backups**, configure o lembrete e baixe o JSON para guardar em outro aparelho. Compare até dois arquivos com o progresso atual antes de escolher qual restaurar. A restauração substitui o progresso inteiro. As versões locais ficam no navegador e podem desaparecer ao limpar os dados do site. O GitHub Pages serve os arquivos estáticos e não recebe seu progresso.
+
+### Central de estudos
+
+Em **Mais**, abra a Central para montar um roteiro de 15, 30 ou 40 minutos. A etapa permanece salva até você confirmar ou encerrar. O roteiro não atribui notas. O Acervo pesquisa aulas e práticas por nível, assunto e situação. Recentes registra as últimas 30 atividades abertas pelo Acervo. Favoritos e listas acompanham o arquivo de progresso.
+
+O treino por erro usa questões pendentes. Nas lacunas, depois de acertar a palavra, reconstrua a frase inteira. Três dias de acerto indicam recuperação nesse treino separado, sem modificar os cartões do curso. O relatório compara o mês anterior com o atual, mostra sinais de portunhol repetidos e permite comparar entradas do diário localmente. O desafio mensal usa quatro modelos exclusivos com variações de contexto. Não equivale a um exame de proficiência.
+
+Em **Memória da IA**, escolha entre seis estilos de conversa e decida se quer incluir palavras salvas. Revise o texto antes de copiar para o serviço escolhido. A avaliação volta por importação manual.

@@ -1,7 +1,7 @@
 /* Palácio do Espanhol — app estático (GitHub Pages) que também roda como artefato do Claude.
    No GitHub Pages: vídeo embutido (YouTube IFrame API), voz pelo navegador, correção via prompt copiado.
    No artefato: vídeo abre no YouTube, correção e dúvidas pelo Claude (sample), ditado e voz (dictation/tts). */
-if (!window.Palacio?.classificar || !window.Palacio.avaliacoes || !window.Palacio.viagem || !window.Palacio.criarViagem || !window.Palacio.pratica || !window.Palacio.criarPratica || !window.Palacio.fluencia || !window.Palacio.criarFluencia || !window.Palacio.oficina || !window.Palacio.criarOficina) {
+if (!window.Palacio?.classificar || !window.Palacio.avaliacoes || !window.Palacio.viagem || !window.Palacio.criarViagem || !window.Palacio.pratica || !window.Palacio.criarPratica || !window.Palacio.fluencia || !window.Palacio.criarFluencia || !window.Palacio.oficina || !window.Palacio.criarOficina || !window.Palacio.central || !window.Palacio.criarCentral) {
   // Sem estes módulos a revisão e o progresso ficam incompletos. Não abrir nem gravar o banco.
   document.querySelector('#meta').textContent = '';
   document.querySelector('#app').innerHTML = '<section class="band"><div class="wrap" role="alert"><h2>Não consegui carregar a revisão e o progresso</h2><p>Confira sua conexão e tente de novo. Seu progresso não foi alterado.</p><button class="btn" id="recarregar">Recarregar</button></div></section>';
@@ -911,7 +911,7 @@ function vestir(h) {
   document.documentElement.style.setProperty('--amb', env.parede); document.documentElement.style.setProperty('--amb-chao', env.chao);
 }
 const VIAGEM = P.criarViagem({ app, estado: () => ST, save, render, speak });
-const rotaViagem = h => OFICINA.rota(h) || FLUENCIA.rota(h) || PRATICA.rota(h) || /^(imersao|historias|vivir|professor|offline)(-[a-z]+){0,2}$/.test(h);
+const rotaViagem = h => CENTRAL.rota(h) || OFICINA.rota(h) || FLUENCIA.rota(h) || PRATICA.rota(h) || /^(imersao|historias|vivir|professor|offline)(-[a-z]+){0,2}$/.test(h);
 function renderMeta() {
   VIAGEM.menu();
   vestir(location.hash.replace('#', ''));
@@ -2467,6 +2467,7 @@ const TR = { hash: null, s: null, fim: null, pick: [], dado: '' };
 const trPendentes = () => P.treino.pendentes(ST, DATA, new Date(), r => { const g = getEx(r); return !!g && (g.ex.tipo !== 'ditado' || temAudio()); });
 const PRATICA = P.criarPratica({app, estado: () => ST, save, esc, copy, abrirPrompt, carregarDicionario, getEx, doneCount, streak, vozDe});
 const FLUENCIA = P.criarFluencia({app, estado:()=>ST, curso:()=>DATA, save, esc, copy, today, doneCount, streak, focoProfessor, novoIdSessao, carregarFala:()=>FALAR.carregar()});
+const CENTRAL = P.criarCentral({app, estado:()=>ST, curso:()=>DATA, save, esc, today, copy, getEx, pendentes:trPendentes, confere, expected, atividades});
 const OFICINA = P.criarOficina({app, estado:()=>ST, estadoAula:S, curso:()=>DATA, save, esc, copy, roomSVG, forcaDe, simbolosDe,
   separarSimbolos, focoProfessor, progressoDeTexto, substituirProgresso, restaurarBackup, baixarProgresso, carregarDicionario,
   copias:()=>COPIAS, temBackup:()=>TEM_BACKUP, proxima:nextLesson,
@@ -2509,7 +2510,7 @@ function renderProfessor() {
   const falas = P.fala.doDia(ST,today()).n;
   if (!falas) sugerir('falar','Praticar em voz alta','Ainda não há falas registradas hoje em Falar ou Sombra.');
   app.innerHTML = `<section class="band"><div class="wrap vj"><div class="kicker">Seu treino de hoje</div>
-    <h1>Professor adaptativo</h1>${OFICINA.links()}<div class="vj-links">${FLUENCIA.links()}</div>
+    <h1>Professor adaptativo</h1>${CENTRAL.links()}${OFICINA.links()}<div class="vj-links">${FLUENCIA.links()}</div>
     <p>${a.estudou || foco ? 'As sugestões mudam com seus erros, revisões e avanços.' : 'Comece com uma aula ou uma missão. Suas respostas vão orientar os próximos treinos.'}</p>
     <div class="panel" id="pr-diagnostico"></div>
     <div class="vj-lista">${dicas.join('')}</div>
@@ -2680,7 +2681,7 @@ function mapaMemoriaHTML() {
 }
 const MAIS = [['palavras', 'Palavras', 'As que você guardou nos vídeos'], ['sombra', 'Sombra', 'Fale junto: repita as frases do professor'], ['plano', 'Meu plano', 'Rotina, agenda e previsão de término'], ['nivelamento', 'Por onde começar', 'Poucas perguntas para achar o seu cômodo'], ['prompts', 'Prompts', 'Leve sua aula para o ChatGPT ou o Claude'], ['avaliacoes', 'Avaliações de IA', 'Guarde o resultado das conversas com a IA']];
 function renderMais() {
-  app.innerHTML = `<section class="band"><div class="wrap"><h1>${VIAGEM.t('Mais','Más')}</h1>${OFICINA.links()}<div class="vj-links fu-links">${FLUENCIA.links()}</div>${VIAGEM.atalhos()}<div class="mais">${MAIS.map(([h, t, d]) => `<a href="#${h}"><b>${t}</b><span class="muted">${d}</span></a>`).join('')}</div></div></section>`;
+  app.innerHTML = `<section class="band"><div class="wrap"><h1>${VIAGEM.t('Mais','Más')}</h1>${CENTRAL.links()}${OFICINA.links()}<div class="vj-links fu-links">${FLUENCIA.links()}</div>${VIAGEM.atalhos()}<div class="mais">${MAIS.map(([h, t, d]) => `<a href="#${h}"><b>${t}</b><span class="muted">${d}</span></a>`).join('')}</div></div></section>`;
 }
 
 /* ---------- câmera e comemoração ---------- */
@@ -3211,6 +3212,7 @@ function render() {
   else if (/^falar/.test(h)) FALAR.render(h);
   else if (h === 'estudo-fim') ESTUDAR.renderFim();
   else if (h === 'treino' || h === 'treino-professor') renderTreino();
+  else if (CENTRAL.rota(h)) CENTRAL.tela(h);
   else if (OFICINA.rota(h)) OFICINA.tela(h);
   else if (FLUENCIA.rota(h)) FLUENCIA.tela(h);
   else if (PRATICA.rota(h)) PRATICA.tela(h);
@@ -3226,6 +3228,7 @@ function render() {
   else if (h === 'prompts') renderPrompts();
   else if (h === 'avaliacoes') renderAvaliacoes();
   else renderPalace(currentDay());
+  CENTRAL.barra(h);
   renderMeta();
 }
 /* navegação sem recarregar: troca dias no lugar, mantém a rolagem e anima só o que mudou */
