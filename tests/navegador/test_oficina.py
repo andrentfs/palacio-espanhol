@@ -1,5 +1,5 @@
 import json
-from test_avaliacoes import abrir_av, conferir, confirmar, texto
+from test_avaliacoes import abrir_av, conferir, confirmar, retorno
 
 
 def test_passeio(pagina):
@@ -28,11 +28,18 @@ def test_reforco(pagina):
 
 def test_retomar(pagina):
     pg, p = abrir_av(pagina)
-    conferir(p, texto())
+    doc = retorno(versao=2)
+    doc['exercicios'][0].update(habilidade='Possessivo', tipoErro='Gramática', esperada='Mi casa.', explicacao='Use o possessivo.')
+    conferir(p, json.dumps(doc))
     confirmar(p)
     pg.abrir('retomar')
     assert 'work' in p.input_value('#of-prompt')
     assert not pg.estado().get('oficina')
+    p.select_option('#of-palavra', 'casa')
+    p.click('#of-guardar')
+    p.click('#of-confirmar')
+    p.wait_for_selector('#of-trad:has-text("Guardada")')
+    assert 'casa' in pg.estado()['vocab']['itens']
     p.check('[data-alvo="2"]')
     p.click('#of-incluir')
     p.wait_for_selector('#of-msg a')
@@ -56,6 +63,17 @@ def test_copias(pagina):
     p.set_input_files('#of-arquivo', arquivo('erro.json', {}))
     p.wait_for_selector('#of-comparar:has-text("formato")')
     assert pg.estado() == antes
+    p.select_option('#of-dias', '30')
+    p.wait_for_selector('#of-msg:has-text("atualizado")')
+    p.click('#of-ver0')
+    p.once('dialog', lambda d: d.accept())
+    p.click('#of-usar0')
+    p.wait_for_selector('#of-restaurar')
+    assert pg.estado()['oficina']['intervalo'] == 14
+    p.once('dialog', lambda d: d.accept())
+    p.click('#of-restaurar')
+    p.wait_for_function("document.querySelector('#of-dias')?.value === '30'")
+    assert pg.estado()['oficina']['intervalo'] == 30
 
 
 def test_novas_rotas(pagina):

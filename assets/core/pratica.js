@@ -96,7 +96,9 @@
         escribir:r.titulo+'. '+temas[r.k],
         oral:'Imagina esta situación: '+r.inicio+' ¿Qué harías y por qué?'} : {})};
   });
-  const catalogo = tipo=>[...niveis,...extras.filter(n=>tipo!=='dele'||n.leer)].sort((a,b)=>a.id.localeCompare(b.id));
+  const todos = [...niveis,...extras].sort((a,b)=>a.id.localeCompare(b.id));
+  const provas = todos.filter(n=>n.leer);
+  const catalogo = tipo=>tipo==='dele'?provas:todos;
   const tipos = ['biblioteca','podcast','dele'];
   function valido(p) {
     return !!p && p.v === 1 && Array.isArray(p.resultados) && p.resultados.length <= 300 &&

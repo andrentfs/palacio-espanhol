@@ -2467,7 +2467,7 @@ const TR = { hash: null, s: null, fim: null, pick: [], dado: '' };
 const trPendentes = () => P.treino.pendentes(ST, DATA, new Date(), r => { const g = getEx(r); return !!g && (g.ex.tipo !== 'ditado' || temAudio()); });
 const PRATICA = P.criarPratica({app, estado: () => ST, save, esc, copy, abrirPrompt, carregarDicionario, getEx, doneCount, streak, vozDe});
 const FLUENCIA = P.criarFluencia({app, estado:()=>ST, curso:()=>DATA, save, esc, copy, today, doneCount, streak, focoProfessor, novoIdSessao, carregarFala:()=>FALAR.carregar()});
-const OFICINA = P.criarOficina({app, estado:()=>ST, curso:()=>DATA, save, esc, copy, today, roomSVG, forcaDe, simbolosDe,
+const OFICINA = P.criarOficina({app, estado:()=>ST, estadoAula:S, curso:()=>DATA, save, esc, copy, roomSVG, forcaDe, simbolosDe,
   separarSimbolos, focoProfessor, progressoDeTexto, substituirProgresso, restaurarBackup, baixarProgresso, carregarDicionario,
   copias:()=>COPIAS, temBackup:()=>TEM_BACKUP, proxima:nextLesson,
   guardar:()=>enfileirar(async ()=>{
