@@ -1185,3 +1185,9 @@ html:has(.com-guia){scroll-padding-top:136px}
 .vj summary{cursor:pointer;color:var(--teal);font-weight:700;padding:10px 0}
 .vj [role=status]{font-weight:700;color:var(--teal)}
 .vj .btn{white-space:normal}
+.vj-mapa{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));align-items:center;gap:24px;margin-block:24px}
+.vj-mapa svg{width:100%;border-radius:var(--r);background:var(--teal-bg);font:600 15px Fredoka,sans-serif}
+.vj-mapa svg a:is(:hover,:focus) circle{stroke:var(--ink);stroke-width:3}
+.vj-selos{display:flex;flex-wrap:wrap;gap:10px;margin-block:18px}
+.vj-selos a{padding:12px;border:2px dashed var(--muted);border-radius:50%;text-align:center;text-decoration:none;font-weight:800;min-width:90px}
+.vj-selos .carimbo{border:4px double var(--teal);background:var(--teal-bg);transform:rotate(-5deg)}

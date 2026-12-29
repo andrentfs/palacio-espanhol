@@ -1,0 +1,62 @@
+/* ID permanente, fala, objetivo PT/ES, modelo, expressão, tradução, pista e grupos de alternativas. */
+(function (root) {
+  const cidades = {
+    chave: [
+      ['cafe','¿Qué te pongo?','Peça café com leite.','Pide café con leche.','Un café con leche, por favor.','con leche','com leite','Lo contrario de un café solo.','café;leche'],
+      ['nome','Soy Pablo. ¿Y tú?','Apresente-se como Ana.','Preséntate como Ana.','Me llamo Ana.','me llamo','me chamo','Una forma de decir tu nombre.','me llamo|soy|mi nombre es;Ana'],
+      ['metro','¿Busca algo?','Pergunte onde fica o metrô.','Pregunta dónde está el metro.','¿Dónde está el metro?','dónde está','onde fica','Pregunta por la ubicación.','dónde;metro'],
+      ['conta','¿Algo más?','Peça a conta com cortesia.','Pide la cuenta con cortesía.','La cuenta, por favor.','la cuenta','a conta','La pides antes de pagar en un bar.','cuenta;por favor'],
+      ['hora','¿A qué hora nos vemos?','Combine às oito.','Queda a las ocho.','Nos vemos a las ocho.','nos vemos','a gente se vê','Despedida que anticipa otro encuentro.','a las ocho'],
+      ['pao','¿Cuántas barras quiere?','Peça duas baguetes.','Pide dos barras de pan.','Dos barras de pan, por favor.','una barra de pan','uma baguete','Pan largo y estrecho.','dos;barras'],
+      ['cartao','Son doce euros.','Pergunte se pode pagar com cartão.','Pregunta si puedes pagar con tarjeta.','¿Puedo pagar con tarjeta?','con tarjeta','com cartão','Una alternativa al efectivo.','puedo|se puede;pagar;tarjeta'],
+      ['origem','¿De dónde eres?','Diga que é do Brasil.','Di que eres de Brasil.','Soy de Brasil.','soy de','sou de','Indica tu procedencia.','soy|vengo;Brasil'],
+      ['agua','¿Qué quieres beber?','Peça água sem gás.','Pide agua sin gas.','Agua sin gas, gracias.','sin gas','sem gás','Sin burbujas.','agua;sin gas']
+    ],
+    trem: [
+      ['museu','¿En qué puedo ayudarle?','Pergunte quando o museu fecha.','Pregunta cuándo cierra el museo.','¿A qué hora cierra el museo?','a qué hora','a que horas','Pregunta por la hora exacta.','cuándo|qué hora;cierra;museo'],
+      ['reserva','¿Tiene reserva?','Confirme uma reserva em nome de Silva.','Confirma una reserva a nombre de Silva.','Tengo una reserva a nombre de Silva.','a nombre de','em nome de','Identifica al titular de una reserva.','reserva;nombre;Silva'],
+      ['mala','¿Qué ha perdido?','Descreva uma mala vermelha perdida.','Describe una maleta roja perdida.','He perdido una maleta roja.','he perdido','perdi','Ya no encuentro algo.','perdido|perdí;maleta;roja'],
+      ['onibus','¿Va al casco antiguo?','Pergunte qual ônibus vai ao centro.','Pregunta qué autobús va al centro.','¿Qué autobús va al centro?','el casco antiguo','o centro histórico','La parte más vieja de la ciudad.','qué|cuál;autobús|bus;centro|casco antiguo'],
+      ['quarto','¿Qué habitación prefiere?','Peça quarto com vista.','Pide una habitación con vistas.','Quisiera una habitación con vistas.','con vistas','com vista','Desde la ventana se ve el paisaje.','habitación|cuarto;con vistas|con vista'],
+      ['foto','¿Le gusta el cuadro?','Peça permissão para tirar uma foto.','Pide permiso para hacer una foto.','¿Puedo hacer una foto?','hacer una foto','tirar uma foto','Capturar una imagen.','puedo|podría;foto|fotografía'],
+      ['rua','¿Cómo llego al puente?','Oriente a virar à direita.','Indica un giro a la derecha.','Gira a la derecha.','a la derecha','à direita','Lo contrario de a la izquierda.','gira|gire|dobla|tuerce;derecha'],
+      ['atraso','¿Ya estás aquí?','Avise que chegará dez minutos atrasado.','Avisa de que llegarás diez minutos tarde.','Llegaré diez minutos tarde.','llegar tarde','chegar atrasado','Llegar después de la hora prevista.','llegaré|llego|llegar;diez minutos;tarde|retraso'],
+      ['lembranca','¿Es para regalo?','Peça para embrulhar o presente.','Pide que lo envuelvan para regalo.','¿Puede envolverlo para regalo?','para regalo','para presente','Se dice al pedir un envoltorio especial.','envolverlo|envolver|envuelve|envuelva;regalo']
+    ],
+    caixa: [
+      ['aluguel','¿Qué quiere saber del piso?','Pergunte se o aluguel inclui despesas.','Pregunta si el alquiler incluye los gastos.','¿El alquiler incluye los gastos?','los gastos','as despesas','Pagos adicionales al alquiler.','alquiler;incluye|incluidos;gastos'],
+      ['bike','¿Qué le pasa a la bici?','Explique que o freio falha desde ontem.','Explica que el freno falla desde ayer.','El freno no funciona desde ayer.','desde ayer','desde ontem','A partir del día anterior.','freno;falla|no funciona;desde ayer'],
+      ['chuva','¿Vamos a la playa?','Sugira ficar em casa se chover.','Propón quedarse en casa si llueve.','Si llueve, nos quedamos en casa.','si llueve','se chover','Una condición relacionada con la lluvia.','si llueve;casa;quedamos|quedarnos|quedemos'],
+      ['convite','¿Vienes a cenar?','Recuse por ter que trabalhar.','Rechaza la invitación por trabajo.','No puedo ir porque tengo que trabajar.','tengo que','tenho que','Expresa una obligación personal.','no puedo|no podré;trabajar|trabajo'],
+      ['consulta','¿Le viene bien el lunes?','Peça para mudar a consulta para terça.','Pide cambiar la cita al martes.','¿Podríamos cambiar la cita al martes?','la cita','a consulta','Un encuentro con hora concertada.','cambiar|pasar|mover;cita;martes'],
+      ['roupa','¿Trae el tique?','Explique que quer trocar a camisa por uma maior.','Pide cambiar la camisa por una más grande.','Quiero cambiar la camisa por una más grande.','una talla más','um tamanho maior','La siguiente medida de ropa.','cambiar|cambio;camisa;más grande|talla más|mayor'],
+      ['praia','¿Cómo era la playa antes?','Descreva como era mais tranquila antes.','Describe cómo antes era más tranquila.','Antes la playa era más tranquila.','antes era','antes era','Describe una característica pasada.','antes;era;más tranquila|menos ruidosa'],
+      ['barulho','¿Pasa algo con la música?','Peça para baixar o volume porque precisa dormir.','Pide bajar el volumen para poder dormir.','¿Puedes bajar el volumen? Necesito dormir.','bajar el volumen','baixar o volume','Reducir la intensidad del sonido.','bajar|baja|bajes;volumen|música;dormir'],
+      ['pacote','¿Dónde dejo el paquete?','Peça que deixe o pacote com a vizinha.','Pide que dejen el paquete con la vecina.','Deje el paquete con la vecina, por favor.','la vecina','a vizinha','La mujer que vive al lado.','deje|dejar|deja;paquete;vecina']
+    ],
+    radio: [
+      ['pauta','¿Por qué cambiar el orden?','Justifique abrir com a entrevista usando «ya que».','Justifica empezar por la entrevista con «ya que».','Empezaría por la entrevista ya que tenemos poco tiempo.','ya que','já que','Introduce una causa.','empezaría|empezar|abriría|abrir;entrevista;ya que'],
+      ['prazo','¿Puedes terminar hoy?','Negocie uma prorrogação até sexta com cortesia.','Negocia una prórroga hasta el viernes con cortesía.','¿Sería posible ampliar el plazo hasta el viernes?','ampliar el plazo','estender o prazo','Conceder más tiempo.','sería|podríamos|podría;plazo|prórroga;viernes'],
+      ['opiniao','¿Todos están de acuerdo?','Expresse dúvida com «no creo que» e subjuntivo de estar.','Expresa duda con «no creo que» y estar en subjuntivo.','No creo que todos estén de acuerdo.','estar de acuerdo','concordar','Compartir una opinión.','no creo que;estén;acuerdo'],
+      ['entrevista','¿Qué dijo la directora?','Relate que ela disse que voltaria amanhã.','Cuenta que dijo que volvería mañana.','Dijo que volvería mañana.','dijo que','disse que','Introduce palabras ajenas en pasado.','dijo que;volvería|regresaría;mañana'],
+      ['trafego','¿Cómo evitamos los atascos?','Sugira sair antes para evitar engarrafamentos.','Sugiere salir antes para evitar atascos.','Sugiero que salgamos antes para evitar atascos.','el atasco','o engarrafamento','Retención de tráfico.','salgamos|salir|salimos;antes;atascos|tráfico'],
+      ['som','¿Se entiende la grabación?','Contraste o ruído e a clareza usando «aunque».','Contrasta ruido y claridad con «aunque».','Aunque hay ruido, se entiende bien.','aunque','embora','Introduce una concesión.','aunque;ruido;entiende|claro|claridad'],
+      ['convencer','¿Por qué invitar al barrio?','Defenda a participação da vizinhança com «para que».','Defiende la participación del barrio con «para que».','Invitemos al barrio para que todos participen.','para que','para que','Introduce una finalidad con subjuntivo.','barrio|vecinos;para que;participen|puedan'],
+      ['desculpa','¿Por qué no avisaste?','Reconheça que deveria ter avisado antes.','Admite que deberías haber avisado antes.','Debería haber avisado antes.','debería haber','deveria ter','Expresa arrepentimiento por una omisión.','debería haber|debí haber;avisado;antes'],
+      ['balance','¿Qué tal fue el debate?','Compare duas posições usando «en cambio».','Contrasta dos posturas con «en cambio».','Unos querían seguir. Otros, en cambio, preferían parar.','en cambio','por outro lado','Marca contraste entre dos ideas.','unos|algunos;otros;en cambio']
+    ],
+    acordo: [
+      ['ressalva','¿Firmamos ya?','Condicione a assinatura à revisão do contrato com «a condición de que».','Supedita la firma a la revisión del contrato con «a condición de que».','Firmaría a condición de que revisemos el contrato.','a condición de que','com a condição de que','Introduce un requisito indispensable.','firmaría|firmaremos|firmo;a condición de que;revisemos|revisen|se revise;contrato'],
+      ['debate','¿Descartamos la iniciativa?','Reconheça os riscos e defenda a iniciativa com «pese a».','Reconoce los riesgos y defiende la iniciativa con «pese a».','Pese a los riesgos, respaldaría la iniciativa.','pese a','apesar de','Expresa una dificultad que no impide actuar.','pese a;riesgos;respaldaría|apoyo|defiendo|mantendría;iniciativa|propuesta'],
+      ['verba','¿Y si no llega la subvención?','Proponha uma alternativa com «en caso de que» e «no llegue».','Propón una alternativa con «en caso de que» y «no llegue».','En caso de que no llegue, buscaríamos financiación privada.','en caso de que','caso','Plantea una contingencia.','en caso de que;no llegue;buscaríamos|recurriríamos|podríamos|habría'],
+      ['ata','¿Cómo lo dejamos por escrito?','Peça que sua discordância conste em ata.','Solicita que conste en acta tu desacuerdo.','Solicito que conste en acta mi desacuerdo.','constar en acta','constar em ata','Quedar registrado en el documento de la reunión.','conste|constar;acta;desacuerdo|discrepancia'],
+      ['dados','¿Son definitivos los resultados?','Ressalve que os dados são provisórios com «conviene señalar».','Matiza el carácter provisional de los datos con «conviene señalar».','Conviene señalar que los datos son provisionales.','conviene señalar','convém destacar','Llama la atención sobre un matiz.','conviene señalar;datos|resultados;provisionales|preliminares'],
+      ['mediacao','¿Cómo resolvemos el conflicto?','Proponha mediação para chegar a um consenso.','Propón una mediación a fin de alcanzar un consenso.','Propongo una mediación a fin de alcanzar un consenso.','a fin de','a fim de','Expresa propósito en un registro formal.','mediación;a fin de|para;consenso|acuerdo'],
+      ['recursos','¿Qué impidió la ampliación?','Imagine o resultado com mais recursos usando «si hubiéramos» e «habríamos».','Formula una hipótesis pasada con «si hubiéramos» y «habríamos».','Si hubiéramos tenido más recursos, habríamos ampliado la muestra.','si hubiéramos tenido','se tivéssemos tido','Abre una hipótesis irreal del pasado.','si hubiéramos;recursos;habríamos'],
+      ['limite','¿Hasta dónde llega el permiso?','Delimite o uso das fotos exclusivamente para fins educativos.','Restringe el uso de las fotos exclusivamente a fines educativos.','El permiso se limita al uso de las fotos con fines educativos.','con fines educativos','para fins educativos','Indica un propósito pedagógico.','limita|únicamente|exclusivamente|solo;fotos|imágenes;fines educativos|fines didácticos'],
+      ['fecho','¿Qué balance hace de la gira?','Conclua destacando o impacto cultural com «en definitiva».','Concluye destacando el impacto cultural con «en definitiva».','En definitiva, la gira ha tenido un impacto cultural duradero.','en definitiva','em suma','Introduce una conclusión.','en definitiva;gira|muestra;impacto cultural']
+    ]
+  };
+  if (typeof module === 'object' && module.exports) module.exports = cidades;
+  else root.Palacio.missoes = cidades;
+})(globalThis);

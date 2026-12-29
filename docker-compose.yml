@@ -6,5 +6,7 @@ services:
     volumes:
       # edição ao vivo: altere os arquivos e só recarregue o navegador
       - ./index.html:/usr/share/nginx/html/index.html:ro
+      - ./sw.js:/usr/share/nginx/html/sw.js:ro
+      - ./manifest.webmanifest:/usr/share/nginx/html/manifest.webmanifest:ro
       - ./assets:/usr/share/nginx/html/assets:ro
       - ./data:/usr/share/nginx/html/data:ro

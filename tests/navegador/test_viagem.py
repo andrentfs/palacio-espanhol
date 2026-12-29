@@ -37,7 +37,7 @@ def test_dois_caminhos_e_missao_sem_microfone(pagina):
     p.wait_for_selector('[data-vj=repetir]')
     assert pg.estado()['viagem']['cartoes']['chave']['caixa'] == 1
     pg.abrir('vivir')
-    assert '1 / 5' in p.inner_text('.vj')
+    assert '1 / 50' in p.inner_text('.vj')
 
 
 def test_ditado_e_progresso_atualizado_durante_a_escrita(pagina):
@@ -74,3 +74,31 @@ def test_revisao_da_viagem(pagina):
     p.click('[data-vj=ok]')
     p.wait_for_selector('h1:has-text("Revisão em dia")')
     assert pg.estado()['viagem']['cartoes']['chave']['caixa'] == 2
+
+
+def test_carimbo_no_mapa_e_passaporte(pagina):
+    cartao = dict(caixa=1, n=1, erros=0, vence='2035-01-01T12:00:00.000Z')
+    ids = 'chave nome metro conta hora pao cartao origem agua'.split()
+    viagem = dict(v=1, modo=0, finais={}, cartoes={k: cartao for k in ids})
+    pg = pagina(estado=dict(v=2, aulas={}, viagem=viagem), mobile=True)
+    p = pg.abrir('vivir')
+    p.click('.vj-mapa svg a[href="#vivir-cidade-chave"] circle')
+    p.click('a[href="#vivir-cafe"]')
+    p.fill('#vj-texto', 'Un café con leche, por favor.')
+    p.click('.vj form .honey')
+    p.wait_for_selector('[data-vj=repetir]')
+    pg.abrir('vivir')
+    assert 'Madrid' in p.inner_text('.vj-selos .carimbo')
+    assert '10 / 50' in p.inner_text('.vj-mapa')
+
+
+def test_professor_redireciona_apos_acerto(pagina):
+    pg = pagina(estado=dict(v=2, aulas={}, erros={'a003-x2': 1}))
+    p = pg.abrir('professor')
+    p.click('a[href="#treino-professor"]')
+    p.click('[data-act=tr-opt][data-v="Raspado, igual ao j"]')
+    p.wait_for_selector('#tr-fb.ok')
+    p.click('#nextbtn')
+    p.click('#treino a[href="#professor"]')
+    p.wait_for_selector('#est')
+    assert not p.locator('a[href="#treino-professor"]').count()

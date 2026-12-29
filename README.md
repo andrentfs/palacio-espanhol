@@ -23,7 +23,7 @@ A página inicial e o menu **Mais** dão acesso às três experiências. A escol
 
 - Em **Modo Imersão** (`#imersao`), escolha português, menus em espanhol ou menus, títulos principais e instruções da viagem em espanhol. As explicações das aulas continuam em português.
 - Em **Histórias interativas** (`#historias`), ouça ou leia cinco capítulos, de Madrid a Bilbao. Cada decisão muda a cena e a pergunta. Refaça um capítulo para explorar a outra opção.
-- Em **Vivir en España** (`#vivir`), pratique uma missão por nível de A1 a C1. Ouça ou leia a fala e responda por escrito ou pelo microfone, quando disponível. O app verifica expressões-chave e mostra um modelo. Cada missão adiciona uma expressão à revisão espaçada. Quando chegar a data, abra **Revisão** ou **Vivir en España**.
+- Em **Vivir en España** (`#vivir`), pratique dez missões por cidade, de A1 a C1. Ouça ou leia a fala e responda por escrito ou pelo microfone, quando disponível. O app verifica expressões-chave e mostra um modelo. Complete as dez missões de uma cidade para carimbar o passaporte no mapa. Cada missão adiciona uma expressão à revisão espaçada. Quando chegar a data, abra **Revisão** ou **Vivir en España**.
 
 ## O palácio mostra a sua memória
 
@@ -171,3 +171,9 @@ Settings → Pages → Deploy from branch → `main` / raiz. Não há build nem 
 
 Código MIT. Conteúdo didático CC BY 4.0. Os vídeos pertencem aos seus canais e são apenas incorporados.
 Feito por [André Luiz](https://www.linkedin.com/in/andrentfs).
+
+## Professor adaptativo e aplicativo offline
+
+Abra **Professor adaptativo** (`#professor`) para consultar sugestões locais. O treino seleciona até seis questões da aula com maior peso de erros pendentes. Cada questão soma um ponto mais o número de erros, limitado a cinco pontos extras. A tela também mostra revisões, a próxima missão e a sessão guiada com tempo ajustável.
+
+Em **Offline** (`#offline`), use **Baixar ou atualizar** com internet e aguarde a confirmação. O aplicativo guarda textos, legendas, exercícios e missões no navegador. Vídeos externos, serviços de IA e alguns recursos de voz exigem conexão. Para atualizar a cópia, repita o download. Instalação e armazenamento dependem do navegador e de HTTPS ou localhost. Mantenha uma cópia exportada do progresso antes de apagar dados do navegador.

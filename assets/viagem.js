@@ -17,6 +17,8 @@ window.Palacio.criarViagem = function ({ app, estado, save, render, speak }) {
     }
   }
   const atalhos = () => `<div class="vj-links">
+    <a href="#professor">${t("Professor adaptativo","Profesor adaptativo")}</a>
+    <a href="#offline">Offline</a>
     <a href="#imersao">${t('Modo Imersão','Modo inmersión')}</a>
     <a href="#historias">${t('Histórias interativas','Historias interactivas')}</a>
     <a href="#vivir" lang="es">Vivir en España</a></div>`;
@@ -61,12 +63,29 @@ window.Palacio.criarViagem = function ({ app, estado, save, render, speak }) {
       aviso.textContent = t('Microfone indisponível. Escreva a resposta.','Micrófono no disponible. Escribe la respuesta.');
     }
   }
+function mapa(v) {
+    const pontos = [[197,147],[182,184],[306,183],[113,253],[231,43]];
+    const total = V.missoes.filter(m => v.cartoes[m.id]).length;
+    const feitas = c => V.missoes.filter(m => m.cidade === c.id && v.cartoes[m.id]).length;
+    const atual = lista.find(c => feitas(c) < 10) || lista[0];
+    const proxima = V.missoes.find(m => !v.cartoes[m.id]);
+    return `<div class="vj-mapa"><svg viewBox="0 0 400 320" role="group" aria-label="${t('Mapa das missões na Espanha','Mapa de misiones en España')}">
+      <path fill="var(--bg)" stroke="var(--teal)" stroke-width="2" d="M32 28L56 12 85 24 158 18 226 28 251 42 303 54 342 69 380 65 374 101 330 126 309 164 326 198 301 216 276 256 237 259 220 279 159 282 129 308 91 278 60 270 68 235 53 211 76 187 68 158 92 110 68 84 28 87 12 51Z"/>
+      <path d="M197 147L182 184 306 183 113 253 231 43" stroke="var(--teal)" stroke-dasharray="5 6" fill="none"/>
+      ${lista.map((c,i) => `<a href="#vivir-cidade-${c.id}" transform="translate(${pontos[i].join(' ')})" aria-label="${c.local} ${feitas(c)}/10">
+        <circle r="15" fill="${feitas(c) === 10 ? 'var(--teal)' : 'var(--honey)'}"/>
+        <text y="5" text-anchor="middle" fill="${feitas(c) === 10 ? 'var(--bg)' : '#17202d'}">${c.nivel}</text>
+        <text x="${i===1 || i===2 ? -19 : 19}" y="5" text-anchor="${i===1 || i===2 ? 'end' : 'start'}" fill="var(--ink)" stroke="var(--bg)" stroke-width="4" paint-order="stroke">${c.local}</text></a>`).join('')}</svg>
+      <div><h2>${t('Meu passaporte','Mi pasaporte')}</h2><p><b>${total} / ${V.missoes.length}</b> ${t('missões','misiones')} · ${t('10 por carimbo','10 por sello')}</p>
+      <div class="vj-selos">${lista.map(c => `<a href="#vivir-cidade-${c.id}" class="${feitas(c)===10?'carimbo':''}">${c.local}<br>${feitas(c)===10?'✓ ':''}${feitas(c)}/10</a>`).join('')}</div>
+      ${proxima ? link('vivir-'+proxima.id, t('Continuar em ','Continuar en ')+atual.local) : t('Passaporte completo!','¡Pasaporte completo!')}</div></div>`;
+  }
   function tela(h) {
-    const [area, id] = h.split('-');
+    const [area, id, cidade] = h.split('-');
     const historia = area === 'historias';
     const titulo = historia ? t('Histórias interativas','Historias interactivas') : 'Vivir en España';
     let v = dados();
-    const c = lista.find(x => x.id === id);
+    const c = (historia ? lista : V.missoes).find(x => x.id === id);
     const quadro = (nome, corpo, topo = 'A1 → C1') => {
       parar();
       app.innerHTML = `<section class="band"><div class="wrap vj" lang="${t('pt-BR','es')}">
@@ -116,6 +135,14 @@ window.Palacio.criarViagem = function ({ app, estado, save, render, speak }) {
       });
       return;
     }
+    if (!historia && !c) {
+      const grupo = lista.find(x => x.id === cidade);
+      const itens = V.missoes.filter(m => m.cidade === grupo?.id);
+      quadro(grupo ? grupo.local : titulo, grupo ? `<p><a href="#vivir">← ${t('Mapa e passaporte','Mapa y pasaporte')}</a></p>
+        <div class="vj-lista">${itens.map((m,i) => `<a href="#vivir-${m.id}"><b>${i+1} · ${m.palabra} ${v.cartoes[m.id] ? '✓' : ''}</b><span>${t(...m.meta)}</span></a>`).join('')}</div>`
+        : revisao() + mapa(v), grupo ? grupo.nivel : 'A1 → C1');
+      return;
+    }
     if (!c) {
       const feito = x => historia ? v.finais[x.id] : v.cartoes[x.id];
       const n = lista.filter(feito).length;
@@ -126,13 +153,14 @@ window.Palacio.criarViagem = function ({ app, estado, save, render, speak }) {
       return;
     }
     const cab = `<a href="#${area}">${titulo}</a> · ${c.nivel} · ${c.local}`;
-    const proxima = lista[lista.indexOf(c)+1];
+    const proxima = V.missoes[V.missoes.indexOf(c)+1];
+    const cidadeLink = `<a href="#vivir-cidade-${c.cidade}">${c.local}</a>`;
     function fim() {
       quadro(c.local + ' ✓', `<div class="panel"><p lang="es" class="vj-cena">${historia ? c.final : t('Exemplo de resposta','Ejemplo de respuesta') + ' · ' + c.modelos[0]}</p>
         <b lang="es">${c.palabra}</b> · ${c.pt}
         ${historia ? '' : `<p>${t('Próxima revisão','Próximo repaso')} · ${new Date(v.cartoes[id].vence).toLocaleDateString(t('pt-BR','es-ES'))}</p>`}
-        <div class="row">${historia ? link('vivir-'+id,t('Fazer a missão','Hacer la misión')) : link(proxima ? 'historias-'+proxima.id : 'vivir',proxima ? proxima.local : titulo)}
-        ${botao('repetir',t('Refazer','Repetir'))}</div></div>`,cab);
+        <div class="row">${historia ? link('vivir-'+id,t('Fazer a missão','Hacer la misión')) : link(proxima ? 'vivir-'+proxima.id : 'vivir',proxima ? t('Próxima missão','Siguiente misión') + ' · ' + proxima.local : titulo)}
+        ${botao('repetir',t('Refazer','Repetir'))}${historia ? '' : cidadeLink}</div></div>`,cab);
       acao('repetir', () => tela(h));
     }
     if (historia) {
@@ -156,7 +184,7 @@ window.Palacio.criarViagem = function ({ app, estado, save, render, speak }) {
       return;
     }
     const mic = window.SpeechRecognition || window.webkitSpeechRecognition;
-    quadro(c.local, `<div class="panel"><a href="#historias-${id}">${c.titulo}</a>
+    quadro(c.local, `<div class="panel"><a href="#historias-${c.cidade}">${c.titulo}</a> · ${cidadeLink}
       <div class="row">${ouvir()}</div><details><summary>${t('Ler a fala','Leer la pregunta')}</summary><p lang="es">${c.voz}</p></details>
       <p><b lang="es">${c.palabra}</b> · ${t(c.pt,c.pista)}</p>
       <form><label for="vj-texto">${t(...c.meta)}</label><textarea id="vj-texto" lang="es" maxlength="500" required rows="3"></textarea>

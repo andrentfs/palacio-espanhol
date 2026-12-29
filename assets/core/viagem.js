@@ -1,8 +1,8 @@
 /* Os IDs são permanentes. Cada escolha leva a uma cena e a uma pergunta próprias. */
 (function (root, criar) {
-  if (typeof module === 'object' && module.exports) module.exports = criar(require('./fala.js'));
-  else root.Palacio.viagem = criar(root.Palacio.fala);
-})(globalThis, function (fala) {
+  if (typeof module === 'object' && module.exports) module.exports = criar(require('./fala.js'), require('./missoes.js'));
+  else root.Palacio.viagem = criar(root.Palacio.fala, root.Palacio.missoes);
+})(globalThis, function (fala, extras) {
   const caminho = (acao, cena, pergunta, opcoes, correta) => ({ acao, cena, pergunta, opcoes, correta });
   const capitulos = [
     {
@@ -66,15 +66,23 @@
       chaves: [['aceptaría','aceptaríamos','acepto','de acuerdo'],['siempre que'],['vecinos','residentes'],['puedan','tengan','conserven','mantengan']], modelos: ['Aceptaría siempre que los vecinos conserven el acceso a sus retratos.']
     }
   ];
+  const missoes = capitulos.flatMap(c => [
+    { ...c, cidade: c.id },
+    ...extras[c.id].map(([id, voz, ptMeta, esMeta, modelo, palabra, pt, pista, grupos]) => ({
+      id, cidade: c.id, nivel: c.nivel, local: c.local, titulo: c.titulo,
+      voz, meta: [ptMeta, esMeta], modelos: [modelo], palabra, pt, pista,
+      chaves: grupos.split(';').map(g => g.split('|'))
+    }))
+  ]);
   const vazio = () => ({ v: 1, modo: 0, finais: {}, cartoes: {} });
   const objeto = x => x && typeof x === 'object' && !Array.isArray(x);
   const valido = x => !!(objeto(x) && x.v === 1 && [0,1,2].includes(x.modo) && objeto(x.finais)
     && Object.values(x.finais).every(n => [1,2,3].includes(n))
     && fala.valido({ ...fala.vazia(), cartoes: x.cartoes }));
-  const pendentes = (v, agora) => capitulos.filter(c => Date.parse(v.cartoes[c.id]?.vence) <= agora.getTime());
+  const pendentes = (v, agora) => missoes.filter(c => Date.parse(v.cartoes[c.id]?.vence) <= agora.getTime());
   function rever(v, id, ok, agora) {
     // Mesmo calendário das frases de Falar, sem misturar as duas filas.
     return fala.responder({ fala: { ...fala.vazia(), cartoes: v.cartoes } }, id, ok, agora);
   }
-  return { capitulos, vazio, valido, pendentes, rever };
+  return { capitulos, missoes, vazio, valido, pendentes, rever };
 });

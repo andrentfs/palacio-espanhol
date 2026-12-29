@@ -1,0 +1,15 @@
+{
+  "name":"Palácio do Espanhol",
+  "short_name":"Palácio ES",
+  "lang":"pt-BR",
+  "id":"./",
+  "start_url":"./",
+  "scope":"./",
+  "display":"standalone",
+  "theme_color":"#13796b",
+  "background_color":"#fffdf8",
+  "icons":[
+    {"src":"assets/palacio-192.png","sizes":"192x192","type":"image/png"},
+    {"src":"assets/palacio-512.png","sizes":"512x512","type":"image/png"}
+  ]
+}

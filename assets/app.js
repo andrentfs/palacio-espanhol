@@ -911,7 +911,7 @@ function vestir(h) {
   document.documentElement.style.setProperty('--amb', env.parede); document.documentElement.style.setProperty('--amb-chao', env.chao);
 }
 const VIAGEM = P.criarViagem({ app, estado: () => ST, save, render, speak });
-const rotaViagem = h => /^(imersao|historias|vivir)(-[a-z]+)?$/.test(h);
+const rotaViagem = h => /^(imersao|historias|vivir|professor|offline)(-[a-z]+){0,2}$/.test(h);
 function renderMeta() {
   VIAGEM.menu();
   vestir(location.hash.replace('#', ''));
@@ -2464,14 +2464,55 @@ async function clipeOferecer(aula, e, dentro) {
 /* ---------- treino dos erros (ADR 0037) ---------- */
 const TR = { hash: null, s: null, fim: null, pick: [], dado: '' };
 const trPendentes = () => P.treino.pendentes(ST, DATA, new Date(), r => { const g = getEx(r); return !!g && (g.ex.tipo !== 'ditado' || temAudio()); });
+function focoProfessor() {
+  const grupos = new Map();
+  for (const x of trPendentes()) {
+    const {src, ex} = getEx(x.ref);
+    if (!grupos.has(src.id)) grupos.set(src.id, { aula:src, refs:[], peso:0, tipos:new Set() });
+    const grupo = grupos.get(src.id);
+    grupo.refs.push(x.ref);
+    grupo.tipos.add(TIPO[ex.tipo] || ex.tipo);
+    grupo.peso += 1 + Math.min(5, x.erros);
+  }
+  return [...grupos.values()].sort((a,b) => b.peso - a.peso)[0];
+}
+function renderProfessor() {
+  const foco = focoProfessor(), a = atividades(), prox = nextLesson();
+  const v = ST.viagem || P.viagem.vazio();
+  const missao = P.viagem.missoes.find(m => !v.cartoes[m.id]);
+  const dicas = [];
+  function sugerir(h, titulo, motivo) {
+    dicas.push(`<a href="#${h}"><b>${esc(titulo)} →</b><span>${esc(motivo)}</span></a>`);
+  }
+  if (ST.revisaoAtual || a.revisar) sugerir('revisar','Revisar agora',ST.revisaoAtual ? 'Continue a revisão que ficou aberta.' : `Aulas com revisão pendente hoje · ${a.revisar}`);
+  if (foco) {
+    sugerir('treino-professor',`Reforçar a aula ${foco.aula.num} · ${foco.aula.titulo}`,
+      `Este tema concentra mais dificuldades, considerando a quantidade de questões e a repetição dos erros. Treino de até ${Math.min(foco.refs.length, 6)} questão(ões) · ${[...foco.tipos].join(', ')}.`);
+  }
+  if (a.palavras.disponiveis) sugerir('palavras-treino','Recuperar vocabulário',`Palavras guardadas que já podem ser revistas · ${a.palavras.disponiveis}`);
+  const voltar = P.viagem.pendentes(v,new Date());
+  if (voltar.length) sugerir('vivir-revisao','Relembrar expressões',`Missões com revisão pendente · ${voltar.length}`);
+  if (prox) sugerir('aula-'+prox.num,`Aula ${prox.num} · ${prox.titulo}`,prox.foco);
+  if (missao) sugerir('vivir-'+missao.id,`${missao.nivel} · ${missao.local}`,missao.meta[0]);
+  const falas = P.fala.doDia(ST,today()).n;
+  if (!falas) sugerir('falar','Praticar em voz alta','Ainda não há falas registradas hoje em Falar ou Sombra.');
+  app.innerHTML = `<section class="band"><div class="wrap vj"><div class="kicker">Seu treino de hoje</div>
+    <h1>Professor adaptativo</h1>
+    <p>${a.estudou || foco ? 'As sugestões mudam com seus erros, revisões e avanços.' : 'Comece com uma aula ou uma missão. Suas respostas vão orientar os próximos treinos.'}</p>
+    <div class="vj-lista">${dicas.join('')}</div>
+    <h2>Sessão guiada</h2><p>Escolha o tempo disponível para combinar revisão, aulas e prática de fala.</p>
+    ${ESTUDAR.inicioHTML()}<p><a href="#palacio">← Palácio</a></p></div></section>`;
+  ESTUDAR.preparar();
+}
 function renderTreino() {
   const T = P.treinosTela;
-  if (TR.hash !== location.hash) { Object.assign(TR, { hash: location.hash, s: null, fim: null, pick: [], dado: '' }); const refs = trPendentes().map(x => x.ref); if (refs.length) TR.s = P.treino.iniciar(refs, RV().novoId('t')); }
+  if (TR.hash !== location.hash) { Object.assign(TR, { hash: location.hash, s: null, fim: null, pick: [], dado: '' }); const refs = location.hash === '#treino-professor' ? (focoProfessor()?.refs || []).slice(0,6) : trPendentes().map(x => x.ref); if (refs.length) TR.s = P.treino.iniciar(refs, RV().novoId('t')); }
   const s = TR.s; if (!s) { app.innerHTML = T.treinoVazioHTML(); return; }
   const ref = P.treino.atual(s);
   if (!ref) {
     const rever = [...new Map(s.erradas.map(r => { const a = getEx(r).src; return [a.id, { id: a.id, titulo: a.titulo }]; })).values()];
     app.innerHTML = T.treinoFimHTML({ primeira: s.primeira, base: s.base, resta: trPendentes().length, rever });
+    if (location.hash === '#treino-professor') $('#tr-fim')?.insertAdjacentHTML('afterend','<p><a href="#professor">Atualizar recomendações</a></p>');
     focar('#tr-fim'); return;
   }
   const { ex: e, src } = getEx(ref), f = TR.fim;
@@ -3140,7 +3181,7 @@ function render() {
   if (h !== 'ditado') dvEncerrar();
   if (!/^aula-/.test(h)) memoriaAula = null;
   SOMBRA.sair(); FALAR.sair(); VIAGEM.parar();
-  if (h !== 'treino') TR.hash = null;
+  if (h !== 'treino' && h !== 'treino-professor') TR.hash = null;
   if (!/^palavras-/.test(h)) PV.hash = null;
   if (h !== 'nivelamento') NV.hash = null;
   CX = null; clipeFechar();
@@ -3155,7 +3196,9 @@ function render() {
   else if ((m = h.match(/^sombra(?:-(\d+))?$/))) SOMBRA.render(+m[1] || null);
   else if (/^falar/.test(h)) FALAR.render(h);
   else if (h === 'estudo-fim') ESTUDAR.renderFim();
-  else if (h === 'treino') renderTreino();
+  else if (h === 'treino' || h === 'treino-professor') renderTreino();
+  else if (h === 'professor') renderProfessor();
+  else if (h === 'offline') P.offline.tela(app);
   else if (h === 'palavras') renderPalavras();
   else if (h === 'palavras-treino' || h === 'palavras-livre') renderPalavrasTreino();
   else if (h === 'nivelamento') renderNivelamento();
@@ -3169,7 +3212,7 @@ function render() {
   renderMeta();
 }
 /* navegação sem recarregar: troca dias no lugar, mantém a rolagem e anima só o que mudou */
-const viewKind = h => rotaViagem(h) ? h : /^aula-/.test(h) ? 'aula' : /^sombra/.test(h) ? 'sombra' : /^falar/.test(h) ? 'falar' : /^passeio/.test(h) ? 'passeio' : h === 'revisao' || h === 'revisar' || h === 'ditado' || h === 'prompts' || h === 'avaliacoes' || h === 'progresso' || h === 'plano' || h === 'treino' || h === 'nivelamento' || h === 'mais' || /^palavras/.test(h) ? h : 'palacio';
+const viewKind = h => rotaViagem(h) ? h : /^aula-/.test(h) ? 'aula' : /^sombra/.test(h) ? 'sombra' : /^falar/.test(h) ? 'falar' : /^passeio/.test(h) ? 'passeio' : h === 'revisao' || h === 'revisar' || h === 'ditado' || h === 'prompts' || h === 'avaliacoes' || h === 'progresso' || h === 'plano' || h === 'treino' || h === 'treino-professor' || h === 'nivelamento' || h === 'mais' || /^palavras/.test(h) ? h : 'palacio';
 let lastHash = location.hash.replace('#', '') || (ST.plano ? 'plano' : 'palacio');
 window.addEventListener('hashchange', () => {
   const h = location.hash.replace('#', '') || (ST.plano ? 'plano' : 'palacio');
