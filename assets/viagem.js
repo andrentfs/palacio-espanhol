@@ -1,4 +1,3 @@
-
 window.Palacio.criarViagem = function ({ app, estado, save, render, speak }) {
   const { viagem: V, fala } = window.Palacio;
   const lista = V.capitulos;
@@ -25,7 +24,10 @@ window.Palacio.criarViagem = function ({ app, estado, save, render, speak }) {
   const link = (h, texto) => `<a class="btn honey" href="#${h}">${texto} →</a>`;
   const ouvir = () => botao('ouvir', t('▶ Ouvir','▶ Escuchar'));
   const pendentes = () => V.pendentes(dados(), new Date());
-  const revisao = () => pendentes().length ? link('vivir-revisao', t('Revisar expressões','Repasar expresiones') + ' · ' + pendentes().length) : '';
+  const revisao = () => {
+    const n = pendentes().length;
+    return n ? link('vivir-revisao', t('Revisar expressões','Repasar expresiones') + ' · ' + n) : '';
+  };
   let microfone, ouvindo = false;
   function parar() {
     const mic = microfone;
@@ -50,10 +52,10 @@ window.Palacio.criarViagem = function ({ app, estado, save, render, speak }) {
       mic.onend = () => {
         if (microfone !== mic) return;
         microfone = null;
-        if (!campo.value.trim()) aviso.textContent = t('Tente de novo ou escreva.','Inténtalo de nuevo o escribe.');
+        if (!campo.value.trim() && aviso.textContent === t('Ouvindo…','Escuchando…')) aviso.textContent = t('Tente de novo ou escreva.','Inténtalo de nuevo o escribe.');
       };
-      mic.start();
       aviso.textContent = t('Ouvindo…','Escuchando…');
+      mic.start();
     } catch {
       microfone = null;
       aviso.textContent = t('Microfone indisponível. Escreva a resposta.','Micrófono no disponible. Escribe la respuesta.');
@@ -63,7 +65,7 @@ window.Palacio.criarViagem = function ({ app, estado, save, render, speak }) {
     const [area, id] = h.split('-');
     const historia = area === 'historias';
     const titulo = historia ? t('Histórias interativas','Historias interactivas') : 'Vivir en España';
-    const v = dados();
+    let v = dados();
     const c = lista.find(x => x.id === id);
     const quadro = (nome, corpo, topo = 'A1 → C1') => {
       parar();
@@ -87,7 +89,7 @@ window.Palacio.criarViagem = function ({ app, estado, save, render, speak }) {
       const modos = [
         ['Português','Menus e instruções em português.'],
         ['Aos poucos','Menus em espanhol, com instruções em português.'],
-        ['En español','Menús, portada e instrucciones de este viaje en español.']
+        ['En español','Menús, títulos principales e instrucciones del viaje en español.']
       ];
       quadro(t('Modo Imersão','Modo inmersión'), `<p>${t('Escolha quanto espanhol quer ver. As explicações das aulas continuam em português.','Elige cuánto español quieres ver. Las explicaciones de las clases siguen en portugués.')}</p>
         <div class="vj-lista">${modos.map(([nome, desc], i) => `<button data-vj="${i}" aria-pressed="${v.modo === i}"><b>${v.modo === i ? '✓ ' : ''}${nome}</b><span>${desc}</span></button>`).join('')}</div><p role="status"></p>
@@ -108,6 +110,7 @@ window.Palacio.criarViagem = function ({ app, estado, save, render, speak }) {
       acao('mostrar', e => { e.currentTarget.hidden = true; e.currentTarget.nextElementSibling.hidden = false; });
       audio(item.palabra);
       for (const nome of ['erro','ok']) acao(nome, async () => {
+        for (const b of app.querySelectorAll('.vj .panel button')) b.disabled = true;
         V.rever(v,item.id,nome === 'ok',new Date());
         if (await salvar()) tela(h);
       });
@@ -125,7 +128,7 @@ window.Palacio.criarViagem = function ({ app, estado, save, render, speak }) {
     const cab = `<a href="#${area}">${titulo}</a> · ${c.nivel} · ${c.local}`;
     const proxima = lista[lista.indexOf(c)+1];
     function fim() {
-      quadro(c.local + ' ✓', `<div class="panel"><p lang="es" class="vj-cena">${historia ? c.final : c.modelos[0]}</p>
+      quadro(c.local + ' ✓', `<div class="panel"><p lang="es" class="vj-cena">${historia ? c.final : t('Exemplo de resposta','Ejemplo de respuesta') + ' · ' + c.modelos[0]}</p>
         <b lang="es">${c.palabra}</b> · ${c.pt}
         ${historia ? '' : `<p>${t('Próxima revisão','Próximo repaso')} · ${new Date(v.cartoes[id].vence).toLocaleDateString(t('pt-BR','es-ES'))}</p>`}
         <div class="row">${historia ? link('vivir-'+id,t('Fazer a missão','Hacer la misión')) : link(proxima ? 'historias-'+proxima.id : 'vivir',proxima ? proxima.local : titulo)}
@@ -172,9 +175,14 @@ window.Palacio.criarViagem = function ({ app, estado, save, render, speak }) {
         aviso.textContent = t('Tente incluir','Prueba a incluir') + ' · ' + faltam.map(g => g[0]).join(', ');
         return;
       }
-      campo.form.querySelector('button.honey').disabled = true;
+      const enviar = campo.form.querySelector('button.honey');
+      if (enviar.disabled) return;
+      enviar.disabled = true;
+      // Outra aba pode ter atualizado o banco enquanto o aluno digitava.
+      v = dados();
       V.rever(v,id,true,new Date());
       if (await salvar()) fim();
+      else enviar.disabled = false;
     };
   }
   return { menu, atalhos, t, tela, parar, revisao };
