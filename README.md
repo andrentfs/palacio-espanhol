@@ -177,3 +177,11 @@ Feito por [André Luiz](https://www.linkedin.com/in/andrentfs).
 Abra **Professor adaptativo** (`#professor`) para consultar sugestões locais. O treino seleciona até seis questões da aula com maior peso de erros pendentes. Cada questão soma um ponto mais o número de erros, limitado a cinco pontos extras. A tela também mostra revisões, a próxima missão e a sessão guiada com tempo ajustável.
 
 Em **Offline** (`#offline`), use **Baixar ou atualizar** com internet e aguarde a confirmação. O aplicativo guarda textos, legendas, exercícios e missões no navegador. Vídeos externos, serviços de IA e alguns recursos de voz exigem conexão. Para atualizar a cópia, repita o download. Instalação e armazenamento dependem do navegador e de HTTPS ou localhost. Mantenha uma cópia exportada do progresso antes de apagar dados do navegador.
+
+## Prática e conversa com IA
+
+- **Professor adaptativo** mostra até dez respostas recentes por atividade, separa escuta com apoio e sugere aulas para rever. As contagens de fala medem prática, sem atribuir nota de pronúncia.
+- **Biblioteca** e **Podcast** oferecem textos e diálogos curtos de A1 a C1. Toque em palavras disponíveis no dicionário para guardá-las. A voz sintetizada depende do aparelho. Abrir a transcrição ou responder sem concluir o áudio registra escuta com apoio.
+- **Simulado DELE** traz minissimulados autorais de quatro habilidades. Só leitura e escuta recebem correção automática. O exercício não substitui o exame oficial.
+- Em **Levar para a conversa com IA**, revise o diagnóstico ou a atividade, edite a mensagem e escolha copiar, ChatGPT ou Claude. A redação e as notas orais ficam apenas na tela. O envio pode deixar o texto no histórico do navegador.
+- **Conquistas** gera um PNG com o marco escolhido e oferece compartilhamento quando o aparelho permite. O progresso inclui os últimos resultados objetivos, até 300 registros, preservando ao menos um por atividade e nível.

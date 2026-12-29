@@ -1,7 +1,7 @@
 /* Palácio do Espanhol — app estático (GitHub Pages) que também roda como artefato do Claude.
    No GitHub Pages: vídeo embutido (YouTube IFrame API), voz pelo navegador, correção via prompt copiado.
    No artefato: vídeo abre no YouTube, correção e dúvidas pelo Claude (sample), ditado e voz (dictation/tts). */
-if (!window.Palacio?.classificar || !window.Palacio.avaliacoes || !window.Palacio.viagem || !window.Palacio.criarViagem) {
+if (!window.Palacio?.classificar || !window.Palacio.avaliacoes || !window.Palacio.viagem || !window.Palacio.criarViagem || !window.Palacio.pratica || !window.Palacio.criarPratica) {
   // Sem estes módulos a revisão e o progresso ficam incompletos. Não abrir nem gravar o banco.
   document.querySelector('#meta').textContent = '';
   document.querySelector('#app').innerHTML = '<section class="band"><div class="wrap" role="alert"><h2>Não consegui carregar a revisão e o progresso</h2><p>Confira sua conexão e tente de novo. Seu progresso não foi alterado.</p><button class="btn" id="recarregar">Recarregar</button></div></section>';
@@ -911,7 +911,7 @@ function vestir(h) {
   document.documentElement.style.setProperty('--amb', env.parede); document.documentElement.style.setProperty('--amb-chao', env.chao);
 }
 const VIAGEM = P.criarViagem({ app, estado: () => ST, save, render, speak });
-const rotaViagem = h => /^(imersao|historias|vivir|professor|offline)(-[a-z]+){0,2}$/.test(h);
+const rotaViagem = h => PRATICA.rota(h) || /^(imersao|historias|vivir|professor|offline)(-[a-z]+){0,2}$/.test(h);
 function renderMeta() {
   VIAGEM.menu();
   vestir(location.hash.replace('#', ''));
@@ -2464,6 +2464,7 @@ async function clipeOferecer(aula, e, dentro) {
 /* ---------- treino dos erros (ADR 0037) ---------- */
 const TR = { hash: null, s: null, fim: null, pick: [], dado: '' };
 const trPendentes = () => P.treino.pendentes(ST, DATA, new Date(), r => { const g = getEx(r); return !!g && (g.ex.tipo !== 'ditado' || temAudio()); });
+const PRATICA = P.criarPratica({app, estado: () => ST, save, esc, copy, abrirPrompt, carregarDicionario, getEx, doneCount, streak, vozDe});
 function focoProfessor() {
   const grupos = new Map();
   for (const x of trPendentes()) {
@@ -2499,9 +2500,11 @@ function renderProfessor() {
   app.innerHTML = `<section class="band"><div class="wrap vj"><div class="kicker">Seu treino de hoje</div>
     <h1>Professor adaptativo</h1>
     <p>${a.estudou || foco ? 'As sugestões mudam com seus erros, revisões e avanços.' : 'Comece com uma aula ou uma missão. Suas respostas vão orientar os próximos treinos.'}</p>
+    <div class="panel" id="pr-diagnostico"></div>
     <div class="vj-lista">${dicas.join('')}</div>
     <h2>Sessão guiada</h2><p>Escolha o tempo disponível para combinar revisão, aulas e prática de fala.</p>
     ${ESTUDAR.inicioHTML()}<p><a href="#palacio">← Palácio</a></p></div></section>`;
+  PRATICA.diagnostico(foco);
   ESTUDAR.preparar();
 }
 function renderTreino() {
@@ -3180,7 +3183,7 @@ function render() {
   if (!/^passeio/.test(h)) PS.hash = null;       // sair e voltar começa um passeio novo
   if (h !== 'ditado') dvEncerrar();
   if (!/^aula-/.test(h)) memoriaAula = null;
-  SOMBRA.sair(); FALAR.sair(); VIAGEM.parar();
+  SOMBRA.sair(); FALAR.sair(); VIAGEM.parar(); PRATICA.parar();
   if (h !== 'treino' && h !== 'treino-professor') TR.hash = null;
   if (!/^palavras-/.test(h)) PV.hash = null;
   if (h !== 'nivelamento') NV.hash = null;
@@ -3197,6 +3200,7 @@ function render() {
   else if (/^falar/.test(h)) FALAR.render(h);
   else if (h === 'estudo-fim') ESTUDAR.renderFim();
   else if (h === 'treino' || h === 'treino-professor') renderTreino();
+  else if (PRATICA.rota(h)) PRATICA.tela(h);
   else if (h === 'professor') renderProfessor();
   else if (h === 'offline') P.offline.tela(app);
   else if (h === 'palavras') renderPalavras();

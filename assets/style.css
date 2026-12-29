@@ -1191,3 +1191,24 @@ html:has(.com-guia){scroll-padding-top:136px}
 .vj-selos{display:flex;flex-wrap:wrap;gap:10px;margin-block:18px}
 .vj-selos a{padding:12px;border:2px dashed var(--muted);border-radius:50%;text-align:center;text-decoration:none;font-weight:800;min-width:90px}
 .vj-selos .carimbo{border:4px double var(--teal);background:var(--teal-bg);transform:rotate(-5deg)}
+
+/* Leitura, escuta, diagnóstico e conquistas */
+.pr [hidden]{display:none}
+.pr select{max-width:100%;padding:8px;border-radius:10px;background:var(--bg);color:var(--ink);font:inherit}
+.pr canvas{display:block;width:100%;height:auto;margin-top:18px;border-radius:var(--r)}
+.pr fieldset{margin:18px 0;border:0;padding:0}
+.pr legend{font-weight:800;margin-bottom:8px}
+.pr fieldset label{display:block;padding:12px;border:1px solid var(--line);border-radius:12px;margin:6px 0;cursor:pointer}
+.pr fieldset label:has(:checked),.pr-atual,#pr-dic:not(:empty){background:var(--teal-bg)}
+.pr input,.pr progress,.pr-metrica progress{accent-color:var(--teal)}
+.pr-linha{font-size:19px;line-height:1.85}
+.pr-palavra{display:inline;color:inherit;background:none;border:0;padding:0;line-height:inherit}
+.pr-palavra:is(:focus,:hover){color:var(--teal);text-decoration:underline}
+.pr-turno{display:grid;grid-template-columns:56px 1fr;align-items:start;gap:8px}
+.pr-turno button[data-trecho]{margin-top:6px;min-height:44px;border-radius:10px;border:0;background:var(--bg2)}
+.pr-turno #pr-dic{grid-column:1/-1}
+#pr-dic:not(:empty){border-radius:12px;padding:12px}
+.pr-ia{margin:20px 0;padding:8px 14px;border:1px solid var(--teal);border-radius:14px}
+.pr-metrica{display:grid;grid-template-columns:1fr 30% auto;align-items:center;gap:10px;margin:14px 0;text-decoration:none}
+.pr-metrica progress{width:100%}
+#pr-diagnostico h3{margin-top:20px}

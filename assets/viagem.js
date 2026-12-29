@@ -18,6 +18,10 @@ window.Palacio.criarViagem = function ({ app, estado, save, render, speak }) {
   }
   const atalhos = () => `<div class="vj-links">
     <a href="#professor">${t("Professor adaptativo","Profesor adaptativo")}</a>
+    <a href="#podcast">Podcast</a>
+    <a href="#biblioteca">Biblioteca</a>
+    <a href="#dele">${t('Simulado DELE','Simulacro DELE')}</a>
+    <a href="#conquistas">${t('Conquistas','Logros')}</a>
     <a href="#offline">Offline</a>
     <a href="#imersao">${t('Modo Imersão','Modo inmersión')}</a>
     <a href="#historias">${t('Histórias interativas','Historias interactivas')}</a>
