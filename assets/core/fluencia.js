@@ -1,0 +1,70 @@
+(function(root, criar) {
+  const node = typeof module === 'object' && module.exports;
+  const api = criar(node ? require('./tempo.js') : root.Palacio.tempo);
+  if (node) module.exports = api;
+  else root.Palacio.fluencia = api;
+})(globalThis, function(tempo) {
+  const pessoas = [
+    ['lucia','Lucía','A1','Amiga de Madrid, curiosa e informal','Marque um passeio', ['¿Cómo te llamas y de dónde eres?','¿Qué te gusta hacer los sábados?','¿Dónde y a qué hora quedamos?']],
+    ['miguel','Miguel','A1','Garçom atencioso em Barcelona','Peça um almoço', ['Buenas, ¿qué va a tomar?','¿Prefiere ensalada o patatas?','¿Cómo quiere pagar?']],
+    ['isabel','Isabel','A2','Proprietária de apartamento, direta','Negocie uma visita', ['¿Para cuándo necesita el piso?','¿Qué le gustaría saber sobre los gastos?','El jueves no puedo. ¿Qué otro día le viene bien?']],
+    ['javier','Javier','B1','Colega de equipe, pragmático','Renegocie um prazo', ['¿Qué nos falta para terminar el proyecto?','¿Por qué se ha retrasado la entrega?','¿Cómo se lo explicarías al cliente?']],
+    ['diego','Diego','B2','Recrutador exigente de tecnologia','Defenda sua candidatura', ['¿Qué problema complejo has resuelto últimamente?','¿Qué habrías hecho con menos recursos?','¿Cómo medirías tu impacto en el equipo?']],
+    ['carmen','Carmen','C1','Professora que questiona premissas','Debata o uso de IA na educação', ['¿En qué medida debería intervenir la IA en la enseñanza?','¿Cómo responderías a quienes discrepan de tu postura?','¿Qué garantías exigirías antes de poner tu propuesta en práctica?']]
+  ].map(([id,nome,nivel,papel,meta,perguntas])=>({id,nome,nivel,papel,meta,perguntas}));
+  const temas = [
+    'Describe tu rutina con tres verbos reflexivos.', 'Cuenta qué hiciste ayer en cinco frases.', 'Compara dos lugares que conoces usando ser y estar.',
+    '¿Qué harías si tuvieras un mes libre?', 'Escribe una invitación y explica para qué os vais a reunir.', 'Explica por qué elegiste estudiar español.',
+    'Da tres consejos a alguien que acaba de mudarse.', 'Describe tu barrio antes y ahora.', 'Imagina una conversación en un mercado.',
+    '¿Qué esperas que cambie este año?', 'Resume una noticia sin copiar el titular.', 'Explica un error del que hayas aprendido.',
+    'Cuenta una anécdota usando mientras y cuando.', 'Escribe un correo para pedir un cambio de horario.', 'Defiende una opinión y añade una objeción.'
+  ];
+  const tema = dia => temas[Math.floor(Date.parse(dia+'T12:00Z')/86400000)%temas.length];
+  const vazio = () => ({v:1, diario:{}, notas:'', meta:5, dias:[], cenas:{}, sons:{}});
+  const obj = x=>!!x && typeof x==='object' && !Array.isArray(x);
+  const texto = (s,n)=>typeof s==='string' && s.length<=n;
+  const diaValido = d=>/^\d{4}-\d\d-\d\d$/.test(d) && Number.isFinite(Date.parse(d)) && new Date(d).toISOString().slice(0,10)===d;
+  function valido(f) {
+    return !!(obj(f) && f.v===1 && texto(f.notas,1500) && Number.isInteger(f.meta) && f.meta>=1 && f.meta<=7 &&
+      Array.isArray(f.dias) && f.dias.every(diaValido) && obj(f.diario) && Object.entries(f.diario).every(([d,t])=>diaValido(d) && texto(t,4000)) &&
+      obj(f.cenas) && Object.entries(f.cenas).every(([id,d])=>pessoas.some(p=>p.id===id) && diaValido(d)) &&
+      obj(f.sons) && Object.entries(f.sons).every(([id,x])=>/^[a-z]{1,16}$/.test(id) && obj(x) && diaValido(x.dia) && ['repetir','bem'].includes(x.nota)));
+  }
+  function periodo(e, fim, n) {
+    const f = e.fluencia || vazio();
+    const dias = Array.from({length:n},(_,i)=>new Date(Date.parse(fim+'T12:00Z')-(n-i-1)*86400000).toISOString().slice(0,10));
+    const ativos = new Set(), dentro = d=>dias.includes(d);
+    let aulas=0, escuta=0, falas=0, textos=0, certas=0, total=0, simulados=0, pontos=0;
+    for (const a of Object.values(e.aulas)) if (a.status==='concluido' && dentro(a.data)) { aulas++; ativos.add(a.data); }
+    for (const d of dias) {
+      const [site,fora] = e.escuta?.dias[d] || [0,0];
+      const feitas = (e.fala?.dias[d]?.n||0)+(e.sombra?.dias[d]||0);
+      escuta+=site+fora; falas+=feitas;
+      if (f.diario[d]) textos++;
+      if (site+fora || feitas || f.diario[d]) ativos.add(d);
+    }
+    for (const d of f.dias) if (dentro(d)) ativos.add(d);
+    for (const x of e.eventos) {
+      const d = tempo.diaLocal(x.t);
+      if (!dentro(d)) continue;
+      if (x.k==='tentativa' || x.k==='passeio') ativos.add(d);
+      if (x.k==='tentativa' && x.n===1 && !x.assist && typeof x.ok==='boolean') { total++; if(x.ok) certas++; }
+    }
+    for (const x of e.pratica?.resultados||[]) {
+      const d = tempo.diaLocal(x.data);
+      if (!dentro(d)) continue;
+      ativos.add(d);
+      if (x.tipo==='dele') { simulados++; pontos+=x.acertos.filter(Boolean).length; }
+    }
+    for (const i of Object.values(e.vocab?.itens||{})) if (i.ultima) {
+      const d = tempo.diaLocal(i.ultima);
+      if (dentro(d)) ativos.add(d);
+    }
+    for (const x of e.fsrs?.revlog||[]) {
+      const d = tempo.diaLocal(x.t);
+      if (dentro(d)) ativos.add(d);
+    }
+    return {dias, ativos, aulas, escuta, falas, textos, certas, total, simulados, pontos};
+  }
+  return {pessoas, tema, vazio, valido, periodo};
+});

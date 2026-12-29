@@ -185,3 +185,13 @@ Em **Offline** (`#offline`), use **Baixar ou atualizar** com internet e aguarde 
 - **Simulado DELE** traz minissimulados autorais de quatro habilidades. Só leitura e escuta recebem correção automática. O exercício não substitui o exame oficial.
 - Em **Levar para a conversa com IA**, revise o diagnóstico ou a atividade, edite a mensagem e escolha copiar, ChatGPT ou Claude. A redação e as notas orais ficam apenas na tela. O envio pode deixar o texto no histórico do navegador.
 - **Conquistas** gera um PNG com o marco escolhido e oferece compartilhamento quando o aparelho permite. O progresso inclui os últimos resultados objetivos, até 300 registros, preservando ao menos um por atividade e nível.
+
+## Fluência e dados locais
+
+As cinco telas usam o mesmo site estático do GitHub Pages. Nenhuma delas envia dados de estudo para um servidor. A cópia de progresso exportada inclui entradas do diário e notas pessoais. Guarde esse arquivo em local privado.
+
+- **Memória da IA** (`#memoria`) combina notas salvas, progresso, dificuldades e a última avaliação importada. Revise a sessão antes de copiar. Se optar por colar o texto em outro serviço, ele receberá o que você colar. O JSON de retorno pode ser conferido em Avaliações de IA.
+- **Personagens** (`#personagens`) permite ensaiar três turnos com cada um dos seis personagens e preparar uma conversa livre para uso externo opcional. As respostas não entram no histórico salvo.
+- **Laboratório de pronúncia** (`#pronuncia`) usa gravações locais de até 20 segundos e voz espanhola instalada, se disponível. Permite comparar duas gravações até sair da tela. O aluno escolhe os sons que deseja repetir.
+- **Diário** (`#diario`) tem 15 temas em rotação, dicas locais de portunhol e uma entrada editável por dia. Só a prévia solicitada no próprio diário inclui o texto da entrada.
+- **Minha fluência** (`#fluencia`) compara 7 ou 30 dias com o período anterior. A meta semanal usa dias de atividade nos últimos sete dias. A sequência do curso mantém os critérios anteriores. Os indicadores descrevem prática e não certificam proficiência.

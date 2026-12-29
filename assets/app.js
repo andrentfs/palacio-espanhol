@@ -1,7 +1,7 @@
 /* Palácio do Espanhol — app estático (GitHub Pages) que também roda como artefato do Claude.
    No GitHub Pages: vídeo embutido (YouTube IFrame API), voz pelo navegador, correção via prompt copiado.
    No artefato: vídeo abre no YouTube, correção e dúvidas pelo Claude (sample), ditado e voz (dictation/tts). */
-if (!window.Palacio?.classificar || !window.Palacio.avaliacoes || !window.Palacio.viagem || !window.Palacio.criarViagem || !window.Palacio.pratica || !window.Palacio.criarPratica) {
+if (!window.Palacio?.classificar || !window.Palacio.avaliacoes || !window.Palacio.viagem || !window.Palacio.criarViagem || !window.Palacio.pratica || !window.Palacio.criarPratica || !window.Palacio.fluencia || !window.Palacio.criarFluencia) {
   // Sem estes módulos a revisão e o progresso ficam incompletos. Não abrir nem gravar o banco.
   document.querySelector('#meta').textContent = '';
   document.querySelector('#app').innerHTML = '<section class="band"><div class="wrap" role="alert"><h2>Não consegui carregar a revisão e o progresso</h2><p>Confira sua conexão e tente de novo. Seu progresso não foi alterado.</p><button class="btn" id="recarregar">Recarregar</button></div></section>';
@@ -911,7 +911,7 @@ function vestir(h) {
   document.documentElement.style.setProperty('--amb', env.parede); document.documentElement.style.setProperty('--amb-chao', env.chao);
 }
 const VIAGEM = P.criarViagem({ app, estado: () => ST, save, render, speak });
-const rotaViagem = h => PRATICA.rota(h) || /^(imersao|historias|vivir|professor|offline)(-[a-z]+){0,2}$/.test(h);
+const rotaViagem = h => FLUENCIA.rota(h) || PRATICA.rota(h) || /^(imersao|historias|vivir|professor|offline)(-[a-z]+){0,2}$/.test(h);
 function renderMeta() {
   VIAGEM.menu();
   vestir(location.hash.replace('#', ''));
@@ -994,7 +994,7 @@ function renderPalace(dia) {
     </div>
   </div></section>
   <section class="band"><div class="wrap">
-    ${VIAGEM.atalhos()}
+    <div class="vj-links fu-links">${FLUENCIA.links()}</div>${VIAGEM.atalhos()}
     ${hojeHTML()}
     <h2>${VIAGEM.t('As aulas do Dia','Clases del día')} ${dia}</h2>
     <div class="lessons">${ls.map(l => { const s = S(l.id), d = done(l.id); return `
@@ -2465,6 +2465,7 @@ async function clipeOferecer(aula, e, dentro) {
 const TR = { hash: null, s: null, fim: null, pick: [], dado: '' };
 const trPendentes = () => P.treino.pendentes(ST, DATA, new Date(), r => { const g = getEx(r); return !!g && (g.ex.tipo !== 'ditado' || temAudio()); });
 const PRATICA = P.criarPratica({app, estado: () => ST, save, esc, copy, abrirPrompt, carregarDicionario, getEx, doneCount, streak, vozDe});
+const FLUENCIA = P.criarFluencia({app, estado:()=>ST, curso:()=>DATA, save, esc, copy, today, doneCount, streak, focoProfessor, novoIdSessao, carregarFala:()=>FALAR.carregar()});
 function focoProfessor() {
   const grupos = new Map();
   for (const x of trPendentes()) {
@@ -2498,7 +2499,7 @@ function renderProfessor() {
   const falas = P.fala.doDia(ST,today()).n;
   if (!falas) sugerir('falar','Praticar em voz alta','Ainda não há falas registradas hoje em Falar ou Sombra.');
   app.innerHTML = `<section class="band"><div class="wrap vj"><div class="kicker">Seu treino de hoje</div>
-    <h1>Professor adaptativo</h1>
+    <h1>Professor adaptativo</h1><div class="vj-links">${FLUENCIA.links()}</div>
     <p>${a.estudou || foco ? 'As sugestões mudam com seus erros, revisões e avanços.' : 'Comece com uma aula ou uma missão. Suas respostas vão orientar os próximos treinos.'}</p>
     <div class="panel" id="pr-diagnostico"></div>
     <div class="vj-lista">${dicas.join('')}</div>
@@ -2669,7 +2670,7 @@ function mapaMemoriaHTML() {
 }
 const MAIS = [['palavras', 'Palavras', 'As que você guardou nos vídeos'], ['sombra', 'Sombra', 'Fale junto: repita as frases do professor'], ['plano', 'Meu plano', 'Rotina, agenda e previsão de término'], ['nivelamento', 'Por onde começar', 'Poucas perguntas para achar o seu cômodo'], ['prompts', 'Prompts', 'Leve sua aula para o ChatGPT ou o Claude'], ['avaliacoes', 'Avaliações de IA', 'Guarde o resultado das conversas com a IA']];
 function renderMais() {
-  app.innerHTML = `<section class="band"><div class="wrap"><h1>${VIAGEM.t('Mais','Más')}</h1>${VIAGEM.atalhos()}<div class="mais">${MAIS.map(([h, t, d]) => `<a href="#${h}"><b>${t}</b><span class="muted">${d}</span></a>`).join('')}</div></div></section>`;
+  app.innerHTML = `<section class="band"><div class="wrap"><h1>${VIAGEM.t('Mais','Más')}</h1><div class="vj-links fu-links">${FLUENCIA.links()}</div>${VIAGEM.atalhos()}<div class="mais">${MAIS.map(([h, t, d]) => `<a href="#${h}"><b>${t}</b><span class="muted">${d}</span></a>`).join('')}</div></div></section>`;
 }
 
 /* ---------- câmera e comemoração ---------- */
@@ -3183,7 +3184,7 @@ function render() {
   if (!/^passeio/.test(h)) PS.hash = null;       // sair e voltar começa um passeio novo
   if (h !== 'ditado') dvEncerrar();
   if (!/^aula-/.test(h)) memoriaAula = null;
-  SOMBRA.sair(); FALAR.sair(); VIAGEM.parar(); PRATICA.parar();
+  SOMBRA.sair(); FALAR.sair(); VIAGEM.parar(); PRATICA.parar(); FLUENCIA.sair();
   if (h !== 'treino' && h !== 'treino-professor') TR.hash = null;
   if (!/^palavras-/.test(h)) PV.hash = null;
   if (h !== 'nivelamento') NV.hash = null;
@@ -3200,6 +3201,7 @@ function render() {
   else if (/^falar/.test(h)) FALAR.render(h);
   else if (h === 'estudo-fim') ESTUDAR.renderFim();
   else if (h === 'treino' || h === 'treino-professor') renderTreino();
+  else if (FLUENCIA.rota(h)) FLUENCIA.tela(h);
   else if (PRATICA.rota(h)) PRATICA.tela(h);
   else if (h === 'professor') renderProfessor();
   else if (h === 'offline') P.offline.tela(app);
