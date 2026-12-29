@@ -1169,3 +1169,19 @@ html:has(.com-guia){scroll-padding-top:136px}
 .est-fim .est-dia{max-width:560px;margin:14px 0;padding:14px;border-radius:16px;background:var(--card)}
 @media (min-width:821px){.est-plano-caixa .est .est-dia{grid-column:1/-1}.est-plano-caixa .est-plano{grid-row:auto/span 3}}
 .casa-acoes:has(.est-dia) .daybar{display:none}      /* com plano, a barra que vale é a dos minutos do dia */
+
+/* Imersão, histórias e missões */
+.vj-links{display:flex;flex-wrap:wrap;gap:6px 18px;margin:0 0 20px;font-weight:800}
+.vj-links a{text-underline-offset:4px;padding:6px 0}
+.vj{max-width:760px;overflow-wrap:anywhere}
+.vj .panel,.vj-lista{margin:22px 0}
+.vj .panel h2,.vj form{margin-top:22px}
+.vj .vj-cena{font-size:clamp(19px,3vw,24px);line-height:1.5;margin-bottom:1em}
+.vj-lista{display:grid;gap:12px}
+.vj-lista>*{display:grid;gap:4px;background:var(--card);color:var(--ink);text-align:left;text-decoration:none;border:2px solid var(--line);border-radius:var(--r);padding:16px 20px}
+.vj-lista b{font:600 21px Fredoka,sans-serif;color:var(--teal)}
+.vj-lista>*:hover,.vj-lista [aria-pressed=true]{background:var(--teal-bg);border-color:var(--teal)}
+.vj textarea{display:block;width:100%;border:1px solid var(--muted);background:var(--bg);padding:12px;border-radius:12px;margin:10px 0;resize:vertical}
+.vj summary{cursor:pointer;color:var(--teal);font-weight:700;padding:10px 0}
+.vj [role=status]{font-weight:700;color:var(--teal)}
+.vj .btn{white-space:normal}

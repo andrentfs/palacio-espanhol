@@ -1,7 +1,7 @@
 /* Palácio do Espanhol — app estático (GitHub Pages) que também roda como artefato do Claude.
    No GitHub Pages: vídeo embutido (YouTube IFrame API), voz pelo navegador, correção via prompt copiado.
    No artefato: vídeo abre no YouTube, correção e dúvidas pelo Claude (sample), ditado e voz (dictation/tts). */
-if (!window.Palacio?.classificar || !window.Palacio.avaliacoes) {
+if (!window.Palacio?.classificar || !window.Palacio.avaliacoes || !window.Palacio.viagem || !window.Palacio.criarViagem) {
   // Sem estes módulos a revisão e o progresso ficam incompletos. Não abrir nem gravar o banco.
   document.querySelector('#meta').textContent = '';
   document.querySelector('#app').innerHTML = '<section class="band"><div class="wrap" role="alert"><h2>Não consegui carregar a revisão e o progresso</h2><p>Confira sua conexão e tente de novo. Seu progresso não foi alterado.</p><button class="btn" id="recarregar">Recarregar</button></div></section>';
@@ -910,15 +910,18 @@ function vestir(h) {
   const env = (m && (m[1] === 'dia' ? DATA.ambientes.length && LESSONS.some(l => l.dia === n) && envOfDay(n) : BYNUM.has(n) && envOf(BYNUM.get(n)))) || envOfDay(currentDay());
   document.documentElement.style.setProperty('--amb', env.parede); document.documentElement.style.setProperty('--amb-chao', env.chao);
 }
+const VIAGEM = P.criarViagem({ app, estado: () => ST, save, render, speak });
+const rotaViagem = h => /^(imersao|historias|vivir)(-[a-z]+)?$/.test(h);
 function renderMeta() {
+  VIAGEM.menu();
   vestir(location.hash.replace('#', ''));
   const d = currentDay(), env = envOfDay(d), feitas = dayLessons(d).filter(l => done(l.id)).length;
   const seq = streak(), dias = seq === 1 ? 'dia' : 'dias';
-  $('#meta').innerHTML = `<span class="geral" title="${esc(env.nome)}">Dia <b>${d}</b>/${DAYS}</span><span title="Aulas concluídas hoje">Hoje <b>${feitas}/${dayLessons(d).length}</b></span><span class="seq" title="Sequência: ${seq} ${dias}">${FLAME}<span class="sr-only">Sequência: </span><b>${seq}</b><span class="sr-only"> ${dias}</span></span>`;
+  $('#meta').innerHTML = `<span class="geral" title="${esc(env.nome)}">${VIAGEM.t('Dia','Día')} <b>${d}</b>/${DAYS}</span><span title="Aulas concluídas hoje">${VIAGEM.t('Hoje','Hoy')} <b>${feitas}/${dayLessons(d).length}</b></span><span class="seq" title="Sequência: ${seq} ${dias}">${FLAME}<span class="sr-only">Sequência: </span><b>${seq}</b><span class="sr-only"> ${dias}</span></span>`;
   const h = location.hash.replace('#', '') || (ST.plano ? 'plano' : 'palacio');
   const secao = /^((dia|aula)-|estudo-fim)/.test(h) ? 'palacio' : /^(revisar|ditado|treino|passeio|palavras)/.test(h) ? 'revisao' : /^(falar|sombra)/.test(h) ? 'falar' : h;
   // celular: Palavras tem aba própria e o que não cabe na barra fica em Mais
-  const aba = /^palavras/.test(h) ? 'palavras' : /^(plano|prompts|avaliacoes|nivelamento)$/.test(h) ? 'mais' : secao;
+  const aba = rotaViagem(h) ? 'mais' : /^palavras/.test(h) ? 'palavras' : /^(plano|prompts|avaliacoes|nivelamento)$/.test(h) ? 'mais' : secao;
   const devidas = RV().resumo(ST, new Date(), aulaExiste).disponiveis + P.vocabulario.resumo(ST, new Date()).disponiveis;
   document.querySelectorAll('[data-selo]').forEach(x => { x.hidden = !devidas; x.textContent = devidas > 99 ? '99+' : devidas || ''; x.title = 'Para revisar agora'; });
   document.querySelectorAll('[data-nav]').forEach(a => {
@@ -974,12 +977,12 @@ function renderPalace(dia) {
   <section class="band hero casa"><div class="wrap hero-grid">
     <div class="casa-topo">
       <div class="kicker">Semana ${sem} · ${esc(env.nome)} · Dia ${dia}</div>
-      <h1>${titulo}</h1>
-      <p class="lead">${esc(lead)}</p>
+      <h1>${VIAGEM.t(titulo, feitas === ls.length ? (desbotando ? 'Repasa los objetos que pierden color' : 'Habitación completa') : feitas ? 'Continúa el recorrido' : 'Entra y recorre los cinco puntos')}</h1>
+      <p class="lead">${esc(VIAGEM.t(lead, nova ? 'Cada clase que completas da color a un mueble y guarda en él una imagen para recordar.' : 'Recorre la habitación y repasa lo que has aprendido.'))}</p>
     </div>
     <div class="casa-sala" id="sala">${roomSVG(dia)}
       <div class="casa-pe">
-      <div class="row">${prox ? `<a class="btn ghost" href="#aula-${prox.num}">${feitas ? 'Continuar' : 'Começar'}: ponto ${prox.ponto}</a>` : desbotando ? `<a class="btn ghost" href="#revisar">Revisar agora</a>` : nx ? `<a class="btn ghost" href="#dia-${nx.dia}">Ir para o Dia ${nx.dia}</a>` : `<a class="btn honey" href="#revisao">Revisar o palácio</a>`}
+      <div class="row">${prox ? `<a class="btn ghost" href="#aula-${prox.num}">${feitas ? 'Continuar' : VIAGEM.t('Começar','Empezar')}: ${VIAGEM.t('ponto','punto')} ${prox.ponto}</a>` : desbotando ? `<a class="btn ghost" href="#revisar">Revisar agora</a>` : nx ? `<a class="btn ghost" href="#dia-${nx.dia}">Ir para o Dia ${nx.dia}</a>` : `<a class="btn honey" href="#revisao">Revisar o palácio</a>`}
         ${feitas ? `<a class="btn ghost" href="#passeio-dia-${dia}">Passear</a>` : nova ? '<a class="btn ghost" href="#nivelamento">Já sei um pouco</a>' : ''}</div>
       <p class="legenda-sala small" aria-hidden="true"><span class="lg firme">firme</span><span class="lg forte">bem guardada</span><span class="lg apagando">desbotando</span></p>
       <div class="dias-nav">${dia > 1 ? `<a href="#dia-${dia - 1}">← Dia ${dia - 1}</a>` : '<span></span>'}${dia < DAYS ? `<a href="#dia-${dia + 1}">Dia ${dia + 1} →</a>` : ''}</div></div></div>
@@ -991,8 +994,9 @@ function renderPalace(dia) {
     </div>
   </div></section>
   <section class="band"><div class="wrap">
+    ${VIAGEM.atalhos()}
     ${hojeHTML()}
-    <h2>As aulas do Dia ${dia}</h2>
+    <h2>${VIAGEM.t('As aulas do Dia','Clases del día')} ${dia}</h2>
     <div class="lessons">${ls.map(l => { const s = S(l.id), d = done(l.id); return `
       <a class="lcard${d ? ' done' : ''}" href="#aula-${l.num}">
         ${P.sala.miniSVG(env, d ? forcaDe(l.id).brilho || .8 : 0, l.ponto)}
@@ -1003,7 +1007,7 @@ function renderPalace(dia) {
       </a>`; }).join('')}</div>
     <h2 style="margin-top:28px">Semana ${sem}</h2>
     <div class="days">${semDays.map(d => { const dl = dayLessons(d), f = dl.filter(l => done(l.id)).length; return `<a href="#dia-${d}" class="dchip${d === dia ? ' on' : ''}${f === dl.length ? ' full' : ''}"><b>Dia ${d}</b><span>${f}/${dl.length}</span></a>`; }).join('')}</div>
-    <h2 style="margin-top:28px">Os 8 ambientes do palácio</h2>
+    <h2 style="margin-top:28px">${VIAGEM.t('Os 8 ambientes do palácio','Las 8 habitaciones del palacio')}</h2>
     <div class="envs">${DATA.ambientes.map(a => { const al = LESSONS.filter(l => l.semana === a.n), f = al.filter(l => done(l.id)).length; const d0 = al.length ? al[0].dia : 1; return `<a href="#dia-${d0}" class="env${a.n === sem ? ' on' : ''}" style="${P.sala.cores(a)}">${P.sala.miniSVG(a, f ? Math.max(.25, f / al.length) : 0)}<b>${a.n}. ${esc(a.nome)}</b><span class="muted small">Dias ${al.length ? al[0].dia + '–' + al[al.length - 1].dia : '—'} · ${f}/${al.length}</span><i style="width:${al.length ? f / al.length * 100 : 0}%"></i></a>`; }).join('')}</div>
     <div class="cols2" style="margin-top:22px">
       <div class="panel"><h3>Como cada aula funciona</h3>
@@ -1606,6 +1610,7 @@ function renderReview() {
     <p class="lead">Lembrar sem olhar é o que mais fixa. Escolha como treinar hoje.</p>
   </div></section>
   <section class="band"><div class="wrap">
+    ${VIAGEM.revisao()}
     ${revisarHojeHTML()}
     ${mapaMemoriaHTML()}
     ${erros.length ? `<h2 style="margin-top:24px">Pontos fracos</h2><div class="panel">${erros.map(x => `<p><b>${esc(expected(x.ex))}</b> <span class="muted small">· aula ${P.numAula(x.src.id)}, ${esc(x.src.titulo)} · errou ${x.n}x</span></p>`).join('')}<div class="row"><a class="btn honey" href="#treino">Treinar só os meus erros</a></div></div>` : ''}
@@ -2620,7 +2625,7 @@ function mapaMemoriaHTML() {
 }
 const MAIS = [['palavras', 'Palavras', 'As que você guardou nos vídeos'], ['sombra', 'Sombra', 'Fale junto: repita as frases do professor'], ['plano', 'Meu plano', 'Rotina, agenda e previsão de término'], ['nivelamento', 'Por onde começar', 'Poucas perguntas para achar o seu cômodo'], ['prompts', 'Prompts', 'Leve sua aula para o ChatGPT ou o Claude'], ['avaliacoes', 'Avaliações de IA', 'Guarde o resultado das conversas com a IA']];
 function renderMais() {
-  app.innerHTML = `<section class="band"><div class="wrap"><h1>Mais</h1><div class="mais">${MAIS.map(([h, t, d]) => `<a href="#${h}"><b>${t}</b><span class="muted">${d}</span></a>`).join('')}</div></div></section>`;
+  app.innerHTML = `<section class="band"><div class="wrap"><h1>${VIAGEM.t('Mais','Más')}</h1>${VIAGEM.atalhos()}<div class="mais">${MAIS.map(([h, t, d]) => `<a href="#${h}"><b>${t}</b><span class="muted">${d}</span></a>`).join('')}</div></div></section>`;
 }
 
 /* ---------- câmera e comemoração ---------- */
@@ -3134,7 +3139,7 @@ function render() {
   if (!/^passeio/.test(h)) PS.hash = null;       // sair e voltar começa um passeio novo
   if (h !== 'ditado') dvEncerrar();
   if (!/^aula-/.test(h)) memoriaAula = null;
-  SOMBRA.sair(); FALAR.sair();
+  SOMBRA.sair(); FALAR.sair(); VIAGEM.parar();
   if (h !== 'treino') TR.hash = null;
   if (!/^palavras-/.test(h)) PV.hash = null;
   if (h !== 'nivelamento') NV.hash = null;
@@ -3154,6 +3159,7 @@ function render() {
   else if (h === 'palavras') renderPalavras();
   else if (h === 'palavras-treino' || h === 'palavras-livre') renderPalavrasTreino();
   else if (h === 'nivelamento') renderNivelamento();
+  else if (rotaViagem(h)) VIAGEM.tela(h);
   else if (h === 'mais') renderMais();
   else if (h === 'progresso') renderProgresso();
   else if (h === 'plano') renderPlano();
@@ -3163,7 +3169,7 @@ function render() {
   renderMeta();
 }
 /* navegação sem recarregar: troca dias no lugar, mantém a rolagem e anima só o que mudou */
-const viewKind = h => /^aula-/.test(h) ? 'aula' : /^sombra/.test(h) ? 'sombra' : /^falar/.test(h) ? 'falar' : /^passeio/.test(h) ? 'passeio' : h === 'revisao' || h === 'revisar' || h === 'ditado' || h === 'prompts' || h === 'avaliacoes' || h === 'progresso' || h === 'plano' || h === 'treino' || h === 'nivelamento' || h === 'mais' || /^palavras/.test(h) ? h : 'palacio';
+const viewKind = h => rotaViagem(h) ? h : /^aula-/.test(h) ? 'aula' : /^sombra/.test(h) ? 'sombra' : /^falar/.test(h) ? 'falar' : /^passeio/.test(h) ? 'passeio' : h === 'revisao' || h === 'revisar' || h === 'ditado' || h === 'prompts' || h === 'avaliacoes' || h === 'progresso' || h === 'plano' || h === 'treino' || h === 'nivelamento' || h === 'mais' || /^palavras/.test(h) ? h : 'palacio';
 let lastHash = location.hash.replace('#', '') || (ST.plano ? 'plano' : 'palacio');
 window.addEventListener('hashchange', () => {
   const h = location.hash.replace('#', '') || (ST.plano ? 'plano' : 'palacio');
