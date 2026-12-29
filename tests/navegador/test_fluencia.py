@@ -52,6 +52,9 @@ def test_laboratorio_compara_sem_salvar_audio(pagina):
       start(){this.state='recording'}
       stop(){this.state='inactive';this.ondataavailable({data:new Blob(['audio-teste'])});setTimeout(()=>this.onstop(),1)}
     };""")
+    # WebKit também intercepta a leitura do blob local, que não tem hostname.
+    # Restringir a exceção a URLs de áudio da própria origem deste teste.
+    pg.ctx.route(lambda url: url.startswith('blob:' + pg.base + '/'), lambda route: route.continue_())
     p = pg.abrir('pronuncia')
     p.click('a[href="#pronuncia-rr"]')
     for i in range(3):
@@ -59,6 +62,8 @@ def test_laboratorio_compara_sem_salvar_audio(pagina):
         p.click('#fu-gravar:has-text("Parar")')
         p.wait_for_selector('#fu-gravar:has-text("Gravar tentativa")')
     assert p.locator('#fu-takes audio').count() == 2
+    for src in p.locator('#fu-takes audio').evaluate_all('els => els.map(el => el.src)'):
+        assert src.startswith('blob:' + pg.base + '/')
     assert p.evaluate('paradas') == 3
     p.click('#fu-repetir')
     p.wait_for_selector('#fu-aviso:has-text("início")')
