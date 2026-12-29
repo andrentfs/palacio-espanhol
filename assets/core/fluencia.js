@@ -10,7 +10,21 @@
     ['isabel','Isabel','A2','Proprietária de apartamento, direta','Negocie uma visita', ['¿Para cuándo necesita el piso?','¿Qué le gustaría saber sobre los gastos?','El jueves no puedo. ¿Qué otro día le viene bien?']],
     ['javier','Javier','B1','Colega de equipe, pragmático','Renegocie um prazo', ['¿Qué nos falta para terminar el proyecto?','¿Por qué se ha retrasado la entrega?','¿Cómo se lo explicarías al cliente?']],
     ['diego','Diego','B2','Recrutador exigente de tecnologia','Defenda sua candidatura', ['¿Qué problema complejo has resuelto últimamente?','¿Qué habrías hecho con menos recursos?','¿Cómo medirías tu impacto en el equipo?']],
-    ['carmen','Carmen','C1','Professora que questiona premissas','Debata o uso de IA na educação', ['¿En qué medida debería intervenir la IA en la enseñanza?','¿Cómo responderías a quienes discrepan de tu postura?','¿Qué garantías exigirías antes de poner tu propuesta en práctica?']]
+    ['carmen','Carmen','C1','Professora que questiona premissas','Debata o uso de IA na educação', ['¿En qué medida debería intervenir la IA en la enseñanza?','¿Cómo responderías a quienes discrepan de tu postura?','¿Qué garantías exigirías antes de poner tu propuesta en práctica?']],
+    ['ines','Inés','A1','Bibliotecária','Peça um livro',['¿Cómo te llamas?','¿Qué libros te gustan?','¿Cuándo puedes devolverlo?']],
+    ['paco','Paco','A1','Padeiro','Compre o café da manhã',['¿Qué pan quieres?','¿Cuántas barras necesitas?','¿Algo más para desayunar?']],
+    ['ana','Ana','A1','Colega de curso','Organize um estudo',['¿De dónde eres?','¿Qué estudias?','¿A qué hora quedamos?']],
+    ['rosa','Rosa','A2','Guia de museu','Escolha uma visita',['¿Qué te interesa ver?','¿Has visitado este museo antes?','¿Prefieres una visita guiada?']],
+    ['luis','Luis','A2','Motorista','Explique o destino',['¿Adónde vamos?','¿Por dónde prefieres ir?','¿Dónde te dejo?']],
+    ['eva','Eva','A2','Recepcionista','Resolva um problema no quarto',['¿Qué habitación tiene?','¿Qué ha pasado?','¿Le viene bien cambiar de planta?']],
+    ['mar','Mar','B1','Vizinha','Combine uma reforma',['¿Qué quieres cambiar?','¿Cuánto durarán las obras?','¿Cómo evitamos el ruido?']],
+    ['hugo','Hugo','B1','Organizador de eventos','Planeje um encontro',['¿A quién invitarías?','¿Qué presupuesto tenemos?','¿Y si llueve?']],
+    ['leo','Leo','B1','Técnico de suporte','Descreva uma falha',['¿Qué dispositivo utilizas?','¿Desde cuándo falla?','¿Qué has probado ya?']],
+    ['sara','Sara','B2','Jornalista','Dê uma entrevista',['¿Qué motivó tu proyecto?','¿Quién se beneficia de él?','¿Qué críticas has recibido?']],
+    ['raul','Raúl','B2','Síndico','Negocie uma proposta',['¿Qué medida propones?','¿Cómo la financiaríamos?','¿Qué alternativa aceptarías?']],
+    ['alba','Alba','B2','Editora','Apresente uma reportagem',['¿Qué historia quieres contar?','¿Cómo contrastarás las fuentes?','¿Por qué publicarla ahora?']],
+    ['nuria','Nuria','C1','Mediadora','Defenda um acordo',['¿Qué intereses son incompatibles?','¿A qué renunciarías?','¿Cómo verificarías el cumplimiento?']],
+    ['jaime','Jaime','C1','Pesquisador','Interprete uma estatística',['¿Qué hipótesis sostienes?','¿Qué sesgo podría invalidarla?','¿Cómo expresarías la incertidumbre?']]
   ].map(([id,nome,nivel,papel,meta,perguntas])=>({id,nome,nivel,papel,meta,perguntas}));
   const temas = [
     'Describe tu rutina con tres verbos reflexivos.', 'Cuenta qué hiciste ayer en cinco frases.', 'Compara dos lugares que conoces usando ser y estar.',
@@ -19,7 +33,15 @@
     '¿Qué esperas que cambie este año?', 'Resume una noticia sin copiar el titular.', 'Explica un error del que hayas aprendido.',
     'Cuenta una anécdota usando mientras y cuando.', 'Escribe un correo para pedir un cambio de horario.', 'Defiende una opinión y añade una objeción.'
   ];
-  const tema = dia => temas[Math.floor(Date.parse(dia+'T12:00Z')/86400000)%temas.length];
+  const assuntos = 'una mudanza|un mercado de barrio|una excursión|un día sin internet|un encuentro inesperado|una receta familiar|el primer empleo|una tormenta|un viaje en tren|una fiesta local|una biblioteca|una mascota perdida|un museo vacío|una reunión difícil|un parque urbano|una clase de música|el alquiler de un piso|una amistad a distancia|una carrera popular|un regalo inesperado|un taller de bicicletas|una calle peatonal|un concierto|una visita familiar|un cambio de horario|un huerto comunitario|una carta antigua|una entrevista de trabajo|un café junto al mar|una película|una feria de libros|una fotografía antigua|un proyecto escolar|una noche de verano|un reto deportivo'.split('|');
+  for (const tarea of ['Escribe tres preguntas sobre','Relata en pasado una anécdota sobre','Usa dos comparaciones para describir','Imagina un diálogo sobre','Escribe una noticia breve sobre','Expresa un deseo en subjuntivo relacionado con','Redacta un correo informal sobre','Usa por y para en una reflexión sobre','Explica qué cambiarías de','Describe cinco detalles sensoriales relacionados con']) {
+    for (const asunto of assuntos) temas.push(tarea+' '+asunto+'.');
+  }
+  const tema = dia => {
+    const n = Math.floor(Date.parse(dia+'T12:00Z')/86400000);
+    if(dia<'2026-12-30') return temas[(n%15+15)%15];
+    return temas[((n*37)%temas.length+temas.length)%temas.length];
+  };
   const vazio = () => ({v:1, diario:{}, notas:'', meta:5, dias:[], cenas:{}, sons:{}});
   const obj = x=>!!x && typeof x==='object' && !Array.isArray(x);
   const texto = (s,n)=>typeof s==='string' && s.length<=n;
@@ -66,5 +88,5 @@
     }
     return {dias, ativos, aulas, escuta, falas, textos, certas, total, simulados, pontos};
   }
-  return {pessoas, tema, vazio, valido, periodo};
+  return {pessoas, temas, tema, vazio, valido, periodo};
 });

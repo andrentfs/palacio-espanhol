@@ -195,3 +195,13 @@ As cinco telas usam o mesmo site estático do GitHub Pages. Nenhuma delas envia 
 - **Laboratório de pronúncia** (`#pronuncia`) usa gravações locais de até 20 segundos e voz espanhola instalada, se disponível. Permite comparar duas gravações até sair da tela. O aluno escolhe os sons que deseja repetir.
 - **Diário** (`#diario`) tem 15 temas em rotação, dicas locais de portunhol e uma entrada editável por dia. Só a prévia solicitada no próprio diário inclui o texto da entrada.
 - **Minha fluência** (`#fluencia`) compara 7 ou 30 dias com o período anterior. A meta semanal usa dias de atividade nos últimos sete dias. A sequência do curso mantém os critérios anteriores. Os indicadores descrevem prática e não certificam proficiência.
+
+### Passeio, prática e cópias locais
+
+No menu **Mais**, abra **Passeio livre** para explorar os oito ambientes e personalizar os móveis. Em **Reforço**, complete uma lacuna, reconstrua a frase e escreva um exemplo próprio. O treino verifica a presença da palavra e permite copiar a frase para discutir com a IA. A agenda desse treino é independente da revisão das aulas.
+
+Em **Continuar com IA**, importe uma avaliação pelo fluxo de prévia e confirmação. Escolha as dificuldades que quer revisar e as palavras que deseja guardar. A conversa continua por cópia manual do texto editável.
+
+O acervo inclui 50 leituras, 50 episódios com voz sintetizada, 25 minissimulados, 30 histórias, 100 missões e 20 personagens. Parte das atividades explora caminhos diferentes dos mesmos roteiros. O diário alterna 365 propostas, incluindo combinações de temas e tarefas de escrita.
+
+Em **Backups**, configure o lembrete e baixe o JSON para guardar em outro aparelho. Compare até dois arquivos com o progresso atual antes de escolher qual restaurar. A restauração substitui o progresso inteiro. As versões locais ficam no navegador e podem desaparecer ao limpar os dados do site. O GitHub Pages serve os arquivos estáticos e não recebe seu progresso.

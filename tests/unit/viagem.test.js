@@ -29,15 +29,15 @@ test('revisão espaçada e recuperação de uma cópia com viagem', () => {
   assert.equal(V.valido({ ...v, cartoes:{ chave:{} } }),false);
 });
 
-test('50 missões com IDs permanentes, modelos aceitos e dez carimbos parciais por cidade', () => {
-  assert.equal(new Set(V.missoes.map(m => m.id)).size,50);
-  for (const c of V.capitulos) assert.equal(V.missoes.filter(m => m.cidade === c.id).length,10);
+test('100 missões com IDs permanentes, modelos aceitos e vinte missões por cidade', () => {
+  assert.equal(new Set(V.missoes.map(m => m.id)).size,100);
+  for (const c of V.capitulos) assert.equal(V.missoes.filter(m => m.cidade === c.id).length,20);
   const v = V.vazio();
   for (const m of V.missoes) {
     assert.match(m.id,/^[a-z]+$/);
     for (const g of m.chaves) assert.ok(g.some(k => fala.temChave(k,m.modelos[0])),m.id + ' ' + g);
     V.rever(v,m.id,true,new Date(2026,1,1,12));
   }
-  assert.equal(V.pendentes(v,new Date(2026,1,3)).length,50);
+  assert.equal(V.pendentes(v,new Date(2026,1,3)).length,100);
   assert.ok(V.valido(v));
 });

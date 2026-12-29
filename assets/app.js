@@ -1,7 +1,7 @@
 /* Palácio do Espanhol — app estático (GitHub Pages) que também roda como artefato do Claude.
    No GitHub Pages: vídeo embutido (YouTube IFrame API), voz pelo navegador, correção via prompt copiado.
    No artefato: vídeo abre no YouTube, correção e dúvidas pelo Claude (sample), ditado e voz (dictation/tts). */
-if (!window.Palacio?.classificar || !window.Palacio.avaliacoes || !window.Palacio.viagem || !window.Palacio.criarViagem || !window.Palacio.pratica || !window.Palacio.criarPratica || !window.Palacio.fluencia || !window.Palacio.criarFluencia) {
+if (!window.Palacio?.classificar || !window.Palacio.avaliacoes || !window.Palacio.viagem || !window.Palacio.criarViagem || !window.Palacio.pratica || !window.Palacio.criarPratica || !window.Palacio.fluencia || !window.Palacio.criarFluencia || !window.Palacio.oficina || !window.Palacio.criarOficina) {
   // Sem estes módulos a revisão e o progresso ficam incompletos. Não abrir nem gravar o banco.
   document.querySelector('#meta').textContent = '';
   document.querySelector('#app').innerHTML = '<section class="band"><div class="wrap" role="alert"><h2>Não consegui carregar a revisão e o progresso</h2><p>Confira sua conexão e tente de novo. Seu progresso não foi alterado.</p><button class="btn" id="recarregar">Recarregar</button></div></section>';
@@ -911,7 +911,7 @@ function vestir(h) {
   document.documentElement.style.setProperty('--amb', env.parede); document.documentElement.style.setProperty('--amb-chao', env.chao);
 }
 const VIAGEM = P.criarViagem({ app, estado: () => ST, save, render, speak });
-const rotaViagem = h => FLUENCIA.rota(h) || PRATICA.rota(h) || /^(imersao|historias|vivir|professor|offline)(-[a-z]+){0,2}$/.test(h);
+const rotaViagem = h => OFICINA.rota(h) || FLUENCIA.rota(h) || PRATICA.rota(h) || /^(imersao|historias|vivir|professor|offline)(-[a-z]+){0,2}$/.test(h);
 function renderMeta() {
   VIAGEM.menu();
   vestir(location.hash.replace('#', ''));
@@ -994,7 +994,7 @@ function renderPalace(dia) {
     </div>
   </div></section>
   <section class="band"><div class="wrap">
-    <div class="vj-links fu-links">${FLUENCIA.links()}</div>${VIAGEM.atalhos()}
+    ${OFICINA.links()}<div class="vj-links fu-links">${FLUENCIA.links()}</div>${VIAGEM.atalhos()}
     ${hojeHTML()}
     <h2>${VIAGEM.t('As aulas do Dia','Clases del día')} ${dia}</h2>
     <div class="lessons">${ls.map(l => { const s = S(l.id), d = done(l.id); return `
@@ -1643,6 +1643,7 @@ const ROTULO_COPIA = {
   'corrompido': 'Progresso danificado ou ilegível encontrado (cópia exata)',
   'legado-v1': 'Progresso da versão 1 do site, como estava antes da atualização',
   'legado-v2': 'Progresso da versão 2 do site, como estava antes da atualização',
+  'manual': 'Versão local guardada',
   'legado-backup': 'Cópia de segurança da versão 1',
   'legado-copia': 'Cópia anterior da versão 2 que não pôde ser lida',
 };
@@ -2466,6 +2467,15 @@ const TR = { hash: null, s: null, fim: null, pick: [], dado: '' };
 const trPendentes = () => P.treino.pendentes(ST, DATA, new Date(), r => { const g = getEx(r); return !!g && (g.ex.tipo !== 'ditado' || temAudio()); });
 const PRATICA = P.criarPratica({app, estado: () => ST, save, esc, copy, abrirPrompt, carregarDicionario, getEx, doneCount, streak, vozDe});
 const FLUENCIA = P.criarFluencia({app, estado:()=>ST, curso:()=>DATA, save, esc, copy, today, doneCount, streak, focoProfessor, novoIdSessao, carregarFala:()=>FALAR.carregar()});
+const OFICINA = P.criarOficina({app, estado:()=>ST, curso:()=>DATA, save, esc, copy, today, roomSVG, forcaDe, simbolosDe,
+  separarSimbolos, focoProfessor, progressoDeTexto, substituirProgresso, restaurarBackup, baixarProgresso, carregarDicionario,
+  copias:()=>COPIAS, temBackup:()=>TEM_BACKUP, proxima:nextLesson,
+  guardar:()=>enfileirar(async ()=>{
+    if (!BANCO || GRAVAR_BLOQUEADO || P.estado.validarCompleto(ST).length) return false;
+    const r = await BANCO.guardarCopia('manual',JSON.stringify(ST));
+    if (r.ok) await atualizarCopias();
+    return r.ok;
+  })});
 function focoProfessor() {
   const grupos = new Map();
   for (const x of trPendentes()) {
@@ -2499,7 +2509,7 @@ function renderProfessor() {
   const falas = P.fala.doDia(ST,today()).n;
   if (!falas) sugerir('falar','Praticar em voz alta','Ainda não há falas registradas hoje em Falar ou Sombra.');
   app.innerHTML = `<section class="band"><div class="wrap vj"><div class="kicker">Seu treino de hoje</div>
-    <h1>Professor adaptativo</h1><div class="vj-links">${FLUENCIA.links()}</div>
+    <h1>Professor adaptativo</h1>${OFICINA.links()}<div class="vj-links">${FLUENCIA.links()}</div>
     <p>${a.estudou || foco ? 'As sugestões mudam com seus erros, revisões e avanços.' : 'Comece com uma aula ou uma missão. Suas respostas vão orientar os próximos treinos.'}</p>
     <div class="panel" id="pr-diagnostico"></div>
     <div class="vj-lista">${dicas.join('')}</div>
@@ -2670,7 +2680,7 @@ function mapaMemoriaHTML() {
 }
 const MAIS = [['palavras', 'Palavras', 'As que você guardou nos vídeos'], ['sombra', 'Sombra', 'Fale junto: repita as frases do professor'], ['plano', 'Meu plano', 'Rotina, agenda e previsão de término'], ['nivelamento', 'Por onde começar', 'Poucas perguntas para achar o seu cômodo'], ['prompts', 'Prompts', 'Leve sua aula para o ChatGPT ou o Claude'], ['avaliacoes', 'Avaliações de IA', 'Guarde o resultado das conversas com a IA']];
 function renderMais() {
-  app.innerHTML = `<section class="band"><div class="wrap"><h1>${VIAGEM.t('Mais','Más')}</h1><div class="vj-links fu-links">${FLUENCIA.links()}</div>${VIAGEM.atalhos()}<div class="mais">${MAIS.map(([h, t, d]) => `<a href="#${h}"><b>${t}</b><span class="muted">${d}</span></a>`).join('')}</div></div></section>`;
+  app.innerHTML = `<section class="band"><div class="wrap"><h1>${VIAGEM.t('Mais','Más')}</h1>${OFICINA.links()}<div class="vj-links fu-links">${FLUENCIA.links()}</div>${VIAGEM.atalhos()}<div class="mais">${MAIS.map(([h, t, d]) => `<a href="#${h}"><b>${t}</b><span class="muted">${d}</span></a>`).join('')}</div></div></section>`;
 }
 
 /* ---------- câmera e comemoração ---------- */
@@ -3201,6 +3211,7 @@ function render() {
   else if (/^falar/.test(h)) FALAR.render(h);
   else if (h === 'estudo-fim') ESTUDAR.renderFim();
   else if (h === 'treino' || h === 'treino-professor') renderTreino();
+  else if (OFICINA.rota(h)) OFICINA.tela(h);
   else if (FLUENCIA.rota(h)) FLUENCIA.tela(h);
   else if (PRATICA.rota(h)) PRATICA.tela(h);
   else if (h === 'professor') renderProfessor();

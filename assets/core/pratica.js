@@ -1,7 +1,7 @@
 (function (root, criar) {
-  if (typeof module === 'object' && module.exports) module.exports = criar();
-  else root.Palacio.pratica = criar();
-})(globalThis, function () {
+  if (typeof module === 'object' && module.exports) module.exports = criar(require('./acervo.js'));
+  else root.Palacio.pratica = criar(root.Palacio.acervo);
+})(globalThis, function (acervo) {
   const q = (texto, opcoes, certa, motivo) => ({texto, opcoes, certa, motivo});
   const niveis = [
     {
@@ -75,10 +75,32 @@
       oral:'Expón cómo equilibrar el interés público y la privacidad en un archivo de testimonios.'
     }
   ];
+  function questao(c) {
+    return q(c.pergunta,c.opcoes,c.correta,c.cena);
+  }
+  const extras = acervo.itens.filter(r=>r.i<9).map(r=>{
+    const [a,b]=r.caminhos;
+    const outro = acervo.itens[r.k*10+r.i+5]?.caminhos[1];
+    const temas = [
+      'Escribe una invitación para participar en esta actividad. Indica hora y lugar.',
+      'Cuenta a una amistad qué ha pasado y pídele consejo.',
+      'Escribe una carta proponiendo otra solución y explica sus ventajas.',
+      'Redacta una propuesta razonada. Anticipa una objeción y responde a ella.',
+      'Analiza las implicaciones de la decisión y defiende una alternativa con matices.'
+    ];
+    return {id:r.nivel+'-'+r.id, livro:r.titulo, episodio:r.titulo+' · Otra versión',
+      texto:r.inicio+' '+a.cena, leitura:questao(a),
+      falas:[r.titulo,r.inicio,b.acao+'.',...b.cena.split(/(?<=\.)\s+/)], escucha:questao(b),
+      ...(r.i<4 ? {aviso:r.inicio+' '+a.cena,leer:questao(a),
+        audio:acervo.itens[r.k*10+r.i+5].inicio+' '+outro.cena,oir:questao(outro),
+        escribir:r.titulo+'. '+temas[r.k],
+        oral:'Imagina esta situación: '+r.inicio+' ¿Qué harías y por qué?'} : {})};
+  });
+  const catalogo = tipo=>[...niveis,...extras.filter(n=>tipo!=='dele'||n.leer)].sort((a,b)=>a.id.localeCompare(b.id));
   const tipos = ['biblioteca','podcast','dele'];
   function valido(p) {
     return !!p && p.v === 1 && Array.isArray(p.resultados) && p.resultados.length <= 300 &&
-      p.resultados.every(x => x && tipos.includes(x.tipo) && niveis.some(n => n.id === x.id) &&
+      p.resultados.every(x => x && tipos.includes(x.tipo) && catalogo(x.tipo).some(n => n.id === x.id) &&
         typeof x.data === 'string' && Number.isFinite(Date.parse(x.data)) && typeof x.apoio === 'boolean' &&
         Array.isArray(x.acertos) && x.acertos.length === (x.tipo === 'dele' ? 2 : 1) && x.acertos.every(b => typeof b === 'boolean'));
   }
@@ -111,5 +133,5 @@
       return {nome, total:ultimas.length, certas:ultimas.filter(x=>x.ok).length};
     }).sort((a,b) => a.certas/a.total - b.certas/b.total);
   }
-  return {niveis, tipos, valido, registrar, diagnostico};
+  return {niveis, catalogo, tipos, valido, registrar, diagnostico};
 });

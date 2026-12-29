@@ -2,7 +2,7 @@ window.Palacio.criarPratica = function ({app, estado, save, esc, copy, abrirProm
 
   const P = window.Palacio, curso = P.pratica;
   const nomes = {biblioteca:'Biblioteca', podcast:'Podcast', dele:'Simulado DELE', conquistas:'Conquistas'};
-  const rota = h => /^(biblioteca|podcast|dele|conquistas)(-[abc][12])?$/.test(h);
+  const rota = h => /^(biblioteca|podcast|dele|conquistas)(-[abc][12](-rota[a-z]{2})?)?$/.test(h);
   const $ = s => app.querySelector(s);
   const botao = (id,t) => `<button type="button" class="btn ghost" id="${id}">${t}</button>`;
   const resultados = () => estado().pratica?.resultados || [];
@@ -128,7 +128,7 @@ window.Palacio.criarPratica = function ({app, estado, save, esc, copy, abrirProm
     const qs = prova ? [n.leer,n.oir] : [leitura ? n.leitura : n.escucha];
     const falas = prova ? [n.audio] : n.falas;
     const titulo = prova ? 'Minissimulado DELE' : leitura ? n.livro : n.episodio;
-    const nivel = n.id.toUpperCase();
+    const nivel = n.id.slice(0,2).toUpperCase();
     const trecho = leitura ? n.texto : prova ? n.aviso : '';
     const pergunta = (q,i) => `<fieldset lang="es"><legend>${esc(q.texto)}</legend>${q.opcoes.map((o,j)=>`<label><input type="radio" required name="q${i}" value="${j}"> ${esc(o)}</label>`).join('')}</fieldset>`;
     $('#pr-corpo').innerHTML = `<h1>${esc(titulo)} · ${nivel}</h1>
@@ -230,16 +230,16 @@ window.Palacio.criarPratica = function ({app, estado, save, esc, copy, abrirProm
     desenhar();
   }
   function tela(h) {
-    const [tipo,id] = h.split('-');
+    const [tipo,...partes] = h.split('-'), id = partes.join('-');
     app.innerHTML = `<section class="band"><div class="wrap vj pr"><div class="vj-links"><a href="#professor">Professor</a>${Object.entries(nomes).map(([k,n])=>`<a href="#${k}">${n}</a>`).join('')}</div>
       <div id="pr-corpo"></div><p><a href="#palacio">← Palácio</a></p></div></section>`;
     if (tipo==='conquistas') return conquistas();
-    const alvo = curso.niveis.find(n=>n.id===id);
+    const alvo = curso.catalogo(tipo).find(n=>n.id===id);
     if (alvo) return atividade(tipo,alvo);
-    const intro = {podcast:'Ouça diálogos curtos com a voz do aparelho, repita trechos e teste sua compreensão.',biblioteca:'Leia em espanhol, toque nas palavras para traduzir e responda à pergunta.',dele:'Cinco minissimulados independentes de leitura, escuta, escrita e fala. Prática sem certificação oficial.'};
-    $('#pr-corpo').innerHTML = `<h1>${nomes[tipo]}</h1><p>${intro[tipo]}</p><div class="vj-lista">${curso.niveis.map(n=>{
+    const intro = {podcast:'Ouça diálogos curtos com a voz do aparelho, repita trechos e teste sua compreensão.',biblioteca:'Leia em espanhol, toque nas palavras para traduzir e responda à pergunta.',dele:'25 minissimulados independentes de leitura, escuta, escrita e fala. Prática sem certificação oficial.'};
+    $('#pr-corpo').innerHTML = `<h1>${nomes[tipo]}</h1><p>${intro[tipo]}</p><div class="vj-lista">${curso.catalogo(tipo).map(n=>{
       const r = resultados().filter(x=>x.tipo===tipo && x.id===n.id).at(-1);
-      return `<a href="#${tipo}-${n.id}"><b>${n.id.toUpperCase()} · ${esc(tipo==='podcast'?n.episodio:tipo==='biblioteca'?n.livro:'Minissimulado')}</b>
+      return `<a href="#${tipo}-${n.id}"><b>${n.id.slice(0,2).toUpperCase()} · ${esc(tipo==='podcast'?n.episodio:tipo==='biblioteca'?n.livro:'Simulado · '+n.livro)}</b>
         <span>${r ? `Última tentativa · ${r.acertos.filter(Boolean).length}/${r.acertos.length} acertos` : 'Começar →'}</span></a>`;
     }).join('')}</div>`;
   }

@@ -113,9 +113,10 @@
   /* ---------- cópia e lembrete ---------- */
   /** Pede cópia quando há o que perder e a última tem mais de 7 dias (ou nunca houve). */
   function pedeCopia(estado, agora) {
-    if (concluidas(estado) < 1) return false;
+    const intervalo = estado.oficina?.intervalo ?? DIAS_COPIA;
+    if (!intervalo || (concluidas(estado) < 1 && !estado.oficina && !estado.fluencia && !estado.viagem && !estado.pratica)) return false;
     const c = estado.estudo && estado.estudo.copia;
-    return !c || Date.parse(agora) - Date.parse(c) > DIAS_COPIA * 864e5;
+    return !c || Date.parse(agora) - Date.parse(c) >= intervalo * 864e5;
   }
   const dois = n => String(n).padStart(2, '0');
   /** Evento diário em formato iCalendar, no horário local de quem abrir. `hora` em "19:30". */

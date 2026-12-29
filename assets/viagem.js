@@ -71,25 +71,25 @@ function mapa(v) {
     const pontos = [[197,147],[182,184],[306,183],[113,253],[231,43]];
     const total = V.missoes.filter(m => v.cartoes[m.id]).length;
     const feitas = c => V.missoes.filter(m => m.cidade === c.id && v.cartoes[m.id]).length;
-    const atual = lista.find(c => feitas(c) < 10) || lista[0];
+
     const proxima = V.missoes.find(m => !v.cartoes[m.id]);
     return `<div class="vj-mapa"><svg viewBox="0 0 400 320" role="group" aria-label="${t('Mapa das missões na Espanha','Mapa de misiones en España')}">
       <path fill="var(--bg)" stroke="var(--teal)" stroke-width="2" d="M32 28L56 12 85 24 158 18 226 28 251 42 303 54 342 69 380 65 374 101 330 126 309 164 326 198 301 216 276 256 237 259 220 279 159 282 129 308 91 278 60 270 68 235 53 211 76 187 68 158 92 110 68 84 28 87 12 51Z"/>
       <path d="M197 147L182 184 306 183 113 253 231 43" stroke="var(--teal)" stroke-dasharray="5 6" fill="none"/>
-      ${lista.map((c,i) => `<a href="#vivir-cidade-${c.id}" transform="translate(${pontos[i].join(' ')})" aria-label="${c.local} ${feitas(c)}/10">
-        <circle r="15" fill="${feitas(c) === 10 ? 'var(--teal)' : 'var(--honey)'}"/>
-        <text y="5" text-anchor="middle" fill="${feitas(c) === 10 ? 'var(--bg)' : '#17202d'}">${c.nivel}</text>
+      ${lista.map((c,i) => `<a href="#vivir-cidade-${c.id}" transform="translate(${pontos[i].join(' ')})" aria-label="${c.local} ${feitas(c)}/20">
+        <circle r="15" fill="${feitas(c) >= 10 ? 'var(--teal)' : 'var(--honey)'}"/>
+        <text y="5" text-anchor="middle" fill="${feitas(c) >= 10 ? 'var(--bg)' : '#17202d'}">${c.nivel}</text>
         <text x="${i===1 || i===2 ? -19 : 19}" y="5" text-anchor="${i===1 || i===2 ? 'end' : 'start'}" fill="var(--ink)" stroke="var(--bg)" stroke-width="4" paint-order="stroke">${c.local}</text></a>`).join('')}</svg>
-      <div><h2>${t('Meu passaporte','Mi pasaporte')}</h2><p><b>${total} / ${V.missoes.length}</b> ${t('missões','misiones')} · ${t('10 por carimbo','10 por sello')}</p>
-      <div class="vj-selos">${lista.map(c => `<a href="#vivir-cidade-${c.id}" class="${feitas(c)===10?'carimbo':''}">${c.local}<br>${feitas(c)===10?'✓ ':''}${feitas(c)}/10</a>`).join('')}</div>
-      ${proxima ? link('vivir-'+proxima.id, t('Continuar em ','Continuar en ')+atual.local) : t('Passaporte completo!','¡Pasaporte completo!')}</div></div>`;
+      <div><h2>${t('Meu passaporte','Mi pasaporte')}</h2><p><b>${total} / ${V.missoes.length}</b> ${t('missões','misiones')} · ${t('carimbos em 10 e 20','sellos en 10 y 20')}</p>
+      <div class="vj-selos">${lista.map(c => `<a href="#vivir-cidade-${c.id}" class="${feitas(c)>=10?'carimbo':''}">${c.local}<br>${feitas(c)>=10?(feitas(c)===20?'✓✓ ':'✓ '):''}${feitas(c)}/20</a>`).join('')}</div>
+      ${proxima ? link('vivir-'+proxima.id, t('Continuar em ','Continuar en ')+proxima.local) : t('Passaporte completo!','¡Pasaporte completo!')}</div></div>`;
   }
   function tela(h) {
     const [area, id, cidade] = h.split('-');
     const historia = area === 'historias';
     const titulo = historia ? t('Histórias interativas','Historias interactivas') : 'Vivir en España';
     let v = dados();
-    const c = (historia ? lista : V.missoes).find(x => x.id === id);
+    const c = (historia ? V.historias : V.missoes).find(x => x.id === id);
     const quadro = (nome, corpo, topo = 'A1 → C1') => {
       parar();
       app.innerHTML = `<section class="band"><div class="wrap vj" lang="${t('pt-BR','es')}">
@@ -149,8 +149,9 @@ function mapa(v) {
     }
     if (!c) {
       const feito = x => historia ? v.finais[x.id] : v.cartoes[x.id];
+      const lista = V.historias;
       const n = lista.filter(feito).length;
-      quadro(titulo, `<p class="lead">${historia ? t('Acompanhe Lucía da primeira chave à última foto. Escolha um caminho e descubra o que aconteceu.','Sigue a Lucía desde la primera llave hasta la última foto. Elige un camino y descubre qué pasó.') : t('Ouça, responda em espanhol e guarde uma expressão de cada cidade para revisar.','Escucha, responde en español y guarda una expresión de cada ciudad para repasar.')}</p>
+      quadro(titulo, `<p class="lead">${historia ? t('Explore cinco cidades e 30 histórias. Escolha um caminho e descubra o que aconteceu.','Explora cinco ciudades y 30 historias. Elige un camino y descubre qué pasó.') : t('Ouça, responda em espanhol e guarde uma expressão de cada cidade para revisar.','Escucha, responde en español y guarda una expresión de cada ciudad para repasar.')}</p>
         ${revisao()}<p><b>${n} / ${lista.length}</b> · ${t('capítulos concluídos','capítulos completados')}</p>
         <div class="vj-lista">${lista.map(x => `<a href="#${area}-${x.id}" lang="es"><b>${x.nivel} · ${x.local} ${feito(x) ? '✓' : ''}</b>
           <span>${historia ? x.titulo : x.meta[1]}</span>${historia && feito(x) ? `<small>${feito(x) === 3 ? 2 : 1}/2 caminos</small>` : ''}</a>`).join('')}</div>`);
@@ -188,7 +189,7 @@ function mapa(v) {
       return;
     }
     const mic = window.SpeechRecognition || window.webkitSpeechRecognition;
-    quadro(c.local, `<div class="panel"><a href="#historias-${c.cidade}">${c.titulo}</a> · ${cidadeLink}
+    quadro(c.local, `<div class="panel"><a href="#historias-${V.historias.some(x=>x.id===id)?id:c.cidade}">${V.historias.some(x=>x.id===id)?c.titulo:t('História da cidade','Historia de la ciudad')}</a> · ${cidadeLink}
       <div class="row">${ouvir()}</div><details><summary>${t('Ler a fala','Leer la pregunta')}</summary><p lang="es">${c.voz}</p></details>
       <p><b lang="es">${c.palabra}</b> · ${t(c.pt,c.pista)}</p>
       <form><label for="vj-texto">${t(...c.meta)}</label><textarea id="vj-texto" lang="es" maxlength="500" required rows="3"></textarea>
@@ -203,6 +204,10 @@ function mapa(v) {
       e.preventDefault();
       parar();
       const faltam = c.chaves.filter(g => !g.some(k => fala.temChave(k,campo.value)));
+      if (c.id.startsWith('rota') && fala.norm(campo.value)!==fala.norm(c.modelos[0])) {
+        aviso.textContent=t('Ouça de novo ou consulte o exemplo. Reproduza todo o trecho.','Escucha de nuevo o consulta el ejemplo. Reproduce todo el fragmento.');
+        return;
+      }
       if (faltam.length) {
         aviso.textContent = t('Tente incluir','Prueba a incluir') + ' · ' + faltam.map(g => g[0]).join(', ');
         return;

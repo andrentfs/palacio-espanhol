@@ -1,0 +1,27 @@
+(function(root,criar){
+  const api=criar();
+  if(typeof module==='object' && module.exports) module.exports=api;
+  else root.Palacio.oficina=api;
+})(globalThis,function(){
+  const vazio=()=>({v:1,intervalo:7,revisoes:{}});
+  const objeto=x=>!!x && typeof x==='object' && !Array.isArray(x);
+  const valido=o=>objeto(o) && o.v===1 && [0,1,7,14,30].includes(o.intervalo) && objeto(o.revisoes) &&
+    Object.entries(o.revisoes).every(([id,r])=>/^[1-9]\d{0,3}$/.test(id) && objeto(r) &&
+      Number.isInteger(r.caixa) && r.caixa>=0 && r.caixa<=5 && typeof r.vence==='string' && Number.isFinite(Date.parse(r.vence)));
+  function agendar(o,id,ok,agora){
+    const anterior=o.revisoes[id];
+    if(ok && anterior && Date.parse(anterior.vence)>agora.getTime()) return anterior;
+    const caixa=ok?Math.min(5,(anterior?.caixa||0)+1):0;
+    const d=new Date(agora);
+    d.setDate(d.getDate()+[0,1,3,7,14,30][caixa]);
+    return o.revisoes[id]={caixa,vence:d.toISOString()};
+  }
+  function resumo(e){
+    return {'Aulas concluídas':Object.values(e.aulas).filter(a=>a?.status==='concluido').length,
+      'Eventos':e.eventos.length,'Palavras':Object.keys(e.vocab?.itens||{}).length,
+      'Diário':Object.keys(e.fluencia?.diario||{}).length,'Avaliações':Object.keys(e.avaliacoes?.sessoes||{}).length,
+      'Missões':Object.keys(e.viagem?.cartoes||{}).length,'Práticas':e.pratica?.resultados.length||0,
+      'Reforços':Object.keys(e.oficina?.revisoes||{}).length};
+  }
+  return {vazio,valido,agendar,resumo};
+});

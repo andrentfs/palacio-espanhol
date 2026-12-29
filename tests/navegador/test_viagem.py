@@ -37,7 +37,7 @@ def test_dois_caminhos_e_missao_sem_microfone(pagina):
     p.wait_for_selector('[data-vj=repetir]')
     assert pg.estado()['viagem']['cartoes']['chave']['caixa'] == 1
     pg.abrir('vivir')
-    assert '1 / 50' in p.inner_text('.vj')
+    assert '1 / 100' in p.inner_text('.vj')
 
 
 def test_ditado_e_progresso_atualizado_durante_a_escrita(pagina):
@@ -89,7 +89,7 @@ def test_carimbo_no_mapa_e_passaporte(pagina):
     p.wait_for_selector('[data-vj=repetir]')
     pg.abrir('vivir')
     assert 'Madrid' in p.inner_text('.vj-selos .carimbo')
-    assert '10 / 50' in p.inner_text('.vj-mapa')
+    assert '10 / 100' in p.inner_text('.vj-mapa')
 
 
 def test_professor_redireciona_apos_acerto(pagina):

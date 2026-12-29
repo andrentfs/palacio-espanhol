@@ -1,8 +1,8 @@
 /* Os IDs são permanentes. Cada escolha leva a uma cena e a uma pergunta próprias. */
 (function (root, criar) {
-  if (typeof module === 'object' && module.exports) module.exports = criar(require('./fala.js'), require('./missoes.js'));
-  else root.Palacio.viagem = criar(root.Palacio.fala, root.Palacio.missoes);
-})(globalThis, function (fala, extras) {
+  if (typeof module === 'object' && module.exports) module.exports = criar(require('./fala.js'), require('./missoes.js'), require('./acervo.js'));
+  else root.Palacio.viagem = criar(root.Palacio.fala, root.Palacio.missoes, root.Palacio.acervo);
+})(globalThis, function (fala, extras, acervo) {
   const caminho = (acao, cena, pergunta, opcoes, correta) => ({ acao, cena, pergunta, opcoes, correta });
   const capitulos = [
     {
@@ -74,6 +74,16 @@
       chaves: grupos.split(';').map(g => g.split('|'))
     }))
   ]);
+  const historias = [...capitulos];
+  for (const r of acervo.itens) {
+    const base = capitulos[r.k], a=r.caminhos[0];
+    const m = {...r,local:base.local,nivel:base.nivel,voz:r.inicio+' '+a.acao+'. '+a.cena,
+      meta:['Reconstrua o trecho que contém «'+r.palabra+'».','Reconstruye el fragmento que contiene «'+r.palabra+'».'],
+      modelos:[a.cena],chaves:[[r.palabra]],pista:'En «'+r.titulo+'» · '+r.pt,
+      final:'Has resuelto «'+r.titulo+'». Prueba ahora el otro camino.'};
+    missoes.push(m);
+    if (r.i<5) historias.push(m);
+  }
   const vazio = () => ({ v: 1, modo: 0, finais: {}, cartoes: {} });
   const objeto = x => x && typeof x === 'object' && !Array.isArray(x);
   const valido = x => !!(objeto(x) && x.v === 1 && [0,1,2].includes(x.modo) && objeto(x.finais)
@@ -84,5 +94,5 @@
     // Mesmo calendário das frases de Falar, sem misturar as duas filas.
     return fala.responder({ fala: { ...fala.vazia(), cartoes: v.cartoes } }, id, ok, agora);
   }
-  return { capitulos, missoes, vazio, valido, pendentes, rever };
+  return { capitulos, historias, missoes, vazio, valido, pendentes, rever };
 });
