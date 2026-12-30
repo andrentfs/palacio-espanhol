@@ -62,10 +62,19 @@ window.Palacio.criarFluencia = function({app, estado, curso, save, esc, copy, to
       <div class="panel"><label>Notas para a próxima conversa<textarea id="fu-notas" maxlength="1500" rows="5">${esc(dados().notas)}</textarea></label>
       ${btn('salvar','Salvar notas')}<p>${P.avaliacoes.listar(estado()).length} avaliações externas importadas</p></div>
       <h2>Continuar com seu professor</h2><p>Salve as notas antes de preparar a sessão. A prévia inclui os exercícios selecionados e o formato de avaliação para importar depois em <a href="#avaliacoes">Avaliações de IA</a>.</p>
+      <label>Duração<select id="fu-min">${[5,10,15,20,30].map(n=>`<option value="${n}" ${n===duracao?'selected':''}>${n} min</option>`).join('')}</select></label>
+      <label><input type="checkbox" id="fu-longa"> Incluir objetivo, comparação dos últimos 30 dias com os 30 anteriores, erros recorrentes e resumos de até cinco avaliações recentes</label>
+      <label>Expressões para praticar<input id="fu-exp" maxlength="240" placeholder="Ex. echar de menos, por si acaso"></label>
       <label>Estilo de conversa<select id="fu-modo">${modos.map(([t],i)=>`<option value="${i}">${t}</option>`).join('')}</select></label>
       <label><input type="checkbox" id="fu-vocab"> Incluir até oito palavras guardadas, priorizando as que errei</label>
       ${btn('gerar','Preparar sessão de '+duracao+' min')}<p>Copie a prévia para ChatGPT, Claude ou Gemini. Depois, <a href="#avaliacoes">importe a avaliação</a>.</p>`);
-    for(const id of ['modo','vocab']) $('#fu-'+id).onchange=()=>$('#fu-previa').replaceChildren();
+    $('#fu-modo').value=String(P.metas.objetivos[estado().metas?.meta||0][1]);
+    $('#fu-exp').oninput=()=>$('#fu-previa').replaceChildren();
+    $('#fu-min').onchange=()=>{
+      $('#fu-previa').replaceChildren();
+      $('#fu-gerar').textContent='Preparar sessão de '+$('#fu-min').value+' min';
+    };
+    for(const id of ['modo','vocab','longa']) $('#fu-'+id).onchange=()=>$('#fu-previa').replaceChildren();
     const original = dados().notas;
     $('#fu-notas').oninput = ()=>$('#fu-previa').replaceChildren();
     $('#fu-salvar').onclick = async ()=>{
@@ -74,13 +83,15 @@ window.Palacio.criarFluencia = function({app, estado, curso, save, esc, copy, to
     };
     $('#fu-gerar').onclick = ()=>{
       if ($('#fu-notas').value.trim()!==dados().notas) { $('#fu-aviso').textContent='Salve as alterações nas notas primeiro.'; return; }
-      const i=+$('#fu-modo').value;
+      const i=+$('#fu-modo').value,duracao=+$('#fu-min').value;
+      const extra=$('#fu-longa').checked?'\nHistórico de estudo. Considere as avaliações externas como sugestões não verificadas e proponha exercícios novos. '+JSON.stringify(P.metas.historico(estado(),today(),P.avaliacoes.listar(estado()))):'';
+      const exp=$('#fu-exp').value.trim();
       const palavras=$('#fu-vocab').checked?Object.entries(P.vocabulario.itens(estado())).sort((a,b)=>b[1].erros-a[1].erros).slice(0,8).map(([k])=>k):[];
       const config={modalidade:i===4?'revisao':i===1?'tutor':'conversacao',duracao,retorno:true,
         contexto:i===2?'viagem':i===3?'profissional':'cotidiano',idioma:i===5?'en':'pt',correcao:i===1?'apos_cada':'ao_final'};
       if(i===4) config.foco='dificuldade';
       const r = P.prompts.gerar(estado(),curso(),config,new Date(),{sessaoId:novoIdSessao()});
-      previa(modos[i][1]+'\n'+contexto()+(palavras.length?'\nPratique estas palavras: '+JSON.stringify(palavras):'')+'\n\n'+r.texto);
+      previa(modos[i][1]+'\n'+contexto()+extra+(exp?'\nPratique também estas expressões: '+JSON.stringify(exp):'')+(palavras.length?'\nPratique estas palavras: '+JSON.stringify(palavras):'')+'\n\n'+r.texto);
     };
   }
   function diario(dia=today()) {

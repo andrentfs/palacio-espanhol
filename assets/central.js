@@ -94,7 +94,7 @@ function central(){
     const p=dados().plano;
     if(p){
       const atual=p.etapas[p.i];
-      base('central',`<p>Etapa ${p.i+1} de ${p.etapas.length} · ${atual.min} min</p><progress max="${p.etapas.length}" value="${p.i}"></progress>
+      base('central',`<p>${P.metas.objetivos[estado().metas?.meta||0][0]}</p><p>Etapa ${p.i+1} de ${p.etapas.length} · ${atual.min} min</p><progress max="${p.etapas.length}" value="${p.i}"></progress>
         <ol>${p.etapas.map((t,i)=>`<li ${i===p.i?'aria-current="step"':''}>${i<p.i?'✓ ':''}${esc(t.nome)} · ${t.min} min</li>`).join('')}</ol>
         <p>Ao voltar, confirme o que fez para avançar. A confirmação só move o roteiro.</p>
         <a class="btn honey" id="ct-ir" href="#${atual.id}">${esc(atual.nome)}</a> ${btn('ok','Concluí esta etapa')} ${btn('fim','Encerrar roteiro')}`);
@@ -120,16 +120,31 @@ function central(){
       return (itens.find(x=>x.sug)||itens.find(x=>!x.feito)||itens[0]).id;
     }
     base('central',`<p>Retome a etapa atual mesmo em outro dia. A prioridade é rever erros e depois explorar atividades pendentes.</p>
+      <label>Meu objetivo<select id="ct-meta">${P.metas.objetivos.map(([t],i)=>op(i,t)).join('')}</select></label>
       <label>Tempo disponível<select id="ct-min">${[15,30,40].map(n=>op(n,n+' min')).join('')}</select></label><div class="panel" id="ct-plano"></div>${btn('iniciar','Iniciar roteiro')}`);
     const min=$('#ct-min');
-    min.value='30';
+    const meta=$('#ct-meta'),e=estado();
+    min.value=String(e.metas?.min||30); meta.value=String(e.metas?.meta||0);
+    function peso(id){
+      if(id==='ouvido'&&e.bolso?.repetir.length) return -1;
+      if(id==='dele'&&e.pratica?.resultados.findLast(x=>x.tipo==='dele')?.acertos.includes(false))return -1;
+      if(id==='vivir'&&Object.values(e.viagem?.cartoes||{}).some(x=>x.erros))return -1;
+      if(id==='diario')return Number(!!e.fluencia?.diario[today()]);
+      if(id.startsWith('personagens-'))return Number(!!e.fluencia?.cenas[id.slice('personagens-'.length)]);
+      if(id==='situacoes')return Number(e.bolso?.finais.length===16);
+      if(id==='guia')return Number(!!e.bolso?.favoritos.length);
+      return 0;
+    }
     let novo;
-    min.onchange=()=>{
+    meta.onchange=min.onchange=()=>{
       novo=C.plano(+min.value,escolher('Podcast'),escolher('Leitura'),estado().revisaoAtual||atividades().revisar);
+      P.metas.adaptar(novo,{meta:+meta.value},peso);
       $('#ct-plano').innerHTML=novo.etapas.map(t=>`<p>${t.min} min · ${t.nome} ${esc(lista.find(x=>x.id===t.id)?.nome||'')}</p>`).join('');
     };
     min.onchange();
     $('#ct-iniciar').onclick=async()=>{
+      const prefs=estado().metas||=P.metas.vazio();
+      prefs.meta=+meta.value; prefs.min=+min.value;
       editar().plano=novo;
       if(await save()&&min.isConnected) central();
     };

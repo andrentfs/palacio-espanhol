@@ -65,6 +65,8 @@
       if (f.diario[d]) textos++;
       if (site+fora || feitas || f.diario[d]) ativos.add(d);
     }
+    for (const d of Object.keys(e.metas?.dias||{})) if(dentro(d)) ativos.add(d);
+    for (const t of [...(e.central?.treinos||[]),...(e.central?.provas||[])]) if(dentro(t.dia)) ativos.add(t.dia);
     for (const d of f.dias) if (dentro(d)) ativos.add(d);
     for (const x of e.eventos) {
       const d = tempo.diaLocal(x.t);

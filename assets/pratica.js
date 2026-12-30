@@ -188,6 +188,8 @@ window.Palacio.criarPratica = function ({app, estado, save, esc, copy, abrirProm
       [feitos('dele'),'simulado praticado','simulados praticados','dele']
     ];
     const titulo = ([n,um,muitos])=> n===1 ? um : muitos;
+    const metas=P.metas.semana(estado(),P.tempo.diaLocal(new Date())).filter(([,n,m])=>n>=m);
+    cards.push([metas.length,'meta semanal atingida','metas semanais atingidas','semana']);
     const disponiveis = cards.filter(c=>c[0]);
     $('#pr-corpo').innerHTML = `<h1>Conquistas</h1><p>Escolha o que compartilhar. A imagem mostra apenas a conquista selecionada.</p>
       ${disponiveis.length ? `<label>Meu cartão <select id="pr-card">${disponiveis.map((c,i)=>`<option value="${i}">${c[0]} ${titulo(c)}</option>`).join('')}</select></label>

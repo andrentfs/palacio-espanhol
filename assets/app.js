@@ -1,7 +1,7 @@
 /* Palácio do Espanhol — app estático (GitHub Pages) que também roda como artefato do Claude.
    No GitHub Pages: vídeo embutido (YouTube IFrame API), voz pelo navegador, correção via prompt copiado.
    No artefato: vídeo abre no YouTube, correção e dúvidas pelo Claude (sample), ditado e voz (dictation/tts). */
-if (!window.Palacio?.classificar || !window.Palacio.avaliacoes || !window.Palacio.viagem || !window.Palacio.criarViagem || !window.Palacio.pratica || !window.Palacio.criarPratica || !window.Palacio.fluencia || !window.Palacio.criarFluencia || !window.Palacio.oficina || !window.Palacio.criarOficina || !window.Palacio.central || !window.Palacio.criarCentral || !window.Palacio.bolso || !window.Palacio.criarBolso) {
+if (!window.Palacio?.classificar || !window.Palacio.avaliacoes || !window.Palacio.viagem || !window.Palacio.criarViagem || !window.Palacio.pratica || !window.Palacio.criarPratica || !window.Palacio.fluencia || !window.Palacio.criarFluencia || !window.Palacio.oficina || !window.Palacio.criarOficina || !window.Palacio.central || !window.Palacio.criarCentral || !window.Palacio.bolso || !window.Palacio.criarBolso || !window.Palacio.metas || !window.Palacio.criarMetas) {
   // Sem estes módulos a revisão e o progresso ficam incompletos. Não abrir nem gravar o banco.
   document.querySelector('#meta').textContent = '';
   document.querySelector('#app').innerHTML = '<section class="band"><div class="wrap" role="alert"><h2>Não consegui carregar a revisão e o progresso</h2><p>Confira sua conexão e tente de novo. Seu progresso não foi alterado.</p><button class="btn" id="recarregar">Recarregar</button></div></section>';
@@ -911,7 +911,7 @@ function vestir(h) {
   document.documentElement.style.setProperty('--amb', env.parede); document.documentElement.style.setProperty('--amb-chao', env.chao);
 }
 const VIAGEM = P.criarViagem({ app, estado: () => ST, save, render, speak });
-const rotaViagem = h => BOLSO.rota(h) || CENTRAL.rota(h) || OFICINA.rota(h) || FLUENCIA.rota(h) || PRATICA.rota(h) || /^(imersao|historias|vivir|professor|offline)(-[a-z]+){0,2}$/.test(h);
+const rotaViagem = h => METAS.rota(h) || BOLSO.rota(h) || CENTRAL.rota(h) || OFICINA.rota(h) || FLUENCIA.rota(h) || PRATICA.rota(h) || /^(imersao|historias|vivir|professor|offline)(-[a-z]+){0,2}$/.test(h);
 function renderMeta() {
   VIAGEM.menu();
   vestir(location.hash.replace('#', ''));
@@ -996,7 +996,7 @@ function renderPalace(dia) {
   </div></section>
   <section class="band"><div class="wrap">
     ${BOLSO.inicio()}
-    <details id="bl-extra" ${ST.bolso?.avancado||ST.viagem?.modo?"open":""}><summary>Mais opções de prática</summary>${OFICINA.links()}<div class="vj-links fu-links">${FLUENCIA.links()}</div>${VIAGEM.atalhos()}</details>
+    <details id="bl-extra" ${ST.bolso?.avancado||ST.viagem?.modo?"open":""}><summary>Mais opções de prática</summary>${METAS.links()}${OFICINA.links()}<div class="vj-links fu-links">${FLUENCIA.links()}</div>${VIAGEM.atalhos()}</details>
     ${hojeHTML()}
     <h2>${VIAGEM.t('As aulas do Dia','Clases del día')} ${dia}</h2>
     <div class="lessons">${ls.map(l => { const s = S(l.id), d = done(l.id); return `
@@ -2470,6 +2470,7 @@ const TR = { hash: null, s: null, fim: null, pick: [], dado: '' };
 const trPendentes = () => P.treino.pendentes(ST, DATA, new Date(), r => { const g = getEx(r); return !!g && (g.ex.tipo !== 'ditado' || temAudio()); });
 const PRATICA = P.criarPratica({app, estado: () => ST, save, esc, copy, abrirPrompt, carregarDicionario, getEx, doneCount, streak, vozDe});
 const FLUENCIA = P.criarFluencia({app, estado:()=>ST, curso:()=>DATA, save, esc, copy, today, doneCount, streak, focoProfessor, novoIdSessao, carregarFala:()=>FALAR.carregar()});
+const METAS = P.criarMetas({app,estado:()=>ST,curso:()=>DATA,save,esc,today,copy,vozDe,carregarDicionario,forcaDe,doneCount});
 const BOLSO = P.criarBolso({app,estado:()=>ST,curso:()=>DATA,save,esc,today,copy,vozDe,legendaDe,atividades,nextLesson});
 const CENTRAL = P.criarCentral({app, estado:()=>ST, curso:()=>DATA, save, esc, today, copy, getEx, pendentes:trPendentes, confere, expected, atividades});
 const OFICINA = P.criarOficina({app, estado:()=>ST, estadoAula:S, curso:()=>DATA, save, esc, copy, roomSVG, forcaDe, simbolosDe,
@@ -2578,6 +2579,7 @@ function renderPalavras() {
   const itens = Object.entries(V.itens(ST)).sort((a, b) => b[1].criada.localeCompare(a[1].criada)).map(([base, i]) => ({ base, i, lacuna: V.lacuna(i),
     situacao: !i.cartao ? (P.tempo.diaLocal(i.criada) < today() ? 'para revisar' : 'nova') : Date.parse(i.cartao.dueAt) <= agora.getTime() ? 'para revisar' : `volta ${quando(i.cartao.dueAt)}` }));
   app.innerHTML = P.treinosTela.palavrasHTML({ resumo: r, itens, quando: r.proxima ? quando(r.proxima) : '' });
+  app.querySelector('h1')?.insertAdjacentHTML('afterend','<p><a href="#dicionario">Consultar dicionário</a></p>');
 }
 function renderPalavrasTreino() {
   const T = P.treinosTela, V = P.vocabulario;
@@ -2618,6 +2620,10 @@ async function palavrasAcao(act, b) {
       if (epoca !== EPOCA || V.itens(ST)[base] !== item) { PV.hash = null; return render(); }
       V.aplicar(ST, base, r.cartao, nota, agora.toISOString()); PV.quando = quando(r.cartao.dueAt);
     } else V.aplicar(ST, base, null, nota, agoraIso());
+    if (nota===3 && item.erros>0) {
+      const lista=P.metas.registro(ST,today()).recuperadas;
+      if(!lista.includes(base)) lista.push(base);
+    }
     if (nota > 1) PV.certas++;
     PV.fase = 'fim'; PV.ocupado = false;
     if (!(await save())) toast('Não consegui salvar esta resposta. Veja o aviso no topo.');
@@ -2685,7 +2691,7 @@ function mapaMemoriaHTML() {
 }
 const MAIS = [['palavras', 'Palavras', 'As que você guardou nos vídeos'], ['sombra', 'Sombra', 'Fale junto: repita as frases do professor'], ['plano', 'Meu plano', 'Rotina, agenda e previsão de término'], ['nivelamento', 'Por onde começar', 'Poucas perguntas para achar o seu cômodo'], ['prompts', 'Prompts', 'Leve sua aula para o ChatGPT ou o Claude'], ['avaliacoes', 'Avaliações de IA', 'Guarde o resultado das conversas com a IA']];
 function renderMais() {
-  app.innerHTML = `<section class="band"><div class="wrap"><h1>${VIAGEM.t('Mais','Más')}</h1>${BOLSO.links()}${CENTRAL.links()}${OFICINA.links()}<div class="vj-links fu-links">${FLUENCIA.links()}</div>${VIAGEM.atalhos()}<div class="mais">${MAIS.map(([h, t, d]) => `<a href="#${h}"><b>${t}</b><span class="muted">${d}</span></a>`).join('')}</div></div></section>`;
+  app.innerHTML = `<section class="band"><div class="wrap"><h1>${VIAGEM.t('Mais','Más')}</h1>${METAS.links()}${BOLSO.links()}${CENTRAL.links()}${OFICINA.links()}<div class="vj-links fu-links">${FLUENCIA.links()}</div>${VIAGEM.atalhos()}<div class="mais">${MAIS.map(([h, t, d]) => `<a href="#${h}"><b>${t}</b><span class="muted">${d}</span></a>`).join('')}</div></div></section>`;
 }
 
 /* ---------- câmera e comemoração ---------- */
@@ -3200,7 +3206,7 @@ function render() {
   if (!/^passeio/.test(h)) PS.hash = null;       // sair e voltar começa um passeio novo
   if (h !== 'ditado') dvEncerrar();
   if (!/^aula-/.test(h)) memoriaAula = null;
-  BOLSO.parar(); SOMBRA.sair(); FALAR.sair(); VIAGEM.parar(); PRATICA.parar(); FLUENCIA.sair();
+  METAS.parar(); BOLSO.parar(); SOMBRA.sair(); FALAR.sair(); VIAGEM.parar(); PRATICA.parar(); FLUENCIA.sair();
   if (h !== 'treino' && h !== 'treino-professor') TR.hash = null;
   if (!/^palavras-/.test(h)) PV.hash = null;
   if (h !== 'nivelamento') NV.hash = null;
@@ -3217,6 +3223,7 @@ function render() {
   else if (/^falar/.test(h)) FALAR.render(h);
   else if (h === 'estudo-fim') ESTUDAR.renderFim();
   else if (h === 'treino' || h === 'treino-professor') renderTreino();
+  else if (METAS.rota(h)) METAS.tela(h);
   else if (BOLSO.rota(h)) BOLSO.tela(h);
   else if (CENTRAL.rota(h)) CENTRAL.tela(h);
   else if (OFICINA.rota(h)) OFICINA.tela(h);

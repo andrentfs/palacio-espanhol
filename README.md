@@ -222,3 +222,11 @@ Na página inicial, **Continuar estudando** retoma uma sessão, roteiro ou revis
 - **Simulador** apresenta oito situações com duas escolhas cada. A resposta livre fica na tela e pode ser copiada com o diálogo para uma conversa externa. O navegador registra o caminho concluído.
 - **Caderno** guarda até 500 anotações, frases e regras. O filtro seleciona o conteúdo para impressão, PDF pelo navegador ou cópia para IA. Confira a prévia antes de compartilhar.
 - **Espanhol de viagem** inclui cartões e favoritos. Atualize o pacote em Offline para consultar o texto sem conexão. Para ouvir offline, o dispositivo precisa ter uma voz em espanhol instalada.
+
+### Objetivos, memória e desafios
+
+- Em **Central de estudos**, escolha um dos seis objetivos e a duração. Ao iniciar o roteiro, o app guarda a preferência e adapta a sequência aos dados das atividades. Um roteiro já iniciado mantém suas etapas.
+- Em **Professor com memória**, escolha se quer incluir um resumo das últimas cinco avaliações importadas, erros recorrentes e as métricas de dois períodos de 30 dias. O vocabulário tem seleção separada. Revise o texto antes de copiá-lo. O retorno continua pelo fluxo de importação com confirmação.
+- O **Dicionário** pesquisa traduções locais, palavras guardadas e exemplos do curso. Fichas selecionadas acrescentam gênero, sinônimos, antônimos, falsos cognatos, expressões e o presente de 20 verbos.
+- Em **Percurso mental**, reconstrua a sequência de ambientes ou os móveis de um dia. A leitura guiada usa a voz do aparelho. O mapa identifica as memórias enfraquecidas pelo histórico de revisão.
+- **Desafios semanais** acompanha os últimos sete dias. Um acerto sem ajuda em uma palavra anteriormente errada conta uma vez por palavra. A frase diária usa o detector local de portunhol, sem atribuir nível. O calendário mostra a atividade registrada. Há cartões de conquista e certificado pessoal para impressão, sem validade oficial.

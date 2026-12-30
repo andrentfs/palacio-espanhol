@@ -1282,3 +1282,26 @@ html:has(.com-guia){scroll-padding-top:136px}
 .bl-resumo{font-size:14px;margin-bottom:14px}
 .bl-resumo .row{gap:10px;flex-wrap:wrap}
 .bl-resumo p{margin:8px 0}
+
+/* Prática de memória e desafios */
+.mt{overflow-wrap:anywhere}
+.mt :is(select,textarea,input:not([type=checkbox])),#fu-exp,#ct-meta{max-width:100%;min-width:0;width:100%;font:inherit}
+.mt :is(select,input:not([type=checkbox])){padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink)}
+.mt label,.mt details,.mt article,.mt .btn{margin-block:10px}
+.mt label,.mt small{display:block}
+.mt-mapa:not([hidden]){display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:10px}
+.mt-mapa button{color:var(--ink);background:var(--card);border-radius:14px;border:2px solid var(--line);cursor:pointer;font:inherit;padding:8px}
+.mt-mapa button:is(:focus-visible,:hover){border-color:var(--teal)}
+.mt-mapa button.mt-fraca{border-color:var(--coral)}
+.mt-mapa svg{width:100%;height:82px;display:block}
+.mt-meta{display:grid;grid-template-columns:1fr auto;align-items:center;gap:6px;padding:10px 0}
+.mt-meta progress{width:100%;grid-column:1/-1;accent-color:var(--teal)}
+#mt-cal{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:22px}
+.mt-mes{display:grid;grid-template-columns:repeat(7,1fr);gap:3px;margin-top:6px}
+.mt-mes span{font-size:14px;padding-block:5px;border-radius:6px;text-align:center;background:var(--bg2)}
+.mt-mes .mt-ativo{background:#126859;color:white;font-weight:bold}
+#mt-cert{padding:24px;text-align:center;border:5px double var(--teal)}
+@media print{
+  body:has(#mt-cert)>:not(#app),#app:has(#mt-cert) .mt>:not(#mt-cert){display:none!important}
+  #mt-cert{break-inside:avoid}
+}
