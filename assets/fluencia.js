@@ -185,7 +185,7 @@ window.Palacio.criarFluencia = function({app, idioma, estado, curso, save, esc, 
     pagina(nomes.pronuncia,'<p id="fu-sons">Abrindo exercícios…</p>');
     const caixa = $('#fu-sons');
     let sons;
-    try { sons = (await carregarFala()).sons; }
+    try { sons = [...(await carregarFala()).sons,...P.rotina.sons]; }
     catch { caixa.textContent='Não foi possível abrir os exercícios. Confira a cópia offline.'; return; }
     if (!caixa.isConnected) return;
     const notas = dados().sons;
@@ -193,12 +193,14 @@ window.Palacio.criarFluencia = function({app, idioma, estado, curso, save, esc, 
     const s = sons.find(x=>x.id===id);
     if (!s) return pagina(nomes.pronuncia,`<p>Comece pelos sons marcados para repetir. Grave duas versões da mesma frase e compare o ritmo e a articulação.</p>
       <div class="vj-lista">${[...sons].sort((a,b)=>ordem(a)-ordem(b)).map(x=>`<a href="#pronuncia-${x.id}"><b>${esc(x.titulo)}</b><span>${['Repetir','Começar','Já pratiquei ✓'][ordem(x)]} · ${esc(x.frase[0])}</span></a>`).join('')}</div>`);
+    const par=P.rotina.contrastes[id], historico=(estado().rotina?.sons||[]).filter(r=>r.id===id).slice(-10).reverse();
     pagina(s.titulo,`<p>${esc(s.como)}</p><div class="panel"><h2 lang="es">${esc(s.frase[0])}</h2><p>${esc(s.frase[1])}</p>
-      ${btn('modelo','Ouvir modelo local')}<p>Grave até 20 segundos por vez. Somente as duas últimas tentativas ficam disponíveis. Ao sair desta tela, os áudios são descartados.</p>
+      ${btn('modelo','Ouvir modelo local')}
+      ${par?`<div class="rt-par"><h3>Compare os sons</h3>${btn('a',par[0])} ${btn('b',par[1])} ${btn('par','Ouvir o par')}<p class="small">A distinção pode variar com o sotaque da voz instalada.</p></div>`:''}<p>Grave até 20 segundos por vez. Somente as duas últimas tentativas ficam disponíveis. Ao sair desta tela, os áudios são descartados.</p>
       ${btn('gravar','Gravar tentativa')}<p role="status" id="fu-mic"></p><div id="fu-takes"></div></div>
-      <h2>Como foi?</h2><p>Autoavaliação após praticar. Preste atenção a este erro comum: ${esc(s.erro)}</p>
+      <h2>Como foi?</h2><div id="rt-sons">${historico.map(r=>`<small>${r.dia} · ${r.nota==='bem'?'Já consigo':'Repetir'}</small>`).join(' ')}</div><p>Autoavaliação após praticar. Preste atenção a este erro comum: ${esc(s.erro)}</p>
       <div class="row">${btn('repetir','Quero repetir')}${btn('bem','Já consigo')}</div>
-      <p><a href="#pronuncia">Voltar à trilha</a> · <a href="#falar-som-${s.id}">Treino de percepção e fala</a></p>`);
+      <p><a href="#pronuncia">Voltar à trilha</a>${P.rotina.sons.includes(s)?'':` · <a href="#falar-som-${s.id}">Treino de percepção e fala</a>`}</p>`);
     const gravarBtn = $('#fu-gravar'), aviso = $('#fu-mic'), takes = $('#fu-takes'), urls = [];
     let rec, stream, timer, falando=false;
     const liberar = ()=>{ clearTimeout(timer); stream?.getTracks().forEach(t=>t.stop()); stream=null; };
@@ -209,14 +211,20 @@ window.Palacio.criarFluencia = function({app, idioma, estado, curso, save, esc, 
       liberar();
       urls.forEach(url=>URL.revokeObjectURL(url));
     };
-    $('#fu-modelo').onclick = ()=>{
+    function modelo(frase){
       const voz = window.speechSynthesis?.getVoices().find(v=>v.localService && /^es[-_]/i.test(v.lang));
       if (!voz) { aviso.textContent='Sem voz espanhola local disponível. Leia a frase em voz alta.'; return; }
       silencio();
-      const u = new SpeechSynthesisUtterance(s.frase[0]);
+      const u = new SpeechSynthesisUtterance(frase);
       u.voice=voz; u.lang=voz.lang; u.rate=0.85; falando=true;
       speechSynthesis.speak(u);
     };
+    $('#fu-modelo').onclick=()=>modelo(s.frase[0]);
+    if(par){
+      $('#fu-a').onclick=()=>modelo(par[0]);
+      $('#fu-b').onclick=()=>modelo(par[1]);
+      $('#fu-par').onclick=()=>modelo(par.join('. '));
+    }
     gravarBtn.onclick = async ()=>{
       if (rec?.state==='recording') { rec.stop(); liberar(); gravarBtn.disabled=true; return; }
       silencio();
@@ -252,7 +260,12 @@ window.Palacio.criarFluencia = function({app, idioma, estado, curso, save, esc, 
       }
     };
     for (const nota of ['repetir','bem']) $('#fu-'+nota).onclick=async ()=>{
-      if (await registrarPratica((f,dia)=>f.sons[id]={dia,nota})) $('#fu-aviso').textContent=nota==='bem'?'Prática registrada.':'Este som vai para o início da trilha.';
+      if (await registrarPratica((f,dia)=>{
+        f.sons[id]={dia,nota};
+        const r=estado().rotina||=P.rotina.vazio();
+        r.sons.push({id,dia,nota});r.sons=r.sons.slice(-300);
+        $('#rt-sons').textContent=r.sons.filter(x=>x.id===id).slice(-10).reverse().map(x=>x.dia+' · '+(x.nota==='bem'?'Já consigo':'Repetir')).join(' / ');
+      })) $('#fu-aviso').textContent=nota==='bem'?'Prática registrada.':'Este som vai para o início da trilha.';
     };
   }
 
@@ -281,7 +294,7 @@ window.Palacio.criarFluencia = function({app, idioma, estado, curso, save, esc, 
       <table><thead><tr><th>Indicador</th><th>Atual<br>${periodo(atual)}</th><th>Anterior<br>${periodo(anterior)}</th></tr></thead>
       <tbody>${metricas.map(([t,valor])=>`<tr><th>${t}</th><td>${valor(atual)}</td><td>${valor(anterior)}</td></tr>`).join('')}</tbody></table>
       <p>${resumo}</p><p><a href="#professor">Ver dificuldades e treinos recomendados</a> · <a href="#progresso">Progresso detalhado</a></p>
-      ${btn('relatorio','Preparar relatório para IA')}`);
+      ${btn('relatorio','Preparar relatório para IA')} <a href="#semanal">Montar plano semanal com IA</a>`);
     app.querySelectorAll('[data-periodo]').forEach(b=>b.onclick=()=>painel(Number(b.dataset.periodo)));
     $('#fu-meta').onchange=async ev=>{ const m=Number(ev.target.value); if (await gravar(f=>f.meta=m)) painel(n); };
     $('#fu-relatorio').onclick=()=>previa(`Proponha um plano semanal de espanhol para ${f.meta} dias, sem inferir proficiência. Compare os últimos ${n} dias com os ${n} anteriores.\n${resumo}\n`+metricas.map(([t,valor])=>`${t}: ${valor(atual)} (anterior: ${valor(anterior)})`).join('\n'));

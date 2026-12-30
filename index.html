@@ -26,7 +26,7 @@
 <link rel="preload" href="assets/fontes/nunito-sans.woff2" as="font" type="font/woff2" crossorigin>
 <meta name="versao-dados" content="a262d82c11">
 <!-- os ?v= são escritos por scripts/versionar.js (ADR 0043) -->
-<link rel="stylesheet" href="assets/style.css?v=6976fbcbb3">
+<link rel="stylesheet" href="assets/style.css?v=81dd3ff2e4">
 <script>try{var t=localStorage.getItem('palacio-es-tema');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t}catch(e){}</script>
 </head>
 <body>
@@ -46,12 +46,14 @@
   </nav>
   <div class="top-end">
   <div class="meta" id="meta">Carregando…</div>
+  <button id="rt-buscar" class="theme" type="button" aria-label="Buscar no curso e abrir modo foco" title="Buscar (Ctrl ou ⌘ K)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg></button>
   <button class="theme" id="theme" data-act="theme" aria-label="Mudar o tema"></button>
   </div>
 </header>
 
 <aside id="guia" class="guia" aria-label="Sessão de estudo" hidden></aside>
 
+<dialog id="rt-dialog" aria-label="Buscar atividades"><div class="row"><button class="btn ghost" id="rt-foco" aria-pressed="false">Modo foco</button><button class="btn ghost" id="rt-fechar">Fechar</button></div><input type="search" aria-label="Buscar no curso" placeholder="Buscar aulas, frases e atividades"><div id="rt-resultados"></div></dialog>
 <main id="app">
   <section class="band"><p>Carregando o palácio…</p></section>
 </main>
@@ -80,7 +82,7 @@
 <script src="assets/core/duracoes.js?v=8d59a559e7"></script>
 <script src="assets/core/plano.js?v=340501672c"></script>
 <script src="assets/core/plano-tela.js?v=6acb3c331b"></script>
-<script src="assets/core/estado.js?v=75d0f39692"></script>
+<script src="assets/core/estado.js?v=48685cf04b"></script>
 <script src="assets/core/armazem.js?v=fd14742b66"></script>
 <script src="assets/core/banco.js?v=23e136d7f0"></script>
 <script src="assets/core/revisao.js?v=0406e0a973"></script>
@@ -124,7 +126,9 @@
 <script src="assets/core/pratica.js?v=56032d9b4f"></script>
 <script src="assets/pratica.js?v=c850cc9746"></script>
 <script src="assets/core/fluencia.js?v=7e939cfb6c"></script>
-<script src="assets/fluencia.js?v=c9430f2bdc"></script>
+<script src="assets/fluencia.js?v=bc53ec859a"></script>
+<script src="assets/core/rotina.js?v=4ed5761520"></script>
+<script src="assets/rotina.js?v=e62eb9255c"></script>
 <script src="assets/core/idioma.js?v=01e8196f92"></script>
 <script src="assets/idioma.js?v=6ddb6aa04e"></script>
 <script src="assets/core/metas.js?v=225ff76099"></script>
@@ -132,9 +136,9 @@
 <script src="assets/core/bolso.js?v=a0a18cd0d0"></script>
 <script src="assets/bolso.js?v=754ac0d04a"></script>
 <script src="assets/core/central.js?v=453a808abb"></script>
-<script src="assets/central.js?v=2a1723bb62"></script>
-<script src="assets/core/oficina.js?v=afbdf345c8"></script>
+<script src="assets/central.js?v=5e19d969a9"></script>
+<script src="assets/core/oficina.js?v=2e143e7fc0"></script>
 <script src="assets/oficina.js?v=cb2ad44530"></script>
-<script src="assets/app.js?v=77e1803840"></script>
+<script src="assets/app.js?v=5ec191b29d"></script>
 </body>
 </html>

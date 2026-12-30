@@ -261,5 +261,5 @@ function evolucao(){
     $('#ct-resumo').value='Use os dados abaixo apenas como evidência de prática. Proponha exercícios novos sobre minhas dificuldades, um por vez. Não estime nível. Os pares indicam acertos e total.\n'+JSON.stringify(relatorio,null,2);
     $('#ct-copiar').onclick=e=>copy($('#ct-resumo').value,e.currentTarget);
   }
-  return {links,barra,rota,tela:h=>({central,precisao,acervo,evolucao,desafio})[h]()};
+  return {links,barra,rota,catalogo,tela:h=>({central,precisao,acervo,evolucao,desafio})[h]()};
 };

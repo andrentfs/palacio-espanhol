@@ -1,7 +1,7 @@
 /* Palácio do Espanhol — app estático (GitHub Pages) que também roda como artefato do Claude.
    No GitHub Pages: vídeo embutido (YouTube IFrame API), voz pelo navegador, correção via prompt copiado.
    No artefato: vídeo abre no YouTube, correção e dúvidas pelo Claude (sample), ditado e voz (dictation/tts). */
-if (!window.Palacio?.classificar || !window.Palacio.avaliacoes || !window.Palacio.viagem || !window.Palacio.criarViagem || !window.Palacio.pratica || !window.Palacio.criarPratica || !window.Palacio.fluencia || !window.Palacio.criarFluencia || !window.Palacio.oficina || !window.Palacio.criarOficina || !window.Palacio.central || !window.Palacio.criarCentral || !window.Palacio.bolso || !window.Palacio.criarBolso || !window.Palacio.metas || !window.Palacio.criarMetas || !window.Palacio.idioma || !window.Palacio.criarIdioma) {
+if (!window.Palacio?.classificar || !window.Palacio.avaliacoes || !window.Palacio.viagem || !window.Palacio.criarViagem || !window.Palacio.pratica || !window.Palacio.criarPratica || !window.Palacio.fluencia || !window.Palacio.criarFluencia || !window.Palacio.oficina || !window.Palacio.criarOficina || !window.Palacio.central || !window.Palacio.criarCentral || !window.Palacio.bolso || !window.Palacio.criarBolso || !window.Palacio.metas || !window.Palacio.criarMetas || !window.Palacio.idioma || !window.Palacio.criarIdioma || !window.Palacio.rotina || !window.Palacio.criarRotina) {
   // Sem estes módulos a revisão e o progresso ficam incompletos. Não abrir nem gravar o banco.
   document.querySelector('#meta').textContent = '';
   document.querySelector('#app').innerHTML = '<section class="band"><div class="wrap" role="alert"><h2>Não consegui carregar a revisão e o progresso</h2><p>Confira sua conexão e tente de novo. Seu progresso não foi alterado.</p><button class="btn" id="recarregar">Recarregar</button></div></section>';
@@ -911,7 +911,7 @@ function vestir(h) {
   document.documentElement.style.setProperty('--amb', env.parede); document.documentElement.style.setProperty('--amb-chao', env.chao);
 }
 const VIAGEM = P.criarViagem({ app, estado: () => ST, save, render, speak });
-const rotaViagem = h => IDIOMA.rota(h) || METAS.rota(h) || BOLSO.rota(h) || CENTRAL.rota(h) || OFICINA.rota(h) || FLUENCIA.rota(h) || PRATICA.rota(h) || /^(imersao|historias|vivir|professor|offline)(-[a-z]+){0,2}$/.test(h);
+const rotaViagem = h => ROTINA.rota(h) || IDIOMA.rota(h) || METAS.rota(h) || BOLSO.rota(h) || CENTRAL.rota(h) || OFICINA.rota(h) || FLUENCIA.rota(h) || PRATICA.rota(h) || /^(imersao|historias|vivir|professor|offline)(-[a-z]+){0,2}$/.test(h);
 function renderMeta() {
   VIAGEM.menu();
   vestir(location.hash.replace('#', ''));
@@ -995,7 +995,7 @@ function renderPalace(dia) {
     </div>
   </div></section>
   <section class="band"><div class="wrap">
-    ${BOLSO.inicio()}
+    ${BOLSO.inicio()}${ROTINA.atalhos()}
     <details id="bl-extra" ${ST.bolso?.avancado||ST.viagem?.modo?"open":""}><summary>Mais opções de prática</summary>${IDIOMA.links()}${METAS.links()}${OFICINA.links()}<div class="vj-links fu-links">${FLUENCIA.links()}</div>${VIAGEM.atalhos()}</details>
     ${hojeHTML()}
     <h2>${VIAGEM.t('As aulas do Dia','Clases del día')} ${dia}</h2>
@@ -2474,6 +2474,7 @@ const FLUENCIA = P.criarFluencia({app, idioma:IDIOMA, estado:()=>ST, curso:()=>D
 const METAS = P.criarMetas({app,estado:()=>ST,curso:()=>DATA,save,esc,today,copy,vozDe,carregarDicionario,forcaDe,doneCount});
 const BOLSO = P.criarBolso({app,estado:()=>ST,curso:()=>DATA,save,esc,today,copy,vozDe,legendaDe,atividades,nextLesson});
 const CENTRAL = P.criarCentral({app, estado:()=>ST, curso:()=>DATA, save, esc, today, copy, getEx, pendentes:trPendentes, confere, expected, atividades});
+const ROTINA = P.criarRotina({app,estado:()=>ST,curso:()=>DATA,save,esc,today,copy,idioma:IDIOMA,central:CENTRAL});
 const OFICINA = P.criarOficina({app, estado:()=>ST, estadoAula:S, curso:()=>DATA, save, esc, copy, roomSVG, forcaDe, simbolosDe,
   separarSimbolos, focoProfessor, progressoDeTexto, substituirProgresso, restaurarBackup, baixarProgresso, carregarDicionario,
   copias:()=>COPIAS, temBackup:()=>TEM_BACKUP, proxima:nextLesson,
@@ -2690,11 +2691,6 @@ function mapaMemoriaHTML() {
   const soma = k => amb.reduce((n, a) => n + (a.contagem[k] || 0), 0), ap = soma('apagando');
   return P.treinosTela.mapaHTML(amb, ap ? `${ap === 1 ? '1 está desbotando' : `${ap} estão desbotando`}: revise para a cor voltar.` : 'Nada desbotando agora.');
 }
-const MAIS = [['palavras', 'Palavras', 'As que você guardou nos vídeos'], ['sombra', 'Sombra', 'Fale junto: repita as frases do professor'], ['plano', 'Meu plano', 'Rotina, agenda e previsão de término'], ['nivelamento', 'Por onde começar', 'Poucas perguntas para achar o seu cômodo'], ['prompts', 'Prompts', 'Leve sua aula para o ChatGPT ou o Claude'], ['avaliacoes', 'Avaliações de IA', 'Guarde o resultado das conversas com a IA']];
-function renderMais() {
-  app.innerHTML = `<section class="band"><div class="wrap"><h1>${VIAGEM.t('Mais','Más')}</h1>${IDIOMA.links()}${METAS.links()}${BOLSO.links()}${CENTRAL.links()}${OFICINA.links()}<div class="vj-links fu-links">${FLUENCIA.links()}</div>${VIAGEM.atalhos()}<div class="mais">${MAIS.map(([h, t, d]) => `<a href="#${h}"><b>${t}</b><span class="muted">${d}</span></a>`).join('')}</div></div></section>`;
-}
-
 /* ---------- câmera e comemoração ---------- */
 /* Move o enquadramento do cômodo. Com movimento reduzido, corta direto. */
 function moverCamera(folhas, de, para, ms = 900) {
@@ -3224,6 +3220,7 @@ function render() {
   else if (/^falar/.test(h)) FALAR.render(h);
   else if (h === 'estudo-fim') ESTUDAR.renderFim();
   else if (h === 'treino' || h === 'treino-professor') renderTreino();
+  else if (ROTINA.rota(h)) ROTINA.tela(h);
   else if (IDIOMA.rota(h)) IDIOMA.tela(h);
   else if (METAS.rota(h)) METAS.tela(h);
   else if (BOLSO.rota(h)) BOLSO.tela(h);
@@ -3237,13 +3234,13 @@ function render() {
   else if (h === 'palavras-treino' || h === 'palavras-livre') renderPalavrasTreino();
   else if (h === 'nivelamento') renderNivelamento();
   else if (rotaViagem(h)) VIAGEM.tela(h);
-  else if (h === 'mais') renderMais();
+  else if (h === 'mais') ROTINA.mais();
   else if (h === 'progresso') renderProgresso();
   else if (h === 'plano') renderPlano();
   else if (h === 'prompts') renderPrompts();
   else if (h === 'avaliacoes') renderAvaliacoes();
   else renderPalace(currentDay());
-  CENTRAL.barra(h); BOLSO.ligar();
+  CENTRAL.barra(h); BOLSO.ligar(); ROTINA.registrar(h);
   renderMeta();
 }
 /* navegação sem recarregar: troca dias no lugar, mantém a rolagem e anima só o que mudou */

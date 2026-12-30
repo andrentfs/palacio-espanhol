@@ -240,3 +240,11 @@ Os personagens aceitam texto ou ditado e têm reprodução normal e lenta. O rot
 A **Oficina de escrita** abre entradas salvas do diário. Cole a versão corrigida, compare o trecho alterado e confirme para criar um exercício. As últimas 100 versões e 100 exercícios ficam no progresso local e no backup. Exclua as versões da oficina separadamente do diário.
 
 **DELE com tempo** sorteia tarefas dos 25 minissimulados existentes. O resultado compara leitura e escuta no mesmo nível. Só o preenchimento da escrita e da fala transcrita entra no histórico. Copie a prévia para levar essas produções ao professor de sua escolha antes de sair. A prática não certifica proficiência.
+
+### Áreas de estudo e professor semanal
+
+A lupa no cabeçalho abre a busca global, os acessos recentes desta sessão e o modo foco. Use Ctrl ou Command + K para buscar e Escape para sair do foco. **Mais** agrupa as atividades em Início, Aprender, Praticar, Revisar e Evolução.
+
+**Espanhol da vida real** reúne expressões, abreviações e registros de uso. **Blocos de linguagem** oferece 500 combinações de 100 estruturas com cinco complementos por estrutura. Cada combinação tem um cartão. Acertar sem revelar o modelo avança a revisão quando estiver vencida. **Pronúncia** permite comparar pares, ritmo e entonação. Só as autoavaliações ficam no histórico.
+
+Em **Professor semanal**, confira a comparação entre dois períodos de sete dias. Edite e copie a prévia para a IA de sua escolha. Cole o plano JSON, confira as sete atividades e confirme para substituir o plano semanal anterior. Marcar uma etapa como feita não altera notas nem cartões. O plano e os novos registros fazem parte do backup local.

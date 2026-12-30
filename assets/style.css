@@ -1321,3 +1321,27 @@ html:has(.com-guia){scroll-padding-top:136px}
 #id-formas span{padding:12px;background:var(--bg2);border-radius:8px}
 #id-tempo{font-variant-numeric:tabular-nums}
 #id-prova h2{position:sticky;top:76px;background:var(--card);padding:10px;z-index:1}
+
+/* Áreas, busca e foco */
+.rt-areas{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:24px;margin-top:22px;align-items:start}
+.rt-areas h2{margin:0;padding-block:12px;border-top:3px solid var(--teal)}
+.rt-areas section:nth-child(even) h2{border-color:var(--honey)}
+.rt-areas .mais{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),1fr));gap:8px}
+.rt-areas .mais a,#rt-resultados a{display:flex;align-items:center;padding:10px 12px;min-height:46px;border-radius:10px;text-decoration:none;font-weight:700;overflow-wrap:anywhere}
+.rt-areas .mais a:hover,#rt-resultados a:is(:focus,:hover){background:var(--teal-bg);color:var(--teal)}
+#rt-dialog{color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px;width:min(560px,94vw);max-height:80dvh;overscroll-behavior:contain}
+#rt-dialog::backdrop{background:#101929a8}
+#rt-dialog .row{justify-content:space-between;flex-wrap:wrap}
+#rt-dialog input,.rt :is(select,textarea,input:not([type=checkbox])){display:block;width:100%;max-width:100%;min-width:0;font:inherit;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);margin-block:8px}
+.rt label,.rt article{display:block;margin-block:12px}
+.rt article{padding-block:12px;border-bottom:1px solid var(--line)}
+.rt .btn,.rt-par .btn{margin:4px;white-space:normal}
+.rt{overflow-wrap:anywhere}
+.rt table{width:100%;text-align:left;font-variant-numeric:tabular-nums}
+.rt :is(th,td){padding:8px 0;border-bottom:1px solid var(--line)}
+.rt-foco :is(.nav,.abas,.meta,.foot,.vj-links,.bl-inicio,.bl-aula){display:none}
+.rt-foco .top{min-height:48px}
+.rt-foco #rt-buscar{background:var(--teal-bg);outline:2px solid var(--teal)}
+@media(max-width:1290px){.top{gap:8px;padding-inline:12px}.top-end{gap:6px}.nav a{padding-inline:7px}.meta{gap:6px}}
+@media(min-width:821px) and (max-width:1150px){.brand span{display:none}.top .meta{display:none}.nav a{font-size:14px;padding-inline:6px}}
+@media(max-width:490px){.top-end .meta{display:none}.top{flex-wrap:nowrap}.brand span{white-space:normal}.top-end{gap:4px}}

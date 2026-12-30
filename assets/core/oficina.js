@@ -23,6 +23,7 @@
       'Missões':Object.keys(e.viagem?.cartoes||{}).length,'Práticas':e.pratica?.resultados.length||0,
       'Anotações':e.bolso?.notas.length||0,'Caminhos':e.bolso?.finais.length||0,'Para ouvir':e.bolso?.repetir.length||0,'Frases de viagem':e.bolso?.favoritos.length||0,
       'Versões de redação':e.idioma?.versoes.length||0,'Simulados cronometrados':e.idioma?.provas.length||0,
+      'Blocos':Object.keys(e.rotina?.cartoes||{}).length,'Práticas de sons':e.rotina?.sons.length||0,'Etapas semanais':e.rotina?.plano?.dias.filter(x=>x.feito).length||0,
       'Associações':Object.keys(e.metas?.associacoes||{}).length,'Dias de desafios':Object.keys(e.metas?.dias||{}).length,
       'Favoritos':e.central?.favoritos.length||0,'Listas':e.central?.listas.length||0,'Treinos':e.central?.treinos.length||0,'Desafios':e.central?.provas.length||0,
       'Reforços':Object.keys(e.oficina?.revisoes||{}).length};
