@@ -234,7 +234,7 @@ window.Palacio.criarPratica = function ({app, estado, save, esc, copy, abrirProm
   function tela(h) {
     const [tipo,...partes] = h.split('-'), id = partes.join('-');
     app.innerHTML = `<section class="band"><div class="wrap vj pr"><div class="vj-links"><a href="#professor">Professor</a>${Object.entries(nomes).map(([k,n])=>`<a href="#${k}">${n}</a>`).join('')}</div>
-      <p><a href="#acervo">Buscar e organizar no acervo</a></p><div id="pr-corpo"></div><p><a href="#palacio">← Palácio</a></p></div></section>`;
+      <p><a href="#exame">Simulado DELE com tempo</a> · <a href="#acervo">Buscar e organizar no acervo</a></p><div id="pr-corpo"></div><p><a href="#palacio">← Palácio</a></p></div></section>`;
     if (tipo==='conquistas') return conquistas();
     const alvo = curso.catalogo(tipo).find(n=>n.id===id);
     if (alvo) return atividade(tipo,alvo);

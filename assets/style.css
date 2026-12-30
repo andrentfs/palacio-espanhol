@@ -1305,3 +1305,19 @@ html:has(.com-guia){scroll-padding-top:136px}
   body:has(#mt-cert)>:not(#app),#app:has(#mt-cert) .mt>:not(#mt-cert){display:none!important}
   #mt-cert{break-inside:avoid}
 }
+
+/* Prática de espanhol */
+.idm{overflow-wrap:anywhere}
+.idm .row{flex-wrap:wrap;align-items:end}
+.idm label,.idm details,.idm fieldset{display:block;min-width:0;margin-block:12px}
+.idm :is(textarea,select,input:not([type=radio])){display:block;width:100%;min-width:0;max-width:100%;padding:10px;background:var(--card);color:var(--ink);font:inherit;border:1px solid var(--line);border-radius:10px}
+.idm .btn{white-space:normal;margin:4px}
+.idm input[type=radio]{width:auto;accent-color:var(--teal)}
+.idm fieldset{border:1px solid var(--line);padding:14px;border-radius:12px}
+.idm fieldset label{padding:7px;cursor:pointer}
+.idm fieldset label:has(:checked),.idm ins{background:var(--teal-bg);color:var(--teal)}
+.idm del{background:var(--bg2);text-decoration-thickness:2px}
+#id-formas{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:8px}
+#id-formas span{padding:12px;background:var(--bg2);border-radius:8px}
+#id-tempo{font-variant-numeric:tabular-nums}
+#id-prova h2{position:sticky;top:76px;background:var(--card);padding:10px;z-index:1}

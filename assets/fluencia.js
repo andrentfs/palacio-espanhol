@@ -1,4 +1,4 @@
-window.Palacio.criarFluencia = function({app, estado, curso, save, esc, copy, today, doneCount, streak, focoProfessor, novoIdSessao, carregarFala}) {
+window.Palacio.criarFluencia = function({app, idioma, estado, curso, save, esc, copy, today, doneCount, streak, focoProfessor, novoIdSessao, carregarFala}) {
   const P = window.Palacio, F = P.fluencia;
   const nomes = {fluencia:'Minha fluência',memoria:'Memória da IA',personagens:'Personagens',pronuncia:'Laboratório de pronúncia',diario:'Diário'};
   const rota = h=>/^(fluencia|memoria|diario|personagens|pronuncia)(-[a-z]+)?$/.test(h);
@@ -96,7 +96,7 @@ window.Palacio.criarFluencia = function({app, estado, curso, save, esc, copy, to
   }
   function diario(dia=today()) {
     const lista = Object.keys(dados().diario).sort().reverse();
-    pagina(nomes.diario,`<p>Um texto por dia, salvo neste navegador e incluído no arquivo de progresso. Salve antes de sair.</p>
+    pagina(nomes.diario,`<p><a href="#redacao">Abrir oficina de escrita com entradas salvas</a></p><p>Um texto por dia, salvo neste navegador e incluído no arquivo de progresso. Salve antes de sair.</p>
       <label>Abrir entrada <select id="fu-dia">${[...new Set([today(),...lista])].map(d=>`<option ${d===dia?'selected':''} value="${d}">${d.split('-').reverse().join('/')}</option>`).join('')}</select></label>
       <div class="panel"><h2 lang="es">${F.tema(dia)}</h2>
       <textarea lang="es" aria-label="Texto do diário" spellcheck="false" id="fu-entrada" rows="7" maxlength="4000"></textarea>
@@ -133,26 +133,53 @@ window.Palacio.criarFluencia = function({app, estado, curso, save, esc, copy, to
     const p = F.pessoas.find(x=>x.id===id);
     if (!p) return pagina(nomes.personagens,`<p>Ensaie três falas no aparelho ou prepare uma conversa livre com IA.</p><div class="vj-lista">${F.pessoas.map(x=>`<a href="#personagens-${x.id}"><b>${x.nome} · ${x.nivel} ${dados().cenas[x.id]?'✓':''}</b><span>${x.papel} · ${x.meta}</span></a>`).join('')}</div>`);
     pagina(p.nome+' · '+p.nivel,`<p>${p.papel} · ${p.meta}</p><div class="panel"><div id="fu-chat" lang="es" aria-live="polite"></div>
+      <div class="row">${btn('escutar','Ouvir')}${btn('devagar','Repetir devagar')}${btn('ditar','Ditar resposta')}</div>
+      <p class="small">O reconhecimento de voz pode enviar áudio ao serviço do navegador. Confira a transcrição ou digite.</p><p id="fu-mic" role="status"></p>
       <form id="fu-vez"><label>Sua resposta<textarea lang="es" spellcheck="false" id="fu-resposta" rows="3" maxlength="600" required></textarea></label><button class="btn honey">Responder</button></form></div>
       <p>As falas ficam nesta tela. O app guarda apenas a data da prática. A prévia combina o diálogo com sua memória pedagógica.</p>
       ${btn('continuar','Preparar conversa livre com IA')}`);
     const falas = [], campo = $('#fu-resposta');
+    const perguntas=p.perguntas.slice(),mic=$('#fu-mic');
+    const pistas={
+      lucia:'me gusta|soy de|podemos',miguel:'quisiera|para mí|cuenta',isabel:'piso|visita|alquiler',
+      javier:'plazo|equipo|entrega',diego:'proyecto|equipo|resolví',carmen:'educación|riesgo|aprendizaje',
+      ines:'libro|leer|devolver',paco:'pan|barra|quisiera',ana:'estudiar|quedamos|universidad',
+      rosa:'museo|arte|visita',luis:'calle|estación|aeropuerto',eva:'habitación|problema|cambiar',
+      mar:'reforma|obras|ruido',hugo:'invitados|presupuesto|lluvia',leo:'dispositivo|reiniciar|falla',
+      sara:'proyecto|beneficio|crítica',raul:'propuesta|coste|alternativa',alba:'fuentes|historia|publicar',
+      nuria:'acuerdo|garantía|intereses',jaime:'datos|muestra|hipótesis'
+    }[id].split('|');
+    const ouvir=rate=>idioma.ouvir(perguntas[Math.min(2,falas.length)],rate,mic);
+    $('#fu-escutar').onclick=()=>ouvir(1);
+    $('#fu-devagar').onclick=()=>ouvir(.65);
+    $('#fu-ditar').onclick=()=>idioma.ditar(campo,mic);
+    const presentes=()=>pistas.filter(x=>(' '+P.fala.norm(falas.join(' '))+' ').includes(' '+P.fala.norm(x)+' '));
     function mostrar() {
-      $('#fu-chat').innerHTML = p.perguntas.slice(0,falas.length+1).map((q,i)=>`<p><b>${p.nome}</b> · ${q}</p>${falas[i]?`<blockquote>${esc(falas[i])}</blockquote>`:''}`).join('');
+      $('#fu-chat').innerHTML = perguntas.slice(0,falas.length+1).map((q,i)=>`<p><b>${p.nome}</b> · ${q}</p>${falas[i]?`<blockquote>${esc(falas[i])}</blockquote>`:''}`).join('');
     }
     mostrar();
     $('#fu-vez').onsubmit = async ev=>{
       ev.preventDefault();
       if (!campo.value.trim() || falas.length>=3) return;
-      falas.push(campo.value.trim()); campo.value=''; mostrar();
+      idioma.parar();
+      falas.push(campo.value.trim()); campo.value='';
+      if(falas.length<3){
+        const negativo=/^(no|nunca|tampoco)\b/i.test(falas.at(-1));
+        const ponte=presentes().length?'Bien, sigamos con ese tema. ':p.nivel==='A1'?'Vale. ':'Cuéntame un poco más. ';
+        perguntas[falas.length]=negativo?(falas.length===1?'Entiendo. ¿Qué alternativa prefieres?':'¿Cómo podríamos resolverlo de otra manera?'):ponte+p.perguntas[falas.length];
+      }
+      mostrar();
       if (falas.length===3) {
         $('#fu-vez').hidden=true;
+        $('#fu-ditar').disabled=true;
+        const faltam=pistas.filter(x=>!presentes().includes(x));
+        mic.textContent='Expressões encontradas · '+(presentes().join(', ')||'nenhuma')+'. Para praticar · '+(faltam.join(', ')||'todas usadas')+'. São sugestões, sem nota.';
         const dicas = P.portunhol.verificar(falas.join(' '));
         $('#fu-chat').insertAdjacentHTML('afterend',`<p>Ensaio concluído. ${dicas.map(d=>esc(d.trecho)+' → '+esc(d.sugestao)).join(' · ')}</p><a href="#personagens">Escolher outro personagem</a>`);
         await registrarPratica((f,d)=>f.cenas[id]=d);
       } else campo.focus();
     };
-    $('#fu-continuar').onclick = ()=>previa(`Interprete ${p.nome}, ${p.papel}. Fale espanhol da Espanha em nível ${p.nivel}. Objetivo: ${p.meta}. Faça uma pergunta por vez, adaptando-se às respostas. Ao final, corrija em português e resuma onde paramos.\n${contexto()}\nDiálogo anterior: ${JSON.stringify(falas.map((f,i)=>[p.perguntas[i],f]))}`);
+    $('#fu-continuar').onclick = ()=>previa(`Interprete ${p.nome}, ${p.papel}. Fale espanhol da Espanha em nível ${p.nivel}. Objetivo: ${p.meta}. Faça uma pergunta por vez, adaptando-se às respostas. Ao final, corrija em português e resuma onde paramos.\n${contexto()}\nExpressões para praticar: ${pistas.filter(x=>!presentes().includes(x)).join(", ")}\nDiálogo anterior: ${JSON.stringify(falas.map((f,i)=>[perguntas[i],f]))}`);
   }
   async function pronuncia(id) {
     pagina(nomes.pronuncia,'<p id="fu-sons">Abrindo exercícios…</p>');

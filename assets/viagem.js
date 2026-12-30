@@ -115,10 +115,11 @@ function mapa(v) {
         ['En español','Menús, títulos principales e instrucciones del viaje en español.']
       ];
       quadro(t('Modo Imersão','Modo inmersión'), `<p>${t('Escolha quanto espanhol quer ver. As explicações das aulas continuam em português.','Elige cuánto español quieres ver. Las explicaciones de las clases siguen en portugués.')}</p>
-        <div class="vj-lista">${modos.map(([nome, desc], i) => `<button data-vj="${i}" aria-pressed="${v.modo === i}"><b>${v.modo === i ? '✓ ' : ''}${nome}</b><span>${desc}</span></button>`).join('')}</div><p role="status"></p>
+        <p><a href="#intensivo">Imersão progressiva · A1 a C1</a></p><div class="vj-lista">${modos.map(([nome, desc], i) => `<button data-vj="${i}" aria-pressed="${v.modo === i}"><b>${v.modo === i ? '✓ ' : ''}${nome}</b><span>${desc}</span></button>`).join('')}</div><p role="status"></p>
         ${link('historias',t('Escolher uma história','Elegir una historia'))}`, 'PT → ES');
       modos.forEach((_, i) => acao(i, async () => {
         v.modo = i;
+        if(estado().idioma) estado().idioma.nivel=i;
         if (await salvar()) { render(); app.querySelector('[aria-pressed=true]').focus(); }
       }));
       return;

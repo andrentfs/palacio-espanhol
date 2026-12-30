@@ -230,3 +230,13 @@ Na página inicial, **Continuar estudando** retoma uma sessão, roteiro ou revis
 - O **Dicionário** pesquisa traduções locais, palavras guardadas e exemplos do curso. Fichas selecionadas acrescentam gênero, sinônimos, antônimos, falsos cognatos, expressões e o presente de 20 verbos.
 - Em **Percurso mental**, reconstrua a sequência de ambientes ou os móveis de um dia. A leitura guiada usa a voz do aparelho. O mapa identifica as memórias enfraquecidas pelo histórico de revisão.
 - **Desafios semanais** acompanha os últimos sete dias. Um acerto sem ajuda em uma palavra anteriormente errada conta uma vez por palavra. A frase diária usa o detector local de portunhol, sem atribuir nível. O calendário mostra a atividade registrada. Há cartões de conquista e certificado pessoal para impressão, sem validade oficial.
+
+### Gramática, imersão e avaliação
+
+Em **Mais**, abra **Gramática** para consultar nove tempos dos verbos cadastrados e praticar seis temas com exemplos e histórico. Em **Imersão progressiva**, o nível controla os textos, a velocidade de leitura e o apoio lexical. A sugestão considera até 30 primeiras tentativas sem ajuda. O modo C1 mantém a prática de leitura em espanhol. As aulas originais conservam as explicações em português.
+
+Os personagens aceitam texto ou ditado e têm reprodução normal e lenta. O roteiro local reconhece expressões e oferece caminhos alternativos. O reconhecimento de voz depende do navegador e pode usar um serviço externo. O site não armazena as gravações.
+
+A **Oficina de escrita** abre entradas salvas do diário. Cole a versão corrigida, compare o trecho alterado e confirme para criar um exercício. As últimas 100 versões e 100 exercícios ficam no progresso local e no backup. Exclua as versões da oficina separadamente do diário.
+
+**DELE com tempo** sorteia tarefas dos 25 minissimulados existentes. O resultado compara leitura e escuta no mesmo nível. Só o preenchimento da escrita e da fala transcrita entra no histórico. Copie a prévia para levar essas produções ao professor de sua escolha antes de sair. A prática não certifica proficiência.
