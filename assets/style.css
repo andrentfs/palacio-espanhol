@@ -1342,6 +1342,7 @@ html:has(.com-guia){scroll-padding-top:136px}
 .rt-foco :is(.nav,.abas,.meta,.foot,.vj-links,.bl-inicio,.bl-aula){display:none}
 .rt-foco .top{min-height:48px}
 .rt-foco #rt-buscar{background:var(--teal-bg);outline:2px solid var(--teal)}
-@media(max-width:1290px){.top{gap:8px;padding-inline:12px}.top-end{gap:6px}.nav a{padding-inline:7px}.meta{gap:6px}}
+@media(min-width:1291px){.top{padding-inline:max(20px,calc((100% - 1260px) / 2));gap:16px}.top .nav a{padding-inline:9px}.top-end{gap:10px}}
+@media(max-width:1290px){.top{gap:14px;padding-inline:12px}.top-end{gap:6px}.nav a{padding-inline:7px}.meta{gap:6px}}
 @media(min-width:821px) and (max-width:1150px){.brand span{display:none}.top .meta{display:none}.nav a{font-size:14px;padding-inline:6px}}
 @media(max-width:490px){.top-end .meta{display:none}.top{flex-wrap:nowrap}.brand span{white-space:normal}.top-end{gap:4px}}
